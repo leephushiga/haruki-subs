@@ -1,14 +1,14 @@
 1
 00:00:02,792 --> 00:00:06,495
-Có những khoảnh khắc, mình chợt nhớ lại…
+<i>Có những khoảnh khắc, mình chợt nhớ lại…</i>
 
 2
 00:00:06,495 --> 00:00:10,462
-Tim đập thình thịch, chẳng sao kìm lại được,
+<i>Tim đập thình thịch, chẳng sao kìm lại được,</i>
 
 3
 00:00:10,462 --> 00:00:14,660
-về những ngày tháng ấy — khi mọi thứ đều lấp lánh rực rỡ.
+<i>về những ngày tháng ấy — khi mọi thứ đều lấp lánh rực rỡ.</i>
 
 4
 00:00:14,760 --> 00:00:20,362
@@ -20,11 +20,11 @@ Chị Yamane. Tài liệu chị bảo là cái này đúng không ạ?
 
 6
 00:00:23,165 --> 00:00:27,726
-Mình nghĩ mình đang sống tốt với hiện tại.
+<i>Mình nghĩ mình đang sống tốt với hiện tại.</i>
 
 7
 00:00:27,726 --> 00:00:32,924
-Gia đình dịu dàng, đồng nghiệp ở công ty thì giữ khoảng cách vừa phải.
+<i>Gia đình dịu dàng, đồng nghiệp ở công ty thì giữ khoảng cách vừa phải.</i>
 
 8
 00:00:32,924 --> 00:00:35,264
@@ -97,8 +97,8 @@ Cảm ơn ạ. Cảm ơn ạ.
 
 25
 00:01:20,891 --> 00:01:23,660
-Vâng.
-Nhưng mà…
+<i>Vâng.</i>
+<i>Nhưng mà…</i>
 
 26
 00:01:41,363 --> 00:01:44,792
@@ -981,11 +981,11 @@ Vậy chúc cậu ngủ ngon.
 
 239
 00:22:09,683 --> 00:22:13,990
-Mình nghĩ mình đang sống tốt những ngày này.
+<i>Mình nghĩ mình đang sống tốt những ngày này.</i>
 
 240
 00:22:13,990 --> 00:22:18,957
-Có gia đình dịu dàng, có đồng nghiệp ở công ty giữ khoảng cách vừa phải.
+<i>Có gia đình dịu dàng, có đồng nghiệp ở công ty giữ khoảng cách vừa phải.</i>
 
 241
 00:22:18,957 --> 00:22:20,990
@@ -998,7 +998,7 @@ Có anh kỹ sư thường trú mới tới đây.
 
 243
 00:22:26,551 --> 00:22:29,683
-Nhưng mà…
+<i>Nhưng mà…</i>
 
 244
 00:22:29,683 --> 00:22:32,452
@@ -1071,7 +1071,7 @@ Từ hôm nay nhờ cậu giúp đỡ nhé, Yamane.
 
 261
 00:23:36,551 --> 00:23:40,782
-Ngày ấy, mọi thứ dường như đều tỏa sáng…
+<i>Ngày ấy, mọi thứ dường như đều tỏa sáng…</i>
 
 262
 00:23:40,782 --> 00:23:43,122
@@ -1079,7 +1079,7 @@ Tớ cũng thế.
 
 263
 00:23:43,122 --> 00:23:47,320
-Nếu những ngày ấy hiện lên rõ ràng hơn thì sao?
+<i>Nếu những ngày ấy hiện lên rõ ràng hơn thì sao?</i>
 
 264
 00:23:50,584 --> 00:23:53,419
