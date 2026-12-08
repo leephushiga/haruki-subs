@@ -1,3124 +1,3281 @@
 1
+00:00:00,100 --> 00:00:08,100
+Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
+
+2
 00:00:43,977 --> 00:00:47,614
 Xin lỗi, xin quý khách vui lòng đợi một chút.
 Chúng tôi thành thật xin lỗi.
 
-2
+3
 00:00:47,614 --> 00:00:49,783
 Xin lỗi, xin quý khách vui lòng đợi một chút.
 
-3
+4
 00:01:04,464 --> 00:01:07,467
 Tôi đã trực tiếp đàm phán với Chủ tịch Ủy ban Công an Quốc gia.
 
-4
+5
 00:01:07,467 --> 00:01:10,470
 Toàn bộ thông tin từng bị xóa đều nằm trong này.
 
-5
+6
 00:01:32,292 --> 00:01:34,294
 Ngài ấy vừa về đến nơi rồi ạ.
 
-6
+7
 00:01:37,964 --> 00:01:40,133
 Này, anh đang làm gì vậy…
 
-7
+8
 00:01:43,636 --> 00:01:45,605
 Ngồi xuống.
 
-8
+9
 00:01:49,609 --> 00:01:52,278
 Uehara, cấp trên của ta.
 
-9
+10
 00:01:58,952 --> 00:02:01,454
 Nogi hả?
 
-10
+11
 00:02:03,957 --> 00:02:05,959
 Cậu còn sống à?
 
-11
+12
 00:02:05,959 --> 00:02:09,295
 Dù cả gia đình có bị giết…
 
-12
+13
 00:02:09,295 --> 00:02:11,297
 Không… chuyện đó không đúng.
 
-13
+14
 00:02:11,297 --> 00:02:15,635
 Yên tâm đi. Ta sẽ không làm hại gia đình ông.
 
-14
+15
 00:02:15,635 --> 00:02:17,971
 Nhưng…
 
-15
+16
 00:02:17,971 --> 00:02:20,974
 Còn ông thì không thoát được đâu.
 
-16
+17
 00:02:43,963 --> 00:02:45,965
 Xin hãy bỏ súng xuống.
 
-17
+18
+00:02:52,700 --> 00:02:53,700
+Chỉ có 2 người thôi sao?
+
+19
+00:02:54,700 --> 00:02:55,700
+Có 5 người.
+
+20
+00:02:56,100 --> 00:02:57,100
+5 người sao?
+
+21
+00:03:00,500 --> 00:03:01,500
+Các anh cũng đi theo.
+
+22
+00:03:08,200 --> 00:03:09,500
+Đúng là 5 người.
+
+23
+00:03:10,200 --> 00:03:13,300
+Tất cả cầm hộ chiếu, làm thủ tục nhập cảnh.
+
+24
+00:03:20,500 --> 00:03:22,900
+Mục đích đến đây là gì?
+
+25
+00:03:23,500 --> 00:03:28,900
+Chúng tôi sang Nga, chỉ quá cảnh ở Balka thôi.
+
+26
+00:03:30,500 --> 00:03:32,800
+OK, không có gì khả nghi.
+
+27
+00:03:32,900 --> 00:03:33,900
+Vâng.
+
+28
 00:03:44,457 --> 00:03:46,459
 Con bắn được sao?
 
-18
+29
 00:03:46,459 --> 00:03:48,962
 Con là…
 
-19
+30
 00:03:50,296 --> 00:03:52,966
 Con trai của ta.
 
-20
+31
 00:04:59,799 --> 00:05:01,801
 Có chuyện gì?
 
-21
+32
 00:06:08,801 --> 00:06:12,605
 Bộ sưu tập mới của Craft Collection…
 Tại phía đông tỉnh Shizuoka, vào đêm hôm kia,
 
-22
+33
 00:06:12,605 --> 00:06:15,141
 đã hình thành một dải mưa tuyến tính.
 
-23
+34
 00:06:15,141 --> 00:06:19,946
 Chuyển sang bản tin tiếp theo.
 Hôm kia, một dải mưa tuyến tính quy mô lớn đã xuất hiện,
 
-24
+35
 00:06:19,946 --> 00:06:24,617
 khiến phía đông tỉnh Shizuoka hứng chịu mưa lớn kéo dài từ buổi chiều.
 
-25
+36
 00:06:24,617 --> 00:06:27,787
 Do ảnh hưởng của đợt mưa này, tại thành phố Numazu đã xảy ra sạt lở đất,
 
-26
+37
 00:06:27,787 --> 00:06:31,124
 khiến tuyến tỉnh lộ số 17 bị phong tỏa.
 
-27
+38
 00:06:31,124 --> 00:06:33,960
 Hiện công tác khôi phục vẫn đang được tiến hành,
 
-28
+39
 00:06:33,960 --> 00:06:37,630
 nhưng dự kiến sẽ mất thời gian mới có thể thông xe trở lại.
 
-29
+40
 00:06:37,630 --> 00:06:40,633
 Để lại thiệt hại nặng nề cho phía đông tỉnh Shizuoka,
 
-30
+41
 00:06:40,633 --> 00:06:42,635
 Về dải mưa tuyến tính lần này,
 
-31
+42
 00:06:42,635 --> 00:06:47,607
 Đài khí tượng tiếp tục kêu gọi người dân cảnh giác với tình trạng đất nền bị yếu đi.
 
-32
+43
 00:06:47,607 --> 00:06:51,444
 Tiếp theo,
 là bản tin về chế độ nghỉ phép chăm con của nam giới.
 
-33
+44
 00:06:51,444 --> 00:06:53,946
 Theo một khảo sát đối với các doanh nghiệp lớn…
 
-34
+45
+00:07:18,500 --> 00:07:20,900
+Số người là 3 phải không?
+
+46
+00:07:20,900 --> 00:07:21,900
+Ừ.
+
+47
+00:07:23,500 --> 00:07:24,900
+Này, lạ thật đấy.
+
+48
+00:07:24,900 --> 00:07:27,900
+12 tiếng trước, họ nhập cảnh với 5 người cơ mà.
+
+49
+00:07:27,900 --> 00:07:31,900
+Có người bị ốm, chúng tôi đã để họ lại ở bệnh viện.
+
+50
+00:07:31,900 --> 00:07:32,900
+Bệnh viện nào?
+
+51
+00:07:32,900 --> 00:07:34,900
+Bệnh viện Orgus.
+
+52
+00:07:40,500 --> 00:07:41,900
+Không có vấn đề gì.
+
+53
+00:07:41,900 --> 00:07:42,900
+Vâng.
+
+54
+00:07:45,500 --> 00:07:49,900
+Vậy chắc chắn 2 người này đang nằm viện, đúng không ạ?
+
+55
+00:07:49,900 --> 00:07:51,900
+Vâng. Đã làm phiền anh rồi ạ.
+
+56
+00:07:53,500 --> 00:07:55,900
+Đã xác nhận xong.
+
+57
+00:07:59,500 --> 00:08:02,900
+Cảm ơn.
+
+58
 00:08:05,618 --> 00:08:10,957
 Dự báo thời tiết trong tuần.
 Rạng sáng nay, tại nhà riêng của ông Uehara Shiro, Phó Chánh Văn phòng Nội các,
 
-35
+59
 00:08:10,957 --> 00:08:12,959
 đã xảy ra một vụ hỏa hoạn.
 
-36
+60
 00:08:12,959 --> 00:08:15,962
 Theo Sở Cảnh sát Thủ đô, ngôi nhà đã bị thiêu rụi hoàn toàn,
 
-37
+61
 00:08:15,962 --> 00:08:18,965
 Phó Chánh Văn phòng Uehara và gia đình ông,
 
-38
+62
 00:08:18,965 --> 00:08:21,467
 cùng viên thư ký đã kịp sơ tán an toàn, nhưng
 
-39
+63
 00:08:21,467 --> 00:08:25,605
 từ trong đống đổ nát, người ta đã tìm thấy 3 thi thể.
 
-40
+64
 00:08:25,605 --> 00:08:28,274
 Sở Cảnh sát Thủ đô đang tiến hành xác minh danh tính của các thi thể…
 
-41
+65
 00:08:51,797 --> 00:08:54,300
 Anh xin lỗi…
 
-42
+66
 00:08:54,300 --> 00:08:56,302
 Suốt thời gian qua…
 
-43
+67
 00:09:09,782 --> 00:09:11,951
 Anh về rồi đấy à.
 
-44
+68
 00:09:13,953 --> 00:09:16,122
 Ừ, anh về rồi.
 
-45
+69
 00:09:23,296 --> 00:09:26,132
 Này này này, đang lúc tình cảm thì cho tao xen vào chút nhé, Yusuke.
 
-46
+70
 00:09:26,132 --> 00:09:28,634
 Chẳng phải cũng đến lúc mày nên xem cái đó rồi sao?
 
-47
+71
 00:09:28,634 --> 00:09:30,636
 Nó được để ở đó đấy.
 
-48
+72
 00:09:41,447 --> 00:09:43,449
 - Anh xong việc rồi à?
 - Ừ, xong rồi.
 
-49
+73
 00:09:43,449 --> 00:09:45,618
 A… xin lỗi em, anh vẫn chưa xong hẳn.
 
-50
+74
 00:09:45,618 --> 00:09:49,121
 Xin lỗi, xin lỗi, khoan khoan khoan…
 
-51
+75
 00:09:51,791 --> 00:09:54,293
 Rồi, rồi, rồi.
 
-52
+76
 00:09:54,293 --> 00:09:57,463
 Em đã lập bàn thờ cho Adiel rồi sao.
 
-53
+77
 00:09:57,463 --> 00:10:00,132
 Iria đã gửi cho em một phần tro cốt của Adiel.
 
-54
+78
 00:10:00,132 --> 00:10:02,301
 Vậy thì tốt quá.
 
-55
+79
 00:10:06,305 --> 00:10:08,274
 Ha ha ha.
 
-56
+80
 00:10:08,274 --> 00:10:11,277
 - Em đã sắp xếp lại mọi chuyện theo cách hiểu của em…
 - À, ừ, được.
 
-57
+81
 00:10:11,277 --> 00:10:15,281
 Anh đã ở tận vùng sâu của Baruka,
 vẫn đang đàm phán để đưa về Nhật Bản loại đất hiếm quý giá đến mức khiến cả thế giới kinh ngạc,
 
-58
+82
 00:10:15,281 --> 00:10:17,783
 vì nếu để các quốc gia hay doanh nghiệp khác biết được thì sẽ rất phiền phức, nên điện thoại của anh cũng bị thu giữ,
 
-59
+83
 00:10:17,783 --> 00:10:21,621
 khiến không ai có thể liên lạc được với anh, đúng không?
 
-60
+84
 00:10:21,621 --> 00:10:24,624
 - Đúng không anh?
 - Ừ, đúng y như vậy.
 
-61
+85
 00:10:24,624 --> 00:10:28,961
 - Vì thế, tôi đã…
 - Nhanh lên, đừng để Chỉ huy phải đợi.
 
-62
+86
 00:10:28,961 --> 00:10:32,465
 Nếu Trung Quốc hay Nga phát hiện ra, hẳn họ đã dùng vũ lực để cướp lấy.
 
-63
+87
 00:10:32,465 --> 00:10:35,801
 Thậm chí có thể bùng phát thành xung đột. Khối lượng và chất lượng của nó ở tầm cỡ như vậy đấy.
 
-64
+88
 00:10:35,801 --> 00:10:37,970
 Thế nên, cho đến khi đạt được thỏa thuận với chính phủ Baruka,
 
-65
+89
 00:10:37,970 --> 00:10:42,141
 để thông tin không bị rò rỉ, điện thoại của anh đã bị thu giữ.
 
-66
+90
 00:10:44,944 --> 00:10:48,948
 À, nước máy ở Nhật ngon thật đấy.
 
-67
+91
 00:10:48,948 --> 00:10:50,950
 Vậy anh đi làm đây.
 
-68
+92
 00:10:50,950 --> 00:10:52,952
 - Cái phong bì.
 - À! Đúng rồi.
 
-69
+93
 00:10:56,122 --> 00:10:59,291
 Chuyện đó, anh đã biết từ trước khi đi Baruka rồi sao?
 
-70
+94
 00:10:59,291 --> 00:11:01,293
 Ừ.
 
-71
+95
 00:11:01,293 --> 00:11:03,295
 Thế thì trước khi đi, anh nói với em cũng được mà…
 Chỉ cần sơ sẩy một chút thôi,
 
-72
+96
 00:11:03,295 --> 00:11:05,464
 là anh đã có thể mất mạng ở Baruka rồi.
 
-73
+97
 00:11:05,464 --> 00:11:09,635
 Nếu nói trước lúc lên đường, chắc chắn em sẽ ngăn anh lại. Nên anh không thể nói được.
 
-74
+98
 00:11:09,635 --> 00:11:11,771
 - Với công ty anh cũng không nói sao?
 - Anh không nói.
 
-75
+99
 00:11:11,771 --> 00:11:13,973
 Nếu báo cáo lên, hoặc là họ sẽ ngăn anh lại vì quá nguy hiểm,
 
-76
+100
 00:11:13,973 --> 00:11:17,610
 hoặc là họ sẽ cử một người tài giỏi hơn anh rất nhiều đi thay.
 
-77
+101
 00:11:17,610 --> 00:11:20,446
 - Sao anh phải liều đến mức đó…
 - Kaoru, thật ra anh…
 
-78
+102
 00:11:20,446 --> 00:11:24,450
 Trong đám đồng nghiệp vào công ty cùng khóa, anh là kẻ đội sổ áp đảo trong cuộc đua thăng tiến.
 
-79
+103
 00:11:24,450 --> 00:11:27,787
 Ngay cả hậu bối vào sau anh ba, bốn khóa cũng đang lần lượt vượt mặt anh,
 
-80
+104
 00:11:27,787 --> 00:11:31,123
 Cứ thế này thì, để có thể sống tiếp cùng em và Jamine,
 
-81
+105
 00:11:31,123 --> 00:11:34,126
 anh không còn cách nào khác ngoài đặt cược tất cả vào hợp đồng lần này.
 
-82
+106
 00:11:34,126 --> 00:11:36,962
 Xin lỗi em, anh đang phải đi gấp.
 
-83
+107
 00:11:41,634 --> 00:11:43,636
 Thế thì tại sao anh không gọi điện cho em?!
 
-84
+108
 00:11:43,636 --> 00:11:45,971
 Không phải, vì điện thoại của anh… dù bị thu giữ thì,
 
-85
+109
 00:11:45,971 --> 00:11:48,607
 lúc quay về, anh vẫn có thể gọi từ điện thoại công cộng ở sân bay cơ mà.
 
-86
+110
 00:11:48,607 --> 00:11:51,610
 Chậc, cứ nói thẳng là vì chuyện của Beki nên mày chẳng còn tâm trí nào khác!
 
-87
+111
 00:11:51,610 --> 00:11:54,780
 Anh xin lỗi! Vì anh không nhớ số điện thoại.
 
-88
+112
 00:11:54,780 --> 00:11:56,949
 - Hả?
 - Mày thật là…
 
-89
+113
 00:11:56,949 --> 00:11:59,285
 Vậy em có đọc ngay được số điện thoại của anh không?
 
-90
+114
 00:11:59,285 --> 00:12:01,787
 - Hả?
 - Công nhận bọn tao thì nhớ được hết,
 
-91
+115
 00:12:01,787 --> 00:12:04,957
 - nhưng người bình thường thì chẳng ai nhớ đâu.
 - Dù sao đi nữa, anh đã đặt cược cả cuộc đời mình vào công việc này.
 
-92
+116
 00:12:04,957 --> 00:12:07,793
 - Về đến nhà anh sẽ kể rõ hơn.
 - Này, khoan đã!
 
-93
+117
 00:12:15,134 --> 00:12:17,303
 Vẫn còn kẻ đang bám theo đấy.
 
-94
+118
 00:12:17,303 --> 00:12:19,305
 Ừ, đúng vậy.
 
-95
+119
 00:12:20,606 --> 00:12:22,608
 Ồ! Nó bám theo thật kìa.
 
-96
+120
 00:12:22,608 --> 00:12:26,278
 Chắc chắn có chuyện gì đó đang bắt đầu chuyển động rồi.
 
-97
+121
 00:12:46,799 --> 00:12:49,468
 - Có một tên đang nấp phía sau cổng torii.
 - Ừ.
 
-98
+122
 00:12:50,469 --> 00:12:52,972
 Từ cổng Zuishinmon hướng ra phố Hongo, đối tượng đang tiến về phía đó.
 
-99
+123
 00:12:52,972 --> 00:12:54,974
 Rõ.
 
-100
+124
 00:12:59,278 --> 00:13:01,280
 Hắn thật sự đi về phía đó sao?
 
-101
+125
 00:13:01,280 --> 00:13:03,282
 Chắc chắn.
 
-102
+126
 00:13:04,617 --> 00:13:09,955
 Xin lỗi vì đã để quý khách phải đợi lâu.
 Đây là loại trà theo sở thích của gia chủ Jimyosai ạ.
 
-103
+127
 00:13:09,955 --> 00:13:13,125
 - Xin quý khách xác nhận ạ.
 - Cảm ơn.
 
-104
+128
 00:13:16,962 --> 00:13:19,131
 "Có việc khẩn cấp."
 
-105
+129
 00:13:20,132 --> 00:13:22,301
 "Satsuma Hayato."
 
-106
+130
 00:14:57,296 --> 00:14:59,632
 - Ứ…
 - À, khó chịu thật đấy.
 
-107
+131
 00:14:59,632 --> 00:15:01,967
 Mày đang nghĩ kiểu "buồn bực quá" chứ gì.
 
-108
+132
 00:15:01,967 --> 00:15:05,471
 F thừa biết mà. Mỗi lần nói chuyện với cấp trên là tôi khổ sở nhất đấy.
 
-109
+133
 00:15:05,471 --> 00:15:10,609
 Hề hề hề, cái kiểu nói "lực lượng của ta tổn thất mười nhân sự" ấy, nghe chẳng hiểu mô tê gì.
 
-110
+134
 00:15:10,609 --> 00:15:14,947
 Đúng vậy. Phải diễn một tính cách hoàn toàn trái ngược với bản thân, thật sự mệt mỏi lắm.
 
-111
+135
 00:15:14,947 --> 00:15:17,950
 - Mà nếu chuyện đó cứ kéo dài mãi thì…
 - Yusuke.
 
-112
+136
 00:15:25,958 --> 00:15:28,961
 - Hayato, trình chiếu hình ảnh.
 - Rõ.
 
-113
+137
 00:15:42,975 --> 00:15:44,977
 Đã hoàn tất việc chắn âm thanh.
 
-114
+138
 00:15:44,977 --> 00:15:47,947
 Rạng sáng hôm nay, bốn người tham gia nhiệm vụ thâm nhập TENT là
 
-115
+139
 00:15:47,947 --> 00:15:51,617
 Kumagai, Takada, Hirose và Wada đã mất tích.
 
-116
+140
 00:15:51,617 --> 00:15:54,620
 Gần như chắc chắn họ đã bị kẻ nào đó bắt cóc.
 
-117
+141
 00:15:54,620 --> 00:15:56,622
 - Từ bệnh viện nơi họ đang điều trị sao?
 - Vâng.
 
-118
+142
 00:15:56,622 --> 00:16:00,459
 Dù đang điều trị, họ đều là những người được huấn luyện ở trình độ cao, không thể nào bị bắt cóc dễ dàng như vậy…
 
-119
+143
 00:16:00,459 --> 00:16:03,629
 - Hayato.
 - Yusuke, cậu xem cái này.
 
-120
+144
 00:16:03,629 --> 00:16:06,465
 Đây là hình ảnh camera an ninh tại các bệnh viện nơi các thành viên Beppan đang điều trị,
 
-121
+145
 00:16:06,465 --> 00:16:09,802
 vào khoảng 17 giờ 30 hôm qua.
 
-122
+146
 00:16:09,802 --> 00:16:14,606
 Đầu tiên là Bệnh viện Tỉnh Saga, nơi Kumagai Kazuki đang điều trị.
 
-123
+147
 00:16:14,606 --> 00:16:18,978
 Bệnh viện Kyosai Asahikawa, nơi Takada Akitoshi đang điều trị.
 
-124
+148
 00:16:18,978 --> 00:16:22,281
 Bệnh viện Đa khoa Handa, tỉnh Aichi, nơi Hirose Mizuki đang điều trị.
 
-125
+149
 00:16:22,281 --> 00:16:25,617
 Bệnh viện Hội Y tế Wakayama, nơi Wada Mitsugu đang điều trị.
 
-126
+150
 00:16:25,617 --> 00:16:28,620
 Chất bị pha vào được cho là triazolam hoặc một loại barbiturat.
 
-127
+151
 00:16:28,620 --> 00:16:34,293
 Nhiều khả năng họ đã uống phải một trong hai chất đó, và khoảng một giờ sau bữa tối, ý thức bắt đầu trở nên mơ hồ,
 
-128
+152
 00:16:34,293 --> 00:16:36,295
 rồi bị bắt cóc vào lúc nửa đêm.
 
-129
+153
 00:16:36,295 --> 00:16:39,465
 - Nhưng tại sao họ lại không phát hiện ra?
 - Tất cả đều có thể nhận biết bằng vị giác cơ mà.
 
-130
+154
 00:16:39,465 --> 00:16:42,801
 - Họ đã được huấn luyện để làm điều đó.
 - Đó mới chính là bí ẩn lớn nhất.
 
-131
+155
 00:16:42,801 --> 00:16:47,473
 Chỉ có thể kết luận rằng tổ chức thực hiện vụ bắt cóc đã sử dụng một loại thuốc mới không mùi, không vị.
 
-132
+156
 00:16:47,473 --> 00:16:49,441
 Hayato, có nắm được động tĩnh gì không?
 
-133
+157
 00:16:49,441 --> 00:16:52,978
 Ngay trước khi vụ bắt cóc xảy ra, toàn bộ camera giám sát tại các bệnh viện đều ngừng hoạt động,
 
-134
+158
 00:16:52,978 --> 00:16:56,782
 không còn sót lại hình ảnh nào ở mọi lối ra và bãi đỗ xe.
 
-135
+159
 00:16:56,782 --> 00:17:00,285
 Hình ảnh tiếp theo là video được đăng tải trên mạng xã hội.
 
-136
+160
 00:17:00,285 --> 00:17:05,124
 Vào thời điểm đó, tại Bệnh viện Tỉnh Saga, nơi Kumagai Kazuki đang điều trị,
 
-137
+161
 00:17:05,124 --> 00:17:08,293
 một chiếc xe trong bãi đỗ xe bỗng nhiên phát nổ và bốc cháy.
 
-138
+162
 00:17:08,293 --> 00:17:11,797
 Lợi dụng sự hỗn loạn này, Kumagai Kazuki đang nằm viện,
 
-139
+163
 00:17:11,797 --> 00:17:14,800
 được cho là đã bị đội hành động đưa đi.
 
-140
+164
 00:17:14,800 --> 00:17:20,973
 Tiếp theo, tại Bệnh viện Kyosai Asahikawa, nơi Takada Akitoshi đang điều trị, phòng nồi hơi đã phát nổ.
 
-141
+165
 00:17:20,973 --> 00:17:24,276
 Thủ đoạn trùng khớp tới 98% với vụ việc ở Saga.
 
-142
+166
 00:17:24,276 --> 00:17:26,979
 Suy đoán anh ta cũng bị bắt cóc bằng thủ đoạn tương tự.
 
-143
+167
 00:17:26,979 --> 00:17:32,618
 Ngoài ra, tại Bệnh viện Đa khoa Handa ở tỉnh Aichi, một vụ cháy đã xảy ra tại phòng máy trên sân thượng,
 
-144
+168
 00:17:32,618 --> 00:17:35,120
 và trong lúc các bệnh nhân đang sơ tán hỗn loạn,
 
-145
+169
 00:17:35,120 --> 00:17:39,124
 Hirose Mizuki cũng được cho là đã bị đưa đi bằng thủ đoạn tương tự.
 
-146
+170
 00:17:39,124 --> 00:17:43,128
 Tại Bệnh viện Hội Y tế Wakayama, nơi Wada Mitsugu đang điều trị,
 
-147
+171
 00:17:43,128 --> 00:17:46,799
 không xảy ra vụ nổ, nhưng một kẻ giả dạng nhân viên bảo vệ
 
-148
+172
 00:17:46,799 --> 00:17:48,967
 đã phun khí axit xyanhydric vào một y tá,
 
-149
+173
 00:17:48,967 --> 00:17:51,637
 và có vẻ anh ta đã bị bắt cóc trong lúc cô ấy mất ý thức.
 
-150
+174
 00:17:51,637 --> 00:17:54,606
 Tất cả đều được xác định là hành vi phạm tội có kế hoạch từ trước.
 
-151
+175
 00:17:54,606 --> 00:17:56,975
 Yusuke, nhìn ra phía sau cậu đi.
 
-152
+176
 00:17:56,975 --> 00:18:01,447
 Chúng tôi đã kiểm tra camera giám sát trên các tuyến đường trong bán kính 1 km quanh mỗi bệnh viện,
 
-153
+177
 00:18:02,948 --> 00:18:05,117
 không phát hiện phương tiện nào khả nghi.
 
-154
+178
 00:18:05,117 --> 00:18:07,953
 Nếu không đi đường mặt đất, thì chỉ có thể là hệ thống cống ngầm.
 
-155
+179
 00:18:07,953 --> 00:18:10,622
 Chắc chắn là vậy. Không còn khả năng nào khác.
 
-156
+180
 00:18:10,622 --> 00:18:14,626
 Có thể suy đoán rằng kẻ địch đã chuẩn bị kỹ lưỡng từ rất lâu trước đó,
 
-157
+181
 00:18:14,626 --> 00:18:18,797
 đồng thời đã nắm được tình hình Beppan đang tập trung vào việc bắt giữ Nogun Beki,
 
-158
+182
 00:18:18,797 --> 00:18:22,968
 và đã ra tay lợi dụng đúng sơ hở đó.
 
-159
+183
 00:18:22,968 --> 00:18:27,473
 Kurosu cũng đã mất liên lạc từ sáng nay.
 
-160
+184
 00:18:41,787 --> 00:18:43,789
 Bọn anh vừa đến nơi rồi.
 
-161
+185
 00:18:46,792 --> 00:18:49,294
 Ổ khóa ở lối vào đã bị nung chảy.
 
-162
+186
 00:18:51,130 --> 00:18:53,298
 - Bọn anh vào đây.
 - Ừ.
 
-163
+187
 00:19:04,776 --> 00:19:07,946
 Không thấy bóng dáng Kurosu đâu cả. Hơn nữa,
 
-164
+188
 00:19:07,946 --> 00:19:10,115
 cũng không có dấu vết của một cuộc vật lộn.
 
-165
+189
 00:19:16,955 --> 00:19:19,124
 Thanh đao gia truyền của nhà Nogi, cậu đã mang về rồi đúng không?
 
-166
+190
 00:19:19,124 --> 00:19:21,293
 - Không có sao?
 - Không có.
 
-167
+191
 00:19:26,465 --> 00:19:28,800
 Trên tường lều có một lỗ thủng.
 
-168
+192
 00:19:28,800 --> 00:19:31,136
 - Lỗ thủng à?
 - Ừ.
 
-169
+193
 00:19:31,136 --> 00:19:33,805
 Có lẽ đây là vết đạn bắn xuyên qua.
 
-170
+194
 00:19:33,805 --> 00:19:39,111
 Dù sao đi nữa, nếu Kurosu mất tích vào lúc này, kế hoạch khai thác fluorite sẽ gặp trở ngại rất lớn.
 
-171
+195
 00:19:39,111 --> 00:19:41,446
 Tạm thời bên anh cũng sẽ thu thập thông tin.
 
-172
+196
 00:19:41,446 --> 00:19:43,448
 Nhờ cậu nhé.
 
-173
+197
 00:19:44,783 --> 00:19:48,787
 Đây là một tình huống vô cùng nghiêm trọng, liên quan trực tiếp đến an nguy của đất nước Nhật Bản.
 
-174
+198
 00:19:48,787 --> 00:19:50,789
 Vâng.
 
-175
+199
 00:19:50,789 --> 00:19:53,625
 Beppan, vốn cho đến nay chỉ tồn tại trong những lời đồn,
 
-176
+200
 00:19:53,625 --> 00:19:57,129
 sẽ lần đầu tiên bị phơi bày sự tồn tại của mình ra trước thế giới.
 
-177
+201
 00:19:57,129 --> 00:19:59,631
 Khi đó, vấn đề lớn nhất là…
 
-178
+202
 00:19:59,631 --> 00:20:04,269
 Một quốc gia dân chủ như Nhật Bản, vậy mà trong Lực lượng Phòng vệ lại tồn tại một cơ quan tình báo bí mật độc lập…
 
-179
+203
 00:20:04,269 --> 00:20:06,605
 Ta thừa hiểu điều đó.
 
-180
+204
 00:20:06,605 --> 00:20:09,107
 - Tôi xin lỗi.
 - Số liệu đã tính ra chưa?
 
-181
+205
 00:20:09,107 --> 00:20:11,944
 Đang tính toán ạ. Phần nào hoàn thành tôi sẽ gửi ngay.
 
-182
+206
 00:20:11,944 --> 00:20:14,446
 - Cứ thế mà làm.
 - Vâng.
 
-183
+207
 00:20:14,446 --> 00:20:18,283
 Những người biết nơi ở của anh Kurosu, thân phận của 4 người bị bắt cóc,
 
-184
+208
 00:20:18,283 --> 00:20:21,787
 và bệnh viện nơi họ được chuyển đến điều trị, tổng cộng có 11 người.
 
-185
+209
 00:20:21,787 --> 00:20:27,793
 Tiếp theo là các con số về khả năng rò rỉ thông tin do Hayato tính toán đưa ra.
 
-186
+210
 00:20:27,793 --> 00:20:32,631
 Theo báo cáo của Yusuke, ba người gồm Beki, Batraka và Piyo,
 
-187
+211
 00:20:32,631 --> 00:20:34,800
 đã đến Nhật Bản với tâm thế sẵn sàng hy sinh,
 
-188
+212
 00:20:34,800 --> 00:20:37,803
 nên không thể nghĩ ra lý do gì để họ rò rỉ thông tin.
 
-189
+213
 00:20:37,803 --> 00:20:42,441
 Sakurai Satomi và Nogi Yusuke đã hoàn thành nhiệm vụ bắt giữ Nogun Beki,
 
-190
+214
 00:20:42,441 --> 00:20:44,943
 không có điểm nào đặc biệt đáng ngờ.
 
-191
+215
 00:20:44,943 --> 00:20:48,614
 Tuy nhiên, khả năng thông tin bị đánh cắp vẫn được tính đến.
 
-192
+216
 00:20:48,614 --> 00:20:52,784
 - Vì sao chỉ số của Kurosu lại cao vậy?
 - Vì hành tung của anh ta sau 0 giờ ngày 8 hoàn toàn không xác định được.
 
-193
+217
 00:20:52,784 --> 00:20:55,120
 Thêm vào đó, không có bằng chứng nào cho thấy anh ta bị bắt cóc,
 
-194
+218
 00:20:55,120 --> 00:20:59,291
 nên khả năng anh ta giả vờ bị bắt cóc để bỏ trốn cũng đã được cộng vào.
 
-195
+219
 00:20:59,291 --> 00:21:03,462
 Nozaki Mamoru từng nhiều lần được cử đi công tác ở các quốc gia khác,
 
-196
+220
 00:21:03,462 --> 00:21:07,599
 là một nhân viên tình báo xuất chúng, quản lý thông tin cực kỳ triệt để,
 
-197
+221
 00:21:07,599 --> 00:21:10,602
 và nắm rõ cách không để người khác nhìn thấu suy nghĩ thật của mình.
 
-198
+222
 00:21:10,602 --> 00:21:12,971
 Con số này đã tính đến những điểm đó.
 
-199
+223
 00:21:12,971 --> 00:21:16,441
 Sano Yutaro và Tổng Giám thị Cảnh sát Watanuki,
 
-200
+224
 00:21:16,441 --> 00:21:20,112
 đều là những người có lòng yêu nước mạnh mẽ, thể hiện qua các phát ngôn liên quan đến quốc phòng,
 
-201
+225
 00:21:20,112 --> 00:21:22,948
 và luôn đặt lợi ích quốc gia lên hàng đầu.
 
-202
+226
 00:21:22,948 --> 00:21:24,950
 Dù Yusuke có tin tưởng tuyệt đối vào Beppan,
 
-203
+227
 00:21:24,950 --> 00:21:27,286
 họ vẫn luôn giữ kín thông tin,
 
-204
+228
 00:21:27,286 --> 00:21:30,455
 nhưng mặt khác, cũng có phần phủ nhận sự tồn tại của Beppan,
 
-205
+229
 00:21:30,455 --> 00:21:33,625
 điểm đó đã được tính đến.
 
-206
+230
 00:21:33,625 --> 00:21:38,297
 - Còn hai người còn lại thì sao?
 - Sắp có kết quả rồi ạ. Trước tiên, tôi sẽ đưa ra xác suất.
 
-207
+231
 00:21:43,435 --> 00:21:45,437
 Đã có kết quả.
 
-208
+232
 00:21:45,437 --> 00:21:48,807
 - Quả nhiên là vậy.
 - Tôi cũng đã nghĩ như thế.
 
-209
+233
 00:21:48,807 --> 00:21:50,942
 Tôi sẽ lập tức lên đường sang Baruka.
 
-210
+234
 00:21:50,942 --> 00:21:53,612
 Tôi có để sẵn một thứ trong cái lều đó,
 
-211
+235
 00:21:53,612 --> 00:21:55,614
 đó là phương án tốt nhất.
 
-212
+236
 00:21:55,614 --> 00:22:00,118
 Việc truy tìm 4 người mà không rõ họ đang ở trong nước hay đã ra nước ngoài là cực kỳ khó khăn.
 
-213
+237
 00:22:00,118 --> 00:22:04,790
 Tại Baruka, nơi sa mạc trải rộng và gần như không có phương tiện di chuyển nào ngoài ô tô,
 
-214
+238
 00:22:04,790 --> 00:22:06,958
 có thể truy vết bằng hình ảnh vệ tinh.
 
-215
+239
 00:22:06,958 --> 00:22:11,129
 Để nắm được manh mối, truy theo Kurosu Shu là phương án hợp lý nhất.
 
-216
+240
 00:22:11,129 --> 00:22:14,966
 Tuy nhiên, để lấy được hình ảnh vệ tinh của khu vực đó,
 
-217
+241
 00:22:14,966 --> 00:22:19,805
 sẽ phải xâm nhập vào vệ tinh quân sự của Nga hoặc Trung Quốc.
 
-218
+242
 00:22:19,805 --> 00:22:23,942
 Như ngài đã rõ, tôi bị cấm thực hiện việc đó. Do đó…
 
-219
+243
 00:22:23,942 --> 00:22:27,279
 Không sao đâu, Hayato. Ta đã có cách rồi.
 
-220
+244
 00:22:27,279 --> 00:22:29,281
 - Là Blue Walker phải không ạ?
 - Đúng vậy.
 
-221
+245
 00:22:29,281 --> 00:22:32,951
 Không từ bất kỳ thủ đoạn nào, nhất định phải kéo được người đó về phía chúng ta.
 
-222
+246
 00:22:32,951 --> 00:22:35,454
 - Rõ.
 - Chuyển sang chuyện khác.
 
-223
+247
 00:22:35,454 --> 00:22:40,292
 Về fluorite của Murudel, cậu định để Marubishi ký hợp đồng tổng đại lý sao?
 
-224
+248
 00:22:40,292 --> 00:22:45,297
 Vâng. Tôi cho rằng nên tiếp tục theo dõi cho đến khi dự án vận hành ổn định.
 
-225
+249
 00:22:45,297 --> 00:22:50,135
 Nếu Marubishi trở thành tổng đại lý, tôi có thể chính thức sang Baruka bất cứ lúc nào,
 
-226
+250
 00:22:50,135 --> 00:22:52,804
 và có thể hỗ trợ Nokoru ở khoảng cách gần.
 
-227
+251
 00:22:52,804 --> 00:22:55,440
 Nhưng nếu ký kết được một hợp đồng khổng lồ như vậy,
 
-228
+252
 00:22:55,440 --> 00:22:58,110
 việc được đặc cách thăng hai cấp cũng hoàn toàn có thể xảy ra.
 
-229
+253
 00:22:58,110 --> 00:23:00,946
 Liệu có ảnh hưởng đến nhiệm vụ của Beppan không?
 
-230
+254
 00:23:00,946 --> 00:23:03,281
 Tôi đã chuẩn bị cho cả tình huống đó rồi ạ.
 
-231
+255
 00:23:03,281 --> 00:23:05,283
 Ta hiểu rồi.
 
-232
+256
 00:23:05,283 --> 00:23:07,953
 Anh Nogi, lý do chỉ có mình anh bình an vô sự,
 
-233
+257
 00:23:07,953 --> 00:23:11,456
 chắc là vì đêm qua anh ở cùng Beki nên vị trí của anh không bị xác định.
 
-234
+258
 00:23:11,456 --> 00:23:13,625
 Xin anh hãy hết sức cẩn thận.
 
-235
+259
 00:23:13,625 --> 00:23:17,129
 - Tôi đã bị theo dõi ngay từ khi rời nhà.
 - Danh tính của chúng?
 
-236
+260
 00:23:17,129 --> 00:23:21,600
 Wakui Shunsaku và Morita Kiichi, thuộc Phòng 4, Cục Công an Ngoại sự.
 
-237
+261
 00:23:21,600 --> 00:23:26,605
 Sáng nay, khi biết chuyện, anh Nozaki đã lo lắng cho anh nên cử người bảo vệ anh đấy.
 
-238
+262
 00:23:26,605 --> 00:23:31,610
 Vâng. Tôi đã bị cuốn vào một vòng xoáy khổng lồ liên quan đến cả thế giới.
 
-239
+263
 00:23:31,610 --> 00:23:34,446
 Đó là lời anh Nozaki từng nói với tôi trước đây.
 
-240
+264
 00:23:34,446 --> 00:23:38,784
 Bản chất thật của TENT, tổ chức từng gây chấn động thế giới, đã bị phanh phui và bị giải thể,
 
-241
+265
 00:23:38,784 --> 00:23:42,954
 nhưng đằng sau đó, các thành viên Beppan lại bị kẻ nào đó bắt đi.
 
-242
+266
 00:23:42,954 --> 00:23:45,957
 Hai vụ việc này,
 
-243
+267
 00:23:45,957 --> 00:23:48,460
 ngay từ đầu đã có liên quan đến nhau, đúng không?
 
-244
+268
 00:23:48,460 --> 00:23:51,797
 Vâng. Có lẽ tôi vẫn còn
 
-245
+269
 00:23:51,797 --> 00:23:55,133
 đang ở trong vòng xoáy khổng lồ đó.
 
-246
+270
 00:24:12,784 --> 00:24:14,786
 - Sắp đến lúc rồi đấy!
 - Tàu sắp đến ga Sakuradamon.
 
-247
+271
 00:24:14,786 --> 00:24:19,291
 - 5, 4, 3, 2, 1.
 - Xin quý khách chú ý bước chân và cửa chắn ke ga.
 
-248
+272
 00:24:19,291 --> 00:24:21,293
 Lấy ra đi.
 
-249
+273
 00:24:33,104 --> 00:24:36,107
 Anh Nozaki, đã bắt được tín hiệu GPS.
 
-250
+274
 00:24:36,107 --> 00:24:39,277
 - Hả?
 - Cậu nói tín hiệu của Shinjo xuất hiện sao?
 
-251
+275
 00:24:39,277 --> 00:24:41,446
 Không thể nào, chắc chắn là tin vịt. Thằng đó đời nào mắc sai lầm như thế?
 
-252
+276
 00:24:41,446 --> 00:24:43,448
 Xin lỗi, không phải Shinjo, mà là tín hiệu của Nogi Yusuke.
 
-253
+277
 00:24:43,448 --> 00:24:45,784
 - Cái gì, đừng có nói vòng vo nữa!
 - Ở đâu?
 
-254
+278
 00:24:45,784 --> 00:24:47,786
 Ở đây ạ.
 
-255
+279
 00:24:47,786 --> 00:24:49,788
 Ở Sở Cảnh sát Thủ đô sao?
 
-256
+280
 00:24:49,788 --> 00:24:52,624
 Không ạ, tín hiệu bắt đầu xuất hiện ngay phía dưới chỗ này,
 
-257
+281
 00:24:52,624 --> 00:24:55,126
 có lẽ anh ta đang ở trên tàu điện ngầm.
 
-258
+282
 00:25:01,132 --> 00:25:07,806
 Đã xác định được Nogi Yusuke. Đối tượng lên mặt đất từ lối ra A3 của ga Mitsukoshimae,
 
-259
+283
 00:25:07,806 --> 00:25:10,275
 đi dọc đại lộ Chuo, qua trước cửa hàng chính Mitsukoshi,
 
-260
+284
 00:25:10,275 --> 00:25:13,778
 đang di chuyển bộ về hướng Kanda.
 
-261
+285
 00:25:13,778 --> 00:25:16,281
 Không có dấu hiệu kiểm tra việc bị bám đuôi.
 
-262
+286
 00:25:23,622 --> 00:25:28,627
 Đối tượng rẽ trái tại ngã tư Muromachi 2-chome. Phía trước là Marubishi, không xác nhận có bị bám đuôi.
 
-263
+287
 00:25:28,627 --> 00:25:31,463
 Hiểu rồi. Tạm thời dừng việc bảo vệ.
 
-264
+288
 00:25:31,463 --> 00:25:34,799
 Giữa ban ngày ban mặt ở Nihonbashi, chắc sẽ không có chuyện gì xảy ra đâu.
 
-265
+289
 00:25:34,799 --> 00:25:36,801
 Rõ.
 
-266
+290
 00:25:43,275 --> 00:25:46,778
 Tín hiệu GPS của Nogi Yusuke đã biến mất.
 
-267
+291
 00:25:47,779 --> 00:25:50,782
 Suzuki, cậu có nhìn thấy Nogi không?
 
-268
+292
 00:25:50,782 --> 00:25:54,786
 Không, không thấy đâu cả. Anh ta biến mất rồi.
 
-269
+293
 00:25:59,624 --> 00:26:02,460
 Nào, vấn đề là Nozaki sẽ đợi ở đâu đây.
 
-270
+294
 00:26:02,460 --> 00:26:07,465
 Một nơi gần đây, đông đúc người qua lại, xung quanh đầy camera giám sát, khó bị nghe lén,
 
-271
+295
 00:26:07,465 --> 00:26:12,137
 hơn nữa không có góc chết, nơi ít có khả năng xảy ra chuyện rắc rối nhất, thì là…
 
-272
+296
 00:26:12,137 --> 00:26:14,105
 A.
 
-273
+297
 00:26:26,751 --> 00:26:28,753
 Ồ, đến rồi kìa, đến rồi kìa.
 
-274
+298
 00:26:39,397 --> 00:26:43,735
 Cậu hẹn gặp theo cách này, tức là chuyện của 4 người kia, cậu đã nghe rồi chứ?
 
-275
+299
 00:26:43,735 --> 00:26:45,737
 Là 5 người ạ.
 
-276
+300
 00:26:46,738 --> 00:26:49,407
 - Cả Kurosu nữa sao?
 - Vâng.
 
-277
+301
 00:26:49,407 --> 00:26:51,576
 Chỉ còn mình cậu là bình an vô sự thôi à?
 
-278
+302
 00:26:51,576 --> 00:26:55,246
 Vâng. Cảm ơn anh đã cử người bảo vệ tôi.
 
-279
+303
 00:26:55,246 --> 00:26:58,083
 Cậu đã giải thích lý do bảo vệ là gì?
 
-280
+304
 00:26:58,083 --> 00:27:03,221
 Thông tin về tài nguyên ngầm mà cậu mang về là thứ mà các cơ quan tình báo trên khắp thế giới đều thèm khát.
 
-281
+305
 00:27:03,221 --> 00:27:06,224
 Rồi bảo rằng theo một nguồn tin, cậu đang bị nhắm đến,
 
-282
+306
 00:27:06,224 --> 00:27:08,226
 cứ nói qua loa kiểu gì đó cho xong chuyện.
 
-283
+307
 00:27:08,226 --> 00:27:10,895
 Thực tế, các gián điệp công nghiệp chắc cũng sắp bắt đầu hành động rồi.
 
-284
+308
 00:27:10,895 --> 00:27:13,398
 Tóm lại là để bảo vệ người thân, đúng không?
 
-285
+309
 00:27:13,398 --> 00:27:16,401
 Vâng. Mục tiêu của địch là thông tin về Beppan.
 
-286
+310
 00:27:16,401 --> 00:27:19,404
 Nếu vậy, chúng sẽ không lấy mạng người, mà sẽ dùng mọi thủ đoạn có thể
 
-287
+311
 00:27:19,404 --> 00:27:22,073
 để moi cho bằng được thông tin.
 
-288
+312
 00:27:22,073 --> 00:27:25,076
 Thuốc nói thật, trấn nước… kể không hết được.
 
-289
+313
 00:27:25,076 --> 00:27:28,747
 Bọn tôi đã được huấn luyện, có thể chịu đựng mọi hình thức tra tấn.
 
-290
+314
 00:27:28,747 --> 00:27:32,384
 Nhưng nếu chúng lấy người thân ra làm lá chắn, thì không biết chuyện gì sẽ xảy ra.
 
-291
+315
 00:27:32,384 --> 00:27:36,388
 Chiêu đó là hiệu quả nhất. Đối phương chắc chắn sẽ nhắm vào người thân.
 
-292
+316
 00:27:36,388 --> 00:27:39,224
 - Tóm lại là cần phối hợp việc bảo vệ đó cho khớp.
 - Vâng.
 
-293
+317
 00:27:39,224 --> 00:27:43,228
 Phía tôi sẽ bố trí cho thân nhân của 5 thành viên Beppan, thầy giáo và Jamine, mỗi nơi 3 nhân viên công an,
 
-294
+318
 00:27:43,228 --> 00:27:46,898
 thêm vào đó, tôi cũng định huy động cả cảnh sát địa phương. Còn bên cậu thì sao?
 
-295
+319
 00:27:46,898 --> 00:27:51,069
 Beppan sẽ không ra mặt, nhưng Nhóm Tác chiến Đặc biệt của Lực lượng Phòng vệ Mặt đất đang ở trạng thái sẵn sàng chờ lệnh xuất động.
 
-296
+320
 00:27:51,069 --> 00:27:55,740
 Vậy à. Trong tình huống này, nếu hệ thống chỉ huy không thống nhất thì sẽ rắc rối đấy.
 
-297
+321
 00:27:55,740 --> 00:28:00,412
 Nếu các đội khác nhau cùng hoạt động lẫn lộn, sẽ không phân biệt nổi đâu là địch, đâu là quân ta.
 
-298
+322
 00:28:00,412 --> 00:28:02,414
 Vâng, tôi cũng lo ngại điều đó.
 
-299
+323
 00:28:02,414 --> 00:28:07,218
 Nhìn thế nào thì lực lượng của Nhóm Tác chiến Đặc biệt cũng vượt trội hơn hẳn. Bên tôi xin rút lui.
 
-300
+324
 00:28:07,218 --> 00:28:09,220
 Tôi hiểu rồi ạ.
 
-301
+325
 00:28:09,220 --> 00:28:13,725
 Vậy còn kẻ đã bán đứng các thành viên Beppan, bên cậu nhận định thế nào?
 
-302
+326
 00:28:18,063 --> 00:28:20,065
 Đã có kết quả rồi ạ.
 
-303
+327
 00:28:20,065 --> 00:28:23,401
 - Quả nhiên.
 - Tôi cũng đã nghĩ như thế.
 
-304
+328
 00:28:23,401 --> 00:28:27,072
 Shinjo Kotaro, kẻ đã hoàn thành nhiệm vụ làm tai mắt giám sát cho TENT,
 
-305
+329
 00:28:27,072 --> 00:28:32,744
 do từ nay việc cư trú trong nước sẽ trở nên khó khăn, nên được suy đoán sẽ bỏ trốn ra nước ngoài.
 
-306
+330
 00:28:32,744 --> 00:28:37,082
 Cục Công an Ngoại sự nắm giữ thông tin về các điệp viên nước khác,
 
-307
+331
 00:28:37,082 --> 00:28:39,384
 những kẻ đang mưu đồ đánh cắp công nghệ và thông tin mật của Nhật Bản,
 
-308
+332
 00:28:39,384 --> 00:28:43,888
 thêm vào đó là bí mật của Beppan, thứ còn vượt xa lượng thông tin của Công an Ngoại sự,
 
-309
+333
 00:28:43,888 --> 00:28:47,392
 nếu hắn giao nộp chính các thành viên, những cơ sở dữ liệu sống ấy,
 
-310
+334
 00:28:47,392 --> 00:28:51,229
 thì việc có được quyền thường trú tại quốc gia đó sẽ trở nên cực kỳ dễ dàng.
 
-311
+335
 00:28:51,229 --> 00:28:56,067
 Khả năng rất cao là hắn đã bán đứng thông tin và đã chuẩn bị sẵn sàng để bỏ trốn ra nước ngoài.
 
-312
+336
 00:28:56,067 --> 00:28:59,571
 Chắc là vậy rồi. Không thể là ai khác ngoài hắn.
 
-313
+337
 00:28:59,571 --> 00:29:02,240
 Tôi nhất định sẽ tìm ra hắn.
 
-314
+338
 00:29:02,240 --> 00:29:05,744
 Vậy còn kẻ đã ra lệnh cho Shinjo giúp Beki đào tẩu,
 
-315
+339
 00:29:05,744 --> 00:29:09,080
 - là Nokoru sao?
 - Vâng, tôi đã xác nhận trực tiếp với anh ấy.
 
-316
+340
 00:29:09,080 --> 00:29:12,250
 Giờ tôi đang viết báo cáo, có một điều muốn xác nhận.
 
-317
+341
 00:29:12,250 --> 00:29:14,753
 - Là chuyện về Shinjo chứ gì.
 - Đúng vậy.
 
-318
+342
 00:29:14,753 --> 00:29:17,055
 Người ra chỉ thị cho Shinjo là anh đây.
 
-319
+343
 00:29:17,055 --> 00:29:19,057
 Kế hoạch đào tẩu thì sao?
 
-320
+344
 00:29:19,057 --> 00:29:21,059
 Anh không nói đâu.
 
-321
+345
 00:29:21,059 --> 00:29:23,728
 - Nokoru.
 - Dù có biết, anh cũng không nói đâu,
 
-322
+346
 00:29:23,728 --> 00:29:26,231
 mà thật ra anh cũng không biết.
 
-323
+347
 00:29:26,231 --> 00:29:28,733
 Anh đã định tư vấn giúp hắn,
 
-324
+348
 00:29:28,733 --> 00:29:30,902
 nhưng Shinjo bảo sẽ tự mình làm.
 
-325
+349
 00:29:30,902 --> 00:29:34,072
 Mà, cũng phải thôi. Tôi mà là hắn, tôi cũng làm vậy.
 
-326
+350
 00:29:34,072 --> 00:29:37,408
 Vì thông tin có thể bị rò rỉ qua đường từ Nokoru, đến cậu, rồi đến tôi.
 
-327
+351
 00:29:37,408 --> 00:29:41,412
 Vâng. Anh Nozaki, có lẽ sắp tới tôi sẽ phải đến Gifu,
 
-328
+352
 00:29:41,412 --> 00:29:45,083
 - và ngay ngày mai sẽ lên đường sang Baruka.
 - Nhớ hết sức cẩn thận khi đi đấy.
 
-329
+353
 00:29:45,083 --> 00:29:47,085
 Vâng.
 
-330
+354
 00:30:00,899 --> 00:30:02,901
 - Tr… Trưởng phòng!
 - Ơ.
 
-331
+355
 00:30:02,901 --> 00:30:06,738
 Anh vẫn bình an vô sự, tốt quá rồi!
 
-332
+356
 00:30:07,739 --> 00:30:10,742
 Nogi! Cậu…
 
-333
+357
 00:30:10,742 --> 00:30:12,911
 Thưa Trưởng phòng, tôi đã gây ra rất nhiều phiền phức, thành thật xin lỗi ngài!
 
-334
+358
 00:30:12,911 --> 00:30:16,080
 Sáng nay Bộ Ngoại giao báo tin cậu đã về nước, tôi đã gọi cho cậu bao nhiêu lần rồi đấy!
 
-335
+359
 00:30:16,080 --> 00:30:18,750
 - Sao cậu không gọi lại ngay?!
 - Việc đó có nguyên do của nó ạ…
 
-336
+360
 00:30:18,750 --> 00:30:22,754
 - Nguyên do à?
 - Xin lỗi ngài, ở đây tôi không tiện nói rõ…
 
-337
+361
 00:30:23,755 --> 00:30:29,060
 Đừng có nói nhảm. Nơi đó, Phòng Tài nguyên Kim loại đã khảo sát triệt để về đất hiếm,
 
-338
+362
 00:30:29,060 --> 00:30:31,229
 là vùng đất cằn cỗi chẳng tìm thấy được gì cả.
 
-339
+363
 00:30:31,229 --> 00:30:36,901
 Thế mà cậu bảo đó là fluorite độ tinh khiết 99% à? Cậu bị người ta lừa rồi phải không?
 
-340
+364
 00:30:36,901 --> 00:30:39,904
 Ng… ngài xem cái này đi ạ.
 
-341
+365
 00:30:39,904 --> 00:30:43,408
 JKT Resources Development, Olibe…
 
-342
+366
 00:30:43,408 --> 00:30:46,077
 - Cả hai công ty này đều đã xác nhận sao?
 - Vâng.
 
-343
+367
 00:30:46,077 --> 00:30:49,080
 Nhưng tại sao chứ? Phòng Tài nguyên Kim loại đã khảo sát
 
-344
+368
 00:30:49,080 --> 00:30:52,550
 - chỉ tới độ sâu 150 mét dưới lòng đất.
 - Còn mỏ này nằm ở độ sâu 200 mét ạ.
 
-345
+369
 00:30:52,550 --> 00:30:55,086
 - Trữ lượng thì bao nhiêu?
 - À, ở trang 4 ạ.
 
-346
+370
 00:30:56,221 --> 00:30:59,224
 - Đây ạ.
 - Trữ lượng ước tính…
 
-347
+371
 00:31:01,059 --> 00:31:03,061
 160 triệu tấn?
 
-348
+372
 00:31:03,061 --> 00:31:06,064
 Vì họ cảnh giác việc thông tin bị rò rỉ sang các quốc gia khác, điện thoại của tôi cũng bị thu giữ,
 
-349
+373
 00:31:06,064 --> 00:31:08,399
 nên suốt thời gian đó tôi không thể liên lạc được.
 
-350
+374
 00:31:08,399 --> 00:31:11,236
 Ở châu Á, đây là nguồn tài nguyên duy nhất mà Nhật Bản được độc quyền nhập khẩu,
 
-351
+375
 00:31:11,236 --> 00:31:14,405
 và hợp đồng đại lý cho việc độc quyền nhập khẩu đó, Marubishi sẽ đảm nhận toàn bộ.
 
-352
+376
 00:31:14,405 --> 00:31:18,076
 - Công ty mình sẽ ôm trọn toàn bộ việc độc quyền nhập khẩu sao?
 - Vâng!
 
-353
+377
 00:31:18,076 --> 00:31:22,080
 - Cậu…
 - Ở công ty, cậu chẳng làm nên thành tích gì ra hồn,
 
-354
+378
 00:31:22,080 --> 00:31:26,551
 vậy mà lại đi xen vào việc của bộ phận khác thế này.
 
-355
+379
 00:31:27,552 --> 00:31:29,554
 Á… đau quá…
 
-356
+380
 00:31:29,554 --> 00:31:35,226
 Vị trí lãnh đạo nhiệm kỳ tới đang thu hẹp lại còn hai người: hắn ta và Togashi của Phòng Tài nguyên Kim loại.
 
-357
+381
 00:31:35,226 --> 00:31:40,231
 Cứ theo đà này, thương vụ này sẽ mang về khoản doanh thu khổng lồ cho Phòng Tài nguyên Kim loại.
 
-358
+382
 00:31:40,231 --> 00:31:44,068
 Nếu vậy, con đường bước vào ban lãnh đạo sẽ thuộc về Togashi.
 
-359
+383
 00:31:44,068 --> 00:31:48,406
 Khư khư, hắn đang đau đầu không biết có nên chôn vùi thương vụ này hay không đây.
 
-360
+384
 00:31:48,406 --> 00:31:52,243
 Giữa con đường thăng tiến của bản thân và lợi ích của công ty.
 
-361
+385
 00:31:52,243 --> 00:31:57,415
 Thưa Trưởng phòng, chắc chắn trong thời gian tới, JKT hoặc Olibe sẽ liên hệ để xác minh,
 
-362
+386
 00:31:57,415 --> 00:32:00,752
 lúc đó, nếu họ biết Trưởng phòng đã chôn vùi thương vụ này thì…
 
-363
+387
 00:32:00,752 --> 00:32:03,755
 - Cậu…
 - Tôi xin lỗi!
 
-364
+388
 00:32:03,755 --> 00:32:05,723
 Đợi ở đó một lát!
 
-365
+389
 00:32:12,397 --> 00:32:15,066
 Chủ tịch và Giám đốc thường trực đang họp tại Gifu. Đi thôi!
 
-366
+390
 00:32:15,066 --> 00:32:18,736
 - Hả? Ngay bây giờ sao?
 - Chỉ có đêm nay mới có cơ hội gặp mặt thôi!
 
-367
+391
 00:32:18,736 --> 00:32:22,573
 Từ ngày mai, Chủ tịch sẽ sang Bắc Mỹ, còn Giám đốc thường trực sẽ đi công tác dài ngày ở Đông Nam Á.
 
-368
+392
 00:32:22,573 --> 00:32:24,742
 - Đừng có lề mề nữa!
 - À, vâng.
 
-369
+393
 00:32:37,055 --> 00:32:40,058
 Ừ, tôi rõ rồi.
 
-370
+394
 00:32:40,058 --> 00:32:43,561
 Thưa Chủ tịch, báo cáo triển vọng kinh doanh của fluorite đã được gửi đến.
 
-371
+395
 00:32:43,561 --> 00:32:46,397
 - Khoảng bao nhiêu?
 - 530 tỷ yên mỗi năm ạ.
 
-372
+396
 00:32:46,397 --> 00:32:50,068
 Nếu duy trì trong 20 năm, sẽ dễ dàng vượt quá 10.000 tỷ yên.
 
-373
+397
 00:32:50,068 --> 00:32:52,403
 Vậy sao.
 
-374
+398
 00:32:52,403 --> 00:32:56,240
 Liệu nó có trở thành một dự án lớn gánh vác tương lai của Marubishi hay không?
 
-375
+399
 00:32:56,240 --> 00:33:00,411
 - Vâng, chỉ có duy nhất một mối lo ngại.
 - Hửm?
 
-376
+400
 00:33:14,392 --> 00:33:17,395
 Kính chào quý khách đã đến.
 
-377
+401
 00:33:17,395 --> 00:33:20,231
 Vị khách đi cùng ngài đã đến rồi ạ.
 
-378
+402
 00:33:23,067 --> 00:33:26,571
 Không không không, tôi được Chủ tịch gọi đến gấp đấy.
 
-379
+403
 00:33:26,571 --> 00:33:30,074
 Thưa anh Togashi, hình như Chủ tịch và mọi người cũng vừa đến nơi rồi ạ.
 
-380
+404
 00:33:30,074 --> 00:33:33,077
 - Chậc…
 - Các ứng viên cho vị trí lãnh đạo nhiệm kỳ tới đã tề tựu đông đủ rồi đây.
 
-381
+405
 00:33:33,077 --> 00:33:37,248
 Cứ thế này, có khi vị lãnh đạo nhiệm kỳ tới sẽ được quyết định ngay trong hôm nay.
 
-382
+406
 00:33:37,248 --> 00:33:39,384
 Thú vị đây.
 
-383
+407
 00:33:40,752 --> 00:33:45,556
 Về vụ việc lần này, Chủ tịch nhận định rằng thời điểm bắt đầu sản xuất fluorite tại Baruka đã đến gần,
 
-384
+408
 00:33:45,556 --> 00:33:48,226
 và cho rằng cần phải có biện pháp ứng phó nhanh chóng,
 
-385
+409
 00:33:48,226 --> 00:33:52,063
 nên đang xem xét việc thành lập một bộ phận kinh doanh chuyên trách về fluorite.
 
-386
+410
 00:33:52,063 --> 00:33:54,565
 Do đó, về vấn đề nhân sự cho chức vụ Trưởng ban,
 
-387
+411
 00:33:54,565 --> 00:33:57,235
 để trao đổi riêng và nhận được sự đồng thuận,
 
-388
+412
 00:33:57,235 --> 00:34:00,405
 - ngài đã gấp rút triệu tập anh Togashi đến đây.
 - Chậc…
 
-389
+413
 00:34:00,405 --> 00:34:06,577
 Nghĩa là hôm nay, một trong hai người sẽ trở thành Trưởng ban, tức là bước vào hàng ngũ lãnh đạo sao?
 
-390
+414
 00:34:06,577 --> 00:34:08,579
 - Thưa Chủ tịch.
 - Thưa Chủ tịch.
 
-391
+415
 00:34:08,579 --> 00:34:12,917
 Xin ngài hãy cho phép tôi được đảm nhận trọng trách đó.
 
-392
+416
 00:34:12,917 --> 00:34:17,755
 Tôi xin lỗi anh Usami, nhưng để phân bổ khối lượng fluorite khổng lồ này một cách thích hợp
 
-393
+417
 00:34:17,755 --> 00:34:21,559
 và tạo ra lợi nhuận tối đa, việc làm cầu nối với các doanh nghiệp
 
-394
+418
 00:34:21,559 --> 00:34:23,895
 và xây dựng mạng lưới bán hàng là điều không thể thiếu.
 
-395
+419
 00:34:23,895 --> 00:34:28,232
 Về bí quyết đó, cùng với kiến thức và kinh nghiệm liên quan đến fluorite,
 
-396
+420
 00:34:28,232 --> 00:34:32,403
 tôi tự tin rằng trong công ty này, không ai vượt qua được tôi.
 
-397
+421
 00:34:32,403 --> 00:34:34,572
 Quả là Togashi, mạnh miệng thật đấy.
 
-398
+422
 00:34:34,572 --> 00:34:36,574
 Quả thật, đúng như Togashi nói.
 
-399
+423
 00:34:36,574 --> 00:34:40,078
 - Ha…
 - À… thế này thì ghế lãnh đạo chắc chắn thuộc về Togashi rồi…
 
-400
+424
 00:34:40,078 --> 00:34:42,413
 Tuy nhiên, suy nghĩ của tôi lại hơi khác.
 
-401
+425
 00:34:42,413 --> 00:34:45,750
 Còn phải tính đến mối quan hệ với chính phủ Baruka và công ty Murudel nữa.
 
-402
+426
 00:34:45,750 --> 00:34:49,053
 Đây sẽ là một quyết định nhân sự táo bạo, nhưng
 
-403
+427
 00:34:49,053 --> 00:34:53,057
 tôi đang nghĩ sẽ giao chức Trưởng ban cho anh Nogi, người đã lập công lớn.
 
-404
+428
 00:34:53,057 --> 00:34:55,059
 Bỏ qua cả hai người này mà mày thành lãnh đạo á?!
 
-405
+429
 00:34:59,363 --> 00:35:01,699
 Còn phải tính đến mối quan hệ với chính phủ Baruka và công ty Murudel nữa.
 
-406
+430
 00:35:01,699 --> 00:35:04,502
 Đây sẽ là một quyết định nhân sự táo bạo, nhưng
 
-407
+431
 00:35:04,502 --> 00:35:08,840
 tôi đang nghĩ sẽ giao chức Trưởng ban cho anh Nogi, người đã lập công lớn.
 
-408
+432
 00:35:08,840 --> 00:35:12,009
 Bỏ qua cả hai người này mà mày thành lãnh đạo á?!
 
-409
+433
 00:35:12,009 --> 00:35:14,178
 Vậy sao.
 
-410
+434
 00:35:14,178 --> 00:35:18,182
 Liệu nó có trở thành một dự án lớn gánh vác tương lai của Marubishi không?
 
-411
+435
 00:35:18,182 --> 00:35:22,186
 - Vâng, chỉ có duy nhất một mối lo ngại.
 - Hửm?
 
-412
+436
 00:35:22,186 --> 00:35:25,189
 Công ty Murudel, đơn vị quản lý fluorite,
 
-413
+437
 00:35:25,189 --> 00:35:29,026
 dường như đặt niềm tin vào cá nhân anh Nogi hơn là vào danh tiếng của Marubishi,
 
-414
+438
 00:35:29,026 --> 00:35:31,195
 và vì thế mới đồng ý ký hợp đồng này.
 
-415
+439
 00:35:31,195 --> 00:35:33,197
 Nogi sao?
 
-416
+440
 00:35:34,198 --> 00:35:36,167
 Ngài xem cái này ạ.
 
-417
+441
 00:35:37,702 --> 00:35:41,672
 Từ khi vào công ty đến nay, anh ta chưa từng để lại thành tích nào đáng kể,
 
-418
+442
 00:35:41,672 --> 00:35:45,009
 chưa từng có năm nào xếp loại đánh giá nhân sự của anh ta vượt quá hạng C.
 
-419
+443
 00:35:45,009 --> 00:35:48,012
 Thăng tiến thì chậm, tính cách lại thiếu quyết đoán.
 
-420
+444
 00:35:48,012 --> 00:35:52,183
 Nhưng điểm khó đối phó nhất là anh ta không hành động dựa trên tính toán thiệt hơn.
 
-421
+445
 00:35:54,185 --> 00:35:59,857
 Thưa Chủ tịch, nếu xử lý sai cách, thương vụ này có thể sẽ tan thành mây khói.
 
-422
+446
 00:35:59,857 --> 00:36:03,694
 Hơn nữa, nếu vì chuyện đó mà anh ta bị Bussan lôi kéo đi,
 
-423
+447
 00:36:03,694 --> 00:36:06,864
 thì Murudel sẽ ký hợp đồng với Bussan.
 
-424
+448
 00:36:06,864 --> 00:36:13,004
 Thưa Chủ tịch, nếu trở thành Trưởng ban thì tức là được đặc cách thăng ba cấp và trở thành lãnh đạo, nhưng…
 
-425
+449
 00:36:13,004 --> 00:36:15,006
 530 tỷ yên đấy.
 
-426
+450
 00:36:15,006 --> 00:36:18,009
 Đó là thành tích quá đủ rồi. Còn gì nữa không?
 
-427
+451
 00:36:18,009 --> 00:36:21,179
 - Không ạ.
 - Về việc hỗ trợ anh Nogi,
 
-428
+452
 00:36:21,179 --> 00:36:23,681
 tôi muốn giao cho hai anh đảm nhận.
 
-429
+453
 00:36:23,681 --> 00:36:25,850
 …Vâng.
 
-430
+454
 00:36:25,850 --> 00:36:28,853
 Nghĩ cách gì đi, Yusuke. Đây là diễn biến ngoài dự tính đấy.
 
-431
+455
 00:36:28,853 --> 00:36:32,023
 Được Chủ tịch đánh giá cao đến vậy, tôi thật vô cùng vinh hạnh.
 
-432
+456
 00:36:32,023 --> 00:36:37,028
 Tuy nhiên, việc có thể thúc đẩy được thương vụ này không phải nhờ công sức của một mình tôi.
 
-433
+457
 00:36:37,028 --> 00:36:39,030
 - Ý cậu là thế nào?
 - Thật ra…
 
-434
+458
 00:36:39,030 --> 00:36:41,499
 Khi biết đến vụ fluorite này,
 
-435
+459
 00:36:41,499 --> 00:36:45,703
 tôi đã một lần gọi điện để xin ý kiến chỉ đạo của Trưởng phòng Usami.
 
-436
+460
 00:36:45,703 --> 00:36:49,507
 Trưởng phòng, dù biết rõ đây không phải là vụ việc thuộc bộ phận của mình,
 
-437
+461
 00:36:49,507 --> 00:36:53,511
 vẫn nói rằng tất cả là vì Marubishi, và xa hơn nữa là vì lợi ích quốc gia,
 
-438
+462
 00:36:53,511 --> 00:36:57,682
 rồi mạnh mẽ khích lệ tôi rằng nếu đã làm thì phải làm cho đến cùng.
 
-439
+463
 00:36:57,682 --> 00:37:01,185
 Không chỉ có vậy, vì quá lo ngại về việc rò rỉ thông tin,
 
-440
+464
 00:37:01,185 --> 00:37:06,524
 ngài ấy nói rằng không cần liên lạc thêm nữa, và đã kiên nhẫn chờ đợi tôi về nước.
 
-441
+465
 00:37:06,524 --> 00:37:08,526
 - Anh Usami.
 - Vâng!
 
-442
+466
 00:37:08,526 --> 00:37:10,528
 Có đúng vậy không?
 
-443
+467
 00:37:10,528 --> 00:37:12,496
 Vâ… vâng.
 
-444
+468
 00:37:12,496 --> 00:37:14,498
 Đẩy thêm một cái nữa thôi, sắp được rồi!
 
-445
+469
 00:37:14,498 --> 00:37:17,001
 Hợp đồng lần này có được là nhờ vào quyết định của Trưởng phòng Usami,
 
-446
+470
 00:37:17,001 --> 00:37:19,003
 nên mới trở thành hiện thực.
 
-447
+471
 00:37:19,003 --> 00:37:23,007
 Như mọi người đều biết, kết quả đánh giá của tôi là hạng D.
 
-448
+472
 00:37:23,007 --> 00:37:26,177
 Nếu một kẻ như tôi chỉ nhờ vụ này mà trở thành lãnh đạo,
 
-449
+473
 00:37:26,177 --> 00:37:28,346
 tôi sẽ cảm thấy vô cùng có lỗi với mọi người.
 
-450
+474
 00:37:28,346 --> 00:37:31,015
 Hơn nữa, tôi cũng không tự tin rằng mình làm được.
 
-451
+475
 00:37:31,015 --> 00:37:34,852
 Tôi cho rằng người nên đảm nhận chức Trưởng ban không phải là tôi, mà là Trưởng phòng Usami.
 
-452
+476
 00:37:34,852 --> 00:37:38,022
 - Vậy còn cậu thì sao?
 - Nếu được cho phép…
 
-453
+477
 00:37:38,022 --> 00:37:41,025
 tôi mong được tiếp tục ở Baruka cho đến khi dự án đi vào hoạt động trơn tru,
 
-454
+478
 00:37:41,025 --> 00:37:45,029
 với tư cách người phụ trách tại hiện trường, để dõi theo tiến trình của dự án.
 
-455
+479
 00:37:45,029 --> 00:37:47,031
 Nhưng cậu này…
 
-456
+480
 00:37:50,701 --> 00:37:54,672
 Được thôi. Từ nay hãy cứ hành động tại hiện trường theo cách cậu cho là đúng.
 
-457
+481
 00:37:54,672 --> 00:37:57,842
 - Xin cảm ơn ngài.
 - Xin cảm ơn ngài!
 
-458
+482
 00:37:57,842 --> 00:38:01,178
 Dù sao đi nữa, việc thành lập bộ phận mới cũng sẽ mất thời gian,
 
-459
+483
 00:38:01,178 --> 00:38:03,681
 trong thời gian đó, tôi sẽ tạm thời đứng ra quán xuyến,
 
-460
+484
 00:38:03,681 --> 00:38:06,851
 Nếu anh làm vậy thì tôi yên tâm nhất.
 
-461
+485
 00:38:06,851 --> 00:38:08,853
 - Nogi này.
 - Vâng.
 
-462
+486
 00:38:08,853 --> 00:38:11,689
 - Thật lòng cảm ơn cậu nhé.
 - Không có gì đâu ạ.
 
-463
+487
 00:38:11,689 --> 00:38:15,192
 Chỉ với một câu nói đó của cậu, coi như ghế lãnh đạo của tôi đã được chốt rồi đấy.
 
-464
+488
 00:38:15,192 --> 00:38:17,194
 - Thật sự cảm ơn cậu.
 - Không có gì đâu ạ.
 
-465
+489
 00:38:17,194 --> 00:38:20,698
 - Cảm ơn cậu, cảm ơn cậu nhiều lắm, Nogi.
 - Trưởng phòng, khoan… không không, Trưởng phòng…
 
-466
+490
 00:38:20,698 --> 00:38:22,700
 - Rồi, rồi, rồi.
 - Nogi!
 
-467
+491
 00:38:22,700 --> 00:38:24,702
 Từ trước đến nay, bao nhiêu chuyện,
 
-468
+492
 00:38:24,702 --> 00:38:27,171
 - thật lòng xin lỗi cậu nhé.
 - Không đâu ạ…
 
-469
+493
 00:38:27,171 --> 00:38:29,674
 - Ưm…
 - Khoan đã, Trưởng phòng… a, Trưởng phòng.
 
-470
+494
 00:38:29,674 --> 00:38:33,678
 - A, phòng 604, đây rồi, đây rồi. Xin phép ạ.
 - Ư… ư…
 
-471
+495
 00:38:33,678 --> 00:38:37,515
 - Này, cậu vừa làm gì thế? Trông khổ sở quá đấy.
 - Ngài không sao chứ? Đây là túi xách của ngài ạ.
 
-472
+496
 00:38:37,515 --> 00:38:39,684
 Không sao, không sao. Cảm ơn, cảm ơn.
 
-473
+497
 00:38:40,685 --> 00:38:42,853
 - Chúc ngài ngủ ngon.
 - Ừ, vậy ngủ ngon nhé.
 
-474
+498
 00:38:42,853 --> 00:38:45,690
 - Vâng, xin phép ra ngoài ạ.
 - Ngủ ngon nhé.
 
-475
+499
 00:38:50,695 --> 00:38:52,697
 Ơ?
 
-476
+500
 00:38:57,702 --> 00:38:59,704
 Ơ…
 
-477
+501
 00:39:12,516 --> 00:39:14,518
 Ừm.
 
-478
+502
 00:39:15,853 --> 00:39:17,855
 A.
 
-479
+503
 00:41:15,606 --> 00:41:17,608
 Ơ?
 
-480
+504
 00:41:21,946 --> 00:41:23,948
 Ồ! Phát hiện một chiếc camera.
 
-481
+505
 00:41:26,083 --> 00:41:28,085
 A, phát hiện chiếc thứ hai.
 
-482
+506
 00:41:29,086 --> 00:41:31,255
 Ồ, là tin nhắn từ Chủ tịch sao?
 
-483
+507
 00:41:31,255 --> 00:41:35,926
 Ồ, khí bị xì ra rồi. Chắc chắn chúng đã dùng ống tiêm bơm thứ gì đó vào.
 
-484
+508
 00:41:35,926 --> 00:41:37,928
 A.
 
-485
+509
 00:41:50,107 --> 00:41:53,611
 Chắc là ở chỗ này. Để tao đi xem.
 
-486
+510
 00:42:13,097 --> 00:42:15,266
 "Có một chiếc camera ở hướng 3 giờ."
 
-487
+511
 00:42:15,266 --> 00:42:18,269
 "Ở lối vào có một chiếc camera giám sát đấy."
 
-488
+512
 00:42:18,269 --> 00:42:21,105
 "Và nhớ đừng uống chai sâm panh đó nhé."
 
-489
+513
 00:42:49,767 --> 00:42:53,771
 Tên hắn là Song Muchen. Hắn hoạt động trên khắp châu Á, đặc biệt lấy Nhật Bản làm địa bàn chính,
 
-490
+514
 00:42:53,771 --> 00:42:55,773
 là một gián điệp công nghiệp lão luyện.
 
-491
+515
 00:42:55,773 --> 00:42:59,276
 Đáng tiếc là, hắn không thuộc nhóm đã bắt cóc các thành viên Beppan.
 
-492
+516
 00:42:59,276 --> 00:43:02,947
 Không, nếu là bọn chúng thì chúng đã ưu tiên bắt tôi đầu tiên rồi.
 
-493
+517
 00:43:02,947 --> 00:43:07,618
 Thế nhưng Song Muchen lại nhắm vào dữ liệu fluorite trong két sắt trước.
 
-494
+518
 00:43:09,253 --> 00:43:12,089
 "Vậy hẹn gặp lại vào ngày mai nhé. Tôi ở phòng bên cạnh đấy."
 
-495
+519
 00:43:12,089 --> 00:43:14,091
 Nhưng ngày mai chúng ta sẽ ở Baruka cơ mà.
 
-496
+520
 00:43:15,092 --> 00:43:17,595
 "Tôi cũng đi. Đó là lệnh của anh Nozaki đấy."
 
-497
+521
 00:43:17,595 --> 00:43:19,763
 "Anh ấy dặn tôi phải luôn ở bên cạnh, không được rời xa anh."
 
-498
+522
 00:43:19,763 --> 00:43:22,600
 "Anh nên giữ lại mấy chiếc camera giám sát thì tốt hơn đấy."
 
-499
+523
 00:43:22,600 --> 00:43:24,602
 Cảm ơn cô.
 
-500
+524
 00:43:27,605 --> 00:43:31,275
 Tại khu vực cách cổng khởi hành khoảng 30 mét về phía tây,
 
-501
+525
 00:43:31,275 --> 00:43:33,277
 đã xác nhận được cả Nogi và Drum.
 
-502
+526
 00:43:33,277 --> 00:43:37,114
 Phía trước là quầy L của hãng JAL, không có dấu hiệu kiểm tra bám đuôi.
 
-503
+527
 00:43:37,114 --> 00:43:39,416
 Hiểu rồi.
 
-504
+528
 00:43:39,416 --> 00:43:41,619
 Ừ.
 
-505
+529
 00:43:44,254 --> 00:43:48,592
 - Có trục trặc gì không, thưa thầy?
 - À, cuối cùng họ cũng chịu hiểu đó là công việc.
 
-506
+530
 00:43:48,592 --> 00:43:50,594
 Đây này.
 
-507
+531
 00:43:50,594 --> 00:43:52,763
 Cảm ơn thầy.
 
-508
+532
 00:43:52,763 --> 00:43:56,100
 - Còn tang lễ thì sao?
 - Tôi định tổ chức thật long trọng.
 
-509
+533
 00:43:56,100 --> 00:43:58,769
 - Vậy thì tốt.
 - Phía Công an cũng sẽ khéo léo
 
-510
+534
 00:43:58,769 --> 00:44:01,939
 - để rò rỉ thông tin cho cơ quan tình báo các nước.
 - Cảm ơn anh.
 
-511
+535
 00:44:01,939 --> 00:44:04,608
 Việc để cho thế giới biết rằng cái chết của Nogun Beki, thủ lĩnh của TENT, là sự thật,
 
-512
+536
 00:44:04,608 --> 00:44:07,111
 là điều vô cùng quan trọng.
 
-513
+537
 00:44:07,111 --> 00:44:11,615
 "Ngày hôm đó, trên bầu trời Baruka, các vệ tinh quân sự chắc sẽ chen chúc tắc nghẽn mất thôi."
 
-514
+538
 00:44:11,615 --> 00:44:17,087
 - Chắc là vậy.
 - Nhưng tang lễ thì chỉ nên giới hạn cho những người liên quan đến cơ sở bảo trợ thôi.
 
-515
+539
 00:44:17,087 --> 00:44:20,424
 Nokoru, cậu và các cán bộ của TENT tốt nhất nên tránh tham dự.
 
-516
+540
 00:44:20,424 --> 00:44:22,593
 Tôi cũng định như vậy.
 
-517
+541
 00:44:22,593 --> 00:44:26,263
 - Khi đến nơi, cảnh sát Baruka sẽ phụ trách bảo vệ.
 - Anh Chinggis à?
 
-518
+542
 00:44:26,263 --> 00:44:29,600
 Không, cậu ấy không đến được vì bận thẩm vấn Gobi và Wanizu, nhưng
 
-519
+543
 00:44:29,600 --> 00:44:33,103
 Mufunbato và Bolormaa sẽ dẫn theo 20 thuộc hạ đến.
 
-520
+544
 00:44:33,103 --> 00:44:36,607
 - Những 20 người sao.
 - Tôi lúc nào cũng phải nhờ vả anh Chinggis.
 
-521
+545
 00:44:36,607 --> 00:44:40,277
 - "Lần đầu chúng ta gặp nhau tệ thật đấy nhỉ."
 - Đó là ở bệnh viện của Zaya, phải không.
 
-522
+546
 00:44:47,785 --> 00:44:49,753
 Ồ?
 
-523
+547
 00:44:51,588 --> 00:44:53,757
 - Này, nằm xuống!
 - Hả?
 
-524
+548
 00:44:53,757 --> 00:44:55,759
 Á!
 
-525
+549
 00:44:56,760 --> 00:44:59,763
 Cậu ta là một người đàn ông đáng tin cậy.
 
-526
+550
 00:45:00,764 --> 00:45:05,436
 Khi đối mặt với bất kỳ khó khăn nào, hãy tham khảo ý kiến của Chinggis.
 
-527
+551
 00:45:05,436 --> 00:45:08,439
 Cậu ấy sẽ cho cậu những lời khuyên sáng suốt.
 
-528
+552
 00:45:08,439 --> 00:45:10,774
 Vâng, tôi sẽ làm như vậy.
 
-529
+553
+00:45:36,300 --> 00:45:38,200
+Con trai của nhà lãnh đạo của chúng ta, Nogoon Beki,
+
+554
+00:45:38,200 --> 00:45:40,000
+ngài Yusuke đã đến.
+
+555
+00:46:04,300 --> 00:46:08,700
+Đây là nhà lãnh đạo và các cán bộ của TENT, tổ chức từng làm chấn động thế giới.
+
+556
+00:46:08,700 --> 00:46:11,700
+Chúng tôi không thể mang toàn bộ hài cốt về,
+
+557
+00:46:11,700 --> 00:46:14,000
+nên đã đặc biệt xin chia một phần hài cốt mang đến đây.
+
+558
+00:46:21,300 --> 00:46:24,200
+Thay mặt TENT,
+
+559
+00:46:24,200 --> 00:46:25,700
+tôi xin bày tỏ lòng biết ơn.
+
+560
+00:46:38,800 --> 00:46:43,200
+Tang lễ chính thức sẽ được tổ chức sau 2 tuần nữa, nhưng
+
+561
+00:46:43,200 --> 00:46:46,200
+người tham dự chỉ giới hạn trong những người liên quan đến trại trẻ.
+
+562
+00:46:49,300 --> 00:46:52,200
+Đó là vì Fluorite.
+
+563
+00:46:52,200 --> 00:46:55,200
+Để cắt đứt mối quan hệ giữa Muruderu và TENT,
+
+564
+00:46:55,200 --> 00:46:58,200
+chúng tôi phán đoán làm vậy là khôn ngoan hơn.
+
+565
+00:46:58,400 --> 00:47:01,000
+Tôi đã rõ.
+
+566
 00:47:01,084 --> 00:47:04,087
 - Anh, chúng ta đi ngay thôi.
 - Ừ.
 
-530
+567
 00:47:35,619 --> 00:47:38,255
 Lần cuối cùng anh nhìn thấy nơi này là…
 
-531
+568
 00:47:39,423 --> 00:47:43,093
 Mục tiêu của Beki là trả thù kẻ đã dồn mẹ mình vào chỗ chết.
 
-532
+569
 00:47:43,093 --> 00:47:46,597
 Vậy đích nhắm cuối cùng là mối thù cá nhân của Beki sao?
 
-533
+570
 00:47:46,597 --> 00:47:48,932
 Đó là thứ cho thấy mong muốn cuối cùng của cha tôi.
 
-534
+571
 00:47:48,932 --> 00:47:51,435
 Beki sẽ trả thù cho mẹ,
 
-535
+572
 00:47:51,435 --> 00:47:54,104
 và rất có thể, ông ấy cũng sẽ đi theo mẹ.
 
-536
+573
 00:48:13,757 --> 00:48:17,761
 - Tôi cũng sẽ đi.
 - Ở Baruka cũng có thể có động tĩnh.
 
-537
+574
 00:48:17,761 --> 00:48:20,597
 Hãy giữ cái này giúp ta.
 
-538
+575
 00:48:40,250 --> 00:48:43,253
 - Một tấm thảm đã biến mất.
 - Thảm sao?
 
-539
+576
 00:48:43,253 --> 00:48:45,422
 Tấm thảm có họa tiết Arabesque không còn nữa.
 
-540
+577
 00:48:45,422 --> 00:48:47,424
 Anh.
 
-541
+578
 00:48:48,926 --> 00:48:52,930
 Tôi đã nhờ Y2K giám định, khẩu súng là súng trường cỡ nòng 22,
 
-542
+579
 00:48:52,930 --> 00:48:56,266
 phát súng dường như được bắn từ khoảng cách từ 50 đến 100 mét.
 
-543
+580
 00:48:56,266 --> 00:48:58,435
 - Đầu đạn thì sao?
 - Đã tìm rồi nhưng không thấy ở đâu cả.
 
-544
+581
 00:48:58,435 --> 00:49:00,437
 Vậy thì nó vẫn còn nằm trong thi thể.
 
-545
+582
 00:49:02,606 --> 00:49:04,775
 Hửm?
 
-546
+583
 00:49:15,619 --> 00:49:17,754
 - "Đó là camera à?"
 - Đúng vậy.
 
-547
+584
 00:49:17,754 --> 00:49:20,924
 - Anh đã lắp đặt sẵn sao?
 - Khi cha giao nơi này lại cho tôi,
 
-548
+585
 00:49:20,924 --> 00:49:25,595
 lúc đó tôi vẫn chưa được tin tưởng, nên đã lắp để phòng ngừa tình huống bất trắc.
 
-549
+586
 00:49:25,595 --> 00:49:28,598
 Vậy thì sang lều của anh mà xem. Bên đó có đủ thiết bị.
 
-550
+587
 00:49:28,598 --> 00:49:32,269
 - Lát nữa tôi sẽ qua. Còn hai chiếc nữa.
 - Những hai chiếc nữa cơ à?
 
-551
+588
 00:49:48,919 --> 00:49:51,588
 Mật khẩu là "Jamine", viết bằng ký tự Kirin.
 
-552
+589
 00:49:56,927 --> 00:49:59,429
 Hiện ra rồi. Bắt đầu xem từ khoảng 22 giờ được không?
 
-553
+590
 00:49:59,429 --> 00:50:04,267
 Không, phải từ đúng 0 giờ. Trước đó, tôi sẽ kết nối đường điều tra cho Blue Walker.
 
-554
+591
 00:50:06,603 --> 00:50:10,107
 Chị Ota, đây là Nokoru, em trai tôi, còn đây là… ư…
 
-555
+592
 00:50:11,108 --> 00:50:14,277
 "Tôi là Drum. Rất vui được gặp mọi người."
 
-556
+593
 00:50:14,277 --> 00:50:16,780
 Tôi là Ota Riho. Rất vui được gặp mọi người.
 
-557
+594
 00:50:16,780 --> 00:50:18,782
 Rất vui được gặp.
 
-558
+595
 00:50:18,782 --> 00:50:21,251
 Vậy thì,
 
-559
+596
 00:50:21,251 --> 00:50:24,621
 Tôi đã thử xâm nhập vào các vệ tinh của Nga và Trung Quốc, nhưng
 
-560
+597
 00:50:24,621 --> 00:50:27,257
 bốn ngày trước, thông tin về việc TENT bị giải thể đã lan truyền khắp thế giới,
 
-561
+598
 00:50:27,257 --> 00:50:29,926
 các vệ tinh quân sự của hai nước vốn đang giám sát khu vực Trung Á
 
-562
+599
 00:50:29,926 --> 00:50:34,598
 đã được điều chuyển, của Nga sang Ukraine, còn của Trung Quốc sang Đài Loan và quần đảo Senkaku,
 
-563
+600
 00:50:34,598 --> 00:50:38,769
 thứ duy nhất chụp được hình ảnh chỉ là vệ tinh thời tiết có độ phân giải thấp.
 
-564
+601
 00:50:38,769 --> 00:50:41,938
 Vào lúc 0 giờ 5 phút, một chiếc xe tải đã dừng lại gần cụm lều,
 
-565
+602
 00:50:41,938 --> 00:50:44,107
 và đến 3 giờ thì bóng dáng của nó đã biến mất.
 
-566
+603
 00:50:44,107 --> 00:50:46,109
 Trước và sau khi nó đến khu lều thì sao?
 
-567
+604
 00:50:46,109 --> 00:50:48,111
 Vì là hình ảnh chụp từ trên cao nên không đọc được biển số xe.
 
-568
+605
 00:50:48,111 --> 00:50:51,114
 Lại có rất nhiều xe tải giống như vậy, nên cũng không nắm được nó đến từ đâu và đã đi về hướng nào,
 
-569
+606
 00:50:51,114 --> 00:50:54,251
 - không truy vết được hết.
 - Nhưng chắc chắn chúng phải đi bộ từ xe tải đến lều chứ.
 
-570
+607
 00:50:54,251 --> 00:50:57,621
 - Không có đoạn hình ảnh đó sao?
 - Dường như chúng mặc quần áo ngụy trang hòa với màu cỏ trên thảo nguyên,
 
-571
+608
 00:50:57,621 --> 00:50:59,923
 nên không xác nhận được bóng dáng người.
 
-572
+609
 00:50:59,923 --> 00:51:02,592
 - Vậy mở hình ảnh lên đi.
 - Ừ.
 
-573
+610
 00:51:14,604 --> 00:51:18,608
 Nhận ra ngay ở thời điểm này, quả không hổ danh là Beppan.
 
-574
+611
 00:51:47,104 --> 00:51:49,106
 Chúng đến rồi.
 
-575
+612
 00:51:49,106 --> 00:51:53,777
 "Chúng đang mặc áo choàng màu xanh lá. Thế này thì không phải vệ tinh do thám là không ghi lại được đâu."
 
-576
+613
 00:52:05,755 --> 00:52:09,926
 - Quả nhiên chúng đã nung chảy ổ khóa.
 - Ừ. Đây là chiêu mà phía Nga thường dùng.
 
-577
+614
 00:52:15,599 --> 00:52:17,601
 Kurosu.
 
-578
+615
+00:52:38,500 --> 00:52:42,900
+Cử động là tao cắt cổ.
+
+616
+00:52:43,500 --> 00:52:46,900
+Ngươi là ai? Ai sai ngươi đến?
+
+617
 00:52:55,438 --> 00:52:57,607
 A.
 
-579
+618
 00:53:08,618 --> 00:53:10,620
 Ư…
 
-580
+619
 00:53:23,934 --> 00:53:26,269
 - Chị Ota, có 3 người… không, là 4 người.
 - 4 người sao?
 
-581
+620
 00:53:26,269 --> 00:53:29,606
 Người thứ nhất là tên đặc vụ này, kẻ bị thanh đao gia truyền chém vào cổ.
 
-582
+621
 00:53:29,606 --> 00:53:32,609
 Người thứ hai là tên đặc vụ này, kẻ đã lao xuống từ trần nhà.
 
-583
+622
 00:53:32,609 --> 00:53:35,946
 Người thứ ba là tên đặc vụ này, kẻ đã từ phía cửa bắn súng gây mê vào Kurosu.
 
-584
+623
 00:53:35,946 --> 00:53:38,281
 Người thứ tư là tay bắn tỉa, kẻ đã lấy tín hiệu của chiếc máy phát tín hiệu này làm điểm ngắm,
 
-585
+624
 00:53:38,281 --> 00:53:41,618
 và từ bên ngoài lều đã bắn nhầm người thứ hai.
 
-586
+625
 00:53:43,086 --> 00:53:46,089
 - Không, chị Ota, là 5 người.
 - Ra là vậy. Hai kẻ này đang chờ thủ lĩnh của chúng.
 
-587
+626
 00:53:46,089 --> 00:53:48,091
 Ừ.
 
-588
+627
 00:54:08,278 --> 00:54:11,615
 "Ôi trời, cánh tay hắn treo lủng lẳng ở khớp kìa."
 
-589
+628
 00:54:11,615 --> 00:54:13,950
 "Chỉ còn dính lại bằng da thôi."
 
-590
+629
 00:54:13,950 --> 00:54:17,921
 "Thật sự đấy, thanh đao gia truyền của nhà Nogi sắc bén đến mức khủng khiếp."
 
-591
+630
 00:54:22,425 --> 00:54:26,096
 "Chắc hắn đang nghĩ thanh đao này thật đáng sợ."
 
-592
+631
 00:54:26,096 --> 00:54:29,599
 "Có khi nào hắn đã mang nó đi rồi không?"
 
-593
+632
 00:54:41,945 --> 00:54:45,115
 "Đúng là hắn đã cuỗm nó đi rồi."
 
-594
+633
 00:54:45,115 --> 00:54:48,084
 "Nhưng chúng là những đặc vụ được huấn luyện cực kỳ bài bản đấy."
 
-595
+634
 00:54:48,084 --> 00:54:50,920
 "Không hề hé răng nửa lời, lại còn dùng thuốc xịt gốc clo"
 
-596
+635
 00:54:50,920 --> 00:54:54,591
 "để không thể xét nghiệm được DNA từ vết máu bắn ra."
 
-597
+636
 00:54:55,592 --> 00:54:59,095
 Anh Nogi, đã tra ra được hồ sơ của chiếc xe tải mà 5 kẻ đó dùng để nhập cảnh,
 
-598
+637
 00:54:59,095 --> 00:55:03,433
 Địa điểm là ở biên giới giữa Tân Cương, Trung Quốc và Baruka,
 
-599
+638
 00:55:03,433 --> 00:55:06,936
 chúng được xác nhận tại trạm kiểm soát xuất nhập cảnh Doruji ở đây.
 
-600
+639
 00:55:06,936 --> 00:55:11,274
 Thời gian là 16 giờ 18 phút ngày 7 tháng 5, số người trên xe là 5 người.
 
-601
+640
 00:55:11,274 --> 00:55:16,613
 Khai báo mục đích là quá cảnh để sang Nga, và được xác nhận là không chở hàng hóa gì.
 
-602
+641
 00:55:16,613 --> 00:55:18,948
 Đây là hồ sơ hộ chiếu.
 
-603
+642
 00:55:26,756 --> 00:55:30,427
 Ảnh trên đó đúng là ảnh của chúng, nhưng bản thân hộ chiếu thì chắc chắn là đồ giả.
 
-604
+643
 00:55:30,427 --> 00:55:32,429
 Đây là hình ảnh 12 giờ sau đó.
 
-605
+644
 00:55:32,429 --> 00:55:36,099
 Lần này, tại trạm kiểm soát xuất nhập cảnh Urgii ở biên giới giữa Baruka và Nga,
 
-606
+645
 00:55:36,099 --> 00:55:38,268
 chiếc xe tải này đã được xác nhận.
 
-607
+646
 00:55:38,268 --> 00:55:42,105
 Tuy nhiên, tại đây chúng không còn 5 người nữa, mà chỉ làm thủ tục với 3 người.
 
-608
+647
 00:55:42,105 --> 00:55:45,442
 Hai kẻ biến mất là Vasilievich và Vladimirovich,
 
-609
+648
 00:55:45,442 --> 00:55:48,445
 chúng khai rằng đã để hai người đó lại Bệnh viện Orgus vì ốm nặng,
 
-610
+649
 00:55:48,445 --> 00:55:50,780
 và nhân viên kiểm tra cũng đã xác nhận việc nhập viện.
 
-611
+650
 00:55:50,780 --> 00:55:53,950
 Nhưng hai người nhập viện ở Bệnh viện Orgus
 
-612
+651
 00:55:53,950 --> 00:55:55,919
 lại là những người hoàn toàn khác so với hộ chiếu.
 
-613
+652
 00:55:55,919 --> 00:55:59,255
 "Là kẻ đóng thế đây mà. Chắc chúng đã chôn giấu thi thể để không bị phát hiện rồi."
 
-614
+653
 00:55:59,255 --> 00:56:03,426
 - Kurosu ở đâu?
 - Về việc đó, họ cũng đã tiến hành kiểm tra khoang chở hàng,
 
-615
+654
 00:56:03,426 --> 00:56:05,428
 nhưng khoang hàng dường như vẫn trống không.
 
-616
+655
 00:56:05,428 --> 00:56:07,597
 "Chẳng biết chúng giấu anh ấy ở đâu nữa~"
 
-617
+656
 00:56:07,597 --> 00:56:10,767
 - Chiếc xe tải này có gì đó kỳ lạ.
 - Đúng vậy…
 
-618
+657
 00:56:10,767 --> 00:56:14,104
 Nhưng dòng xe này được sử dụng rất nhiều ở Baruka,
 
-619
+658
 00:56:14,104 --> 00:56:16,940
 Chị Ota, chị có thể so sánh nó với một chiếc xe tải cùng dòng không?
 
-620
+659
 00:56:16,940 --> 00:56:18,942
 Được ạ.
 
-621
+660
 00:56:18,942 --> 00:56:22,278
 Đây là một chiếc xe tải cùng dòng đã đến trạm kiểm tra cách đây một giờ.
 
-622
+661
 00:56:22,278 --> 00:56:24,414
 Tôi sẽ đặt chúng cạnh nhau để so sánh.
 
-623
+662
 00:56:27,250 --> 00:56:29,786
 Nhìn xem, sàn xe của nó bị nâng cao lên.
 
-624
+663
 00:56:29,786 --> 00:56:31,755
 A…
 
-625
+664
 00:56:36,092 --> 00:56:39,596
 Có 27 cm là đủ để nhét một người vào rồi.
 
-626
+665
 00:56:39,596 --> 00:56:42,599
 - Chị Ota, hãy truy vết chiếc xe tải mang biển số này.
 - Tôi hiểu rồi.
 
-627
+666
 00:56:42,599 --> 00:56:45,935
 - Anh đi báo cáo với Chỉ huy đây.
 - Được.
 
-628
+667
 00:56:45,935 --> 00:56:49,939
 Anh Nogi, anh Kurosu vẫn còn sống, đúng không ạ?
 
-629
+668
 00:56:49,939 --> 00:56:52,275
 Mục tiêu của địch là thông tin về Beppan.
 
-630
+669
 00:56:52,275 --> 00:56:55,945
 Hiện giờ chúng sẽ chưa giết anh ấy đâu, nhưng một khi hết giá trị lợi dụng thì…
 
-631
+670
 00:56:58,114 --> 00:57:00,417
 Tất cả là cuộc chạy đua với thời gian.
 
-632
+671
 00:57:04,421 --> 00:57:06,589
 Có phát hiện gì không?
 
-633
+672
 00:57:08,258 --> 00:57:10,593
 Hệ thống nhận diện khuôn mặt N thì sao?
 
-634
+673
 00:57:10,593 --> 00:57:13,763
 Đang tiến hành đối chiếu rà soát khắp khu vực lân cận Tokyo, nhưng đến nay vẫn chưa…
 
-635
+674
 00:57:13,763 --> 00:57:15,765
 Bên cậu thì sao?
 
-636
+675
 00:57:15,765 --> 00:57:17,767
 Không ăn thua. Hắn biến mất hoàn toàn rồi.
 
-637
+676
 00:57:17,767 --> 00:57:19,769
 Quả không hổ là Shinjo.
 
-638
+677
 00:57:19,769 --> 00:57:21,771
 Không có gì là hoàn hảo tuyệt đối cả.
 
-639
+678
 00:57:21,771 --> 00:57:24,607
 Con người ai rồi cũng sẽ mắc sai lầm.
 
-640
+679
 00:57:25,608 --> 00:57:28,111
 Điểm yếu của hắn cũng giống như của cậu.
 
-641
+680
 00:57:28,111 --> 00:57:31,781
 Vóc dáng to lớn khác hẳn người Nhật, to xác một cách kỳ lạ.
 
-642
+681
 00:57:31,781 --> 00:57:33,950
 - Nhưng giờ tôi đang cho điều tra tập trung vào điểm đó…
 - Xin lỗi một chút.
 
-643
+682
 00:57:35,618 --> 00:57:37,620
 Vâng, tôi là Nozaki đây.
 
-644
+683
 00:57:37,620 --> 00:57:39,923
 À, ngài đã đến rồi sao?
 
-645
+684
 00:57:39,923 --> 00:57:42,592
 Tôi sẽ đến ngay bây giờ.
 
-646
+685
 00:57:42,592 --> 00:57:44,761
 Là 1544 đúng không ạ?
 
-647
+686
 00:57:46,763 --> 00:57:48,765
 Tôi xin phép ra ngoài một lát.
 
-648
+687
 00:58:13,256 --> 00:58:16,593
 Vâng, xin đợi một lát ạ.
 
-649
+688
 00:58:17,760 --> 00:58:19,762
 Chào ông.
 
-650
+689
 00:58:21,431 --> 00:58:26,436
 Xin lỗi vì đã đột ngột mời ông từ Shimane lên đây.
 
-651
+690
 00:58:26,436 --> 00:58:28,771
 Không sao đâu, dù thế nào đi nữa,
 
-652
+691
 00:58:28,771 --> 00:58:33,610
 từ ngày mai tôi cũng có cuộc họp ở Saitama, nên anh đừng bận tâm.
 
-653
+692
 00:58:33,610 --> 00:58:38,114
 Quan trọng hơn, câu chuyện quan trọng mà anh nói là gì vậy?
 
-654
+693
 00:58:42,619 --> 00:58:45,622
 Có chuyện gì xảy ra với Yusuke sao?
 
-655
+694
 00:58:45,622 --> 00:58:50,760
 Không, là chuyện về em trai của ông, ông Nogi Takumi ạ.
 
-656
+695
 00:58:51,761 --> 00:58:53,763
 Đã có kết quả truy vết.
 
-657
+696
 00:58:53,763 --> 00:58:57,934
 Chiếc xe tải sau khi vào Nga đã đi thẳng tới Sân bay Quốc tế Abakan,
 
-658
+697
 00:58:57,934 --> 00:59:00,603
 và đi vào nhà chứa dành cho việc xếp dỡ máy bay chở hàng.
 
-659
+698
 00:59:00,603 --> 00:59:02,605
 Hình ảnh bên trong nhà chứa thì sao?
 
-660
+699
 00:59:02,605 --> 00:59:07,443
 Có điều, từ 5 phút trước khi xe đến và kéo dài suốt 120 phút, camera giám sát trong nhà chứa đã ngừng hoạt động.
 
-661
+700
 00:59:07,443 --> 00:59:09,445
 Chúng vận chuyển bằng máy bay chở hàng sao?
 
-662
+701
 00:59:09,445 --> 00:59:11,781
 Có điều, ngay sau khi xe đến, không có máy bay chở hàng nào cất cánh cả.
 
-663
+702
 00:59:11,781 --> 00:59:14,250
 Thay vào đó, có một chiếc chuyên cơ tư nhân đã cất cánh.
 
-664
+703
 00:59:14,250 --> 00:59:16,619
 - Điểm đến là ở đâu?
 - Tôi đang hiển thị đây.
 
-665
+704
 00:59:20,623 --> 00:59:24,260
 Là Azerbaijan, quốc gia nằm kẹp giữa Nga và Iran.
 
-666
+705
 00:59:24,260 --> 00:59:26,262
 Azerbaijan.
 
-667
+706
 00:59:26,262 --> 00:59:29,766
 Là ranh giới giữa châu Âu và Trung Đông sao?
 
-668
+707
 00:59:29,766 --> 00:59:31,768
 "Người ta còn gọi đó là vùng Kavkaz đấy."
 
-669
+708
 00:59:31,768 --> 00:59:35,104
 - Sau đó chúng đi đâu nữa?
 - Tôi đã điều tra rồi, xin hãy xem đây.
 
-670
+709
 00:59:35,104 --> 00:59:39,943
 Tại nhà chứa của Sân bay Heydar Aliyev ở Baku, nơi chiếc chuyên cơ tư nhân hạ cánh,
 
-671
+710
 00:59:39,943 --> 00:59:42,445
 cùng với hành lang nối liền, toàn bộ camera giám sát
 
-672
+711
 00:59:42,445 --> 00:59:45,615
 đã bị dừng từ 5 phút trước khi máy bay đến, trong suốt 60 phút.
 
-673
+712
 00:59:45,615 --> 00:59:48,618
 Tức là bọn đã bắt Kurosu đi đã vô hiệu hóa camera sao?
 
-674
+713
 00:59:48,618 --> 00:59:50,620
 Không còn nghi ngờ gì nữa.
 
-675
+714
 00:59:50,620 --> 00:59:52,622
 Năm kẻ đã bắt cóc Kurosu Shu này,
 
-676
+715
 00:59:52,622 --> 00:59:56,426
 ảnh chụp và tên giả sử dụng trong hộ chiếu của chúng đã được đối chiếu,
 
-677
+716
 00:59:56,426 --> 00:59:59,429
 nhưng không có kẻ nào trùng khớp với cơ sở dữ liệu của Beppan.
 
-678
+717
 00:59:59,429 --> 01:00:04,434
 Đáng tiếc là, đến thời điểm hiện tại, vẫn chưa rõ năm kẻ này thuộc tổ chức nào.
 
-679
+718
 01:00:04,434 --> 01:00:08,605
 Tuy nhiên, nhờ có thông tin anh Kurosu đã bị đưa đến Azerbaijan,
 
-680
+719
 01:00:08,605 --> 01:00:11,608
 chúng ta đã phát hiện ra một điều. Hayato.
 
-681
+720
 01:00:11,608 --> 01:00:15,612
 Đây là danh sách các máy bay chở hàng đã xuất phát từ các nơi vào ngày 8 tháng 5.
 
-682
+721
 01:00:15,612 --> 01:00:19,616
 - Máy bay chở hàng sao.
 - Từ Bệnh viện Đa khoa Handa, nơi Hirose Mizuki đang điều trị,
 
-683
+722
 01:00:19,616 --> 01:00:22,619
 Sân bay Quốc tế Chubu cách đó khoảng 30 phút,
 
-684
+723
 01:00:22,619 --> 01:00:26,623
 một chuyến bay chở hàng đi Israel đã cất cánh lúc 3 giờ 30 phút.
 
-685
+724
 01:00:26,623 --> 01:00:29,258
 Từ Bệnh viện Tỉnh Saga của Kumagai Kazuki,
 
-686
+725
 01:00:29,258 --> 01:00:32,095
 Sân bay Kitakyushu cách đó khoảng 110 phút,
 
-687
+726
 01:00:32,095 --> 01:00:34,430
 vào lúc 4 giờ 50 phút, có một chuyến bay chở hàng đi Georgia.
 
-688
+727
 01:00:34,430 --> 01:00:37,767
 Từ Bệnh viện Hội Y tế Wakayama của Wada Mitsugu, cách đó khoảng 40 phút,
 
-689
+728
 01:00:37,767 --> 01:00:39,769
 là Sân bay Quốc tế Kansai,
 
-690
+729
 01:00:39,769 --> 01:00:42,605
 vào lúc 3 giờ 45 phút, có một chuyến bay chở hàng đi Turkmenistan.
 
-691
+730
 01:00:42,605 --> 01:00:48,111
 Từ Bệnh viện Kyosai Asahikawa của Takada Akitoshi, cách đó khoảng 120 phút là Sân bay New Chitose,
 
-692
+731
 01:00:48,111 --> 01:00:50,113
 vào lúc 5 giờ 5 phút, có một chuyến bay chở hàng đi Cyprus.
 
-693
+732
 01:00:50,113 --> 01:00:52,615
 Ở mỗi nơi đều có một chuyến bay chở hàng đã cất cánh.
 
-694
+733
 01:00:52,615 --> 01:00:55,251
 Không phải mọi hàng hóa đều bị kiểm tra.
 
-695
+734
 01:00:55,251 --> 01:00:58,788
 Đặc biệt, hàng hóa kích thước lớn lại càng dễ qua mặt được khâu kiểm tra.
 
-696
+735
 01:00:58,788 --> 01:01:02,258
 Dù họ bị chất lên máy bay trong trạng thái chết giả cũng không có gì lạ.
 
-697
+736
 01:01:02,258 --> 01:01:04,927
 Tuy nhiên, việc họ thực sự có ở trên chuyến bay đó hay không,
 
-698
+737
 01:01:04,927 --> 01:01:07,096
 vẫn chỉ nằm trong phạm vi suy đoán.
 
-699
+738
 01:01:07,096 --> 01:01:11,100
 - Thưa Chỉ huy, xin cho phép tôi liên lạc với chị Ota ngay tại đây.
 - Được.
 
-700
+739
 01:01:12,268 --> 01:01:15,772
 Anh Nogi, thưa Chỉ huy, đã có kết quả điều tra.
 
-701
+740
 01:01:15,772 --> 01:01:17,940
 - Xin hãy xem đoạn hình ảnh này.
 - Vâng.
 
-702
+741
 01:01:17,940 --> 01:01:23,112
 Trước tiên là Sân bay Ben Gurion của Israel, nơi được suy đoán là nơi cô Hirose bị đưa tới,
 
-703
+742
 01:01:23,112 --> 01:01:26,416
 Sân bay Tbilisi ở Georgia của anh Kumagai,
 
-704
+743
 01:01:26,416 --> 01:01:30,420
 Sân bay Ashgabat ở Turkmenistan của anh Wada,
 
-705
+744
 01:01:30,420 --> 01:01:33,256
 Sân bay Larnaca ở Cyprus của anh Takada,
 
-706
+745
 01:01:33,256 --> 01:01:36,592
 đây là hình ảnh tôi đã hack được từ camera nhà chứa tại thời điểm các chuyến bay chở hàng đến.
 
-707
+746
 01:01:36,592 --> 01:01:40,930
 Tuy nhiên, phía này cũng vậy, tất cả đều bị ngắt từ 5 phút trước khi máy bay đến.
 
-708
+747
 01:01:43,433 --> 01:01:46,936
 Thưa Chỉ huy, đến mức này thì đã vượt ra khỏi phạm vi suy đoán rồi.
 
-709
+748
 01:01:46,936 --> 01:01:51,274
 Theo phép tính dự đoán của tôi, xác suất là 98,2 phần trăm.
 
-710
+749
 01:01:51,274 --> 01:01:54,277
 Có thể khẳng định rằng năm thành viên Beppan đã được vận chuyển đến từng sân bay,
 
-711
+750
 01:01:54,277 --> 01:01:56,279
 không có gì phải bàn cãi.
 
-712
+751
 01:01:56,279 --> 01:01:59,615
 Phía địch chắc chắn đang có ý định tập trung 5 người họ về một địa điểm nào đó.
 
-713
+752
 01:01:59,615 --> 01:02:02,952
 Nếu tìm ra được nơi đó, chúng ta hẳn sẽ thấy rõ bộ mặt thật của đối thủ.
 
-714
+753
 01:02:02,952 --> 01:02:05,922
 Hayato, hãy ra chỉ thị cho các thành viên Beppan phụ trách khu vực Trung Đông và Đông Âu,
 
-715
+754
 01:02:05,922 --> 01:02:08,758
 tiến hành điều tra với ưu tiên cao nhất.
 
-716
+755
 01:02:08,758 --> 01:02:12,595
 - Rõ.
 - Anh Nogi, hãy tiếp tục hết sức cẩn thận.
 
-717
+756
 01:02:12,595 --> 01:02:14,597
 Vâng.
 
-718
+757
 01:02:14,597 --> 01:02:18,935
 "Nghĩa là cả bốn người họ đều bị đưa đi bằng máy bay chở hàng à?"
 
-719
+758
 01:02:18,935 --> 01:02:22,271
 - Đúng vậy.
 - Vậy là mọi người bị chia tách hết rồi. Họ bị đưa đi đâu chứ?
 
-720
+759
 01:02:22,271 --> 01:02:26,109
 Đúng thế. Khoan đã, đó đều là các sân bay nằm trong bán kính 1.000 km, lấy núi Ararat làm trung tâm.
 
-721
+760
 01:02:26,109 --> 01:02:29,278
 - "Núi Aru là núi gì?"
 - Còn được gọi là núi Ararat.
 
-722
+761
 01:02:29,278 --> 01:02:33,116
 Đó là ngọn núi trong truyền thuyết, nơi được cho là con tàu của Noah đã mắc cạn.
 
-723
+762
 01:02:33,116 --> 01:02:35,952
 - "Anh biết rõ thật đấy."
 - Ừ, thật ra từ thời sinh viên,
 
-724
+763
 01:02:35,952 --> 01:02:38,621
 tôi đã bắt đầu hứng thú với truyền thuyết về con tàu của Noah.
 
-725
+764
 01:02:38,621 --> 01:02:41,090
 - Giống cha của anh nhỉ.
 - Đúng vậy. Ở quê nhà Okuizumo của tôi…
 
-726
+765
 01:02:41,090 --> 01:02:45,595
 Quan trọng hơn chuyện đó, trong số các điểm đến mà họ bị đưa tới, có Cyprus không?
 
-727
+766
 01:02:45,595 --> 01:02:47,597
 Có, có chuyện gì sao?
 
-728
+767
 01:03:35,444 --> 01:03:38,447
 - "Có vẻ không có ai khả nghi cả."
 - Ừ.
 
-729
+768
 01:03:42,251 --> 01:03:45,087
 "Anh Nogi, taxi ở đằng kia."
 
-730
+769
 01:03:45,087 --> 01:03:47,590
 Tôi muốn mua ít quà lưu niệm, cô đi cùng tôi nhé.
 
-731
+770
 01:04:14,100 --> 01:04:17,800
 Xin lỗi, ở đây có bán muối piramit không ạ?
 
-732
+771
 01:04:17,800 --> 01:04:19,300
 Anh muốn loại nào ạ?
 
-733
+772
 01:04:19,300 --> 01:04:21,000
 Loại của vùng Limassol.
 
-734
+773
 01:04:21,000 --> 01:04:21,900
 Anh lấy mấy gói?
 
-735
+774
 01:04:21,900 --> 01:04:22,900
 Hai gói.
 
-736
+775
 01:04:22,900 --> 01:04:24,900
 Anh thanh toán bằng gì ạ?
 
-737
+776
 01:04:24,900 --> 01:04:25,900
 Bằng cái này.
 
-738
+777
 01:04:25,900 --> 01:04:34,200
 Xin anh đợi một chút.
 
-739
+778
 01:04:34,200 --> 01:04:42,800
 31 euro ạ.
 
-740
+779
 01:04:42,800 --> 01:04:43,800
 Cảm ơn anh.
 
-741
+780
 01:04:43,800 --> 01:04:44,800
 Của anh đây ạ.
 
-742
+781
 01:05:12,441 --> 01:05:16,612
 - "Ở đây cũng có đồng đội của anh sao?"
 - Họ có mặt ở khắp nơi trên thế giới.
 
-743
+782
 01:05:16,612 --> 01:05:18,614
 "Vậy người phụ nữ xinh đẹp kia cũng thế à?"
 
-744
+783
 01:05:18,614 --> 01:05:21,417
 Không, cô ấy là một đặc vụ giống như cô Drum vậy.
 
-745
+784
 01:05:21,417 --> 01:05:25,621
 Beppan là một tổ chức kỳ lạ mà các thành viên không hề biết về nhau.
 
-746
+785
 01:05:35,765 --> 01:05:37,767
 Tôi sẽ trình bày về chiến dịch.
 
-747
+786
 01:05:42,939 --> 01:05:46,609
 Hà… ư… ư…
 
-748
+787
 01:06:24,113 --> 01:06:26,615
 - Anh Nogi.
 - Drum!
 
-749
+788
 01:06:30,619 --> 01:06:33,089
 Ơ, a…
 
-750
+789
 01:06:33,089 --> 01:06:35,091
 Á! Á, á…
+
