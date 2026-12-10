@@ -382,7 +382,7 @@ Cứ xông vào đây! Ông sẽ giết sạch cả lũ bọn mày!
 
 96
 00:12:07,602 --> 00:12:10,563
-Mãnh Trư! Xông pha!
+Mãnh Trư Đột Tiến!
 
 97
 00:12:13,483 --> 00:12:15,860
@@ -1534,7 +1534,7 @@ Phải hội quân với các đội viên khác, không tách rời nhau mà ti
 
 384
 00:39:03,299 --> 00:39:07,011
-Đã chết! Kocho Shinobu đã chết!!
+Đã chết! Kochou Shinobu đã chết!!
 
 385
 00:39:07,637 --> 00:39:12,267
@@ -2108,11 +2108,11 @@ Cứ tung hết vào tao đi!!
 
 527
 00:50:28,108 --> 00:50:29,610
-Hơi Thở Của Sấm Sét...
+Hơi thở của Sấm Sét...
 
 528
 00:50:32,071 --> 00:50:33,405
-Thức Thứ Nhất
+Thức thứ nhất
 
 529
 00:50:35,658 --> 00:50:37,284
@@ -2132,7 +2132,7 @@ mà đòi trúng tao à!!
 
 533
 00:50:51,924 --> 00:50:55,094
-Hơi Thở Của Sấm Sét, Thức Thứ Ba
+Hơi thở của Sấm Sét, Thức thứ ba
 
 534
 00:50:55,302 --> 00:50:56,679
@@ -2148,7 +2148,7 @@ Sao hả, hết rồi à?
 
 537
 00:51:10,192 --> 00:51:12,278
-Hơi Thở Của Sấm Sét, Thức Thứ Nhất
+Hơi thở của Sấm Sét, Thức thứ nhất
 
 538
 00:51:12,403 --> 00:51:14,446
@@ -2160,11 +2160,11 @@ Không ăn thua đâu!!
 
 540
 00:51:21,954 --> 00:51:23,122
-Hơi Thở Của Sấm Sét
+Hơi thở của Sấm Sét
 
 541
 00:51:23,789 --> 00:51:24,999
-Thức Thứ Năm
+Thức thứ năm
 
 542
 00:51:27,376 --> 00:51:28,836
@@ -2228,11 +2228,11 @@ Zenitsu! Mày xong đời rồi!!
 
 557
 00:52:30,481 --> 00:52:32,066
-Hơi Thở Của Sấm Sét
+Hơi thở của Sấm Sét
 
 558
 00:52:33,317 --> 00:52:35,027
-Thức Thứ Sáu
+Thức thứ sáu
 
 559
 00:52:43,577 --> 00:52:45,704
@@ -2248,7 +2248,7 @@ Khắc sâu vào mắt, vào người đi — sức mạnh của tao!
 
 562
 00:52:54,129 --> 00:52:57,424
-Tao đã thành quỷ, đã vượt qua cả Hơi Thở Của Sấm Sét!!
+Tao đã thành quỷ, đã vượt qua cả Hơi thở của Sấm Sét!!
 
 563
 00:53:01,887 --> 00:53:05,140
@@ -2272,11 +2272,11 @@ Hãy trở thành như sư huynh của con!!
 
 568
 00:53:23,367 --> 00:53:27,788
-Hơi Thở Của Sấm Sét ấy, Thức Thứ Nhất là nền tảng của mọi thức mà, đúng không?
+Hơi thở của Sấm Sét ấy, Thức thứ nhất là nền tảng của mọi thức mà, đúng không?
 
 569
 00:53:27,913 --> 00:53:31,542
-Chỉ mỗi Thức Thứ Nhất mà cũng không dùng nổi thì rốt cuộc...
+Chỉ mỗi Thức thứ nhất mà cũng không dùng nổi thì rốt cuộc...
 
 570
 00:53:31,667 --> 00:53:32,835
@@ -2396,7 +2396,7 @@ sư huynh.
 
 599
 00:56:06,947 --> 00:56:10,242
-Hơi Thở Của Sấm Sét, Thức Thứ Bảy
+Hơi thở của Sấm Sét, Thức thứ bảy
 
 600
 00:56:13,537 --> 00:56:15,747
@@ -2456,11 +2456,11 @@ Thức thứ bảy sao?
 
 614
 00:57:12,763 --> 00:57:18,310
-Từ Hơi Thở Của Sấm Sét vốn chỉ có sáu thức, nó sáng tạo ra thức thứ bảy?
+Từ Hơi thở của Sấm Sét vốn chỉ có sáu thức, nó sáng tạo ra thức thứ bảy?
 
 615
 00:57:19,353 --> 00:57:23,398
-Thằng đó sao? Kẻ chỉ dùng được Thức Thứ Nhất sao?
+Thằng đó sao? Kẻ chỉ dùng được Thức thứ nhất sao?
 
 616
 00:57:24,399 --> 00:57:27,235
@@ -4389,7 +4389,7 @@ Cơ hội đây rồi!
 
 1097
 01:42:26,786 --> 01:42:29,205
-Triển khai Thuật Thức — Chung Thức:
+Triển khai thuật thức — Chung Thức:
 
 1098
 01:42:29,873 --> 01:42:32,125

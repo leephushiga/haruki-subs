@@ -121,7 +121,7 @@ Mục đích đến đây là gì?
 
 25
 00:03:23,500 --> 00:03:28,900
-Chúng tôi sang Nga, chỉ quá cảnh ở Balka thôi.
+Chúng tôi sang Nga, chỉ quá cảnh ở Baruka thôi.
 ロシアに渡るバルカは通過だけだ
 
 26
@@ -529,7 +529,7 @@ Ngay cả hậu bối vào sau anh ba, bốn khóa cũng đang lần lượt vư
 
 104
 00:11:27,787 --> 00:11:31,123
-Cứ thế này thì, để có thể sống tiếp cùng em và Jamine,
+Cứ thế này thì, để có thể sống tiếp cùng em và Jamin,
 このままいったら 薫さんとジャミーンと一緒に生きていくために
 
 105
@@ -928,7 +928,7 @@ Có thể suy đoán rằng kẻ địch đã chuẩn bị kỹ lưỡng từ r�
 
 181
 00:18:14,626 --> 00:18:18,797
-đồng thời đã nắm được tình hình Beppan đang tập trung vào việc bắt giữ Nogun Beki,
+đồng thời đã nắm được tình hình Beppan đang tập trung vào việc bắt giữ Nogon Beki,
 その上で 別班がノゴーン･ベキ確保に集中する状況を知り
 
 182
@@ -1078,7 +1078,7 @@ Tiếp theo là các con số về khả năng rò rỉ thông tin do Hayato tí
 
 210
 00:20:27,793 --> 00:20:32,631
-Theo báo cáo của Yusuke, ba người gồm Beki, Batraka và Piyo,
+Theo báo cáo của Yusuke, ba người gồm Beki, Batoraka và Piyo,
 憂助の報告書によるとベキ バトラカ ピヨ 以上3名は
 
 211
@@ -1093,7 +1093,7 @@ nên không thể nghĩ ra lý do gì để họ rò rỉ thông tin.
 
 213
 00:20:37,803 --> 00:20:42,441
-Sakurai Satomi và Nogi Yusuke đã hoàn thành nhiệm vụ bắt giữ Nogun Beki,
+Sakurai Satomi và Nogi Yusuke đã hoàn thành nhiệm vụ bắt giữ Nogon Beki,
 櫻井里美 乃木憂助はノゴーン･ベキ確保の任務を遂行
 
 214
@@ -1226,7 +1226,7 @@ có thể truy vết bằng hình ảnh vệ tinh.
 
 239
 00:22:06,958 --> 00:22:11,129
-Để nắm được manh mối, truy theo Kurosu Shu là phương án hợp lý nhất.
+Để nắm được manh mối, truy theo Kurosu Shun là phương án hợp lý nhất.
 手掛かりをつかむには黒須駿を追うのが最も合理的
 
 240
@@ -1625,7 +1625,7 @@ Chiêu đó là hiệu quả nhất. Đối phương chắc chắn sẽ nhắm v
 
 317
 00:27:39,224 --> 00:27:43,228
-Phía tôi sẽ bố trí cho thân nhân của 5 thành viên Beppan, thầy giáo và Jamine, mỗi nơi 3 nhân viên công an,
+Phía tôi sẽ bố trí cho thân nhân của 5 thành viên Beppan, thầy giáo và Jamin, mỗi nơi 3 nhân viên công an,
 こちらは別班5人の親族と先生 ジャミーンに公安から3名ずつ
 
 318
@@ -2759,7 +2759,7 @@ Cảm ơn thầy.
 
 535
 00:44:01,939 --> 00:44:04,608
-Việc để cho thế giới biết rằng cái chết của Nogun Beki, thủ lĩnh của TENT, là sự thật,
+Việc để cho thế giới biết rằng cái chết của Nogon Beki, thủ lĩnh của TENT, là sự thật,
 テントの指導者ノゴーン･ベキの死は真実であると
 
 536
@@ -2854,7 +2854,7 @@ Vâng, tôi sẽ làm như vậy.
 
 553
 00:45:36,300 --> 00:45:38,200
-Con trai của nhà lãnh đạo của chúng ta, Nogoon Beki,
+Con trai của nhà lãnh đạo của chúng ta, Nogon Beki,
 我々の指導者ノゴーン・ベキの息子
 
 554
@@ -2904,7 +2904,7 @@ người tham dự chỉ giới hạn trong những người liên quan đến t
 
 563
 00:46:52,200 --> 00:46:55,200
-Để cắt đứt mối quan hệ giữa Muruderu và TENT,
+Để cắt đứt mối quan hệ giữa Murudel và TENT,
 ムルーデルとテントの関係を断ち切るためにも
 
 564
@@ -3036,7 +3036,7 @@ Vậy thì sang lều của anh mà xem. Bên đó có đủ thiết bị.
 
 588
 00:49:48,919 --> 00:49:51,588
-Mật khẩu là "Jamine", viết bằng ký tự Kirin.
+Mật khẩu là "Jamin", viết bằng ký tự Kirin.
 パスワードはジャミーン キリル文字で
 
 589
@@ -3051,7 +3051,7 @@ Không, phải từ đúng 0 giờ. Trước đó, tôi sẽ kết nối đườ
 
 591
 00:50:06,603 --> 00:50:10,107
-Chị Ota, đây là Nokoru, em trai tôi, còn đây là… ư…
+Cô Ota, đây là Nokoru, em trai tôi, còn đây là… ư…
 太田さん 弟のノコルとこちらが うっ…
 
 592
@@ -3195,7 +3195,7 @@ A.
 
 619
 00:53:23,934 --> 00:53:26,269
-- Chị Ota, có 3 người… không, là 4 người.
+- Cô Ota, có 3 người… không, là 4 người.
 - 4 người sao?
 太田さん 3人 いや4人です4人？
 
@@ -3226,7 +3226,7 @@ và từ bên ngoài lều đã bắn nhầm người thứ hai.
 
 625
 00:53:43,086 --> 00:53:46,089
-- Không, chị Ota, là 5 người.
+- Không, cô Ota, là 5 người.
 - Ra là vậy. Hai kẻ này đang chờ thủ lĩnh của chúng.
 いや 太田さん 5人ですなるほど この2人はリーダーを待ってんだな
 
@@ -3394,7 +3394,7 @@ Nhưng dòng xe này được sử dụng rất nhiều ở Baruka,
 
 658
 00:56:14,104 --> 00:56:16,940
-Chị Ota, chị có thể so sánh nó với một chiếc xe tải cùng dòng không?
+Cô Ota, cô có thể so sánh nó với một chiếc xe tải cùng dòng không?
 太田さん同じ型のトラックと比べられますか？
 
 659
@@ -3429,7 +3429,7 @@ Có 27 cm là đủ để nhét một người vào rồi.
 
 665
 00:56:39,596 --> 00:56:42,599
-- Chị Ota, hãy truy vết chiếc xe tải mang biển số này.
+- Cô Ota, hãy truy vết chiếc xe tải mang biển số này.
 - Tôi hiểu rồi.
 太田さん このナンバーのトラックの追跡を分かりました
 
@@ -3679,7 +3679,7 @@ Không còn nghi ngờ gì nữa.
 
 714
 00:59:50,620 --> 00:59:52,622
-Năm kẻ đã bắt cóc Kurosu Shu này,
+Năm kẻ đã bắt cóc Kurosu Shun này,
 黒須駿を連れ去った この5名
 
 715
@@ -3800,7 +3800,7 @@ vẫn chỉ nằm trong phạm vi suy đoán.
 
 738
 01:01:07,096 --> 01:01:11,100
-- Thưa Chỉ huy, xin cho phép tôi liên lạc với chị Ota ngay tại đây.
+- Thưa Chỉ huy, xin cho phép tôi liên lạc với cô Ota ngay tại đây.
 - Được.
 司令 この場から太田さんとの通信許可をはい
 
@@ -3963,7 +3963,7 @@ Có, có chuyện gì sao?
 
 769
 01:03:45,087 --> 01:03:47,590
-Tôi muốn mua ít quà lưu niệm, cô đi cùng tôi nhé.
+Tôi muốn mua ít quà lưu niệm, anh đi cùng tôi nhé.
 お土産買いたいので付き合ってください
 
 770
@@ -4034,7 +4034,7 @@ Buyurun.
 
 783
 01:05:18,614 --> 01:05:21,417
-Không, cô ấy là một đặc vụ giống như cô Drum vậy.
+Không, cô ấy là một đặc vụ giống như anh Drum vậy.
 いえ ドラムさんと同じエージェントです
 
 784
