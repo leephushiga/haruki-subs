@@ -1958,7 +1958,7 @@ Nếu vậy, con đường bước vào ban lãnh đạo sẽ thuộc về Togas
 381
 00:31:44,068 --> 00:31:48,406
 Khư khư, hắn đang đau đầu không biết có nên chôn vùi thương vụ này hay không đây.
-クッフフ こいつこれを もみ消すかどうか悩んでんぞ
+こいつこれを もみ消すかどうか悩んでんぞ
 
 382
 00:31:48,406 --> 00:31:52,243
