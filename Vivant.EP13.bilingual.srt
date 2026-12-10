@@ -797,8 +797,7 @@ Mày trông giống thằng nhân viên ngốc đến thế cơ à?
 
 158
 00:11:49,875 --> 00:11:51,877
-- Nhìn từ ngoài vào thì…
-- Ha ha…
+Nhìn từ ngoài vào thì…
 はたから見てハハッ…
 
 159
@@ -2996,8 +2995,7 @@ những hy sinh nhỏ nhặt thì nhắm mắt bỏ qua. Đó mới là quốc p
 
 591
 00:45:25,089 --> 00:45:27,091
-- Á á!
-- Nào, khai ra!
+Nào, khai ra!
 あーっ！さあ吐け！
 
 592
@@ -3939,4 +3937,3 @@ Tại sao lại là anh Nozaki…
 00:57:24,274 --> 00:57:26,409
 Anh Nozaki!
 野崎さんがー！
-
