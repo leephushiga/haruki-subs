@@ -243,7 +243,7 @@ Viết cả lên mặt kia kìa.
 
 59
 00:06:40,337 --> 00:06:43,004
-《Trước hết bắt đầu bằng chuyện phiếm đã》
+<i>Trước hết bắt đầu bằng chuyện phiếm đã</i>
 
 60
 00:06:43,004 --> 00:06:46,670
@@ -272,7 +272,7 @@ Thỉnh thoảng cậu cũng nên làm điều gì đó khiến vợ vui chứ.
 
 66
 00:07:08,004 --> 00:07:12,004
-《Toàn là những điều Fukami đã dạy mình cả》
+<i>Toàn là những điều Fukami đã dạy mình cả</i>
 
 67
 00:07:12,004 --> 00:07:14,004
@@ -328,7 +328,7 @@ thứ cậu từng muốn có ấy.
 
 80
 00:08:07,004 --> 00:08:10,004
-《Nói vậy thì mình cũng chịu》
+<i>Nói vậy thì mình cũng chịu</i>
 
 81
 00:08:10,004 --> 00:08:13,004
@@ -459,7 +459,7 @@ Khoảng nửa tháng trôi qua…
 
 112
 00:10:38,004 --> 00:10:41,337
-《Anh ấy vẫn chưa về được…》
+<i>Anh ấy vẫn chưa về được…</i>
 
 113
 00:10:41,337 --> 00:10:44,337
@@ -500,7 +500,7 @@ Takimasa.
 
 122
 00:11:10,004 --> 00:11:12,004
-《Ngắn quá》
+<i>Ngắn quá</i>
 
 123
 00:11:12,004 --> 00:11:15,004
@@ -970,7 +970,7 @@ Anh cũng thế, Natsumi...
 
 228
 00:18:41,004 --> 00:18:45,004
-《Mình vừa nói chuyện với lá thư một mình sao!?》
+<i>Mình vừa nói chuyện với lá thư một mình sao!?</i>
 
 229
 00:18:45,004 --> 00:18:47,337
@@ -993,11 +993,11 @@ một lá thư thật dài.
 
 233
 00:19:25,004 --> 00:19:30,004
-《Chẳng biết phải viết gì cả...》
+<i>Chẳng biết phải viết gì cả...</i>
 
 234
 00:19:32,004 --> 00:19:34,004
-《Từ võng,
+<i>Từ võng,</i>
 
 235
 00:19:34,004 --> 00:19:37,004
@@ -1005,7 +1005,7 @@ lên giường hai tầng,
 
 236
 00:19:37,004 --> 00:19:40,004
-tôi đã được thăng cấp》
+<i>tôi đã được thăng cấp</i>
 
 237
 00:19:47,004 --> 00:19:52,004
@@ -1157,34 +1157,34 @@ Viết sai...?
 
 271
 00:22:57,010 --> 00:23:01,010
-《Làm sao đây... Tò mò quá,
-không biết anh ấy đã viết gì!》
+<i>Làm sao đây... Tò mò quá,</i>
+<i>không biết anh ấy đã viết gì!</i>
 
 272
 00:23:01,010 --> 00:23:05,676
-《Nhưng mà, cố tình xem phần đã bị xóa
-thì không hay chút nào, đúng không》
+<i>Nhưng mà, cố tình xem phần đã bị xóa</i>
+<i>thì không hay chút nào, đúng không</i>
 
 273
 00:23:05,676 --> 00:23:10,010
-《Nhưng sao lại viết về trứng luộc chứ,
-tò mò quá đi!》
+<i>Nhưng sao lại viết về trứng luộc chứ,</i>
+<i>tò mò quá đi!</i>
 
 274
 00:23:10,010 --> 00:23:13,010
-《Không, nhưng nếu dùng dao nhỏ cạo ra thì
+<i>Không, nhưng nếu dùng dao nhỏ cạo ra thì</i>
 
 275
 00:23:13,010 --> 00:23:17,010
-có khi làm hỏng mất lá thư...》
+<i>có khi làm hỏng mất lá thư...</i>
 
 276
 00:23:17,010 --> 00:23:20,010
-《Nhưng mà, nhưng mà, nhưng mà...!》
+<i>Nhưng mà, nhưng mà, nhưng mà...!</i>
 
 277
 00:23:20,010 --> 00:23:22,010
-《Áaa~!》
+<i>Áaa~!</i>
 
 278
 00:23:22,010 --> 00:23:25,010
@@ -1221,7 +1221,7 @@ Em đã bóc ra xem rồi sao?
 
 286
 00:24:37,010 --> 00:24:39,010
-《Phải giấu đi ngay!》
+<i>Phải giấu đi ngay!</i>
 
 287
 00:24:39,010 --> 00:24:40,676
@@ -1273,7 +1273,7 @@ Natsumi.
 
 299
 00:25:20,010 --> 00:25:24,010
-《Phải chọn thời điểm thích hợp...》
+<i>Phải chọn thời điểm thích hợp...</i>
 
 300
 00:25:24,010 --> 00:25:26,010
@@ -1301,7 +1301,7 @@ Nó là của em mà!
 
 306
 00:26:02,343 --> 00:26:05,343
-《Đ... “mà” ư...!》
+<i>Đ... “mà” ư...!</i>
 
 307
 00:26:13,010 --> 00:26:16,010
@@ -1354,7 +1354,7 @@ Mùi vẫn còn vương lại.
 
 319
 00:27:14,017 --> 00:27:17,683
-《Chuyện này tuyệt đối không thể nói ra》
+<i>Chuyện này tuyệt đối không thể nói ra</i>
 
 320
 00:27:17,683 --> 00:27:21,017
@@ -1362,7 +1362,7 @@ Ra vậy, là mùi hương à...
 
 321
 00:27:21,017 --> 00:27:25,683
-《Làm sao đây, nếu người mình có mùi lạ thì...》
+<i>Làm sao đây, nếu người mình có mùi lạ thì...</i>
 
 322
 00:27:25,683 --> 00:27:29,017
@@ -1444,7 +1444,7 @@ Là bài hát thiếu nhi à?
 
 341
 00:28:52,017 --> 00:28:55,017
-《Xấu hổ quá đi...》
+<i>Xấu hổ quá đi...</i>
 
 342
 00:28:55,017 --> 00:28:58,017
@@ -1465,11 +1465,11 @@ Vì mấy đứa cháu gái không thích tắm nên...
 
 346
 00:29:48,017 --> 00:29:54,017
-《Cảm giác như em đang tắm cùng anh Takimasa vậy...》
+<i>Cảm giác như em đang tắm cùng anh Takimasa vậy...</i>
 
 347
 00:29:54,017 --> 00:29:57,017
-《Mà khoan...! Thế tức là cả hai, giữa thanh thiên bạch nhật...
+<i>Mà khoan...! Thế tức là cả hai, giữa thanh thiên bạch nhật...</i>
 
 348
 00:29:57,017 --> 00:30:00,017
@@ -1477,11 +1477,11 @@ T-t-t-trần... trần truồng...
 
 349
 00:30:00,017 --> 00:30:04,017
-C-c-cái đó... nhìn thấy nhau, bị nhìn thấy...!》
+<i>C-c-cái đó... nhìn thấy nhau, bị nhìn thấy...!</i>
 
 350
 00:30:04,017 --> 00:30:06,017
-《Sao có thể...!》
+<i>Sao có thể...!</i>
 
 351
 00:30:06,017 --> 00:30:09,017
@@ -1497,15 +1497,15 @@ H-hết rồi ạ~
 
 354
 00:30:16,017 --> 00:30:19,017
-《Gì cơ, ngắn vậy sao》
+<i>Gì cơ, ngắn vậy sao</i>
 
 355
 00:30:19,017 --> 00:30:21,683
-《Như đang tắm cùng nhau ấy, cũng thú vị đấ...》
+<i>Như đang tắm cùng nhau ấy, cũng thú vị đấ...</i>
 
 356
 00:30:23,683 --> 00:30:25,683
-《Á...!》
+<i>Á...!</i>
 
 357
 00:30:30,350 --> 00:30:32,350
@@ -1781,17 +1781,17 @@ xoa như thế này sẽ tốt...
 
 421
 00:35:31,030 --> 00:35:36,030
-《Chết rồi, mình chẳng nghĩ ngợi gì
-mà cứ thế nắm lấy tay anh Takimasa...》
+<i>Chết rồi, mình chẳng nghĩ ngợi gì</i>
+<i>mà cứ thế nắm lấy tay anh Takimasa...</i>
 
 422
 00:35:36,030 --> 00:35:40,030
-《Cái này rốt cuộc là sao đây...》
+<i>Cái này rốt cuộc là sao đây...</i>
 
 423
 00:35:40,030 --> 00:35:45,030
-《Làm sao đây,
-mình không biết phải buông tay ra thế nào nữa》
+<i>Làm sao đây,</i>
+<i>mình không biết phải buông tay ra thế nào nữa</i>
 
 424
 00:35:52,030 --> 00:35:54,030
@@ -1827,8 +1827,8 @@ Việc gì em cũng làm!
 
 431
 00:36:30,998 --> 00:36:34,664
-《Chính cái "bất cứ điều gì"
-mới là khó nhất đấy...》
+<i>Chính cái "bất cứ điều gì"</i>
+<i>mới là khó nhất đấy...</i>
 
 432
 00:36:34,664 --> 00:36:37,998
@@ -1836,8 +1836,8 @@ Bất cứ điều gì...
 
 433
 00:36:37,998 --> 00:36:44,998
-《Nghĩ lại thì,
-mình chưa từng được gối đùi bao giờ》
+<i>Nghĩ lại thì,</i>
+<i>mình chưa từng được gối đùi bao giờ</i>
 
 434
 00:36:44,998 --> 00:36:46,998
@@ -1845,49 +1845,49 @@ Gối đ...
 
 435
 00:36:46,998 --> 00:36:48,998
-《Không, khoan đã》
+<i>Không, khoan đã</i>
 
 436
 00:36:48,998 --> 00:36:52,998
-《Gối đùi nghe cứ như làm nũng,
-trẻ con quá không nhỉ?》
+<i>Gối đùi nghe cứ như làm nũng,</i>
+<i>trẻ con quá không nhỉ?</i>
 
 437
 00:36:52,998 --> 00:36:56,998
-《Nhưng mà, một lần thôi thì chắc cũng...》
+<i>Nhưng mà, một lần thôi thì chắc cũng...</i>
 
 438
 00:36:56,998 --> 00:36:59,998
-《Không, nhưng bố và cả trung tá nữa...》
+<i>Không, nhưng bố và cả trung tá nữa...</i>
 
 439
 00:36:59,998 --> 00:37:02,998
-《...đã ai thấy họ được gối đùi đâu...》
+<i>...đã ai thấy họ được gối đùi đâu...</i>
 
 440
 00:37:02,998 --> 00:37:05,998
-《Vừa rồi hình như là "gối"...》
+<i>Vừa rồi hình như là "gối"...</i>
 
 441
 00:37:08,998 --> 00:37:10,998
-《Gối...》
+<i>Gối...</i>
 
 442
 00:37:17,998 --> 00:37:21,998
-《Chữ "gối" đó, chẳng lẽ là...》
+<i>Chữ "gối" đó, chẳng lẽ là...</i>
 
 443
 00:37:21,998 --> 00:37:23,998
-《Gối đùi!?》
+<i>Gối đùi!?</i>
 
 444
 00:37:23,998 --> 00:37:26,998
-《Muốn... muốn thử làm xem sao!》
+<i>Muốn... muốn thử làm xem sao!</i>
 
 445
 00:37:26,998 --> 00:37:31,331
-《Rồi nếu được, còn xoa đầu anh ấy nữa...
-nghĩ gì thế này》
+<i>Rồi nếu được, còn xoa đầu anh ấy nữa...</i>
+<i>nghĩ gì thế này</i>
 
 446
 00:37:31,331 --> 00:37:33,331
@@ -1911,17 +1911,17 @@ Vâng, em rất sẵn lòng ạ.
 
 451
 00:37:45,998 --> 00:37:48,998
-《Không đâu, được làm gì đó cho anh ấy
-mới là điều quan trọng》
+<i>Không đâu, được làm gì đó cho anh ấy</i>
+<i>mới là điều quan trọng</i>
 
 452
 00:37:48,998 --> 00:37:51,998
-《Được làm gì đó cho anh ấy
-mới là điều quan trọng》
+<i>Được làm gì đó cho anh ấy</i>
+<i>mới là điều quan trọng</i>
 
 453
 00:37:51,998 --> 00:37:53,998
-《Được giúp anh ấy...》
+<i>Được giúp anh ấy...</i>
 
 454
 00:37:53,998 --> 00:37:56,998
@@ -1969,7 +1969,7 @@ Hừm... chắc vẫn hơn chút nữa...
 
 465
 00:38:44,998 --> 00:38:47,998
-《Chắc mình không đủ sức mất!》
+<i>Chắc mình không đủ sức mất!</i>
 
 466
 00:38:47,998 --> 00:38:49,998
@@ -2007,7 +2007,7 @@ Day vai á, chẳng lẽ...
 
 474
 00:39:14,331 --> 00:39:16,331
-《Bằng cái đầu nhọn đó sao!?》
+<i>Bằng cái đầu nhọn đó sao!?</i>
 
 475
 00:39:16,331 --> 00:39:18,998
@@ -2028,7 +2028,7 @@ Bố em... chịu được thật á!?
 
 479
 00:39:24,998 --> 00:39:26,998
-《Hóa ra là dùng phần tay cầm...》
+<i>Hóa ra là dùng phần tay cầm...</i>
 
 480
 00:39:26,998 --> 00:39:28,998
@@ -2145,7 +2145,7 @@ Dễ chịu lắm.
 
 507
 00:41:25,998 --> 00:41:28,998
-《Bóp lưng dễ hơn bóp vai nhiều》
+<i>Bóp lưng dễ hơn bóp vai nhiều</i>
 
 508
 00:41:38,998 --> 00:41:41,998
@@ -2179,11 +2179,11 @@ Gối, gối đâu...
 
 515
 00:42:31,998 --> 00:42:33,998
-《Chết...》
+<i>Chết...</i>
 
 516
 00:42:33,998 --> 00:42:36,998
-《Thôi chết, mình làm thật rồi!》
+<i>Thôi chết, mình làm thật rồi!</i>
 
 517
 00:42:40,998 --> 00:42:44,998

@@ -77,11 +77,11 @@ Vợ chồng cháu cũng xin phép về đây ạ.
 
 20
 00:01:26,004 --> 00:01:30,004
-《Sao lại thế? Anh Takimasa đâu có ở đây》
+<i>Sao lại thế? Anh Takimasa đâu có ở đây</i>
 
 21
 00:01:30,004 --> 00:01:35,004
-《Chẳng lẽ anh Takimasa đang một mình làm nhiệm vụ khác sao?》
+<i>Chẳng lẽ anh Takimasa đang một mình làm nhiệm vụ khác sao?</i>
 
 22
 00:01:39,004 --> 00:01:43,004
@@ -250,11 +250,11 @@ Chuyện đó... đúng là vậy, nhưng mà...
 
 62
 00:04:43,004 --> 00:04:47,004
-A! 《Nếu anh ấy trả lời gì thì tức là sai,
+<i>A! Nếu anh ấy trả lời gì thì tức là sai,</i>
 
 63
 00:04:47,004 --> 00:04:52,004
-còn im lặng thì tức là đúng, phải không?》
+<i>còn im lặng thì tức là đúng, phải không?</i>
 
 64
 00:04:52,004 --> 00:04:56,004
@@ -274,7 +274,7 @@ Hay là ngược lại ạ?
 
 68
 00:05:11,004 --> 00:05:14,004
-《Đúng rồi!》
+<i>Đúng rồi!</i>
 
 69
 00:05:14,004 --> 00:05:17,004
@@ -310,7 +310,7 @@ A... xin lỗi, em hỏi nhầm rồi. Ừm...
 
 77
 00:06:11,004 --> 00:06:15,004
-《Tức là không phải vậy》
+<i>Tức là không phải vậy</i>
 
 78
 00:06:17,004 --> 00:06:20,004
@@ -457,7 +457,7 @@ Lát nữa ở giảng đường có buổi nói chuyện của cô ấy đấy,
 
 113
 00:10:05,004 --> 00:10:07,004
-《Vì nhiệm vụ đến bất ngờ, chẳng kịp về nhà,
+<i>Vì nhiệm vụ đến bất ngờ, chẳng kịp về nhà,</i>
 
 114
 00:10:07,004 --> 00:10:09,004
@@ -473,7 +473,7 @@ nếu như lần đó, anh lại khiến em lo lắng...
 
 117
 00:10:15,004 --> 00:10:17,004
-nếu anh lại làm em khóc...》
+<i>nếu anh lại làm em khóc...</i>
 
 118
 00:10:19,670 --> 00:10:23,004
@@ -538,15 +538,15 @@ Anh ăn đây.
 
 132
 00:11:18,004 --> 00:11:22,004
-《Cứ ngỡ là mình đã làm em khóc...》
+<i>Cứ ngỡ là anh đã làm em khóc...</i>
 
 133
 00:11:24,004 --> 00:11:27,004
-《Không, không, hụt hẫng thế này thì kỳ quá.》
+<i>Không, không, hụt hẫng thế này thì kỳ quá.</i>
 
 134
 00:11:27,004 --> 00:11:29,004
-《Em không khóc thì đó là chuyện tốt mà》
+<i>Em không khóc thì đó là chuyện tốt mà</i>
 
 135
 00:11:29,004 --> 00:11:31,004
@@ -562,7 +562,7 @@ Vâng, ngon lắm ạ. Vì cơm thì...
 
 138
 00:11:40,004 --> 00:11:45,004
-《Ăn cùng với ai đó thì sẽ ngon hơn》
+<i>Ăn cùng với ai đó thì sẽ ngon hơn</i>
 
 139
 00:11:45,004 --> 00:11:47,004
@@ -725,15 +725,15 @@ Hây!
 
 178
 00:15:20,004 --> 00:15:24,004
-《Suýt nữa thì mình buột miệng nói rằng việc anh ấy có thể làm là trở về bình an vô sự...》
+<i>Suýt nữa thì mình buột miệng nói rằng việc anh ấy có thể làm là trở về bình an vô sự...</i>
 
 179
 00:15:24,004 --> 00:15:27,004
-《Mình suýt nữa thì nói ra mất...》
+<i>Mình suýt nữa thì nói ra mất...</i>
 
 180
 00:15:27,004 --> 00:15:31,004
-《Quả nhiên mình vẫn còn kém lắm...》
+<i>Quả nhiên mình vẫn còn kém lắm...</i>
 
 181
 00:15:36,004 --> 00:15:40,004
@@ -811,7 +811,7 @@ Tốt quá. Công em gắng sức đo may cũng đáng...
 
 199
 00:16:55,004 --> 00:16:59,004
-《Tay mình vòng không hết được lưng anh ấy》
+<i>Tay mình vòng không hết được lưng anh ấy</i>
 
 200
 00:17:04,004 --> 00:17:07,004
@@ -946,7 +946,7 @@ Em cũng muốn thế lắm chứ, nhưng...
 
 232
 00:19:22,010 --> 00:19:24,010
-《Sao phản ứng có vẻ nhạt nhẽo thế nhỉ?》
+<i>Sao phản ứng có vẻ nhạt nhẽo thế nhỉ?</i>
 
 233
 00:19:24,010 --> 00:19:28,010
@@ -1020,7 +1020,7 @@ Mà dùng thuốc lá thì hơi quê mùa thật.
 
 250
 00:20:25,010 --> 00:20:29,010
-Ơ, phong tục á? 《Chuyện đó có từ xưa rồi sao?》
+<i>Ơ, phong tục á? Chuyện đó có từ xưa rồi sao?</i>
 
 251
 00:20:31,010 --> 00:20:35,010
@@ -1172,21 +1172,21 @@ Nhưng ở đây thì hơi...
 
 286
 00:22:46,017 --> 00:22:53,017
-《Nếu em ấy mặc ngay bây giờ,
-mình nhất định muốn ngắm!》
+<i>Nếu em ấy mặc ngay bây giờ,</i>
+<i>mình nhất định muốn ngắm!</i>
 
 287
 00:22:53,017 --> 00:22:57,017
-《Nhưng không được đòi hỏi
-vô lý như thế》
+<i>Nhưng không được đòi hỏi</i>
+<i>vô lý như thế</i>
 
 288
 00:22:57,017 --> 00:22:59,017
-《Nhưng mình vẫn muốn ngắm!》
+<i>Nhưng mình vẫn muốn ngắm!</i>
 
 289
 00:22:59,017 --> 00:23:04,017
-《Vì chắc chắn sẽ rất hợp mà!》
+<i>Vì chắc chắn sẽ rất hợp mà!</i>
 
 290
 00:23:07,017 --> 00:23:10,017
@@ -1254,12 +1254,12 @@ Thế mới đúng là Fumiko chứ.
 
 305
 00:24:37,017 --> 00:24:40,017
-《Không...
-Chắc mình tưởng tượng thôi?》
+<i>Không...</i>
+<i>Chắc mình tưởng tượng thôi?</i>
 
 306
 00:24:42,017 --> 00:24:44,017
-《Không!》
+<i>Không!</i>
 
 307
 00:24:44,017 --> 00:24:46,017
@@ -1280,7 +1280,7 @@ Không, không sao đâu.
 
 311
 00:25:03,017 --> 00:25:06,017
-《Quả nhiên vẫn như mọi khi》
+<i>Quả nhiên vẫn như mọi khi</i>
 
 312
 00:25:06,017 --> 00:25:10,017
@@ -1288,8 +1288,8 @@ Chị đã cởi tạp dề ra rồi à?
 
 313
 00:25:10,017 --> 00:25:14,017
-《Riêng Fukami thì không thể nào
-"long" được》
+<i>Riêng Fukami thì không thể nào</i>
+<i>"long" được</i>
 
 314
 00:25:14,017 --> 00:25:17,017
@@ -1322,7 +1322,7 @@ Vậy thì chị hãy mặc nó thật nhiều vào nhé?
 
 321
 00:25:41,017 --> 00:25:43,017
-《Ơ!?》
+<i>Ơ!?</i>
 
 322
 00:25:48,017 --> 00:25:50,017
@@ -1487,7 +1487,7 @@ Anh dùng món lươn cũng được chứ?
 
 358
 00:29:23,963 --> 00:29:26,963
-《"Anh" sao...》
+<i>"Anh" sao...</i>
 
 359
 00:29:29,963 --> 00:29:32,963
@@ -1587,7 +1587,7 @@ Là con mèo ở sân ngôi chùa gần nhà đấy ạ.
 
 380
 00:31:19,963 --> 00:31:21,963
-《Là bức tranh đó sao!》
+<i>Là bức tranh đó sao!</i>
 
 381
 00:31:21,963 --> 00:31:23,963
@@ -1776,11 +1776,11 @@ Mặt em đỏ bừng lên kìa. Em không sao chứ?
 
 425
 00:35:29,963 --> 00:35:33,963
-《Làm sao em có thể nói là vì em vừa nhớ đến chuyện không đứng đắn
+<i>Làm sao em có thể nói là vì em vừa nhớ đến chuyện không đứng đắn</i>
 
 426
 00:35:33,963 --> 00:35:35,963
-nên mới thành ra thế này được》
+<i>nên mới thành ra thế này được</i>
 
 427
 00:35:35,963 --> 00:35:37,963
@@ -1792,7 +1792,7 @@ Nếu em bị say nóng, hay ngồi đây hóng mát một lát rồi hẵng đi
 
 429
 00:35:53,931 --> 00:35:58,931
-《Chăn đệm đã trải sẵn rồi…》
+<i>Chăn đệm đã trải sẵn rồi…</i>
 
 430
 00:35:58,931 --> 00:36:02,931
@@ -1825,7 +1825,7 @@ Lần đi trước cũng thế…
 
 437
 00:36:48,931 --> 00:36:53,931
-《Làm sao đây… Mình lại nhớ đến chuyện đó nữa rồi》
+<i>Làm sao đây… Mình lại nhớ đến chuyện đó nữa rồi</i>
 
 438
 00:37:04,931 --> 00:37:09,931
@@ -2006,15 +2006,15 @@ Xin lỗi chị. Cảm ơn chị nhiều ạ.
 
 480
 00:41:59,931 --> 00:42:01,931
-《Phải nhanh quay lại thôi!》
+<i>Phải nhanh quay lại thôi!</i>
 
 481
 00:42:11,931 --> 00:42:16,931
-《Natsumi… em đi đâu rồi?》
+<i>Natsumi… em đi đâu rồi?</i>
 
 482
 00:42:16,931 --> 00:42:19,931
-《Chẳng lẽ… bị bắt cóc sao!?》
+<i>Chẳng lẽ… bị bắt cóc sao!?</i>
 
 483
 00:42:24,931 --> 00:42:26,931
@@ -2034,11 +2034,11 @@ Ngon thật đấy!
 
 487
 00:42:39,931 --> 00:42:42,931
-《Làm sao đây… Chỉ vì em quay lại muộn
+<i>Làm sao đây… Chỉ vì em quay lại muộn</i>
 
 488
 00:42:42,931 --> 00:42:44,931
-mà anh ấy giận bỏ đi đâu mất sao?》
+<i>mà anh ấy giận bỏ đi đâu mất sao?</i>
 
 489
 00:43:01,931 --> 00:43:03,931
@@ -2058,7 +2058,7 @@ Natsumi ơi!
 
 493
 00:43:29,931 --> 00:43:31,931
-《Mình bị lạc mất rồi》
+<i>Mình bị lạc mất rồi</i>
 
 494
 00:43:31,931 --> 00:43:35,931

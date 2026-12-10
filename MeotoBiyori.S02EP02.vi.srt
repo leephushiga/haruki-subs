@@ -42,11 +42,11 @@ Rốt cuộc, số phận của Natsumi và Takimasa sẽ ra sao?
 
 11
 00:00:56,004 --> 00:00:59,004
-《Mình đã mơ thấy giấc mơ ấy》
+<i>Mình đã mơ thấy giấc mơ ấy</i>
 
 12
 00:00:59,004 --> 00:01:04,004
-《Không ngờ lại đến mức mơ thấy...》
+<i>Không ngờ lại đến mức mơ thấy...</i>
 
 13
 00:01:04,004 --> 00:01:07,004
@@ -399,7 +399,7 @@ Từ nãy đến giờ anh đang làm gì vậy?
 
 96
 00:08:07,004 --> 00:08:10,004
-《Dẫu sao cũng không thể để lộ lưng trần được》
+<i>Dẫu sao cũng không thể để lộ lưng trần được</i>
 
 97
 00:08:10,004 --> 00:08:14,004
@@ -801,21 +801,21 @@ Anh dạy em học.
 
 192
 00:15:31,004 --> 00:15:33,004
-《Nhân với một phần sáu.》
+<i>Nhân với một phần sáu.</i>
 
 193
 00:15:33,004 --> 00:15:37,004
-《Đúng rồi, giỏi lắm.》
+<i>Đúng rồi, giỏi lắm.</i>
 
 194
 00:15:37,004 --> 00:15:41,004
-- 《Để em phải đợi lâu.》
+- <i>Để em phải đợi lâu.</i>
 - Thỉnh thoảng, anh ấy ăn cơm cùng em.
 
 195
 00:15:41,004 --> 00:15:44,004
-《Anh cho em quả cà tím này.》
-《Em không kén ăn chứ?》
+<i>Anh cho em quả cà tím này.</i>
+<i>Em không kén ăn chứ?</i>
 
 196
 00:15:44,004 --> 00:15:48,004
@@ -823,7 +823,7 @@ Có khi em đi đâu, anh ấy cũng đi cùng.
 
 197
 00:15:48,004 --> 00:15:50,004
-《Thôi, mai gặp lại nhé.》
+<i>Thôi, mai gặp lại nhé.</i>
 
 198
 00:15:50,004 --> 00:15:54,004
@@ -1025,7 +1025,7 @@ Hay để em may cho anh chiếc mới nhé?
 
 246
 00:19:42,004 --> 00:19:46,004
-《Muốn lén may một chiếc thật vừa vặn rồi tặng anh ấy.》
+<i>Muốn lén may một chiếc thật vừa vặn rồi tặng anh ấy.</i>
 
 247
 00:19:46,004 --> 00:19:51,004
@@ -1045,7 +1045,7 @@ Và cả thước dây đã giấu nữa.
 
 251
 00:20:53,011 --> 00:20:55,011
-《Thôi kệ, đo bằng tay vậy!》
+<i>Thôi kệ, đo bằng tay vậy!</i>
 
 252
 00:21:01,011 --> 00:21:04,011
@@ -1077,7 +1077,7 @@ Là việc cần thiết mà.
 
 259
 00:21:34,011 --> 00:21:38,011
-《Nhưng bộ dạng này... tuyệt đối không thể để anh Takimasa nhìn thấy!》
+<i>Nhưng bộ dạng này... tuyệt đối không thể để anh Takimasa nhìn thấy!</i>
 
 260
 00:21:38,011 --> 00:21:40,011
@@ -1105,7 +1105,7 @@ Chỗ này nữa...
 
 266
 00:22:17,011 --> 00:22:19,011
-《Ôi, thế này thì chẳng khác nào lẻn vào phòng ngủ lúc nửa đêm!》
+<i>Ôi, thế này thì chẳng khác nào lẻn vào phòng ngủ lúc nửa đêm!</i>
 
 267
 00:22:19,011 --> 00:22:23,011
@@ -1113,15 +1113,15 @@ Không được, không được. Phải đo nhanh lên, kẻo anh Takimasa th�
 
 268
 00:22:34,011 --> 00:22:38,011
-《Cái... cái gì đây!? Chuyện gì thế này?》
+<i>Cái... cái gì đây!? Chuyện gì thế này?</i>
 
 269
 00:22:38,011 --> 00:22:43,011
-《Thấy bụng nặng nặng, chẳng lẽ nào... có người lẻn vào phòng ngủ sao?》
+<i>Thấy bụng nặng nặng, chẳng lẽ nào... có người lẻn vào phòng ngủ sao?</i>
 
 270
 00:22:43,011 --> 00:22:45,011
-《Không, đợi đã. Đó là Natsumi mà.》
+<i>Không, đợi đã. Đó là Natsumi mà.</i>
 
 271
 00:22:45,011 --> 00:22:47,011
@@ -1129,15 +1129,15 @@ Trong đêm tân hôn, người ta sẽ làm gì ạ?
 
 272
 00:22:47,011 --> 00:22:50,011
-《...đó là Natsumi mà.》
+<i>...đó là Natsumi mà.</i>
 
 273
 00:22:50,011 --> 00:22:52,011
-《Không thể có chuyện đó được.》
+<i>Không thể có chuyện đó được.</i>
 
 274
 00:22:52,011 --> 00:22:55,011
-《Thế thì cô ấy định làm gì?》
+<i>Thế thì cô ấy định làm gì?</i>
 
 275
 00:22:59,011 --> 00:23:01,011
@@ -1157,20 +1157,20 @@ Vòng cổ thì...
 
 279
 00:23:09,011 --> 00:23:13,011
-《Năm điều răn của Hải quân. Một: Có điều gì trái với lòng chí thành chăng》
+<i>Năm điều răn của Hải quân. Một: Có điều gì trái với lòng chí thành chăng</i>
 
 280
 00:23:13,011 --> 00:23:15,011
-《Một: Lời nói, việc làm có gì đáng hổ thẹn chăng》
+<i>Một: Lời nói, việc làm có gì đáng hổ thẹn chăng</i>
 
 281
 00:23:15,011 --> 00:23:17,344
-- 《Một: Khí lực có gì thiếu sót chă...》
+- <i>Một: Khí lực có gì thiếu sót chă...</i>
 - Còn vòng ngực và...
 
 282
 00:23:17,344 --> 00:23:20,011
-《Hử? Vòng ngực?》
+<i>Hử? Vòng ngực?</i>
 
 283
 00:23:20,011 --> 00:23:23,011
@@ -1186,7 +1186,7 @@ Ba.
 
 286
 00:23:35,111 --> 00:23:39,011
-《Tay mình không vòng ra sau lưng được.》
+<i>Tay mình không vòng ra sau lưng được.</i>
 
 287
 00:23:49,011 --> 00:23:50,677
@@ -1198,7 +1198,7 @@ Ba.
 
 289
 00:24:08,011 --> 00:24:12,011
-《Bị nhìn thấy rồi! Bị nhìn thấy rồi!》
+<i>Bị nhìn thấy rồi! Bị nhìn thấy rồi!</i>
 
 290
 00:24:12,011 --> 00:24:15,011
@@ -1230,7 +1230,7 @@ Nếu vậy thì...
 
 297
 00:24:53,011 --> 00:24:57,011
-《Bị trêu thế này mà không đáp lại thì không cam lòng.》
+<i>Bị trêu thế này mà không đáp lại thì không cam lòng.</i>
 
 298
 00:24:57,011 --> 00:25:01,011
@@ -1495,15 +1495,15 @@ Em đi một lát nhé.
 
 363
 00:31:39,054 --> 00:31:44,054
-《Nếu anh Takimasa không nhắc, mình đã chẳng nhận ra khăn nghìn mũi khâu.》
+<i>Nếu anh Takimasa không nhắc, mình đã chẳng nhận ra khăn nghìn mũi khâu.</i>
 
 364
 00:31:53,054 --> 00:31:57,054
-《Mình mải vui đến nỗi chẳng nhìn thấy gì xung quanh.》
+<i>Mình mải vui đến nỗi chẳng nhìn thấy gì xung quanh.</i>
 
 365
 00:31:57,054 --> 00:31:59,054
-《Mình thật ích kỷ.》
+<i>Mình thật ích kỷ.</i>
 
 366
 00:32:37,031 --> 00:32:39,031
@@ -1827,23 +1827,23 @@ Anh đi đường cẩn thận nhé.
 
 445
 00:40:16,999 --> 00:40:19,999
-《Đi đâu thì tốt nhỉ…》
+<i>Đi đâu thì tốt nhỉ…</i>
 
 446
 00:40:19,999 --> 00:40:23,999
-《Biển? Hay núi?》
+<i>Biển? Hay núi?</i>
 
 447
 00:40:23,999 --> 00:40:28,999
-《À… nhưng quả nhiên là suối nước nóng nhỉ?》
+<i>À… nhưng quả nhiên là suối nước nóng nhỉ?</i>
 
 448
 00:40:28,999 --> 00:40:30,999
-《Ừ, suối nước nóng là nhất.》
+<i>Ừ, suối nước nóng là nhất.</i>
 
 449
 00:40:30,999 --> 00:40:35,999
-《Để đến bữa tối sẽ nói với anh Takimasa.》
+<i>Để đến bữa tối sẽ nói với anh Takimasa.</i>
 
 450
 00:40:35,999 --> 00:40:38,999
@@ -1965,19 +1965,19 @@ Vợ chồng cháu cũng sắp xin phép cáo lui rồi ạ.
 
 479
 00:44:00,999 --> 00:44:02,999
-《Sao lại thế?》
+<i>Sao lại thế?</i>
 
 480
 00:44:02,999 --> 00:44:05,999
-《Anh Takimasa đâu có ở đây…》
+<i>Anh Takimasa đâu có ở đây…</i>
 
 481
 00:44:08,999 --> 00:44:13,999
-《Chẳng lẽ anh Takimasa đang một mình thực hiện một nhiệm vụ khác?》
+<i>Chẳng lẽ anh Takimasa đang một mình thực hiện một nhiệm vụ khác?</i>
 
 482
 00:44:13,999 --> 00:44:18,999
-《Nếu đó là nhiệm vụ nguy hiểm thì sao…》
+<i>Nếu đó là nhiệm vụ nguy hiểm thì sao…</i>
 
 483
 00:44:37,530 --> 00:44:40,530
