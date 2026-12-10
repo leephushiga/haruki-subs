@@ -397,23 +397,23 @@ A~, nào nào.
 
 93
 00:06:55,124 --> 00:06:56,583
-Chiori…?
+<i>Chiori…?</i>
 
 94
 00:06:59,378 --> 00:07:02,422
-Nakamura Chiori sao…?
+<i>Nakamura Chiori sao…?</i>
 
 95
 00:07:10,139 --> 00:07:12,266
-Nakamura Seiji…
+<i>Nakamura Seiji…</i>
 
 96
 00:07:13,684 --> 00:07:16,687
-Đúng là bố của Nakamura Chiori rồi.
+<i>Đúng là bố của Nakamura Chiori rồi.</i>
 
 97
 00:07:18,355 --> 00:07:20,524
-Rốt cuộc là sao, giờ này còn…
+<i>Rốt cuộc là sao, giờ này còn…</i>
 
 98
 00:07:20,858 --> 00:07:24,236
@@ -433,66 +433,66 @@ Có rồi.
 
 102
 00:08:10,657 --> 00:08:15,621
-Khoảng nửa năm trước, rạng sáng ngày 20 tháng 9,
-ngoài khơi J-zaki, bán đảo S.
+<i>Khoảng nửa năm trước, rạng sáng ngày 20 tháng 9,</i>
+<i>ngoài khơi J-zaki, bán đảo S.</i>
 
 103
 00:08:15,996 --> 00:08:20,626
-Dinh thự của Nakamura Seiji ở đảo Tsunojima,
-được gọi là Aoyashiki, đã cháy rụi hoàn toàn.
+<i>Dinh thự của Nakamura Seiji ở đảo Tsunojima,</i>
+<i>được gọi là Aoyashiki, đã cháy rụi hoàn toàn.</i>
 
 104
 00:08:21,960 --> 00:08:24,796
-Trong đống tro tàn, người ta tìm thấy thi thể
-của Nakamura Seiji, vợ ông là Kazue——
+<i>Trong đống tro tàn, người ta tìm thấy thi thể</i>
+<i>của Nakamura Seiji, vợ ông là Kazue——</i>
 
 105
 00:08:25,214 --> 00:08:28,383
-Và cặp vợ chồng người làm ở lại trong nhà,
-tổng cộng bốn thi thể.
+<i>Và cặp vợ chồng người làm ở lại trong nhà,</i>
+<i>tổng cộng bốn thi thể.</i>
 
 106
 00:08:28,467 --> 00:08:31,845
-Cả bốn thi thể đều phát hiện có thuốc ngủ.
+<i>Cả bốn thi thể đều phát hiện có thuốc ngủ.</i>
 
 107
 00:08:31,970 --> 00:08:35,515
-Điều kỳ lạ là
-nguyên nhân cái chết của mỗi người lại khác nhau.
+<i>Điều kỳ lạ là</i>
+<i>nguyên nhân cái chết của mỗi người lại khác nhau.</i>
 
 108
 00:08:35,641 --> 00:08:40,812
-Vợ chồng người làm bị trói chặt,
-bị rìu bổ vào đầu mà chết.
+<i>Vợ chồng người làm bị trói chặt,</i>
+<i>bị rìu bổ vào đầu mà chết.</i>
 
 109
 00:08:41,104 --> 00:08:44,691
-Chủ nhà Seiji thì
-bị tưới dầu hỏa khắp người, chết cháy.
+<i>Chủ nhà Seiji thì</i>
+<i>bị tưới dầu hỏa khắp người, chết cháy.</i>
 
 110
 00:08:44,816 --> 00:08:48,779
-Người vợ Kazue thì bị siết cổ bằng dây,
-chết ngạt.
+<i>Người vợ Kazue thì bị siết cổ bằng dây,</i>
+<i>chết ngạt.</i>
 
 111
 00:08:48,904 --> 00:08:52,491
-Chẳng hiểu sao, Kazue lại bị
-cắt đứt từ cổ tay trái trở đi.
+<i>Chẳng hiểu sao, Kazue lại bị</i>
+<i>cắt đứt từ cổ tay trái trở đi.</i>
 
 112
 00:08:53,033 --> 00:08:58,247
-Người làm vườn Yoshikawa Seiichi, đến đảo
-từ vài ngày trước vụ án, đã mất tích——
+<i>Người làm vườn Yoshikawa Seiichi, đến đảo</i>
+<i>từ vài ngày trước vụ án, đã mất tích——</i>
 
 113
 00:08:58,622 --> 00:09:02,417
-Cảnh sát cho rằng có thể chính Yoshikawa là hung thủ.
+<i>Cảnh sát cho rằng có thể chính Yoshikawa là hung thủ.</i>
 
 114
 00:09:02,626 --> 00:09:06,296
-Nhưng đến nay vụ án vẫn chưa được phá,
-vẫn là một bí ẩn.
+<i>Nhưng đến nay vụ án vẫn chưa được phá,</i>
+<i>vẫn là một bí ẩn.</i>
 
 115
 00:09:17,641 --> 00:09:20,727
@@ -500,7 +500,7 @@ Lời buộc tội từ người chết…
 
 116
 00:09:21,979 --> 00:09:23,689
-Hay chỉ là trò đùa của ai đó…
+<i>Hay chỉ là trò đùa của ai đó…</i>
 
 117
 00:09:40,872 --> 00:09:43,000
@@ -554,7 +554,7 @@ chắc khoảng một tuần nữa mới về.
 
 129
 00:10:22,581 --> 00:10:26,209
-Đúng lúc này mà lại đi đảo Tsunojima sao!?
+<i>Đúng lúc này mà lại đi đảo Tsunojima sao!?</i>
 
 130
 00:10:47,898 --> 00:10:50,650
@@ -905,7 +905,7 @@ Hãy phá giải bí ẩn vụ án bốn người chết ở Aoyashiki đi.
 
 209
 00:16:20,480 --> 00:16:24,818
-Để tưởng nhớ… vì điều đó mà mình đến đây.
+<i>Để tưởng nhớ… vì điều đó mà mình đến đây.</i>
 
 210
 00:16:47,257 --> 00:16:49,759
@@ -1588,17 +1588,17 @@ trong thời gian ở đây rồi mà.
 
 365
 00:26:40,725 --> 00:26:42,101
-Số tới của tạp chí,
-em muốn làm số đặc biệt kỷ niệm 10 năm.
+Lại chuyện đó à.
 
 366
 00:26:42,560 --> 00:26:46,355
-Là tổng biên tập,
-em không thể để nó mỏng dính được.
+Số tới của tạp chí,
+em muốn làm số đặc biệt kỷ niệm 10 năm.
 
 367
 00:26:46,480 --> 00:26:48,816
-Em nói thật đấy à?
+Là tổng biên tập,
+em không thể để nó mỏng dính được.
 
 368
 00:26:48,941 --> 00:26:50,026
@@ -2705,7 +2705,7 @@ Vâng ạ, cháu là đàn em đại học của ông ấy.
 624
 00:44:14,319 --> 00:44:18,490
 Thật ra, cháu được nhờ
-diều tra lại vụ án đó ạ.
+điều tra lại vụ án đó ạ.
 
 625
 00:44:19,657 --> 00:44:20,909

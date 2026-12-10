@@ -1,6 +1,6 @@
 1
 00:00:02,545 --> 00:00:04,255
-Nakamura Seiji…
+<i>Nakamura Seiji…</i>
 <中村青司…>
 
 2
@@ -321,22 +321,22 @@ A…
 
 65
 00:05:48,515 --> 00:05:49,892
-Cái chết của Nakamura Chiori…
+<i>Cái chết của Nakamura Chiori…</i>
 <中村千織の死…>
 
 66
 00:05:50,809 --> 00:05:54,563
-Vụ án Aoyashiki ở đảo Tsunojima. Lá thư đe dọa…
+<i>Vụ án Aoyashiki ở đảo Tsunojima. Lá thư đe dọa…</i>
 <角島の青屋敷事件 強迫の手紙…>
 
 67
 00:05:56,065 --> 00:06:01,987
-Nếu tin lời bà Yoshikawa Masako, thì giả thuyết người làm vườn Yoshikawa Seiichi là hung thủ đã sai.
+<i>Nếu tin lời bà Yoshikawa Masako, thì giả thuyết người làm vườn Yoshikawa Seiichi là hung thủ đã sai.</i>
 <吉川政子さんの話を信じるなら 庭師の吉川誠一犯人説は間違いだ>
 
 68
 00:06:02,071 --> 00:06:05,991
-Nếu vậy, ai đã giết Nakamura Seiji và mọi người?
+<i>Nếu vậy, ai đã giết Nakamura Seiji và mọi người?</i>
 <だとしたら 誰が 中村青司たちを殺したのか>
 
 69
@@ -361,32 +361,32 @@ Nakamura Seiji vẫn còn sống.
 
 73
 00:06:20,047 --> 00:06:22,216
-Nếu giả định như vậy,
+<i>Nếu giả định như vậy,</i>
 <そう仮定するなら>
 
 74
 00:06:22,299 --> 00:06:26,011
-Thì hung thủ thật sự của vụ Aoyashiki có thể chính là Nakamura Seiji.
+<i>Thì hung thủ thật sự của vụ Aoyashiki có thể chính là Nakamura Seiji.</i>
 <青屋敷事件の真犯人は 中村青司かもしれない>
 
 75
 00:06:26,345 --> 00:06:28,472
-Nhưng động cơ là gì?
+<i>Nhưng động cơ là gì?</i>
 <でも 動機は何だ>
 
 76
 00:06:29,181 --> 00:06:31,934
-Giết bà Kazue, chặt đứt cổ tay bà ấy——
+<i>Giết bà Kazue, chặt đứt cổ tay bà ấy——</i>
 <和枝夫人を殺して 手首まで切断し――>
 
 77
 00:06:32,392 --> 00:06:36,396
-Giết cả vợ chồng người làm và người làm vườn, rồi phóng hỏa ngôi nhà.
+<i>Giết cả vợ chồng người làm và người làm vườn, rồi phóng hỏa ngôi nhà.</i>
 <使用人夫婦と 庭師まで殺して 屋敷に火をつけた>
 
 78
 00:06:36,814 --> 00:06:40,359
-Nếu tất cả đều do Seiji làm, thì vì sao ông ta lại làm vậy?
+<i>Nếu tất cả đều do Seiji làm, thì vì sao ông ta lại làm vậy?</i>
 <すべて中村青司がやったことなら 何で そんなことを…>
 
 79
@@ -401,22 +401,22 @@ Nếu tất cả đều do Seiji làm, thì vì sao ông ta lại làm vậy?
 
 81
 00:06:48,909 --> 00:06:52,538
-Lẽ nào hai anh em đã thông đồng với nhau từ đầu?
+<i>Lẽ nào hai anh em đã thông đồng với nhau từ đầu?</i>
 <もしかして 最初から兄弟で結託してた？>
 
 82
 00:06:53,080 --> 00:06:55,374
-Có thể ông Kōjirō đang che giấu ông ấy.
+<i>Có thể ông Kōjirō đang che giấu ông ấy.</i>
 <紅次郎さんが かくまっている可能性もある>
 
 83
 00:06:56,708 --> 00:07:01,130
-Nếu người gửi thư cho các thành viên nghiên cứu hội là Nakamura Seiji——
+<i>Nếu người gửi thư cho các thành viên nghiên cứu hội là Nakamura Seiji——</i>
 <ミス研メンバーにあの手紙を送ってきたのが 中村青司だとしたら――>
 
 84
 00:07:01,755 --> 00:07:03,715
-Thì mọi người trên đảo sẽ ra sao?
+<i>Thì mọi người trên đảo sẽ ra sao?</i>
 <島にいるみんなは？>
 
 85
@@ -1176,7 +1176,7 @@ Giờ nói cũng chẳng ích gì.
 
 236
 00:19:01,599 --> 00:19:05,061
-Nếu Nakamura Seiji đang trốn ở đó…
+<i>Nếu Nakamura Seiji đang trốn ở đó…</i>
 <中村青司が隠れているとしたら…>
 
 237
@@ -2786,7 +2786,7 @@ Vâng ạ!
 
 556
 00:42:39,224 --> 00:42:42,560
-Đây là câu chuyện trinh thám em để lại sao?
+<i>Đây là câu chuyện trinh thám em để lại sao?</i>
 <これが君の残した ミステリかい？>
 
 557
