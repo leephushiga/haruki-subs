@@ -301,7 +301,7 @@ vì mình đã nhờ như vậy,
 
 60
 00:04:15,004 --> 00:04:21,004
-nên trước mỗi câu hỏi, anh ấy sẽ im lặng hoặc đáp rằng không thể nói.
+nên trước mỗi câu hỏi, anh sẽ im lặng hoặc đáp rằng không thể nói.
 僕は質問に対して沈黙かそれは話せないと答えることに。
 
 61
