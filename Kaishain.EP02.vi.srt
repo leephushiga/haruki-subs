@@ -19,3143 +19,3093 @@ Chào buổi tối ạ!
 Chào buổi tối ạ!
 
 6
-00:00:30,751 --> 00:00:33,521
-Ừm… ừm…
-
-7
-00:00:33,521 --> 00:00:33,751
-Ừm… ừm…
-
-8
 00:00:35,355 --> 00:00:39,059
 - Thưa anh…
 - Vâng.
 
-9
+7
 00:00:39,059 --> 00:00:39,521
 Xin lỗi, anh đã uống rượu rồi phải không ạ?
 
-10
+8
 00:00:39,521 --> 00:00:41,721
 Xin lỗi, anh đã uống rượu rồi phải không ạ?
 
-11
+9
 00:00:41,721 --> 00:00:45,521
 - Hả?
 - Xin lỗi anh, bên tôi không nhận khách đã uống rượu vào trong ạ…
 
-12
+10
 00:00:45,521 --> 00:00:45,959
 - Hả?
 - Xin lỗi anh, bên tôi không nhận khách đã uống rượu vào trong ạ…
 
-13
+11
 00:00:45,959 --> 00:00:50,563
 - …đó là quy định ạ.
 - K-khoan… khoan đã nào.
 
-14
+12
 00:00:50,563 --> 00:00:51,521
 Vì có thể xảy ra chuyện làm rơi tạ, hay tai nạn ngã khỏi máy tập…
 
-15
+13
 00:00:51,521 --> 00:00:53,014
 Vì có thể xảy ra chuyện làm rơi tạ, hay tai nạn ngã khỏi máy tập…
 
-16
+14
 00:00:53,014 --> 00:00:55,966
 Vì có thể xảy ra chuyện làm rơi tạ, hay tai nạn ngã khỏi máy tập…
 
-17
+15
 00:00:55,966 --> 00:00:57,521
 - Chào buổi tối ạ!
 - Đã bảo là…
 
-18
+16
 00:00:57,521 --> 00:00:58,869
 - Chào buổi tối ạ!
 - Đã bảo là…
 
-19
+17
 00:00:58,869 --> 00:01:03,521
 T-tôi đã bảo là tôi không có say mà!
 
-20
+18
 00:01:03,521 --> 00:01:04,150
 T-tôi đã bảo là tôi không có say mà!
 
-21
+19
 00:01:04,150 --> 00:01:08,507
 À, thẻ hội viên, thẻ hội viên đây, nè, thấy chưa.
 
-22
+20
 00:01:08,507 --> 00:01:09,521
 - Nhưng nhìn từ phía chúng tôi thì rõ ràng là…
 - À~ thôi, cho tôi nghỉ nhờ một lát đi.
 
-23
+21
 00:01:09,521 --> 00:01:13,851
 - Nhưng nhìn từ phía chúng tôi thì rõ ràng là…
 - À~ thôi, cho tôi nghỉ nhờ một lát đi.
 
-24
+22
 00:01:13,851 --> 00:01:15,521
 Xin lỗi anh, nhưng chỗ chúng tôi không phải là nơi để nghỉ ngơi như vậy ạ…
 
-25
+23
 00:01:15,521 --> 00:01:15,803
 Xin lỗi anh, nhưng chỗ chúng tôi không phải là nơi để nghỉ ngơi như vậy ạ…
 
-26
+24
 00:01:15,803 --> 00:01:19,723
 Tôi biết thừa điều đó rồi!
 
-27
+25
 00:01:19,723 --> 00:01:21,521
 - Đây.
 - Hả? Nước à?
 
-28
+26
 00:01:21,521 --> 00:01:23,806
 - Đây.
 - Hả? Nước à?
 
-29
+27
 00:01:23,806 --> 00:01:27,521
 Anh lỡ chuyến tàu cuối rồi sao? Nếu được, để tôi gọi taxi giúp anh nhé.
 
-30
+28
 00:01:27,521 --> 00:01:28,930
 Anh lỡ chuyến tàu cuối rồi sao? Nếu được, để tôi gọi taxi giúp anh nhé.
 
-31
+29
 00:01:28,930 --> 00:01:33,521
 À, không… tôi ổn mà. Xin lỗi, cảm ơn anh nhé.
 
-32
+30
 00:01:33,521 --> 00:01:34,630
 À, không… tôi ổn mà. Xin lỗi, cảm ơn anh nhé.
 
-33
+31
 00:01:36,459 --> 00:01:39,459
 Cảm ơn quý khách ạ!
 
-34
-00:01:57,129 --> 00:01:57,521
-À… ừm…
-
-35
-00:01:57,521 --> 00:02:00,732
-À… ừm…
-
-36
-00:02:00,732 --> 00:02:03,521
-À… ừm…
-
-37
-00:02:03,521 --> 00:02:03,996
-À… ừm…
-
-38
+32
 00:02:03,996 --> 00:02:06,512
 À… à, này!
 
-39
+33
 00:02:06,512 --> 00:02:09,315
-- Ơ?
-- Ban nãy cảm ơn anh nhiều nhé.
+Ban nãy cảm ơn anh nhiều nhé.
 
-40
+34
 00:02:09,315 --> 00:02:09,521
 À, không có gì đâu.
 
-41
+35
 00:02:09,521 --> 00:02:12,315
 À, không có gì đâu.
 
-42
+36
 00:02:15,180 --> 00:02:15,521
 Vậy tôi xin phép.
 
-43
+37
 00:02:15,521 --> 00:02:17,929
 Vậy tôi xin phép.
 
-44
+38
 00:02:25,502 --> 00:02:27,521
 Tôi mang ra ngay đây.
 
-45
+39
 00:02:27,521 --> 00:02:30,074
 Tôi mang ra ngay đây.
 
-46
+40
 00:02:30,074 --> 00:02:32,574
 À, đây ạ.
 
-47
+41
 00:02:34,222 --> 00:02:38,713
 Sai rồi! Mày coi thường tao đấy à, đồ ngu! Không thể tin nổi!
 
-48
+42
 00:02:38,713 --> 00:02:39,521
 - Thật không thể tin nổi ạ.
 - Cho tôi 10 phút! 10 phút! 3 phút!
 
-49
+43
 00:02:39,521 --> 00:02:43,220
 - Thật không thể tin nổi ạ.
 - Cho tôi 10 phút! 10 phút! 3 phút!
 
-50
+44
 00:02:43,220 --> 00:02:45,521
 - Ngắn quá!
 - Vâng!
 
-51
+45
 00:02:45,521 --> 00:02:47,912
 - Ngắn quá!
 - Vâng!
 
-52
+46
 00:03:12,542 --> 00:03:15,521
 Quý khách ơi.
 
-53
+47
 00:03:15,521 --> 00:03:16,325
 Quý khách ơi.
 
-54
+48
 00:03:16,325 --> 00:03:20,746
 Quý khách ơi, quý khách có sao không ạ?
 
-55
+49
 00:03:20,746 --> 00:03:21,521
 Ọe…
 
-56
+50
 00:03:21,521 --> 00:03:27,521
 Ọe…
 
-57
+51
 00:03:27,521 --> 00:03:30,065
 Ọe…
 
-58
+52
 00:03:30,065 --> 00:03:32,348
 Quý khách ơi!
 
-59
+53
 00:03:32,348 --> 00:03:33,521
 - Quý khách ơi!
 - Xin lỗi, chúng tôi sẽ dùng chìa khóa chuyên dụng…
 
-60
+54
 00:03:33,521 --> 00:03:35,017
 - Quý khách ơi!
 - Xin lỗi, chúng tôi sẽ dùng chìa khóa chuyên dụng…
 
-61
+55
 00:03:35,017 --> 00:03:38,717
 …để mở cửa vào ạ.
 
-62
+56
 00:03:41,365 --> 00:03:44,702
 Có sao không ạ? Xin lỗi quý khách.
 
-63
+57
 00:03:44,702 --> 00:03:45,521
 Không… ờ… tôi ổn mà…
 
-64
+58
 00:03:45,521 --> 00:03:49,402
 Không… ờ… tôi ổn mà…
 
-65
+59
 00:03:51,093 --> 00:03:51,521
 Vậy… cơ thể thấy thế nào rồi ạ?
 
-66
+60
 00:03:51,521 --> 00:03:55,474
 Vậy… cơ thể thấy thế nào rồi ạ?
 
-67
+61
 00:04:09,619 --> 00:04:14,419
 - Xin lỗi…
 - Có sao không ạ?
 
-68
+62
 00:04:20,239 --> 00:04:21,521
 Ơ…? Phải làm sao đây…
 
-69
+63
 00:04:21,521 --> 00:04:26,539
 Ơ…? Phải làm sao đây…
 
-70
+64
 00:04:30,510 --> 00:04:33,310
 Xin lỗi…
 
-71
+65
 00:04:39,715 --> 00:04:42,691
 Cứu tôi với…
 
-72
+66
 00:04:47,904 --> 00:04:50,540
 Cứu tôi với…
 
-73
+67
 00:04:57,440 --> 00:04:57,521
 Tôi gọi xe cấp cứu ngay đây.
 
-74
+68
 00:04:57,521 --> 00:05:00,710
 Tôi gọi xe cấp cứu ngay đây.
 
-75
+69
 00:06:23,256 --> 00:06:25,208
 Xin phép vào ạ.
 
-76
+70
 00:06:25,208 --> 00:06:27,208
 Mời vào.
 
-77
+71
 00:06:29,894 --> 00:06:33,521
 Lần này, chúng tôi đã chậm trễ đến để giải thích, thật sự vô cùng xin lỗi bà.
 
-78
+72
 00:06:33,521 --> 00:06:34,474
 Lần này, chúng tôi đã chậm trễ đến để giải thích, thật sự vô cùng xin lỗi bà.
 
-79
+73
 00:06:34,474 --> 00:06:39,165
 Chuyện là, nhân viên phụ trách đã nhầm tưởng rằng trên thư không ghi tên bộ phận…
 
-80
+74
 00:06:39,165 --> 00:06:39,521
 …nên đã lỡ mở thư ra ạ.
 
-81
+75
 00:06:39,521 --> 00:06:44,852
 …nên đã lỡ mở thư ra ạ.
 
-82
+76
 00:06:44,852 --> 00:06:45,521
 Chuyện đã xảy ra rồi thì cũng đành chịu thôi.
 
-83
+77
 00:06:45,521 --> 00:06:47,518
 Chuyện đã xảy ra rồi thì cũng đành chịu thôi.
 
-84
+78
 00:06:47,518 --> 00:06:51,521
 Nhưng nói thật, phía chúng tôi đã phải chịu tổn thất không nhỏ vì chuyện này.
 
-85
+79
 00:06:51,521 --> 00:06:52,821
 Nhưng nói thật, phía chúng tôi đã phải chịu tổn thất không nhỏ vì chuyện này.
 
-86
+80
 00:06:52,821 --> 00:06:54,756
 Vâng.
 
-87
+81
 00:06:54,756 --> 00:06:57,521
 Lá thư này là của con tôi — nó đang phải nghỉ vì có chuyện riêng.
 
-88
+82
 00:06:57,521 --> 00:07:00,816
 Lá thư này là của con tôi — nó đang phải nghỉ vì có chuyện riêng.
 
-89
+83
 00:07:00,816 --> 00:07:03,521
 Tôi đang chờ thư của nó gửi đến, vậy mà lại bị người ta tự ý mở ra…
 
-90
+84
 00:07:03,521 --> 00:07:06,833
 Tôi đang chờ thư của nó gửi đến, vậy mà lại bị người ta tự ý mở ra…
 
-91
+85
 00:07:06,833 --> 00:07:09,521
 - Hơn nữa, chuyện bên trong thư trống rỗng là thế nào…
 - Vâng.
 
-92
+86
 00:07:09,521 --> 00:07:11,447
 - Hơn nữa, chuyện bên trong thư trống rỗng là thế nào…
 - Vâng.
 
-93
+87
 00:07:11,447 --> 00:07:15,521
 - Người phụ trách là nhân viên phái cử, đúng không?
 - Vâng, đúng ạ.
 
-94
+88
 00:07:15,521 --> 00:07:15,834
 - Người phụ trách là nhân viên phái cử, đúng không?
 - Vâng, đúng ạ.
 
-95
+89
 00:07:15,834 --> 00:07:20,185
 Vậy thì chấm dứt hợp đồng với người đó là được chứ gì?
 
-96
+90
 00:07:20,185 --> 00:07:21,521
 Dạ?
 
-97
+91
 00:07:21,521 --> 00:07:22,185
 Dạ?
 
-98
+92
 00:07:25,252 --> 00:07:27,521
 Tôi hiểu. Những điều bà nói, tôi hoàn toàn thấu hiểu.
 
-99
+93
 00:07:27,521 --> 00:07:30,351
 Tôi hiểu. Những điều bà nói, tôi hoàn toàn thấu hiểu.
 
-100
+94
 00:07:30,351 --> 00:07:33,521
 Đó là cách duy nhất để tôi liên lạc được với nó đấy.
 
-101
+95
 00:07:33,521 --> 00:07:36,851
 Đó là cách duy nhất để tôi liên lạc được với nó đấy.
 
-102
+96
 00:07:38,513 --> 00:07:39,521
 Nghe bà chia sẻ, chúng tôi càng nhận thức rõ hơn mức độ nghiêm trọng của sự việc.
 
-103
+97
 00:07:39,521 --> 00:07:43,324
 Nghe bà chia sẻ, chúng tôi càng nhận thức rõ hơn mức độ nghiêm trọng của sự việc.
 
-104
+98
 00:07:43,324 --> 00:07:45,521
 Đúng thế chứ? Vậy nên hãy bảo công ty phái cử cử người khác thay thế đi…
 
-105
+99
 00:07:45,521 --> 00:07:48,042
 Đúng thế chứ? Vậy nên hãy bảo công ty phái cử cử người khác thay thế đi…
 
-106
+100
 00:07:48,042 --> 00:07:51,521
 Không ạ, làm vậy sẽ không giải quyết được vấn đề tận gốc, cho nên…
 
-107
+101
 00:07:51,521 --> 00:07:52,268
 Không ạ, làm vậy sẽ không giải quyết được vấn đề tận gốc, cho nên…
 
-108
+102
 00:07:52,268 --> 00:07:57,521
 Trước hết, tôi sẽ đích thân giải thích rõ sự tình với anh Terada Kazuki…
 
-109
+103
 00:07:57,521 --> 00:08:00,252
 Trước hết, tôi sẽ đích thân giải thích rõ sự tình với anh Terada Kazuki…
 
-110
+104
 00:08:00,252 --> 00:08:03,107
 …và nhờ anh ấy gửi lại lá thư một lần nữa.
 
-111
+105
 00:08:03,107 --> 00:08:03,521
 Không, không phải chuyện đó đâu.
 
-112
+106
 00:08:03,521 --> 00:08:05,009
 Không, không phải chuyện đó đâu.
 
-113
+107
 00:08:05,009 --> 00:08:06,840
 Tôi đã nói là nó có chuyện riêng rồi mà.
 
-114
+108
 00:08:06,840 --> 00:08:09,142
 À… bà cứ yên tâm. Hôm nay chúng tôi đến đây, trước hết là để xin lỗi…
 
-115
+109
 00:08:09,142 --> 00:08:09,521
 - Không, khoan đã! Tôi còn đang nói đây!
 - Xin lỗi bà.
 
-116
+110
 00:08:09,521 --> 00:08:13,310
 - Không, khoan đã! Tôi còn đang nói đây!
 - Xin lỗi bà.
 
-117
+111
 00:08:13,310 --> 00:08:15,521
 Vốn dĩ, chuyện đồ bên trong thư biến mất là không thể nào chấp nhận được!
 
-118
+112
 00:08:15,521 --> 00:08:16,505
 Vốn dĩ, chuyện đồ bên trong thư biến mất là không thể nào chấp nhận được!
 
-119
+113
 00:08:16,505 --> 00:08:21,210
 Thật sự, chúng tôi vô cùng xin lỗi bà.
 
-120
+114
 00:08:21,210 --> 00:08:21,521
 Đúng vậy ạ… Quả thực là không thể nào như thế được, cho nên…
 
-121
+115
 00:08:21,521 --> 00:08:26,482
 Đúng vậy ạ… Quả thực là không thể nào như thế được, cho nên…
 
-122
+116
 00:08:26,482 --> 00:08:27,521
 …hay là, để chúng tôi xác nhận lại với chính cậu ấy xem có phải cậu ấy quên cho vào phong bì không…
 
-123
+117
 00:08:27,521 --> 00:08:29,368
 …hay là, để chúng tôi xác nhận lại với chính cậu ấy xem có phải cậu ấy quên cho vào phong bì không…
 
-124
+118
 00:08:29,368 --> 00:08:32,985
 …chỉ riêng việc đó thôi ạ… Haizz…
 
-125
+119
 00:08:32,985 --> 00:08:33,521
 Đủ rồi. Phía chúng tôi sẽ tự lo liệu.
 
-126
+120
 00:08:33,521 --> 00:08:36,522
 Đủ rồi. Phía chúng tôi sẽ tự lo liệu.
 
-127
+121
 00:08:36,522 --> 00:08:39,521
 - Thật vậy ạ?
 - Thật. Cảm ơn hai vị.
 
-128
+122
 00:08:39,521 --> 00:08:40,522
 - Thật vậy ạ?
 - Thật. Cảm ơn hai vị.
 
-129
+123
 00:08:52,471 --> 00:08:57,521
 Mọi người, xin lỗi, xin tạm dừng tay một chút.
 
-130
+124
 00:08:57,521 --> 00:08:57,607
 Mọi người, xin lỗi, xin tạm dừng tay một chút.
 
-131
+125
 00:08:57,607 --> 00:09:02,934
 Vừa qua đã xảy ra một sự cố: một lá thư có ghi tên người nhận đã bị mở ra.
 
-132
+126
 00:09:02,934 --> 00:09:03,521
 - Hả?
 - Hơn nữa, đồ bên trong thư còn bị mất…
 
-133
+127
 00:09:03,521 --> 00:09:07,465
 - Hả?
 - Hơn nữa, đồ bên trong thư còn bị mất…
 
-134
+128
 00:09:07,465 --> 00:09:09,521
 Người nhận hiện đang rất mất niềm tin vào chúng ta.
 
-135
+129
 00:09:09,521 --> 00:09:12,800
 Người nhận hiện đang rất mất niềm tin vào chúng ta.
 
-136
+130
 00:09:12,800 --> 00:09:15,521
 Họ thậm chí còn yêu cầu sa thải người đã mở thư.
 
-137
+131
 00:09:15,521 --> 00:09:18,735
 Họ thậm chí còn yêu cầu sa thải người đã mở thư.
 
-138
+132
 00:09:18,735 --> 00:09:21,521
 May mắn là lần này, chúng ta đã xin lỗi và họ đã rút lại yêu cầu đó.
 
-139
+133
 00:09:21,521 --> 00:09:26,369
 May mắn là lần này, chúng ta đã xin lỗi và họ đã rút lại yêu cầu đó.
 
-140
+134
 00:09:26,369 --> 00:09:27,521
 Nhưng từ nay về sau, khi cần mở thư, nhất định phải được tôi cho phép trước.
 
-141
+135
 00:09:27,521 --> 00:09:33,521
 Nhưng từ nay về sau, khi cần mở thư, nhất định phải được tôi cho phép trước.
 
-142
+136
 00:09:33,521 --> 00:09:34,982
 Nhưng từ nay về sau, khi cần mở thư, nhất định phải được tôi cho phép trước.
 
-143
+137
 00:09:34,982 --> 00:09:38,682
 - Vâng ạ.
 - Vâng ạ.
 - Thông báo đến đây là hết.
 
-144
+138
 00:09:45,644 --> 00:09:49,205
 - Để mọi người chờ lâu rồi~.
 - Chào Trưởng ban ạ.
 
-145
+139
 00:09:49,205 --> 00:09:51,521
 - Vậy, Hayashi, nhờ cậu bắt đầu nhé.
 - Vâng. Ừm… xin mời anh.
 
-146
+140
 00:09:51,521 --> 00:09:52,833
 - Vậy, Hayashi, nhờ cậu bắt đầu nhé.
 - Vâng. Ừm… xin mời anh.
 
-147
+141
 00:09:52,833 --> 00:09:56,974
 - Ừm, đầu tiên, tôi muốn rà soát lại về chế độ ISP.
 - Vâng.
 
-148
+142
 00:09:56,974 --> 00:09:57,521
 Ừm, về việc không giảm được giá trị tải lượng môi trường, giá trị tải lượng môi trường chuẩn…
 
-149
+143
 00:09:57,521 --> 00:10:00,844
 Ừm, về việc không giảm được giá trị tải lượng môi trường, giá trị tải lượng môi trường chuẩn…
 
-150
+144
 00:10:00,844 --> 00:10:03,521
 - Phần này xin nhờ anh.
 - "Mọi người có nghe thấy giọng tôi không ạ?"
 
-151
+145
 00:10:03,521 --> 00:10:04,372
 - Phần này xin nhờ anh.
 - "Mọi người có nghe thấy giọng tôi không ạ?"
 
-152
+146
 00:10:04,372 --> 00:10:08,196
 À, vâng, nghe thấy tiếng, nhưng hình ảnh có vẻ đang bị ngắt.
 
-153
+147
 00:10:08,196 --> 00:10:09,521
 - "À, xin lỗi, đây rồi ạ."
 - À, vâng, bây giờ thấy hình rồi ạ.
 
-154
+148
 00:10:09,521 --> 00:10:12,019
 - "À, xin lỗi, đây rồi ạ."
 - À, vâng, bây giờ thấy hình rồi ạ.
 
-155
+149
 00:10:12,019 --> 00:10:14,505
 - "À, xin chào mọi người, tôi là Nishio."
 - Xin chào anh.
 
-156
+150
 00:10:14,505 --> 00:10:15,521
 Vâng, mời vào.
 
-157
+151
 00:10:15,521 --> 00:10:18,305
 Vâng, mời vào.
 
-158
+152
 00:10:20,980 --> 00:10:21,521
 Có việc gì vậy ạ? Anh Shoji…
 
-159
+153
 00:10:21,521 --> 00:10:25,280
 Có việc gì vậy ạ? Anh Shoji…
 
-160
+154
 00:10:28,552 --> 00:10:33,352
 - Mời cô ấy vào phòng họp giúp tôi.
 - Vâng.
 - Mời cô vào ạ.
 
-161
+155
 00:10:47,264 --> 00:10:51,192
 - Mời cô.
 - Cảm ơn anh.
 
-162
+156
 00:10:51,192 --> 00:10:51,521
 Hôm nay cô đến vì việc gì vậy?
 
-163
+157
 00:10:51,521 --> 00:10:55,196
 Hôm nay cô đến vì việc gì vậy?
 
-164
+158
 00:10:55,196 --> 00:10:57,521
 Bản báo cáo đã được gửi đến chưa?
 
-165
+159
 00:10:57,521 --> 00:10:58,802
 Bản báo cáo đã được gửi đến chưa?
 
-166
+160
 00:10:58,802 --> 00:11:03,169
 - Báo cáo ư?
 - Vâng.
 
-167
+161
 00:11:03,169 --> 00:11:03,521
 Nếu là về bản báo cáo thì…
 
-168
+162
 00:11:03,521 --> 00:11:05,669
 Nếu là về bản báo cáo thì…
 
-169
+163
 00:11:07,523 --> 00:11:09,521
 À… xin lỗi, hiện giờ nhiều vụ việc đang dồn lại cùng lúc.
 
-170
+164
 00:11:09,521 --> 00:11:14,169
 À… xin lỗi, hiện giờ nhiều vụ việc đang dồn lại cùng lúc.
 
-171
+165
 00:11:14,169 --> 00:11:15,521
 Tức là chưa đến, đúng không?
 
-172
+166
 00:11:15,521 --> 00:11:16,204
 Tức là chưa đến, đúng không?
 
-173
+167
 00:11:16,204 --> 00:11:21,521
 À, không… nếu hỏi là đã đến hay chưa đến thì…
 
-174
+168
 00:11:21,521 --> 00:11:22,639
 À, không… nếu hỏi là đã đến hay chưa đến thì…
 
-175
+169
 00:11:22,639 --> 00:11:25,339
 Đã đến rồi…
 
-176
+170
 00:11:27,242 --> 00:11:27,521
 …nhưng tôi không thể nói như vậy được. Vì còn nghĩa vụ bảo mật.
 
-177
+171
 00:11:27,521 --> 00:11:32,697
 …nhưng tôi không thể nói như vậy được. Vì còn nghĩa vụ bảo mật.
 
-178
+172
 00:11:32,697 --> 00:11:33,521
 Tôi xin lỗi.
 
-179
+173
 00:11:33,521 --> 00:11:35,500
 Tôi xin lỗi.
 
-180
+174
 00:11:35,500 --> 00:11:37,415
 Ngay cả với tôi, anh cũng không thể nói sao?
 
-181
+175
 00:11:37,415 --> 00:11:39,521
 À… không, nói một cách nghiêm ngặt thì…
 
-182
+176
 00:11:39,521 --> 00:11:42,733
 À… không, nói một cách nghiêm ngặt thì…
 
-183
+177
 00:11:42,733 --> 00:11:45,521
 À… cũng có những trường hợp tùy thuộc vào từng vụ việc…
 
-184
+178
 00:11:45,521 --> 00:11:47,084
 À… cũng có những trường hợp tùy thuộc vào từng vụ việc…
 
-185
+179
 00:11:47,084 --> 00:11:51,483
 Chắc em đang muốn biết lắm nhỉ, về tình hình tiến triển ấy.
 
-186
+180
 00:11:51,483 --> 00:11:51,521
 Ừ.
 
-187
+181
 00:11:51,521 --> 00:11:54,836
 Ừ.
 
-188
+182
 00:11:54,836 --> 00:11:57,521
 Nếu có điều gì có thể thông báo, anh sẽ liên lạc ngay.
 
-189
+183
 00:11:57,521 --> 00:11:59,014
 Nếu có điều gì có thể thông báo, anh sẽ liên lạc ngay.
 
-190
+184
 00:11:59,014 --> 00:12:03,521
 Nhờ anh làm gấp cho em. Vì nếu Terada xảy ra chuyện gì thì sẽ muộn mất.
 
-191
+185
 00:12:03,521 --> 00:12:05,696
 Nhờ anh làm gấp cho em. Vì nếu Terada xảy ra chuyện gì thì sẽ muộn mất.
 
-192
+186
 00:12:05,696 --> 00:12:08,996
 Tất nhiên rồi, anh sẽ cố gắng.
 
-193
+187
 00:12:11,181 --> 00:12:14,484
 Vậy tôi xin phép.
 
-194
+188
 00:12:37,538 --> 00:12:39,521
 A lô.
 
-195
+189
 00:12:39,521 --> 00:12:39,540
 A lô.
 
-196
+190
 00:12:39,540 --> 00:12:44,855
 - À, giờ nói chuyện được không anh?
 - Không hẳn là được. Nhưng có chuyện gì?
 
-197
+191
 00:12:44,855 --> 00:12:45,521
 Vụ quấy rối quyền lực lần trước, giờ sao rồi anh?
 
-198
+192
 00:12:45,521 --> 00:12:48,413
 Vụ quấy rối quyền lực lần trước, giờ sao rồi anh?
 
-199
+193
 00:12:48,413 --> 00:12:51,521
 Anh đã bảo là đợi anh 2-3 ngày rồi mà?
 
-200
+194
 00:12:51,521 --> 00:12:51,814
 Anh đã bảo là đợi anh 2-3 ngày rồi mà?
 
-201
+195
 00:12:51,814 --> 00:12:55,585
 Nhưng mà… đã một tuần trôi qua rồi đấy.
 
-202
+196
 00:12:55,585 --> 00:12:57,521
 Đó chỉ là cách nói ví von thôi. Ở bên nhau 20 năm rồi mà em vẫn chưa hiểu anh sao.
 
-203
+197
 00:12:57,521 --> 00:13:01,977
 Đó chỉ là cách nói ví von thôi. Ở bên nhau 20 năm rồi mà em vẫn chưa hiểu anh sao.
 
-204
+198
 00:13:01,977 --> 00:13:03,521
 - Miyaki, cho tôi một phút thôi.
 - Ừ.
 
-205
+199
 00:13:03,521 --> 00:13:04,880
 - Miyaki, cho tôi một phút thôi.
 - Ừ.
 
-206
+200
 00:13:04,880 --> 00:13:07,694
 Ở bữa tiệc ra mắt ngày mai, có một người tôi muốn giới thiệu với cậu…
 
-207
+201
 00:13:07,694 --> 00:13:09,521
 - Cậu chỉ cần chào hỏi xã giao một chút thôi, được chứ?
 - Rõ rồi, tất nhiên.
 
-208
+202
 00:13:09,521 --> 00:13:10,547
 - Cậu chỉ cần chào hỏi xã giao một chút thôi, được chứ?
 - Rõ rồi, tất nhiên.
 
-209
+203
 00:13:10,547 --> 00:13:12,547
 Cảm ơn nhé.
 
-210
+204
 00:13:14,661 --> 00:13:15,521
 - Xin lỗi anh, vậy thôi nhé?
 - Không không, khoan đã.
 
-211
+205
 00:13:15,521 --> 00:13:17,610
 - Xin lỗi anh, vậy thôi nhé?
 - Không không, khoan đã.
 
-212
+206
 00:13:17,610 --> 00:13:21,146
 Vừa có thêm một người nữa hỏi thăm đến đấy.
 
-213
+207
 00:13:21,146 --> 00:13:21,521
 Họ hỏi báo cáo vụ quấy rối quyền lực đã được gửi đến chưa. Là cô Saito Ruri hỏi.
 
-214
+208
 00:13:21,521 --> 00:13:25,467
 Họ hỏi báo cáo vụ quấy rối quyền lực đã được gửi đến chưa. Là cô Saito Ruri hỏi.
 
-215
+209
 00:13:25,467 --> 00:13:27,521
 Hả!? Thế anh đã trả lời thế nào?
 
-216
+210
 00:13:27,521 --> 00:13:29,528
 Hả!? Thế anh đã trả lời thế nào?
 
-217
+211
 00:13:29,528 --> 00:13:33,521
 Anh chưa trả lời gì cả. Nhưng bên anh cũng có trách nhiệm phải xử lý việc này mà.
 
-218
+212
 00:13:33,521 --> 00:13:37,289
 Anh chưa trả lời gì cả. Nhưng bên anh cũng có trách nhiệm phải xử lý việc này mà.
 
-219
+213
 00:13:37,289 --> 00:13:39,521
 Giờ phải làm sao đây?
 
-220
+214
 00:13:39,521 --> 00:13:39,589
 Giờ phải làm sao đây?
 
-221
+215
 00:13:43,068 --> 00:13:45,154
 A lô?
 
-222
+216
 00:13:45,154 --> 00:13:45,521
 "Đầu óc có ổn không đấy?"
 
-223
+217
 00:13:45,521 --> 00:13:47,977
 "Đầu óc có ổn không đấy?"
 
-224
+218
 00:13:47,977 --> 00:13:50,947
 Hả? Nếu nói "đầu óc có ổn không" thì…
 
-225
+219
 00:13:50,947 --> 00:13:51,521
 Anh nghĩ người ta đang lo lắng cho mình? Hay là đang chế giễu mình?
 
-226
+220
 00:13:51,521 --> 00:13:55,292
 Anh nghĩ người ta đang lo lắng cho mình? Hay là đang chế giễu mình?
 
-227
+221
 00:13:55,292 --> 00:13:57,510
 Còn tùy vào ngữ cảnh và cách nói nữa.
 
-228
+222
 00:13:57,510 --> 00:13:57,521
 Đúng vậy. Thế nên nó có thể hiểu theo cả hai cách mà.
 
-229
+223
 00:13:57,521 --> 00:14:00,396
 Đúng vậy. Thế nên nó có thể hiểu theo cả hai cách mà.
 
-230
+224
 00:14:00,396 --> 00:14:03,415
 Những hiểu lầm như thế cứ chồng chất lên nhau đấy. Anh hiểu không?
 
-231
+225
 00:14:03,415 --> 00:14:03,521
 Vậy thì càng phải…
 
-232
+226
 00:14:03,521 --> 00:14:05,317
 Vậy thì càng phải…
 
-233
+227
 00:14:05,317 --> 00:14:08,496
 …càng phải hỏi kỹ người trong cuộc hơn nữa, và nếu đã có bản báo cáo thì…
 
-234
+228
 00:14:08,496 --> 00:14:09,521
 Này… anh có thể cứ coi như báo cáo đã được nộp rồi, được không?
 
-235
+229
 00:14:09,521 --> 00:14:13,337
 Này… anh có thể cứ coi như báo cáo đã được nộp rồi, được không?
 
-236
+230
 00:14:13,337 --> 00:14:15,521
 Chuyện đó không thể được đâu.
 
-237
+231
 00:14:15,521 --> 00:14:15,673
 Chuyện đó không thể được đâu.
 
-238
+232
 00:14:21,808 --> 00:14:24,710
 Thôi được, đây, anh vừa gửi rồi đấy.
 
-239
+233
 00:14:24,710 --> 00:14:26,903
 - Cảm ơn anh.
 - File thì để anh gửi sau.
 
-240
+234
 00:14:26,903 --> 00:14:27,521
 - Cứ nói là quên đính kèm là được.
 - Không, này!
 
-241
+235
 00:14:27,521 --> 00:14:29,473
 - Cứ nói là quên đính kèm là được.
 - Không, này!
 
-242
+236
 00:14:29,473 --> 00:14:33,013
 - Xin lỗi anh. Dù sao thì cứ thống nhất với nhau là đã gửi rồi nhé.
 - Không không không…
 
-243
+237
 00:14:33,013 --> 00:14:33,521
 Này, khoan! Này!
 
-244
+238
 00:14:33,521 --> 00:14:37,013
 Này, khoan! Này!
 
-245
+239
 00:14:55,490 --> 00:14:57,521
 Thật là vô lý hết chỗ nói…
 
-246
+240
 00:14:57,521 --> 00:14:58,259
 Thật là vô lý hết chỗ nói…
 
-247
+241
 00:14:58,259 --> 00:15:03,521
 Đúng không nào? Ha ha. Thật tình, toàn là chuyện vô lý thôi.
 
-248
+242
 00:15:03,521 --> 00:15:04,811
 Đúng không nào? Ha ha. Thật tình, toàn là chuyện vô lý thôi.
 
-249
-00:15:04,811 --> 00:15:07,011
-À…
-
-250
+243
 00:15:08,493 --> 00:15:09,521
 Người vừa nãy, ổn cả chứ?
 
-251
+244
 00:15:09,521 --> 00:15:11,981
 Người vừa nãy, ổn cả chứ?
 
-252
-00:15:11,981 --> 00:15:15,521
-- À…
-- Hửm?
-
-253
-00:15:15,521 --> 00:15:16,531
-- À…
-- Hửm?
-
-254
+245
 00:15:16,531 --> 00:15:21,521
 - Không, thật ra… chuyện hơi rắc rối một chút.
 - Ừ.
 
-255
+246
 00:15:21,521 --> 00:15:22,119
 - Không, thật ra… chuyện hơi rắc rối một chút.
 - Ừ.
 
-256
+247
 00:15:22,119 --> 00:15:27,319
 Tôi sẽ sắp xếp lại tình hình cho rõ ràng hơn rồi báo cáo lại với Trưởng phòng ạ.
 
-257
+248
 00:15:31,022 --> 00:15:33,521
 Được rồi.
 
-258
+249
 00:15:33,521 --> 00:15:34,476
 Được rồi.
 
-259
+250
 00:15:34,476 --> 00:15:37,276
 Đừng ôm đồm hết mọi thứ một mình đấy.
 
-260
+251
 00:15:40,043 --> 00:15:42,743
 Cảm ơn anh.
 
-261
+252
 00:15:45,038 --> 00:15:45,521
 Được rồi.
 
-262
+253
 00:15:45,521 --> 00:15:47,338
 Được rồi.
 
-263
+254
 00:16:02,281 --> 00:16:03,521
 A lô.
 
-264
+255
 00:16:03,521 --> 00:16:05,134
 A lô.
 
-265
+256
 00:16:05,134 --> 00:16:09,475
 Đã gọi người ta ra đây mà còn đến muộn nữa…
 
-266
+257
 00:16:09,475 --> 00:16:09,521
 Xin lỗi, lúc cô đang bận.
 
-267
+258
 00:16:09,521 --> 00:16:13,839
 Xin lỗi, lúc cô đang bận.
 
-268
+259
 00:16:13,839 --> 00:16:15,521
 - Tiếc cho chị rồi đấy.
 - Hả?
 
-269
+260
 00:16:15,521 --> 00:16:17,215
 - Tiếc cho chị rồi đấy.
 - Hả?
 
-270
+261
 00:16:17,215 --> 00:16:21,458
 Có vẻ như tôi sẽ không bị đuổi việc đâu.
 
-271
+262
 00:16:21,458 --> 00:16:21,521
 Hả? Cô nói vậy là có ý gì?
 
-272
+263
 00:16:21,521 --> 00:16:25,258
 Hả? Cô nói vậy là có ý gì?
 
-273
+264
 00:16:27,378 --> 00:16:27,521
 Thế, chuyện cô muốn giải thích là chuyện gì?
 
-274
+265
 00:16:27,521 --> 00:16:30,281
 Thế, chuyện cô muốn giải thích là chuyện gì?
 
-275
+266
 00:16:30,281 --> 00:16:33,521
 Thật ra, vừa nãy phòng Tuân thủ có liên lạc với tôi…
 
-276
+267
 00:16:33,521 --> 00:16:34,653
 Thật ra, vừa nãy phòng Tuân thủ có liên lạc với tôi…
 
-277
+268
 00:16:34,653 --> 00:16:39,521
 Họ bảo còn nhiều vụ việc khác đang dồn lại, nên việc điều tra sẽ tốn thời gian.
 
-278
+269
 00:16:39,521 --> 00:16:40,401
 Họ bảo còn nhiều vụ việc khác đang dồn lại, nên việc điều tra sẽ tốn thời gian.
 
-279
+270
 00:16:40,401 --> 00:16:45,521
 - Mất khoảng bao lâu?
 - Ừm… họ không nói rõ, nhưng…
 
-280
+271
 00:16:45,521 --> 00:16:47,301
 - Mất khoảng bao lâu?
 - Ừm… họ không nói rõ, nhưng…
 
-281
+272
 00:16:47,301 --> 00:16:51,521
 Có khả năng phải mất vài tháng mới đưa ra được phán quyết cuối cùng.
 
-282
+273
 00:16:51,521 --> 00:16:53,656
 Có khả năng phải mất vài tháng mới đưa ra được phán quyết cuối cùng.
 
-283
+274
 00:16:53,656 --> 00:16:57,521
 Chẳng thấy họ có chút nghiêm túc nào cả. Mấy người đó là sao vậy chứ!
 
-284
+275
 00:16:57,521 --> 00:16:57,562
 Chẳng thấy họ có chút nghiêm túc nào cả. Mấy người đó là sao vậy chứ!
 
-285
+276
 00:16:57,562 --> 00:17:02,663
 Cô cũng biết đấy, việc kết luận có quấy rối quyền lực hay không là rất khó.
 
-286
+277
 00:17:02,663 --> 00:17:03,521
 Lại còn cần rất nhiều bằng chứng nữa.
 
-287
+278
 00:17:03,521 --> 00:17:05,663
 Lại còn cần rất nhiều bằng chứng nữa.
 
-288
+279
 00:17:09,149 --> 00:17:09,521
 Vậy thì, chậm nhất là ngày mai, hãy thu thập toàn bộ dữ liệu trao đổi giữa Yamagishi và Terada lại cho tôi.
 
-289
+280
 00:17:09,521 --> 00:17:15,521
 Vậy thì, chậm nhất là ngày mai, hãy thu thập toàn bộ dữ liệu trao đổi giữa Yamagishi và Terada lại cho tôi.
 
-290
+281
 00:17:15,521 --> 00:17:16,882
 Vậy thì, chậm nhất là ngày mai, hãy thu thập toàn bộ dữ liệu trao đổi giữa Yamagishi và Terada lại cho tôi.
 
-291
+282
 00:17:16,882 --> 00:17:20,736
 Hả? Ngày mai á? Chị đùa tôi đấy à?
 
-292
+283
 00:17:20,736 --> 00:17:21,521
 - Ngày mai.
 - Ngày mai thì hơi khó.
 
-293
+284
 00:17:21,521 --> 00:17:22,938
 - Ngày mai.
 - Ngày mai thì hơi khó.
 
-294
+285
 00:17:22,938 --> 00:17:24,890
 - Ngày mai có sự kiện quan trọng mà.
 - Không liên quan.
 
-295
+286
 00:17:24,890 --> 00:17:27,521
 Mà nói thật, thu thập là thu thập kiểu gì chứ? Chị thử nghĩ cách xem.
 
-296
+287
 00:17:27,521 --> 00:17:29,492
 Mà nói thật, thu thập là thu thập kiểu gì chứ? Chị thử nghĩ cách xem.
 
-297
+288
 00:17:29,492 --> 00:17:33,521
 Làm thế thì chẳng khác nào bê cả cái máy tính của người ta đi.
 
-298
+289
 00:17:33,521 --> 00:17:34,323
 Làm thế thì chẳng khác nào bê cả cái máy tính của người ta đi.
 
-299
+290
 00:17:34,323 --> 00:17:37,663
 - Vậy thì cứ bê cả máy đi.
 - Với quyền hạn của tôi thì không làm được chuyện đó đâu.
 
-300
+291
 00:17:37,663 --> 00:17:39,521
 Thế mà lại có quyền cho giấy chứng nhận y tế vào máy hủy tài liệu cơ đấy?
 
-301
+292
 00:17:39,521 --> 00:17:41,363
 Thế mà lại có quyền cho giấy chứng nhận y tế vào máy hủy tài liệu cơ đấy?
 
-302
+293
 00:17:44,171 --> 00:17:45,521
 Mang máy tính của Yamagishi đến đây. Cả điện thoại công ty nữa. Trước ngày mai.
 
-303
+294
 00:17:45,521 --> 00:17:48,714
 Mang máy tính của Yamagishi đến đây. Cả điện thoại công ty nữa. Trước ngày mai.
 
-304
+295
 00:17:48,714 --> 00:17:51,521
 - Đã bảo là ngày mai thì…
 - À, đây này, chị xem cái này đi.
 
-305
+296
 00:17:51,521 --> 00:17:53,514
 - Đã bảo là ngày mai thì…
 - À, đây này, chị xem cái này đi.
 
-306
+297
 00:17:56,269 --> 00:17:57,521
 Nếu gửi cái này cho các sếp cấp trên, hay cho tạp chí tuần san, thì sẽ thành chuyện lớn đấy.
 
-307
+298
 00:17:57,521 --> 00:18:02,624
 Nếu gửi cái này cho các sếp cấp trên, hay cho tạp chí tuần san, thì sẽ thành chuyện lớn đấy.
 
-308
+299
 00:18:02,624 --> 00:18:03,521
 Chị có muốn thử không?
 
-309
+300
 00:18:03,521 --> 00:18:05,324
 Chị có muốn thử không?
 
-310
+301
 00:18:22,230 --> 00:18:25,430
 - Anh về rồi đấy à.
 - Ừ, anh về rồi đây.
 
-311
+302
 00:18:38,490 --> 00:18:39,521
 Ơ? Gì thế? Có chuyện gì à?
 
-312
+303
 00:18:39,521 --> 00:18:41,467
 Ơ? Gì thế? Có chuyện gì à?
 
-313
+304
 00:18:41,467 --> 00:18:45,521
 Không, anh tình cờ nhìn thấy thôi. Trước đây em từng bảo là em thích nó mà.
 
-314
+305
 00:18:45,521 --> 00:18:46,226
 Không, anh tình cờ nhìn thấy thôi. Trước đây em từng bảo là em thích nó mà.
 
-315
+306
 00:18:46,226 --> 00:18:48,878
 À… cảm ơn anh.
 
-316
+307
 00:18:48,878 --> 00:18:51,521
 Đây, em cầm lấy.
 
-317
+308
 00:18:51,521 --> 00:18:51,878
 Đây, em cầm lấy.
 
-318
+309
 00:18:55,392 --> 00:18:57,521
 - Có ngon không?
 - Ừm, ngon.
 
-319
+310
 00:18:57,521 --> 00:18:58,548
 - Có ngon không?
 - Ừm, ngon.
 
-320
+311
 00:18:58,548 --> 00:19:03,521
 À, cái này cũng ngon này. Đây.
 
-321
+312
 00:19:03,521 --> 00:19:04,771
 À, cái này cũng ngon này. Đây.
 
-322
+313
 00:19:04,771 --> 00:19:08,252
-- Em chẳng thấy muốn ăn gì cả.
-- À…
+Em chẳng thấy muốn ăn gì cả.
 
-323
+314
 00:19:08,252 --> 00:19:09,521
 Này, đừng cố quá sức đấy. Sẽ đổ bệnh ra mất.
 
-324
+315
 00:19:09,521 --> 00:19:13,971
 Này, đừng cố quá sức đấy. Sẽ đổ bệnh ra mất.
 
-325
+316
 00:19:13,971 --> 00:19:15,521
 Em biết rồi mà.
 
-326
+317
 00:19:15,521 --> 00:19:16,370
 Em biết rồi mà.
 
-327
+318
 00:19:16,370 --> 00:19:21,521
 Đến kết quả khám sức khỏe định kỳ vừa rồi, anh còn sợ chẳng dám xem đây này.
 
-328
+319
 00:19:21,521 --> 00:19:21,904
 Đến kết quả khám sức khỏe định kỳ vừa rồi, anh còn sợ chẳng dám xem đây này.
 
-329
+320
 00:19:21,904 --> 00:19:24,774
 Ừ, cũng đến cái tuổi như thế rồi mà. Nhỉ.
 
-330
+321
 00:19:24,774 --> 00:19:27,521
 Em biết anh đang phải gánh nhiều vụ việc, nhưng cứ làm theo nhịp của mình thôi.
 
-331
+322
 00:19:27,521 --> 00:19:31,128
 Em biết anh đang phải gánh nhiều vụ việc, nhưng cứ làm theo nhịp của mình thôi.
 
-332
+323
 00:19:31,128 --> 00:19:33,521
 Ừm… nhưng dù sao thì, vụ quấy rối quyền lực của Yamagishi ấy…
 
-333
+324
 00:19:33,521 --> 00:19:35,816
 Ừm… nhưng dù sao thì, vụ quấy rối quyền lực của Yamagishi ấy…
 
-334
+325
 00:19:35,816 --> 00:19:38,685
 - …cũng phải đẩy nhanh nhiều việc nữa…
 - Ừ.
 
-335
+326
 00:19:38,685 --> 00:19:39,521
 Nói vậy chứ cũng chẳng phải chuyện gì to tát đâu.
 
-336
+327
 00:19:39,521 --> 00:19:42,616
 Nói vậy chứ cũng chẳng phải chuyện gì to tát đâu.
 
-337
+328
 00:19:42,616 --> 00:19:45,521
 Yamagishi nó chỉ đang bị như thế thôi. Vẫn nằm trong phạm vi công việc cả.
 
-338
+329
 00:19:45,521 --> 00:19:47,370
 Yamagishi nó chỉ đang bị như thế thôi. Vẫn nằm trong phạm vi công việc cả.
 
-339
+330
 00:19:47,370 --> 00:19:50,690
 Nhưng chuyện đó đâu phải do anh quyết định.
 
-340
+331
 00:19:50,690 --> 00:19:51,521
 Ừ, anh biết là vậy, nhưng…
 
-341
+332
 00:19:51,521 --> 00:19:53,972
 Ừ, anh biết là vậy, nhưng…
 
-342
+333
 00:19:53,972 --> 00:19:57,521
 - Giờ tình hình thế nào rồi?
 - Thì cũng chẳng thế nào cả.
 
-343
+334
 00:19:57,521 --> 00:19:58,072
 - Giờ tình hình thế nào rồi?
 - Thì cũng chẳng thế nào cả.
 
-344
+335
 00:19:58,072 --> 00:20:02,922
 Chẳng qua chỉ là cô Saito đó đang một mình làm loạn, gây phiền phức đủ đường thôi.
 
-345
+336
 00:20:02,922 --> 00:20:03,521
 Được rồi. Phần còn lại cứ để phía em tiếp quản, cho nên…
 
-346
+337
 00:20:03,521 --> 00:20:07,346
 Được rồi. Phần còn lại cứ để phía em tiếp quản, cho nên…
 
-347
+338
 00:20:07,346 --> 00:20:09,521
 - Anh chỉ cần nộp bản báo cáo thôi.
 - Không, nói thật thì, nếu bây giờ Yamagishi bị kỷ luật thì…
 
-348
+339
 00:20:09,521 --> 00:20:13,299
 - Anh chỉ cần nộp bản báo cáo thôi.
 - Không, nói thật thì, nếu bây giờ Yamagishi bị kỷ luật thì…
 
-349
+340
 00:20:13,299 --> 00:20:15,521
 …ngay cả Dự án LUKIS cũng chẳng biết sẽ đi về đâu nữa…
 
-350
+341
 00:20:15,521 --> 00:20:17,966
 …ngay cả Dự án LUKIS cũng chẳng biết sẽ đi về đâu nữa…
 
-351
+342
 00:20:17,966 --> 00:20:20,251
 Cũng có khả năng đưa vụ việc tới chỗ hòa giải được mà.
 
-352
+343
 00:20:20,251 --> 00:20:21,521
 Nhưng mà, phía Terada thì lại không liên lạc được.
 
-353
+344
 00:20:21,521 --> 00:20:25,135
 Nhưng mà, phía Terada thì lại không liên lạc được.
 
-354
+345
 00:20:25,135 --> 00:20:27,521
 - Dù sao thì cứ trì hoãn mãi là không ổn đâu.
 - Em cũng phải nghĩ cho hoàn cảnh của anh chứ.
 
-355
+346
 00:20:27,521 --> 00:20:32,240
 - Dù sao thì cứ trì hoãn mãi là không ổn đâu.
 - Em cũng phải nghĩ cho hoàn cảnh của anh chứ.
 
-356
+347
 00:20:39,076 --> 00:20:39,521
 Này, khoan đã! Đừng mang cái đó đi chứ…
 
-357
+348
 00:20:39,521 --> 00:20:42,907
 Này, khoan đã! Đừng mang cái đó đi chứ…
 
-358
+349
 00:20:42,907 --> 00:20:45,521
 - Anh cứ tưởng em không ăn nữa chứ.
 - Em ăn chứ! Ăn từ từ thôi.
 
-359
+350
 00:20:45,521 --> 00:20:48,262
 - Anh cứ tưởng em không ăn nữa chứ.
 - Em ăn chứ! Ăn từ từ thôi.
 
-360
+351
 00:20:48,262 --> 00:20:50,962
 Rồi rồi, anh biết rồi.
 
-361
+352
 00:21:03,984 --> 00:21:05,953
 Trong những trao đổi thuộc công việc…
 
-362
+353
 00:21:05,953 --> 00:21:09,521
 …thì thứ gì dễ được công nhận là bằng chứng quấy rối quyền lực nhất?
 
-363
+354
 00:21:09,521 --> 00:21:09,753
 …thì thứ gì dễ được công nhận là bằng chứng quấy rối quyền lực nhất?
 
-364
+355
 00:21:13,673 --> 00:21:15,521
 Cụ thể là những thứ gì?
 
-365
+356
 00:21:15,521 --> 00:21:17,252
 Cụ thể là những thứ gì?
 
-366
+357
 00:21:17,252 --> 00:21:21,521
 - Em vừa nói gì thế?
 - Không, không có gì đâu.
 
-367
+358
 00:21:21,521 --> 00:21:21,622
 - Em vừa nói gì thế?
 - Không, không có gì đâu.
 
-368
+359
 00:21:21,622 --> 00:21:24,958
 À đúng rồi, cuối tuần này em định làm gì?
 
-369
+360
 00:21:24,958 --> 00:21:27,242
 Ngủ.
 
-370
+361
 00:21:27,242 --> 00:21:27,521
 Vậy thì anh đi đạp xe đường dài được không? Đạp xe ấy.
 
-371
+362
 00:21:27,521 --> 00:21:31,367
 Vậy thì anh đi đạp xe đường dài được không? Đạp xe ấy.
 
-372
+363
 00:21:31,367 --> 00:21:33,521
 Hả? Không được.
 
-373
+364
 00:21:33,521 --> 00:21:34,037
 Hả? Không được.
 
-374
+365
 00:21:34,037 --> 00:21:36,037
 Hả?
 
-375
+366
 00:21:37,565 --> 00:21:39,500
 Không được thật à?
 
-376
+367
 00:21:39,500 --> 00:21:39,521
 Đùa thôi, đùa thôi. Anh cứ đi đi.
 
-377
+368
 00:21:39,521 --> 00:21:43,200
 Đùa thôi, đùa thôi. Anh cứ đi đi.
 
-378
+369
 00:21:45,606 --> 00:21:47,756
 Ừ.
 
-379
+370
 00:21:52,672 --> 00:21:56,596
 Nhìn về thời đại VUCA đầy biến động, bất định và khó lường phía trước…
 
-380
+371
 00:21:56,596 --> 00:21:57,521
 …để đưa ra một tầm nhìn mới…
 
-381
+372
 00:21:57,521 --> 00:21:59,132
 …để đưa ra một tầm nhìn mới…
 
-382
+373
 00:21:59,132 --> 00:22:01,328
 Ồ ồ, thật thế hả mày…
 
-383
+374
 00:22:01,328 --> 00:22:03,521
 Cứ làm từng cái một thế này thì 100 năm cũng không xong đâu!
 
-384
+375
 00:22:03,521 --> 00:22:05,182
 Cứ làm từng cái một thế này thì 100 năm cũng không xong đâu!
 
-385
+376
 00:22:05,182 --> 00:22:07,667
 - Xin lỗi anh ạ.
 - Tao xin mày đấy, cái ghế của mày…
 
-386
+377
 00:22:07,667 --> 00:22:09,521
 …nhường cho AI đi được không? Cái thứ này, 3 giây là xong.
 
-387
+378
 00:22:09,521 --> 00:22:12,696
 …nhường cho AI đi được không? Cái thứ này, 3 giây là xong.
 
-388
+379
 00:22:12,696 --> 00:22:15,521
 - Tránh ra!
 - Vâng. Á!
 
-389
+380
 00:22:15,521 --> 00:22:16,396
 - Tránh ra!
 - Vâng. Á!
 
-390
+381
 00:22:18,617 --> 00:22:21,103
 Yamagishi, tôi nói chuyện với cậu một chút được không?
 
-391
+382
 00:22:21,103 --> 00:22:21,521
 - Không không, nhưng cái này…
 - Sắp xong ngay đây ạ.
 
-392
+383
 00:22:21,521 --> 00:22:23,903
 - Không không, nhưng cái này…
 - Sắp xong ngay đây ạ.
 
-393
+384
 00:22:25,670 --> 00:22:27,521
 - Làm cho xong đi đấy.
 - Vâng.
 
-394
+385
 00:22:27,521 --> 00:22:28,370
 - Làm cho xong đi đấy.
 - Vâng.
 
-395
+386
 00:22:34,026 --> 00:22:38,526
 Cậu có tự ý thức được rằng mình là nhân tố cốt lõi của dự án này không?
 
-396
+387
 00:22:41,220 --> 00:22:43,722
 Vâng… thì cũng có ạ.
 
-397
+388
 00:22:43,722 --> 00:22:45,521
 Thật lòng mà nói, đúng là như vậy. Cậu là một chiến lực vô cùng lớn của chúng ta.
 
-398
+389
 00:22:45,521 --> 00:22:49,431
 Thật lòng mà nói, đúng là như vậy. Cậu là một chiến lực vô cùng lớn của chúng ta.
 
-399
+390
 00:22:49,431 --> 00:22:51,521
 Nhưng những lời nói và hành động như vừa nãy thì hãy dừng lại.
 
-400
+391
 00:22:51,521 --> 00:22:54,231
 Nhưng những lời nói và hành động như vừa nãy thì hãy dừng lại.
 
-401
+392
 00:22:55,955 --> 00:22:57,521
 - Ý chị là… kiểu như quấy rối quyền lực ạ?
 - Ừ.
 
-402
+393
 00:22:57,521 --> 00:23:00,293
 - Ý chị là… kiểu như quấy rối quyền lực ạ?
 - Ừ.
 
-403
+394
 00:23:00,293 --> 00:23:03,521
 - Tôi chỉ làm những việc hiển nhiên, trong phạm vi cần thiết cho công việc thôi…
 - Đã vượt quá phạm vi rồi.
 
-404
+395
 00:23:03,521 --> 00:23:05,844
 - Tôi chỉ làm những việc hiển nhiên, trong phạm vi cần thiết cho công việc thôi…
 - Đã vượt quá phạm vi rồi.
 
-405
+396
 00:23:05,844 --> 00:23:09,521
 Đó là cách nhìn của tôi.
 
-406
+397
 00:23:09,521 --> 00:23:09,530
 Đó là cách nhìn của tôi.
 
-407
+398
 00:23:09,530 --> 00:23:15,172
 Và, cậu đã dồn bao nhiêu công sức cho dự án này từ trước đến nay…
 
-408
+399
 00:23:15,172 --> 00:23:15,521
 - …chắc không cần tôi phải nói nữa, đúng không?
 - Vâng.
 
-409
+400
 00:23:15,521 --> 00:23:20,110
 - …chắc không cần tôi phải nói nữa, đúng không?
 - Vâng.
 
-410
+401
 00:23:20,110 --> 00:23:21,521
 Lúc này tôi không muốn để lộ bất kỳ sơ hở nào. Nghĩa là, đây không còn là vấn đề của riêng mình cậu nữa.
 
-411
+402
 00:23:21,521 --> 00:23:26,910
 Lúc này tôi không muốn để lộ bất kỳ sơ hở nào. Nghĩa là, đây không còn là vấn đề của riêng mình cậu nữa.
 
-412
+403
 00:23:30,701 --> 00:23:33,521
 Tôi hiểu rồi ạ.
 
-413
+404
 00:23:33,521 --> 00:23:33,857
 Tôi hiểu rồi ạ.
 
-414
+405
 00:23:33,857 --> 00:23:38,157
 Trong công ty cũng có những kẻ chỉ chực chờ bắt lỗi người khác đấy.
 
-415
+406
 00:23:41,583 --> 00:23:44,570
 Vậy thì, chúng ta phải làm sao đây?
 
-416
+407
 00:23:44,570 --> 00:23:45,521
 Hửm? Ý chị nói "làm sao" là sao ạ?
 
-417
+408
 00:23:45,521 --> 00:23:48,244
 Hửm? Ý chị nói "làm sao" là sao ạ?
 
-418
+409
 00:23:48,244 --> 00:23:51,521
 Tôi chỉ muốn cậu đừng để người ta bắt được lỗi thôi.
 
-419
+410
 00:23:51,521 --> 00:23:51,863
 Tôi chỉ muốn cậu đừng để người ta bắt được lỗi thôi.
 
-420
+411
 00:23:51,863 --> 00:23:57,521
 Những thứ rác rưởi như vậy, phải dọn dẹp cho sạch sẽ đi.
 
-421
+412
 00:23:57,521 --> 00:24:00,534
 Những thứ rác rưởi như vậy, phải dọn dẹp cho sạch sẽ đi.
 
-422
+413
 00:24:00,534 --> 00:24:03,521
 Cứ nghĩ là mọi người đều đang nhìn vào đấy. Cả cậu, lẫn tất cả các thiết bị được cấp phát nữa.
 
-423
+414
 00:24:03,521 --> 00:24:06,831
 Cứ nghĩ là mọi người đều đang nhìn vào đấy. Cả cậu, lẫn tất cả các thiết bị được cấp phát nữa.
 
-424
+415
 00:24:06,831 --> 00:24:08,831
 Hả?
 
-425
+416
 00:24:12,354 --> 00:24:15,521
 À… vâng.
 
-426
+417
 00:24:15,521 --> 00:24:16,083
 À… vâng.
 
-427
+418
 00:24:16,083 --> 00:24:20,783
 - Ngay bây giờ đấy.
 - Không, nhưng mà… hôm nay thì…
 - Ngay bây giờ.
 
-428
+419
 00:24:28,376 --> 00:24:31,675
 Chuyện này, tức là…
 
-429
+420
 00:24:34,561 --> 00:24:38,201
 Chuyện này có liên quan đến việc Terada đang nghỉ làm không ạ?
 
-430
+421
 00:24:38,201 --> 00:24:39,521
 - Sao cậu lại hỏi vậy?
 - À, không…
 
-431
+422
 00:24:39,521 --> 00:24:41,244
 - Sao cậu lại hỏi vậy?
 - À, không…
 
-432
+423
 00:24:41,244 --> 00:24:45,521
 Tôi cũng không rõ nữa, chỉ là thằng đó chẳng thấy đến công ty gì cả.
 
-433
+424
 00:24:45,521 --> 00:24:46,544
 Tôi cũng không rõ nữa, chỉ là thằng đó chẳng thấy đến công ty gì cả.
 
-434
+425
 00:24:51,656 --> 00:24:57,107
 Nếu cậu nghĩ là có liên quan, thì càng phải dọn dẹp cho sạch sẽ đấy.
 
-435
+426
 00:24:57,107 --> 00:24:57,521
 - Càng phải…
 - Đúng vậy.
 
-436
+427
 00:24:57,521 --> 00:25:00,978
 - Càng phải…
 - Đúng vậy.
 
-437
+428
 00:25:00,978 --> 00:25:03,521
 Cậu thử đặt tay lên ngực mà nghĩ lại một chút, chắc sẽ hiểu thôi, đúng không?
 
-438
+429
 00:25:03,521 --> 00:25:06,778
 Cậu thử đặt tay lên ngực mà nghĩ lại một chút, chắc sẽ hiểu thôi, đúng không?
 
-439
+430
 00:25:12,144 --> 00:25:15,497
 À, sau đó tôi cũng sẽ kiểm tra lại, nên cứ thế mà làm.
 
-440
+431
 00:25:15,497 --> 00:25:15,521
 Hả? Chuyện đó thì… đúng là xâm phạm quyền riêng tư rồi ạ…
 
-441
+432
 00:25:15,521 --> 00:25:18,066
 Hả? Chuyện đó thì… đúng là xâm phạm quyền riêng tư rồi ạ…
 
-442
+433
 00:25:18,066 --> 00:25:21,521
 Đừng hiểu lầm. Việc này là để bảo vệ cậu đấy.
 
-443
+434
 00:25:21,521 --> 00:25:23,766
 Đừng hiểu lầm. Việc này là để bảo vệ cậu đấy.
 
-444
+435
 00:25:30,622 --> 00:25:33,521
 Tôi hiểu rồi ạ. Tôi sẽ làm ngay.
 
-445
+436
 00:25:33,521 --> 00:25:35,177
 Tôi hiểu rồi ạ. Tôi sẽ làm ngay.
 
-446
+437
 00:26:07,908 --> 00:26:09,521
 - Chị ơi!
 - Sao thế?
 
-447
+438
 00:26:09,521 --> 00:26:10,293
 - Chị ơi!
 - Sao thế?
 
-448
+439
 00:26:10,293 --> 00:26:12,522
 Chị Miyaki Eriko ở Ban Thiết kế Doanh nghiệp, với lại…
 
-449
+440
 00:26:12,522 --> 00:26:15,521
 …anh Shoji Masanori ở phòng Tuân thủ ấy, hai người họ là vợ chồng ạ?
 
-450
+441
 00:26:15,521 --> 00:26:15,842
 …anh Shoji Masanori ở phòng Tuân thủ ấy, hai người họ là vợ chồng ạ?
 
-451
+442
 00:26:15,842 --> 00:26:18,786
 Hửm? Cái nào cơ?
 
-452
+443
 00:26:18,786 --> 00:26:21,521
 À, đúng đúng. Họ của anh ấy viết là "Tokai-bayashi" mà đọc là "Shoji" ấy ạ.
 
-453
+444
 00:26:21,521 --> 00:26:22,923
 À, đúng đúng. Họ của anh ấy viết là "Tokai-bayashi" mà đọc là "Shoji" ấy ạ.
 
-454
+445
 00:26:22,923 --> 00:26:26,123
 Họ thời con gái của chị Eriko là Miyaki đấy.
 
-455
+446
 00:26:34,467 --> 00:26:38,020
 Cuộc họp gì vậy chứ?
 
-456
+447
 00:26:38,020 --> 00:26:39,521
 - Nhanh thật đấy nhỉ.
 - Thật là phí thời gian.
 
-457
+448
 00:26:39,521 --> 00:26:41,667
 - Nhanh thật đấy nhỉ.
 - Thật là phí thời gian.
 
-458
+449
 00:26:41,667 --> 00:26:45,521
 Có thời gian mà do dự, thì thà hành động ngay đi còn hơn. …Thật tình.
 
-459
+450
 00:26:45,521 --> 00:26:47,055
 Có thời gian mà do dự, thì thà hành động ngay đi còn hơn. …Thật tình.
 
-460
+451
 00:27:10,488 --> 00:27:12,983
 Cô lấy được nó bằng cách nào vậy?
 
-461
+452
 00:27:12,983 --> 00:27:15,521
 Cũng phải vất vả đủ đường đấy.
 
-462
+453
 00:27:15,521 --> 00:27:15,683
 Cũng phải vất vả đủ đường đấy.
 
-463
+454
 00:27:17,913 --> 00:27:21,521
 Tôi sẽ sao chép vào cái này. Đây, chị cầm lấy.
 
-464
+455
 00:27:21,521 --> 00:27:22,103
 Tôi sẽ sao chép vào cái này. Đây, chị cầm lấy.
 
-465
+456
 00:27:22,103 --> 00:27:26,373
 Thôi được, việc thu thập bằng chứng tạm thời kết thúc ở đây.
 
-466
+457
 00:27:26,373 --> 00:27:27,521
 Nếu có thêm thứ gì mới, thì để lúc đó tính tiếp.
 
-467
+458
 00:27:27,521 --> 00:27:30,877
 Nếu có thêm thứ gì mới, thì để lúc đó tính tiếp.
 
-468
+459
 00:27:30,877 --> 00:27:33,521
 Yamagishi… cậu ta không xóa dữ liệu gì đâu nhỉ?
 
-469
+460
 00:27:33,521 --> 00:27:35,177
 Yamagishi… cậu ta không xóa dữ liệu gì đâu nhỉ?
 
-470
+461
 00:27:38,197 --> 00:27:39,521
 Ừm… tôi mang đến bất ngờ thế này, chắc là không đâu.
 
-471
+462
 00:27:39,521 --> 00:27:45,010
 Ừm… tôi mang đến bất ngờ thế này, chắc là không đâu.
 
-472
+463
 00:27:45,010 --> 00:27:45,521
 Hình như phòng Tuân thủ cũng đang hành động rồi đấy.
 
-473
+464
 00:27:45,521 --> 00:27:49,231
 Hình như phòng Tuân thủ cũng đang hành động rồi đấy.
 
-474
+465
 00:27:49,231 --> 00:27:51,521
 Gì cơ?
 
-475
+466
 00:27:51,521 --> 00:27:52,253
 Gì cơ?
 
-476
+467
 00:27:52,253 --> 00:27:57,521
 Không… họ hành động theo kiểu gì cơ?
 
-477
+468
 00:27:57,521 --> 00:27:58,107
 Không… họ hành động theo kiểu gì cơ?
 
-478
+469
 00:27:58,107 --> 00:28:03,521
 Tôi cũng không rõ chi tiết, nhưng… nghe nói họ sẽ gấp rút phỏng vấn những người có liên quan.
 
-479
+470
 00:28:03,521 --> 00:28:05,765
 Tôi cũng không rõ chi tiết, nhưng… nghe nói họ sẽ gấp rút phỏng vấn những người có liên quan.
 
-480
-00:28:05,765 --> 00:28:08,065
-Hừm…
-
-481
+471
 00:28:10,144 --> 00:28:15,521
 Liệu có chuyện gây áp lực, hay cản trở gì xen vào đó không nhỉ?
 
-482
+472
 00:28:15,521 --> 00:28:18,879
 Liệu có chuyện gây áp lực, hay cản trở gì xen vào đó không nhỉ?
 
-483
+473
 00:28:18,879 --> 00:28:21,521
 Có thì gay go đấy! Ha ha.
 
-484
+474
 00:28:21,521 --> 00:28:22,485
 Có thì gay go đấy! Ha ha.
 
-485
+475
 00:28:22,485 --> 00:28:25,785
 - Đúng không nào?
 - Ừ.
 
-486
+476
 00:28:58,536 --> 00:29:01,401
 Không được đâu, thời buổi này mà xem trộm điện thoại của người khác là…
 
-487
+477
 00:29:01,401 --> 00:29:03,319
 …vi phạm quy định tuân thủ đấy.
 
-488
+478
 00:29:03,319 --> 00:29:03,521
 Cho xem một tấm thôi mà.
 
-489
+479
 00:29:03,521 --> 00:29:05,621
 Cho xem một tấm thôi mà.
 
-490
+480
 00:29:05,621 --> 00:29:09,521
 - Hả…
 - Thôi được, vậy thì…
 
-491
+481
 00:29:09,521 --> 00:29:11,316
 - Hả…
 - Thôi được, vậy thì…
 
-492
+482
 00:29:11,316 --> 00:29:15,521
 Ồ… À, phần miệng giống hệt luôn nhỉ.
 
-493
+483
 00:29:15,521 --> 00:29:18,506
 Ồ… À, phần miệng giống hệt luôn nhỉ.
 
-494
+484
 00:29:18,506 --> 00:29:21,075
 Ôi, dễ thương quá. Cháu được 1 tuổi rồi nhỉ?
 
-495
+485
 00:29:21,075 --> 00:29:21,521
 15 tháng rồi đấy.
 
-496
+486
 00:29:21,521 --> 00:29:23,427
 15 tháng rồi đấy.
 
-497
+487
 00:29:23,427 --> 00:29:26,721
 Cái miệng thì giống vợ tôi, còn đôi mắt thì giống tôi.
 
-498
+488
 00:29:26,721 --> 00:29:27,521
 - Thật không?
 - À… đúng là có nét giống thật.
 
-499
+489
 00:29:27,521 --> 00:29:31,021
 - Thật không?
 - À… đúng là có nét giống thật.
 
-500
+490
 00:29:34,816 --> 00:29:39,521
 Người ta gọi đây là "thời đại của sự bất an", khi chẳng thể nhìn thấy tương lai phía trước. Rốt cuộc, điều gì khiến chúng ta bất an đến thế?
 
-501
+491
 00:29:39,521 --> 00:29:42,116
 Người ta gọi đây là "thời đại của sự bất an", khi chẳng thể nhìn thấy tương lai phía trước. Rốt cuộc, điều gì khiến chúng ta bất an đến thế?
 
-502
+492
 00:29:44,464 --> 00:29:45,521
 Những lẽ thường cứ liên tục thay đổi? Hay một tương lai mà chẳng ai chịu trách nhiệm?
 
-503
+493
 00:29:45,521 --> 00:29:50,041
 Những lẽ thường cứ liên tục thay đổi? Hay một tương lai mà chẳng ai chịu trách nhiệm?
 
-504
+494
 00:29:50,041 --> 00:29:51,521
 Nghĩ kỹ lại, câu trả lời thật đơn giản.
 
-505
+495
 00:29:51,521 --> 00:29:54,661
 Nghĩ kỹ lại, câu trả lời thật đơn giản.
 
-506
+496
 00:29:54,661 --> 00:29:57,521
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-507
+497
 00:29:57,521 --> 00:30:01,008
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-508
+498
 00:30:37,608 --> 00:30:39,521
 Anh Yamagishi, hay là dùng đồ uống có cồn thì tốt hơn nhỉ?
 
-509
+499
 00:30:39,521 --> 00:30:40,344
 Anh Yamagishi, hay là dùng đồ uống có cồn thì tốt hơn nhỉ?
 
-510
+500
 00:30:40,344 --> 00:30:43,428
 Không đâu, chắc chắn là ổn thôi ạ.
 
-511
+501
 00:30:43,428 --> 00:30:45,396
 Mà nếu có ai phàn nàn gì, tôi sẽ đứng ra chịu thay.
 
-512
+502
 00:30:45,396 --> 00:30:45,521
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-513
+503
 00:30:45,521 --> 00:30:49,935
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-514
+504
 00:30:49,935 --> 00:30:51,521
 - Và, tuyệt đối không được ngoảnh mặt làm ngơ…
 - Chị Miyaki, mời chị lối này ạ.
 
-515
+505
 00:30:51,521 --> 00:30:53,513
 - Và, tuyệt đối không được ngoảnh mặt làm ngơ…
 - Chị Miyaki, mời chị lối này ạ.
 
-516
+506
 00:30:53,513 --> 00:30:56,213
 Hãy cải thiện hành động của chính mình.
 
-517
+507
 00:30:58,141 --> 00:31:01,672
 Xin cảm ơn quý vị đã đến tham dự buổi lễ hôm nay.
 
-518
+508
 00:31:01,672 --> 00:31:03,521
 Hôm nay, chúng tôi đã chính thức phát đi thông cáo IR…
 
-519
+509
 00:31:03,521 --> 00:31:04,558
 Hôm nay, chúng tôi đã chính thức phát đi thông cáo IR…
 
-520
+510
 00:31:04,558 --> 00:31:08,375
 …về chương trình Chuyển đổi Bền vững mà công ty chúng tôi đang triển khai…
 
-521
+511
 00:31:08,375 --> 00:31:09,521
 …xin mời người phụ trách lên trình bày chi tiết.
 
-522
+512
 00:31:09,521 --> 00:31:11,575
 …xin mời người phụ trách lên trình bày chi tiết.
 
-523
+513
 00:31:19,545 --> 00:31:21,521
 Tôi là Miyaki, thuộc Ban Thiết kế Doanh nghiệp.
 
-524
+514
 00:31:21,521 --> 00:31:22,180
 Tôi là Miyaki, thuộc Ban Thiết kế Doanh nghiệp.
 
-525
+515
 00:31:22,180 --> 00:31:27,410
 Xin chân thành cảm ơn quý vị đã dành thời gian quý báu đến tham dự.
 
-526
+516
 00:31:27,410 --> 00:31:27,521
 Kể từ hôm nay, chúng tôi chính thức đưa vào vận hành…
 
-527
+517
 00:31:27,521 --> 00:31:31,501
 Kể từ hôm nay, chúng tôi chính thức đưa vào vận hành…
 
-528
+518
 00:31:31,501 --> 00:31:33,521
 …Dự án SX: LUKIS.
 
-529
+519
 00:31:33,521 --> 00:31:34,420
 …Dự án SX: LUKIS.
 
-530
+520
 00:31:34,420 --> 00:31:37,553
 Với chương trình này — cái tên mang nghĩa "ánh sáng" trong tiếng Latin…
 
-531
+521
 00:31:37,553 --> 00:31:39,521
 …kể từ nay, công ty chúng tôi sẽ tập trung toàn lực vào việc kiến tạo một tương lai bền vững.
 
-532
+522
 00:31:39,521 --> 00:31:44,590
 …kể từ nay, công ty chúng tôi sẽ tập trung toàn lực vào việc kiến tạo một tương lai bền vững.
 
-533
+523
 00:31:44,590 --> 00:31:45,521
 Điều mà LUKIS thách thức không chỉ đơn thuần là các biện pháp đối phó với môi trường.
 
-534
+524
 00:31:45,521 --> 00:31:49,258
 Điều mà LUKIS thách thức không chỉ đơn thuần là các biện pháp đối phó với môi trường.
 
-535
+525
 00:31:49,258 --> 00:31:51,521
 Đây có thể gọi là một dự án mang tính "tấn công": nâng cao giá trị doanh nghiệp thông qua việc "cải thiện" môi trường.
 
-536
+526
 00:31:51,521 --> 00:31:56,596
 Đây có thể gọi là một dự án mang tính "tấn công": nâng cao giá trị doanh nghiệp thông qua việc "cải thiện" môi trường.
 
-537
+527
 00:31:56,596 --> 00:31:57,521
 Chúng tôi sẽ triển khai ba kế hoạch hành động.
 
-538
+528
 00:31:57,521 --> 00:32:00,900
 Chúng tôi sẽ triển khai ba kế hoạch hành động.
 
-539
+529
 00:32:00,900 --> 00:32:03,521
 Việc đầu tiên cần làm là trực quan hóa hiện trạng.
 
-540
+530
 00:32:03,521 --> 00:32:04,683
 Việc đầu tiên cần làm là trực quan hóa hiện trạng.
 
-541
+531
 00:32:04,683 --> 00:32:09,521
 Đo lường gần như theo thời gian thực mức tác động môi trường phát sinh qua chuỗi cung ứng, và…
 
-542
+532
 00:32:09,521 --> 00:32:10,184
 Đo lường gần như theo thời gian thực mức tác động môi trường phát sinh qua chuỗi cung ứng, và…
 
-543
+533
 00:32:10,184 --> 00:32:12,683
 …bằng một chỉ số độc quyền của riêng chúng tôi…
 
-544
+534
 00:32:12,683 --> 00:32:15,521
 À… xin lỗi quý vị.
 
-545
+535
 00:32:15,521 --> 00:32:17,246
 À… xin lỗi quý vị.
 
-546
+536
 00:32:17,246 --> 00:32:21,521
 …chúng tôi sẽ ghi chép lại dưới dạng chỉ số SEM, chỉ số độc quyền của công ty.
 
-547
+537
 00:32:21,521 --> 00:32:22,825
 …chúng tôi sẽ ghi chép lại dưới dạng chỉ số SEM, chỉ số độc quyền của công ty.
 
-548
+538
 00:32:22,825 --> 00:32:27,521
 Tiếp theo, đối với các cơ sở có chỉ số SEM cao…
 
-549
+539
 00:32:27,521 --> 00:32:30,410
 Tiếp theo, đối với các cơ sở có chỉ số SEM cao…
 
-550
+540
 00:32:30,410 --> 00:32:33,521
 …chúng tôi sẽ đề nghị họ thực hiện kế hoạch cải thiện hành động do LUKIS đề xuất.
 
-551
+541
 00:32:33,521 --> 00:32:35,846
 …chúng tôi sẽ đề nghị họ thực hiện kế hoạch cải thiện hành động do LUKIS đề xuất.
 
-552
+542
 00:32:35,846 --> 00:32:39,521
 À, tôi quên mất một điều.
 
-553
+543
 00:32:39,521 --> 00:32:39,895
 À, tôi quên mất một điều.
 
-554
+544
 00:32:39,895 --> 00:32:42,524
 Xin phép quý vị một chút, ừm…
 
-555
+545
 00:32:42,524 --> 00:32:45,521
 Cho phép tôi rẽ ngang một chút, theo cách không gây thêm gánh nặng cho môi trường nhé.
 
-556
+546
 00:32:45,521 --> 00:32:46,746
 Cho phép tôi rẽ ngang một chút, theo cách không gây thêm gánh nặng cho môi trường nhé.
 
-557
+547
 00:32:46,746 --> 00:32:51,168
 Đây là người hùng đứng đằng sau dự án lần này.
 
-558
+548
 00:32:51,168 --> 00:32:51,521
 Xin giới thiệu nhân viên của công ty chúng tôi, anh Yamagishi Hikaru. Mời anh lên phía trước!
 
-559
+549
 00:32:51,521 --> 00:32:57,521
 Xin giới thiệu nhân viên của công ty chúng tôi, anh Yamagishi Hikaru. Mời anh lên phía trước!
 
-560
+550
 00:32:57,521 --> 00:32:57,958
 Xin giới thiệu nhân viên của công ty chúng tôi, anh Yamagishi Hikaru. Mời anh lên phía trước!
 
-561
+551
 00:32:57,958 --> 00:33:01,344
 - Tôi á?
 - Xin quý vị cho một tràng pháo tay để chào đón anh ấy.
 
-562
+552
 00:33:06,858 --> 00:33:08,776
 Xin lỗi vì đột ngột nhé.
 
-563
+553
 00:33:08,776 --> 00:33:09,521
 Không hề quá lời khi nói rằng chính anh ấy là người đã xây dựng nên hệ thống này.
 
-564
+554
 00:33:09,521 --> 00:33:13,194
 Không hề quá lời khi nói rằng chính anh ấy là người đã xây dựng nên hệ thống này.
 
-565
+555
 00:33:13,194 --> 00:33:15,521
 Đây là anh Yamagishi Hikaru. Xin anh phát biểu đôi lời.
 
-566
+556
 00:33:15,521 --> 00:33:16,143
 Đây là anh Yamagishi Hikaru. Xin anh phát biểu đôi lời.
 
-567
+557
 00:33:20,113 --> 00:33:21,521
 Ừm… nói gì bây giờ nhỉ? Xin lỗi, việc này đột ngột quá.
 
-568
+558
 00:33:21,521 --> 00:33:25,281
 Ừm… nói gì bây giờ nhỉ? Xin lỗi, việc này đột ngột quá.
 
-569
+559
 00:33:25,281 --> 00:33:27,521
 Ừm, thì… tôi rất lấy làm vinh dự.
 
-570
+560
 00:33:27,521 --> 00:33:29,270
 Ừm, thì… tôi rất lấy làm vinh dự.
 
-571
+561
 00:33:29,270 --> 00:33:33,521
 Ừm, sáng nay xem mục tử vi trên TV, tôi thuộc cung Bọ Cạp…
 
-572
+562
 00:33:33,521 --> 00:33:34,493
 Ừm, sáng nay xem mục tử vi trên TV, tôi thuộc cung Bọ Cạp…
 
-573
+563
 00:33:34,493 --> 00:33:39,042
 …người ta phán rằng hôm nay một thay đổi lớn sẽ đến với tôi…
 
-574
+564
 00:33:39,042 --> 00:33:39,521
 Nhưng thật lòng mà nói, dự án này…
 
-575
+565
 00:33:39,521 --> 00:33:41,505
 Nhưng thật lòng mà nói, dự án này…
 
-576
+566
 00:33:41,505 --> 00:33:44,875
 …chúng tôi hy vọng nó sẽ tạo nên một thay đổi lớn đối với môi trường toàn cầu.
 
-577
+567
 00:33:44,875 --> 00:33:45,521
 Rất mong tiếp tục nhận được sự ủng hộ của quý vị.
 
-578
+568
 00:33:45,521 --> 00:33:47,545
 Rất mong tiếp tục nhận được sự ủng hộ của quý vị.
 
-579
+569
 00:33:51,176 --> 00:33:51,521
 Vậy thì, cùng với anh Yamagishi…
 
-580
+570
 00:33:51,521 --> 00:33:54,496
 Vậy thì, cùng với anh Yamagishi…
 
-581
+571
 00:33:54,496 --> 00:33:57,521
 …từ đây, tôi xin trình bày về cách LUKIS thúc đẩy việc cải thiện hành động của nhân viên…
 
-582
+572
 00:33:57,521 --> 00:33:59,283
 …từ đây, tôi xin trình bày về cách LUKIS thúc đẩy việc cải thiện hành động của nhân viên…
 
-583
+573
 00:33:59,283 --> 00:34:02,583
 …tôi sẽ giải thích một cách cụ thể.
 
-584
+574
 00:34:20,658 --> 00:34:21,521
 Người ta gọi đây là "thời đại của sự bất an", khi chẳng thể nhìn thấy tương lai phía trước. Rốt cuộc, điều gì khiến chúng ta bất an đến thế?
 
-585
+575
 00:34:21,521 --> 00:34:26,591
 Người ta gọi đây là "thời đại của sự bất an", khi chẳng thể nhìn thấy tương lai phía trước. Rốt cuộc, điều gì khiến chúng ta bất an đến thế?
 
-586
+576
 00:34:26,591 --> 00:34:27,521
 Nghĩ kỹ lại, câu trả lời thật đơn giản.
 
-587
+577
 00:34:27,521 --> 00:34:30,228
 Nghĩ kỹ lại, câu trả lời thật đơn giản.
 
-588
+578
 00:34:30,228 --> 00:34:33,521
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-589
+579
 00:34:33,521 --> 00:34:35,337
 Vì không nhìn thấy, nên mới bất an. Vậy thì, hãy làm cho mọi thứ đều có thể nhìn thấy được.
 
-590
+580
 00:34:35,337 --> 00:34:39,521
 Và, tuyệt đối không ngoảnh mặt làm ngơ, hãy cải thiện hành động của mình.
 
-591
+581
 00:34:39,521 --> 00:34:40,538
 Và, tuyệt đối không ngoảnh mặt làm ngơ, hãy cải thiện hành động của mình.
 
-592
+582
 00:34:40,538 --> 00:34:44,051
 Đó chính là Dự án LUKIS.
 
-593
+583
 00:34:44,051 --> 00:34:45,521
 Xin hãy cùng chờ đón tương lai mà LUKIS sẽ soi rọi.
 
-594
+584
 00:34:45,521 --> 00:34:47,938
 Xin hãy cùng chờ đón tương lai mà LUKIS sẽ soi rọi.
 
-595
+585
 00:34:47,938 --> 00:34:51,521
 Xin chân thành cảm ơn quý vị đã lắng nghe.
 
-596
+586
 00:34:51,521 --> 00:34:52,000
 Xin chân thành cảm ơn quý vị đã lắng nghe.
 
-597
+587
 00:34:52,000 --> 00:34:57,159
 Vậy thì, tại hội trường này, chúng tôi có chuẩn bị sẵn đồ ăn nhẹ và thức uống cho quý vị…
 
-598
+588
 00:34:57,159 --> 00:34:57,521
 Thật là tuyệt vời.
 
-599
+589
 00:34:57,521 --> 00:35:00,729
 Thật là tuyệt vời.
 
-600
+590
 00:35:00,729 --> 00:35:03,521
 Cảm ơn anh rất nhiều. Cảm ơn anh.
 
-601
+591
 00:35:03,521 --> 00:35:03,831
 Cảm ơn anh rất nhiều. Cảm ơn anh.
 
-602
+592
 00:35:03,831 --> 00:35:06,830
 Tha cho tôi đi mà. Biết trước thì tôi đã chuẩn bị rồi.
 
-603
+593
 00:35:06,830 --> 00:35:09,521
 - Xin lỗi, xin lỗi nhé.
 - Anh đã vất vả rồi ạ. Vất vả rồi~
 
-604
+594
 00:35:09,521 --> 00:35:09,666
 - Xin lỗi, xin lỗi nhé.
 - Anh đã vất vả rồi ạ. Vất vả rồi~
 
-605
+595
 00:35:09,666 --> 00:35:12,315
 Thật sự mệt chết đi được~ Cuối cùng cũng được uống rồi~!
 
-606
+596
 00:35:12,315 --> 00:35:14,251
 - Miyaki, cô đang làm cái gì thế?
 - Hả?
 
-607
+597
 00:35:14,251 --> 00:35:15,521
-- Đây này, qua đây. Vụ giới thiệu hôm trước ấy.
-- À…
+Đây này, qua đây. Vụ giới thiệu hôm trước ấy.
 
-608
+598
 00:35:15,521 --> 00:35:17,551
-- Đây này, qua đây. Vụ giới thiệu hôm trước ấy.
-- À…
+Đây này, qua đây. Vụ giới thiệu hôm trước ấy.
 
-609
+599
 00:35:19,268 --> 00:35:21,521
 - Sẽ xong nhanh thôi.
 - Ừ.
 
-610
+600
 00:35:21,521 --> 00:35:21,768
 - Sẽ xong nhanh thôi.
 - Ừ.
 
-611
+601
 00:35:25,624 --> 00:35:27,521
 Này! Miyaki!
 
-612
+602
 00:35:27,521 --> 00:35:27,924
 Này! Miyaki!
 
-613
+603
 00:35:32,455 --> 00:35:33,521
 Giám đốc Kawasaki, tôi là Miyaki, người phụ trách dự án LUKIS.
 
-614
+604
 00:35:33,521 --> 00:35:35,842
 Giám đốc Kawasaki, tôi là Miyaki, người phụ trách dự án LUKIS.
 
-615
+605
 00:35:35,842 --> 00:35:39,521
 Đây là Giám đốc Kawasaki của công ty Vital Products.
 
-616
+606
 00:35:39,521 --> 00:35:39,877
 Đây là Giám đốc Kawasaki của công ty Vital Products.
 
-617
+607
 00:35:39,877 --> 00:35:42,857
 Được đích thân Giám đốc Kawasaki nhớ đến là điều tốt cho cô đấy, Miyaki.
 
-618
+608
 00:35:42,857 --> 00:35:44,776
 Không không, đâu có gì.
 
-619
+609
 00:35:44,776 --> 00:35:45,521
 Tôi là Miyaki. Hôm nay rất cảm ơn anh đã đến dự.
 
-620
+610
 00:35:45,521 --> 00:35:46,765
 Tôi là Miyaki. Hôm nay rất cảm ơn anh đã đến dự.
 
-621
+611
 00:35:46,765 --> 00:35:48,767
 Rất hân hạnh được gặp cô, tôi là Kawasaki.
 
-622
+612
 00:35:48,767 --> 00:35:51,521
 Ủa? À, khoan đã… Ủa? Ủa…?
 
-623
+613
 00:35:51,521 --> 00:35:53,366
 Ủa? À, khoan đã… Ủa? Ủa…?
 
-624
+614
 00:35:53,366 --> 00:35:55,351
 À, đây rồi, đây rồi.
 
-625
+615
 00:35:55,351 --> 00:35:57,521
 - Xin lỗi, tôi nói một chút được không ạ?
 - À… mời cô.
 
-626
+616
 00:35:57,521 --> 00:36:00,969
 - Xin lỗi, tôi nói một chút được không ạ?
 - À… mời cô.
 
-627
+617
 00:36:00,969 --> 00:36:03,521
 - Cái này, nếu chị không phiền thì…
 - À, cảm ơn cô.
 
-628
+618
 00:36:03,521 --> 00:36:04,289
 - Cái này, nếu chị không phiền thì…
 - À, cảm ơn cô.
 
-629
+619
 00:36:04,289 --> 00:36:09,022
 Câu chuyện của chị thật sự rất thú vị ạ. Cả bài phát biểu nữa.
 
-630
+620
 00:36:09,022 --> 00:36:09,521
 Cảm ơn cô. Mà nói thật, đó cũng chẳng phải bài phát biểu gì đâu…
 
-631
+621
 00:36:09,521 --> 00:36:14,327
 Cảm ơn cô. Mà nói thật, đó cũng chẳng phải bài phát biểu gì đâu…
 
-632
+622
 00:36:14,327 --> 00:36:15,521
 - Tôi thật sự thấy rất xấu hổ.
 - Không không…
 
-633
+623
 00:36:15,521 --> 00:36:16,886
 - Tôi thật sự thấy rất xấu hổ.
 - Không không…
 
-634
+624
 00:36:16,886 --> 00:36:21,109
 À… chị có biết tôi là ai không ạ?
 
-635
+625
 00:36:21,109 --> 00:36:21,521
 Ủa? Hình như tôi gặp ở đâu rồi… Không, xin lỗi cô.
 
-636
+626
 00:36:21,521 --> 00:36:27,409
 Ủa? Hình như tôi gặp ở đâu rồi… Không, xin lỗi cô.
 
-637
+627
 00:36:29,231 --> 00:36:32,352
 - Tiếng tăm của cô, tôi nghe đã lâu rồi.
 - Chắc là những lời đồn không mấy tốt đẹp nhỉ.
 
-638
+628
 00:36:32,352 --> 00:36:33,521
 Không đâu, người ta nói cô là người tuyệt vời, có năng lực thực thi rất cao.
 
-639
+629
 00:36:33,521 --> 00:36:35,988
 Không đâu, người ta nói cô là người tuyệt vời, có năng lực thực thi rất cao.
 
-640
+630
 00:36:35,988 --> 00:36:39,521
 Thật vinh hạnh. Nghe bài trình bày hôm nay, tôi càng thêm tin tưởng.
 
-641
+631
 00:36:39,521 --> 00:36:40,689
 Thật vinh hạnh. Nghe bài trình bày hôm nay, tôi càng thêm tin tưởng.
 
-642
+632
 00:36:40,689 --> 00:36:45,184
 Cảm ơn anh. Tôi có thể yên tâm mà tiến về phía trước rồi.
 
-643
+633
 00:36:45,184 --> 00:36:45,521
 Dù có ngã, tôi cũng là kiểu phụ nữ ngã về phía trước.
 
-644
+634
 00:36:45,521 --> 00:36:48,123
 Dù có ngã, tôi cũng là kiểu phụ nữ ngã về phía trước.
 
-645
+635
 00:36:48,123 --> 00:36:51,475
 Mà vốn dĩ tôi cũng chẳng ngã đâu. Tôi chỉ tiến về phía trước thôi.
 
-646
+636
 00:36:51,475 --> 00:36:51,521
 - Con nhà tôi khóc đêm dữ lắm.
 - À… ừ, đang đúng cái giai đoạn đó mà.
 
-647
+637
 00:36:51,521 --> 00:36:56,279
 - Con nhà tôi khóc đêm dữ lắm.
 - À… ừ, đang đúng cái giai đoạn đó mà.
 
-648
+638
 00:36:56,279 --> 00:36:57,521
 - Thế rôm sảy các thứ thì sao, có bị nhiều không?
 - Ừm, đúng là nhiều thật. À…
 
-649
+639
 00:36:57,521 --> 00:37:00,133
 - Thế rôm sảy các thứ thì sao, có bị nhiều không?
 - Ừm, đúng là nhiều thật. À…
 
-650
+640
 00:37:00,133 --> 00:37:02,961
 À, cho tôi xem ảnh một chút được không ạ?
 
-651
+641
 00:37:02,961 --> 00:37:03,521
 À… Thật sự là, khá là…
 
-652
+642
 00:37:03,521 --> 00:37:07,685
 À… Thật sự là, khá là…
 
-653
+643
 00:37:07,685 --> 00:37:09,521
 - Thôi, chúng tôi cũng sắp phải ra ngoài rồi.
 - Vâng, tôi hiểu rồi. Cảm ơn anh đã cho tôi được chào hỏi…
 
-654
+644
 00:37:09,521 --> 00:37:14,318
 - Thôi, chúng tôi cũng sắp phải ra ngoài rồi.
 - Vâng, tôi hiểu rồi. Cảm ơn anh đã cho tôi được chào hỏi…
 
-655
+645
 00:37:14,318 --> 00:37:15,521
 - Cảm ơn cô.
 - Không ạ, tôi mới là người phải cảm ơn.
 
-656
+646
 00:37:15,521 --> 00:37:16,316
 - Cảm ơn cô.
 - Không ạ, tôi mới là người phải cảm ơn.
 
-657
+647
 00:37:16,316 --> 00:37:18,702
 Sau này, rất mong tiếp tục nhận được sự giúp đỡ của anh.
 
-658
+648
 00:37:18,702 --> 00:37:21,521
 - Giám đốc Kawasaki!
 - Anh vất vả rồi.
 - Anh đã vất vả rồi ạ.
 
-659
+649
 00:37:21,521 --> 00:37:23,940
 - Giám đốc Kawasaki!
 - Anh vất vả rồi.
 - Anh đã vất vả rồi ạ.
 
-660
+650
 00:37:23,940 --> 00:37:27,521
 - Chỗ cổ này, cả phần lưng nữa…
 - Ôi~ dễ thương quá. Dễ thương quá đi~
 
-661
+651
 00:37:27,521 --> 00:37:29,072
 - Chỗ cổ này, cả phần lưng nữa…
 - Ôi~ dễ thương quá. Dễ thương quá đi~
 
-662
+652
 00:37:29,072 --> 00:37:31,025
 - Vị này là ai vậy?
 - À, chị Miyaki đấy.
 
-663
+653
 00:37:31,025 --> 00:37:33,344
 Đây là chị Shoji Ruri.
 
-664
+654
 00:37:33,344 --> 00:37:33,521
 Hả? À, xin lỗi… À, ừm…
 
-665
+655
 00:37:33,521 --> 00:37:36,676
 Hả? À, xin lỗi… À, ừm…
 
-666
+656
 00:37:36,676 --> 00:37:39,521
 Rất hân hạnh được gặp chị. Tôi là Shoji Ruri. Tôi thuộc Ban Quan hệ Công chúng.
 
-667
+657
 00:37:39,521 --> 00:37:42,634
 Rất hân hạnh được gặp chị. Tôi là Shoji Ruri. Tôi thuộc Ban Quan hệ Công chúng.
 
-668
+658
 00:37:42,634 --> 00:37:45,170
 Rất hân hạnh, tôi là Miyaki.
 
-669
+659
 00:37:45,170 --> 00:37:45,521
 Chị Shoji trước đây từng làm giáo viên mầm non đấy.
 
-670
+660
 00:37:45,521 --> 00:37:47,717
 Chị Shoji trước đây từng làm giáo viên mầm non đấy.
 
-671
+661
 00:37:47,717 --> 00:37:49,669
 Hả? Hả?
 
-672
+662
 00:37:49,669 --> 00:37:51,521
 Ủa? "Shoji" thì hình như…
 
-673
+663
 00:37:51,521 --> 00:37:53,255
 Ủa? "Shoji" thì hình như…
 
-674
+664
 00:37:53,255 --> 00:37:57,071
 À, chồng của chị cũng là anh Shoji, đúng không ạ?
 
-675
+665
 00:37:57,071 --> 00:37:57,521
 Họ của tôi khá hiếm gặp, nên tôi đã thử tra cứu.
 
-676
+666
 00:37:57,521 --> 00:38:00,357
 Họ của tôi khá hiếm gặp, nên tôi đã thử tra cứu.
 
-677
+667
 00:38:00,357 --> 00:38:03,279
 Anh ấy đang làm việc ở phòng Tuân thủ, đúng không ạ?
 
-678
+668
 00:38:03,279 --> 00:38:03,521
 Ừ… thì, đúng là vậy…
 
-679
+669
 00:38:03,521 --> 00:38:05,779
 Ừ… thì, đúng là vậy…
 
-680
-00:38:11,013 --> 00:38:13,032
-Á! Úi!
-
-681
+670
 00:38:13,032 --> 00:38:15,134
 Đừng có đùa với tôi chứ!
 
-682
+671
 00:38:15,134 --> 00:38:15,521
 - Tôi xin lỗi!
 - À… không, không sao đâu.
 
-683
+672
 00:38:15,521 --> 00:38:19,084
 - Tôi xin lỗi!
 - À… không, không sao đâu.
 
-684
+673
 00:38:19,084 --> 00:38:21,086
 Thật sự xin lỗi anh! Phải làm sao đây…
 
-685
+674
 00:38:21,086 --> 00:38:21,521
 À, xin lỗi, dùng cái này đi ạ.
 
-686
+675
 00:38:21,521 --> 00:38:24,238
 À, xin lỗi, dùng cái này đi ạ.
 
-687
+676
 00:38:24,238 --> 00:38:27,521
 À… Xin lỗi anh, để tôi lau cho một chút nhé.
 
-688
+677
 00:38:27,521 --> 00:38:28,683
 À… Xin lỗi anh, để tôi lau cho một chút nhé.
 
-689
+678
 00:38:28,683 --> 00:38:30,718
 Vâng.
 
-690
+679
 00:38:30,718 --> 00:38:33,521
 - Chị Miyaki, chị có sao không?
 - Ừ, tôi không sao.
 
-691
+680
 00:38:33,521 --> 00:38:34,456
 - Chị Miyaki, chị có sao không?
 - Ừ, tôi không sao.
 
-692
+681
 00:38:34,456 --> 00:38:39,163
 - Để tôi đi lấy thứ gì đó để lau ạ.
 - À, vậy nhờ cô nhé.
 
-693
+682
 00:38:39,163 --> 00:38:39,521
 Mà rốt cuộc cô vừa làm cái gì vậy hả? Thật là tệ hết chỗ nói.
 
-694
+683
 00:38:39,521 --> 00:38:45,463
 Mà rốt cuộc cô vừa làm cái gì vậy hả? Thật là tệ hết chỗ nói.
 
-695
+684
 00:38:48,379 --> 00:38:51,521
 Ủa? Có chuyện gì vậy?
 
-696
+685
 00:38:51,521 --> 00:38:51,793
 Ủa? Có chuyện gì vậy?
 
-697
+686
 00:38:51,793 --> 00:38:55,463
 - Ơ, thật sự không bật lên được này.
 - À, hay là thử sạc xem sao?
 
-698
+687
 00:38:55,463 --> 00:38:57,521
 À, tốt hơn là nên đợi nó khô hẳn đã ạ.
 
-699
+688
 00:38:57,521 --> 00:38:58,653
 À, tốt hơn là nên đợi nó khô hẳn đã ạ.
 
-700
+689
 00:38:58,653 --> 00:39:02,953
 - Nghe nói làm thế sẽ phát nổ đấy ạ.
 - Ồn ào quá! Tôi biết rồi!
 
-701
+690
 00:39:11,150 --> 00:39:15,521
 Saito! Saito! Có ở đó thì ra đây mau!
 
-702
+691
 00:39:15,521 --> 00:39:16,488
 Saito! Saito! Có ở đó thì ra đây mau!
 
-703
+692
 00:39:16,488 --> 00:39:19,407
 Xin lỗi, tôi không phải là Saito đâu ạ.
 
-704
+693
 00:39:19,407 --> 00:39:21,071
 Xin lỗi ạ.
 
-705
+694
 00:41:29,416 --> 00:41:33,037
 À, xin lỗi anh! Giữa đường tôi bị cấp trên giữ lại mất.
 
-706
+695
 00:41:33,037 --> 00:41:33,521
 À, tôi có mang thứ này đến, mà nó đã khô chưa ạ?
 
-707
+696
 00:41:33,521 --> 00:41:35,372
 À, tôi có mang thứ này đến, mà nó đã khô chưa ạ?
 
-708
+697
 00:41:35,372 --> 00:41:38,708
 À~ vâng. Giờ thì ổn rồi.
 
-709
+698
 00:41:38,708 --> 00:41:39,521
 Tôi lỡ làm ướt cả điện thoại của anh nên lo quá…
 
-710
+699
 00:41:39,521 --> 00:41:41,737
 Tôi lỡ làm ướt cả điện thoại của anh nên lo quá…
 
-711
+700
 00:41:41,737 --> 00:41:45,207
 Không… thật sự là không sao đâu mà.
 
-712
+701
 00:41:45,207 --> 00:41:45,521
 Cho tôi mượn một chút nhé, xin lỗi anh.
 
-713
+702
 00:41:45,521 --> 00:41:48,925
 Cho tôi mượn một chút nhé, xin lỗi anh.
 
-714
+703
 00:41:48,925 --> 00:41:51,521
 Nghe nói cứ bọc nó vào vải thế này, rồi dựng đứng lên là tốt nhất đấy.
 
-715
+704
 00:41:51,521 --> 00:41:53,527
 Nghe nói cứ bọc nó vào vải thế này, rồi dựng đứng lên là tốt nhất đấy.
 
-716
+705
 00:41:53,527 --> 00:41:57,521
 Kiểu như, dùng trọng lực để nước thoát ra qua các lỗ ấy.
 
-717
+706
 00:41:57,521 --> 00:41:57,668
 Kiểu như, dùng trọng lực để nước thoát ra qua các lỗ ấy.
 
-718
+707
 00:41:57,668 --> 00:41:59,868
 Trọng lực à…
 
-719
+708
 00:42:02,168 --> 00:42:03,521
 Á, kia kìa, kia kìa, kia kìa!
 
-720
+709
 00:42:03,521 --> 00:42:04,203
 Á, kia kìa, kia kìa, kia kìa!
 
-721
+710
 00:42:04,203 --> 00:42:07,819
 À, thật này! Nó lên nguồn rồi!
 
-722
+711
 00:42:07,819 --> 00:42:09,521
 Sao lại thế được? Nó bật lên rồi à?
 
-723
+712
 00:42:09,521 --> 00:42:10,722
 Sao lại thế được? Nó bật lên rồi à?
 
-724
+713
 00:42:10,722 --> 00:42:14,685
 Hú vía thật đấy~
 
-725
+714
 00:42:14,685 --> 00:42:15,521
 - May quá rồi anh nhỉ.
 - Ừ.
 
-726
+715
 00:42:15,521 --> 00:42:16,667
 - May quá rồi anh nhỉ.
 - Ừ.
 
-727
+716
 00:42:16,667 --> 00:42:19,553
 Thật sự xin lỗi anh rất nhiều.
 
-728
+717
 00:42:19,553 --> 00:42:21,521
 À~ không…
 
-729
+718
 00:42:21,521 --> 00:42:21,553
 À~ không…
 
-730
+719
 00:43:07,863 --> 00:43:09,521
 Tôi muốn cô giải thích cho tôi một chút. Chuyện hôm nay, rốt cuộc là thế nào?
 
-731
+720
 00:43:09,521 --> 00:43:14,346
 Tôi muốn cô giải thích cho tôi một chút. Chuyện hôm nay, rốt cuộc là thế nào?
 
-732
+721
 00:43:14,346 --> 00:43:15,521
 Cái này… là ảnh ạ.
 
-733
+722
 00:43:15,521 --> 00:43:17,415
 Cái này… là ảnh ạ.
 
-734
+723
 00:43:17,415 --> 00:43:20,752
 Hả? Ảnh?
 
-735
+724
 00:43:20,752 --> 00:43:21,521
 Nó nằm trong điện thoại của Yamagishi ạ.
 
-736
+725
 00:43:21,521 --> 00:43:23,752
 Nó nằm trong điện thoại của Yamagishi ạ.
 
-737
+726
 00:43:25,319 --> 00:43:27,521
 Lại cái gì nữa đây!
 
-738
+727
 00:43:27,521 --> 00:43:27,819
 Lại cái gì nữa đây!
 
-739
+728
 00:43:31,353 --> 00:43:33,521
 Hả?
 
-740
+729
 00:43:33,521 --> 00:43:33,553
 Hả?
 
-741
+730
 00:43:37,879 --> 00:43:39,521
 Khoan đã… cái này…
 
-742
+731
 00:43:39,521 --> 00:43:42,079
 Khoan đã… cái này…
 
-743
+732
 00:43:49,680 --> 00:43:51,521
 Chuyện này là sao?
 
-744
+733
 00:43:51,521 --> 00:43:51,980
 Chuyện này là sao?
 
-745
+734
 00:44:06,835 --> 00:44:09,521
 - Nếu lại để quá muộn nữa thì…
 - "Quá muộn" là sao?
 
-746
+735
 00:44:09,521 --> 00:44:10,535
 - Nếu lại để quá muộn nữa thì…
 - "Quá muộn" là sao?
 
-747
+736
 00:44:14,174 --> 00:44:15,521
 Tưởng rằng sẽ có người che chở cho mình sao?
 
-748
+737
 00:44:15,521 --> 00:44:16,171
 Tưởng rằng sẽ có người che chở cho mình sao?
 
-749
+738
 00:44:16,171 --> 00:44:19,124
 Sau khi đã làm ra chuyện như thế.
 
-750
+739
 00:44:19,124 --> 00:44:21,521
 Đừng gây thêm gánh nặng cho tôi nữa.
 
-751
+740
 00:44:21,521 --> 00:44:22,324
 Đừng gây thêm gánh nặng cho tôi nữa.
 
-752
+741
 00:44:24,254 --> 00:44:27,054
 Tất cả các người đều điên hết rồi.

@@ -1542,1600 +1542,1585 @@ Vị chỉ huy của các anh, người đang nghe cuộc trò chuyện này t�
 ngài ấy nói thế nào?
 
 379
-00:24:07,879 --> 00:24:09,881
-Hửm?
-
-380
 00:24:16,888 --> 00:24:18,890
 Chắc cậu cũng biết câu trả lời rồi.
 
-381
+380
 00:24:20,859 --> 00:24:24,863
 Cả ghi âm, hình ảnh, mọi bản ghi cũng phải giao nộp.
 
-382
+381
 00:24:24,863 --> 00:24:26,865
 Đó là điều kiện.
 
-383
+382
 00:24:26,865 --> 00:24:28,867
 Tôi hiểu rồi.
 
-384
+383
 00:24:28,867 --> 00:24:30,869
 Mày không thấy có gì kỳ lạ sao?
 
-385
+384
 00:24:30,869 --> 00:24:33,205
 Đúng là lạ thật. Trong các nhiệm vụ trước đây,
 
-386
+385
 00:24:33,205 --> 00:24:35,207
 chúng ta từng quen biết bao hacker trên khắp thế giới,
 
-387
+386
 00:24:35,207 --> 00:24:37,209
 cũng từng tóm gọn không ít tên, đủ cả.
 
-388
+387
 00:24:37,209 --> 00:24:40,212
 Đúng vậy. Này, trong số đó, ai là người giỏi nhất?
 
-389
+388
 00:24:40,212 --> 00:24:42,214
 Hỏi gì lạ vậy, tất nhiên là Ota-chan rồi.
 
-390
+389
 00:24:42,214 --> 00:24:45,050
 - Đúng thế.
 - Cô ấy sở hữu bộ óc như siêu máy tính,
 
-391
+390
 00:24:45,050 --> 00:24:49,521
 đến mật mã của Ali mà Hayato cũng không giải nổi, cô ấy lại giải được đấy. Xuất sắc vượt trội.
 
-392
+391
 00:24:49,521 --> 00:24:52,524
 - Ừ.
 - Phải gọi là trực giác như thú hoang ấy nhỉ.
 
-393
+392
 00:24:52,524 --> 00:24:54,526
 Đó là thiên bẩm đấy. Ota-chan là vậy mà.
 
-394
+393
 00:24:54,526 --> 00:24:59,197
 Nhưng này, chính cô Ota đó lại không nhìn ra được vụ thay thế hình ảnh ở sân bay đấy.
 
-395
+394
 00:24:59,197 --> 00:25:02,868
 Thật khó tin là lại có một hacker giỏi hơn cô Ota đang đi theo hỗ trợ Shinjo…
 
-396
+395
 00:25:02,868 --> 00:25:07,372
 Và cả Nikolai nữa. Chuyện hắn không thuộc về bất kỳ tổ chức nào…
 
-397
+396
 00:25:11,209 --> 00:25:14,212
 - Kaoru à.
 - Là chuyện trường học của Jamin chứ gì?
 
-398
+397
 00:25:14,212 --> 00:25:16,548
 Chết rồi, anh quên gọi điện mất!
 
-399
+398
 00:25:17,883 --> 00:25:20,886
 Thông báo toàn thể. Từ Alpha tới tất cả các đội.
 
-400
+399
 00:25:20,886 --> 00:25:24,890
 Đã xác nhận cuộc gọi quốc tế giữa đối tượng bảo vệ, vị hôn thê, với Nogi Yusuke.
 
-401
+400
 00:25:24,890 --> 00:25:26,892
 Bắt đầu nghe lén thông tin liên lạc.
 
-402
+401
 00:25:28,860 --> 00:25:30,862
 Kaoru, xin lỗi đã để em chờ. Em nói đi.
 
-403
+402
 00:25:30,862 --> 00:25:32,864
 Anh đã chuẩn bị được danh sách và tờ rơi chưa?
 
-404
+403
 00:25:32,864 --> 00:25:36,201
 Rồi. Anh nghĩ nơi tốt nhất cho Jamin là
 
-405
+404
 00:25:36,201 --> 00:25:38,870
-- Học viện Bayar này.
-- Ơ?
+Học viện Bayar này.
 
-406
+405
 00:25:38,870 --> 00:25:40,872
 Ơ? Trùng hợp thật đấy. Em cũng thấy nơi này
 
-407
+406
 00:25:40,872 --> 00:25:43,542
 - là tốt nhất.
 - Vậy sao…
 
-408
+407
 00:25:43,542 --> 00:25:45,544
 Thật may vì em cũng nghĩ giống anh Nogi.
 
-409
+408
 00:25:45,544 --> 00:25:48,713
 Anh cũng vậy. Anh đã đến tham quan vài lần rồi,
 
-410
+409
 00:25:48,713 --> 00:25:52,551
 ở đó có rất nhiều trẻ em Mông Cổ và Nội Mông của Trung Quốc theo học,
 
-411
+410
 00:25:52,551 --> 00:25:56,521
 cô giáo Densma được giới thiệu trong tờ rơi là một người rất tốt,
 
-412
+411
 00:25:56,521 --> 00:25:59,891
 với những đứa trẻ mới đến Nhật, còn đầy bỡ ngỡ và bất an,
 
-413
+412
 00:25:59,891 --> 00:26:01,860
 cô ấy thật lòng quan tâm và gần gũi với các em.
 
-414
+413
 00:26:01,860 --> 00:26:03,862
 - Vậy sao…
 - Hơn nữa, ở đây
 
-415
+414
 00:26:03,862 --> 00:26:07,198
 không chỉ có bữa trưa, nếu yêu cầu còn phục vụ cả bữa tối nữa,
 
-416
+415
 00:26:07,198 --> 00:26:11,036
 À, vậy thì dù anh và em có về muộn vì công việc cũng yên tâm rồi.
 
-417
+416
 00:26:11,036 --> 00:26:13,872
 Đúng vậy đấy. Jamin là người Baruka, nhưng
 
-418
+417
 00:26:13,872 --> 00:26:15,874
 nếu được học cùng các bạn trẻ Mông Cổ dùng chung ngôn ngữ,
 
-419
+418
 00:26:15,874 --> 00:26:17,876
 chắc con bé sẽ hòa đồng được thôi.
 
-420
+419
 00:26:17,876 --> 00:26:20,879
 À, tất nhiên, từ nay con bé sẽ sống ở Nhật,
 
-421
+420
 00:26:20,879 --> 00:26:24,049
 - nên em cũng muốn con bé học tiếng Nhật.
 - Đúng vậy.
 
-422
+421
 00:26:24,049 --> 00:26:29,054
 Khi hiểu được tiếng Nhật, con bé có thể nói chuyện bằng ngôn ngữ ký hiệu, hoặc qua điện thoại như anh Drum,
 
-423
+422
 00:26:29,054 --> 00:26:32,190
 và nếu vậy, con bé còn có thể theo học ở trường của Nhật,
 
-424
+423
 00:26:32,190 --> 00:26:36,027
 biết đâu còn có thể nói lại được nữa.
 
-425
+424
 00:26:36,027 --> 00:26:38,029
 Đúng thế.
 
-426
+425
 00:26:38,029 --> 00:26:40,532
 Vậy, em cứ tiến hành thủ tục như thế này luôn nhé?
 
-427
+426
 00:26:40,532 --> 00:26:43,201
 Nhờ em nhé. À, xin lỗi,
 
-428
+427
 00:26:43,201 --> 00:26:45,704
 em cho anh nói chuyện với Jamin một lát được không?
 
-429
+428
 00:26:45,704 --> 00:26:47,706
 Anh Nogi đây.
 
-430
+429
 00:26:48,707 --> 00:26:51,376
 Hì, anh nói đi.
 
-431
+430
 00:26:51,376 --> 00:26:53,378
 Jamin.
 
-432
+431
 00:26:53,400 --> 00:26:54,900
 Xin lỗi vì đã để em phải buồn nhé.
 
-433
+432
 00:26:55,500 --> 00:26:58,900
 Hãy quen dần với nước Nhật và yêu thích nước Nhật nhé.
 
-434
+433
 00:26:58,950 --> 00:26:59,650
 Anh sẽ về ngay thôi.
 
-435
+434
 00:26:59,684 --> 00:27:02,220
 Anh Nogi, xin lỗi đã để anh chờ…
 
-436
+435
 00:27:02,220 --> 00:27:05,523
 Jamin trông vui lắm. Thật tốt quá~
 
-437
+436
 00:27:05,523 --> 00:27:07,525
 Xin lỗi em, anh lại sắp phải họp tiếp rồi,
 
-438
+437
 00:27:07,525 --> 00:27:09,527
 Em hiểu rồi. Vậy nhé,
 
-439
+438
 00:27:09,527 --> 00:27:11,529
 Ừ, Jamin.
 
-440
+439
 00:27:11,600 --> 00:27:13,900
 Anh sẽ gọi lại sau nhé.
 
-441
+440
 00:27:13,950 --> 00:27:15,400
 Chúc anh ngủ ngon.
 
-442
+441
 00:27:16,534 --> 00:27:19,537
 Đó là Jamin, con gái của Adiel sao?
 
-443
+442
 00:27:19,537 --> 00:27:22,540
 Vâng. Chuyện con bé đang ở nhà tôi,
 
-444
+443
 00:27:22,540 --> 00:27:24,542
 hình như anh đã biết rồi nhỉ.
 
-445
+444
 00:27:24,542 --> 00:27:27,545
 Vâng, tôi nghe từ Mata.
 
-446
+445
 00:27:28,546 --> 00:27:32,217
 Jamin có sống khỏe không?
 
-447
+446
 00:27:32,217 --> 00:27:34,886
 Con bé đã phải chịu nhiều gian khổ mới đến được Nhật,
 
-448
+447
 00:27:34,886 --> 00:27:38,189
 nhờ vậy ca phẫu thuật đã thành công, giờ con bé đang sống khỏe mạnh.
 
-449
+448
 00:27:38,189 --> 00:27:42,193
 Vậy sao. Ở Nhật thì yên tâm rồi.
 
-450
+449
 00:27:42,193 --> 00:27:44,863
 Jamin được ở Nhật,
 
-451
+450
 00:27:46,197 --> 00:27:48,533
 thật sự là tốt quá rồi.
 
-452
+451
 00:27:49,534 --> 00:27:52,537
 Giờ thì dù ở Baruka, chắc con bé cũng có thể sống yên ổn, nhưng
 
-453
+452
 00:27:52,640 --> 00:27:54,900
 Không được đâu.
 
-454
+453
 00:27:55,540 --> 00:27:57,876
 À… không,
 
-455
+454
 00:27:57,876 --> 00:28:01,880
 dù sao thì Nhật Bản vẫn an toàn hơn.
 
-456
+455
 00:28:05,050 --> 00:28:07,052
 Tôi cũng nghĩ như vậy là tốt. Ừ.
 
-457
+456
 00:28:07,052 --> 00:28:09,521
 Ừ, được rồi. Tôi sẽ truyền đạt lại như vậy.
 
-458
+457
 00:28:09,521 --> 00:28:11,523
 Taxi đến rồi, anh Nogi.
 
-459
+458
 00:28:11,523 --> 00:28:13,525
 Cảm ơn anh, Drum.
 
-460
+459
 00:28:13,600 --> 00:28:16,900
 Vậy có kết quả tôi sẽ liên lạc lại.
 
-461
+460
 00:28:30,875 --> 00:28:32,877
 Có chuyện gì sao?
 
-462
+461
 00:28:32,877 --> 00:28:34,879
 Anh Ali.
 
-463
+462
 00:28:34,879 --> 00:28:37,215
 Mười ngày nữa sẽ diễn ra tang lễ của Beki.
 
-464
+463
 00:28:37,215 --> 00:28:39,551
 Anh có thể giúp tôi chuẩn bị được không?
 
-465
+464
 00:28:39,551 --> 00:28:42,053
 Và sau đó, xin anh hãy ở lại Baruka,
 
-466
+465
 00:28:42,053 --> 00:28:44,522
 trở thành chỗ dựa cho Nokoru.
 
-467
+466
 00:28:45,523 --> 00:28:47,525
 Đột ngột quá. Anh đang nói gì vậy?
 
-468
+467
 00:28:47,525 --> 00:28:49,527
 Tôi không thể hiểu nổi.
 
-469
+468
 00:28:49,527 --> 00:28:51,863
 TENT đã giải thể, Beki cũng đã qua đời,
 
-470
+469
 00:28:51,863 --> 00:28:54,866
 Nokoru đang liều mình để kế thừa ý chí của Beki.
 
-471
+470
 00:28:54,866 --> 00:28:59,204
 Giờ khi cô Piyo và anh Batoraka không còn nữa, bên cạnh Nokoru không có ai hỗ trợ,
 
-472
+471
 00:28:59,204 --> 00:29:02,874
 không có người đồng đội nào mà anh ấy có thể tin tưởng từ tận đáy lòng.
 
-473
+472
 00:29:02,874 --> 00:29:04,876
 Chuyện đó… anh nghĩ tôi có thể đảm đương nổi sao?
 
-474
+473
 00:29:04,876 --> 00:29:07,879
 Anh có sự sáng suốt, đã sớm nhận ra thân phận thật của Gobi,
 
-475
+474
 00:29:07,879 --> 00:29:11,883
 và tài năng của một mưu lược gia, người đã dùng bảng mã đó để điều động tôi.
 
-476
+475
 00:29:11,883 --> 00:29:13,885
 Anh chắc chắn sẽ đảm đương tốt.
 
-477
+476
 00:29:14,886 --> 00:29:19,190
 Anh Nogi, tôi là kẻ đã từng phản bội một lần đấy.
 
-478
+477
 00:29:19,190 --> 00:29:22,193
 Tôi không thể nào tin được Nokoru sẽ chấp nhận tôi.
 
-479
+478
 00:29:22,193 --> 00:29:26,197
 Tôi vừa nói chuyện điện thoại với Nokoru rồi. Cậu ấy cũng mong như vậy.
 
-480
+479
 00:29:26,197 --> 00:29:28,199
 Cậu ấy muốn anh giúp đỡ mình.
 
-481
+480
 00:29:30,535 --> 00:29:32,871
 Nokoru sao?
 
-482
+481
 00:29:32,871 --> 00:29:34,873
 Nokoru đã nói vậy sao?
 
-483
+482
 00:29:34,873 --> 00:29:36,875
 Vâng.
 
-484
+483
 00:29:43,214 --> 00:29:46,217
 Quả nhiên, nó đã xảy ra rồi.
 
-485
-00:29:46,217 --> 00:29:48,219
-Ơ?
-
-486
+484
 00:29:48,219 --> 00:29:50,221
 Tin tức đã nói rồi mà.
 
-487
+485
 00:29:50,221 --> 00:29:52,524
 Sherito Yaushu Hatti
 
-488
+486
 00:29:52,524 --> 00:29:54,859
 họ nói có nguy cơ nó sẽ xảy ra.
 
-489
+487
 00:29:55,860 --> 00:29:58,196
 Đó là hiện tượng thường xuyên xảy ra ở Nhật Bản đấy.
 
-490
+488
 00:29:58,196 --> 00:30:00,198
 Là dải mưa tuyến tính sao?
 
-491
+489
 00:30:00,198 --> 00:30:02,200
 Vâng, đúng vậy.
 
-492
+490
 00:30:02,200 --> 00:30:05,036
 Dải mưa tuyến tính…?
 
-493
+491
 00:30:18,883 --> 00:30:22,220
 Tại khu vực phía đông tỉnh Shizuoka, vào đêm hôm kia,
 
-494
+492
 00:30:22,220 --> 00:30:24,522
 một dải mưa tuyến tính đã xảy ra.
 
-495
+493
 00:30:24,522 --> 00:30:27,025
 Tiếp theo là bản tin. Hôm kia,
 
-496
+494
 00:30:27,025 --> 00:30:29,527
 một dải mưa tuyến tính quy mô lớn đã hình thành,
 
-497
+495
 00:30:29,527 --> 00:30:33,531
 tại phía đông tỉnh Shizuoka, mưa lớn đã trút xuống liên tục từ buổi chiều.
 
-498
+496
 00:30:33,531 --> 00:30:36,534
 Dải mưa tuyến tính lần này đã để lại thiệt hại nặng nề cho phía đông tỉnh Shizuoka.
 
-499
+497
 00:30:36,534 --> 00:30:38,870
 Dải mưa tuyến tính lần này…
 
-500
+498
 00:30:38,870 --> 00:30:40,872
 Tại thời điểm đó, "hôm kia" tức là ngày 6 tháng 5.
 
-501
+499
 00:30:40,872 --> 00:30:42,874
 Và nói đến khu vực phía đông tỉnh Shizuoka,
 
-502
+500
 00:30:42,874 --> 00:30:44,876
 đó chính là nơi có sân bay Shin-Fuji. Trúng phóc rồi.
 
-503
+501
 00:30:44,876 --> 00:30:47,212
 Đoạn hình ảnh đó… lúc ấy có mưa không nhỉ!?
 
-504
+502
 00:30:51,883 --> 00:30:53,885
 Không được. Không tài nào nhớ ra nổi.
 
-505
+503
 00:30:53,885 --> 00:30:55,887
 Xin lỗi, chìa khóa…
 
-506
+504
 00:31:01,893 --> 00:31:04,229
 - Là sân bay Shin-Fuji đúng không ạ.
 - Vâng.
 
-507
+505
 00:31:04,229 --> 00:31:06,231
 Tôi sẽ phát.
 
-508
+506
 00:31:07,232 --> 00:31:09,234
 Cô Ota, cô ổn chứ?
 
-509
+507
 00:31:09,234 --> 00:31:11,903
 Vâng, tôi ổn. Tôi phát đây.
 
-510
+508
 00:31:16,207 --> 00:31:18,209
 Tôi sẽ phóng to ra phía ngoài cửa sổ, nhưng
 
-511
+509
 00:31:18,209 --> 00:31:21,212
 nếu chỉ là mưa nhỏ thì tôi nghĩ sẽ khó mà nhìn rõ được.
 
-512
+510
 00:31:23,214 --> 00:31:25,550
 Có vẻ như trời không mưa.
 
-513
+511
 00:31:25,550 --> 00:31:28,720
 - Còn hình ảnh khu vực quanh sân bay cùng thời điểm đó thì sao?
 - Có ngay đây ạ.
 
-514
+512
 00:31:28,720 --> 00:31:31,222
 Tôi sẽ hiển thị hình ảnh khu vực quanh tháp kiểm soát.
 
-515
+513
 00:31:31,222 --> 00:31:34,559
 Vâng, cái này là…
 
-516
+514
 00:31:36,895 --> 00:31:39,898
 Anh Ali, hủy chuyến đi Vladivostok đi.
 
-517
+515
 00:31:39,898 --> 00:31:43,234
 Hãy đặt hai vé chuyến bay nhanh nhất tới Bangkok.
 
-518
+516
 00:31:43,234 --> 00:31:45,236
 Vâng.
 
-519
+517
 00:31:51,876 --> 00:31:54,879
 Shinjo không đến Vladivostok mà đến Bangkok sao?
 
-520
+518
 00:31:54,879 --> 00:31:57,548
 Vâng. Hình ảnh tại cổng xuất cảnh chuyên dụng cho phi hành đoàn ở Shin-Fuji
 
-521
+519
 00:31:57,548 --> 00:32:00,551
 là hình ảnh đã bị thay thế.
 
-522
+520
 00:32:01,552 --> 00:32:04,555
 Phía bên phải là hình ảnh khoảng nửa năm trước, ngày 8 tháng 11,
 
-523
+521
 00:32:04,555 --> 00:32:07,225
 phía bên trái là hình ảnh ngày 6 tháng 5 mà chúng ta đã xem.
 
-524
+522
 00:32:07,225 --> 00:32:09,227
 Giống hệt nhau nhỉ.
 
-525
+523
 00:32:09,227 --> 00:32:11,896
 Có vẻ họ chỉ thay đổi ngày tháng rồi thay thế nguyên vẹn.
 
-526
+524
 00:32:11,896 --> 00:32:15,233
 Vậy còn hình ảnh ở sân bay Ibaraki bị nhiễu thì sao?
 
-527
+525
 00:32:15,233 --> 00:32:17,235
 Đó là một cái bẫy.
 
-528
+526
 00:32:17,235 --> 00:32:20,905
 Kẻ địch muốn chúng ta tập trung chú ý vào chuyến bay đi Vladivostok đó,
 
-529
+527
 00:32:20,905 --> 00:32:23,541
 nên cố tình thay đổi chuyến bay nhiều lần, rồi còn cài thêm vào hình ảnh…
 
-530
+528
 00:32:23,541 --> 00:32:26,544
 Vậy tức là chúng chỉ đơn thuần chèn nhiễu vào đoạn hình ảnh thôi sao?
 
-531
+529
 00:32:26,544 --> 00:32:28,880
 - Vâng.
 - Còn hình ảnh có Shinjo ở Shin-Fuji thì sao?
 
-532
+530
 00:32:28,880 --> 00:32:31,883
 Tôi đang tìm đây. Nhưng tôi làm một mình nên sẽ mất thời gian.
 
-533
+531
 00:32:31,883 --> 00:32:34,218
 Này, Drum, Tojo, các cậu còn chưa dậy à?
 
-534
+532
 00:32:35,219 --> 00:32:37,221
 Chậc, cái thằng ngốc này!
 
-535
+533
 00:32:37,221 --> 00:32:39,724
 Kể từ khi Shinjo trốn thoát, chắc anh ấy chưa hề chợp mắt chút nào.
 
-536
+534
 00:32:39,724 --> 00:32:41,726
 - Tôi cũng vậy.
 - Xin lỗi ạ.
 
-537
+535
 00:32:42,727 --> 00:32:44,729
 Ủa?
 
-538
+536
 00:32:44,729 --> 00:32:46,731
 - Đã tìm ra rồi sao?
 - À, vâng.
 
-539
+537
 00:32:46,731 --> 00:32:48,700
 Nhanh quá nên chính tôi cũng giật mình.
 
-540
+538
 00:32:48,700 --> 00:32:50,702
 - Mau cho xem đi!
 - Vâng, vâng.
 
-541
+539
 00:32:50,702 --> 00:32:52,704
 Vâng, ừm… tôi phát đây.
 
-542
+540
 00:32:56,874 --> 00:32:59,210
 Người này là Shinjo sao?
 
-543
+541
 00:32:59,210 --> 00:33:02,046
 Đôi mắt này, đôi tai này…
 
-544
+542
 00:33:02,046 --> 00:33:04,048
 Là Shinjo.
 
-545
+543
 00:33:04,048 --> 00:33:06,050
 Tôi sẽ đặt hai hình ảnh cạnh nhau để so sánh.
 
-546
+544
 00:33:14,225 --> 00:33:16,728
 Hắn hóa trang khéo thật đấy. Cô Ota,
 
-547
+545
 00:33:16,728 --> 00:33:18,730
 Nikolai và kẻ đã thuê bao chuyến bay đi Bangkok
 
-548
+546
 00:33:18,730 --> 00:33:20,732
 chắc chắn có liên quan với nhau ở đâu đó. Hãy điều tra—
 
-549
+547
 00:33:20,732 --> 00:33:23,901
 Tôi đã điều tra rồi, và có một điểm đáng chú ý đã xuất hiện.
 
-550
+548
 00:33:25,903 --> 00:33:27,905
 À, đây rồi.
 
-551
+549
 00:33:27,905 --> 00:33:29,907
 Kẻ thuê bao chuyến bay đi Bangkok là công ty Seesook.
 
-552
+550
 00:33:29,907 --> 00:33:32,877
 Cổ phần của Sham Ela, công ty mẹ cấp trên của công ty mẹ của Seesook,
 
-553
+551
 00:33:32,877 --> 00:33:34,879
 77% trong số đó đang được nắm giữ bởi
 
-554
+552
 00:33:34,879 --> 00:33:37,715
 công ty CTP, nơi Chokki Tepanit giữ vai trò đại diện.
 
-555
+553
 00:33:37,715 --> 00:33:40,551
 Chokki Tepanit là một doanh nhân nổi tiếng đấy.
 
-556
+554
 00:33:40,551 --> 00:33:42,553
 Cái tên Chokki từng xuất hiện trong danh sách đó,
 
-557
+555
 00:33:42,553 --> 00:33:44,555
 Đúng vậy. Trong danh sách của anh Ali
 
-558
+556
 00:33:44,555 --> 00:33:46,891
 chỉ ghi là "Chokki" thôi, nên
 
-559
+557
 00:33:46,891 --> 00:33:49,560
 xin lỗi anh, dù địa chỉ cũng đã được ghi rõ ràng,
 
-560
+558
 00:33:49,560 --> 00:33:51,562
 lẽ ra tôi nên đào sâu tìm hiểu hơn một chút.
 
-561
+559
 00:33:54,899 --> 00:33:58,236
 Anh Drum, hãy liên lạc với anh Ali. Hủy chuyến đi Bangkok.
 
-562
+560
 00:33:58,236 --> 00:34:00,204
 Đặt vé tới Phnom Penh, Campuchia, khởi hành từ đây.
 
-563
+561
 00:34:02,907 --> 00:34:05,543
 Nogi, đừng có làm quá sức đấy.
 
-564
+562
 00:34:05,543 --> 00:34:07,545
 Vâng.
 
-565
+563
 00:34:13,885 --> 00:34:16,888
 Anh Nogi!
 
-566
+564
 00:34:20,224 --> 00:34:23,227
 - Tôi đã xoay xở lấy được vé nhờ suất chờ hủy.
 - Cảm ơn anh.
 
-567
+565
 00:34:23,227 --> 00:34:26,230
 Đây là vé và hộ chiếu,
 
-568
+566
 00:34:26,230 --> 00:34:28,232
 - và thẻ tín dụng nữa.
 - Cảm ơn anh.
 
-569
+567
 00:34:28,232 --> 00:34:31,069
 Thêm nữa, tôi đã lôi được hồ sơ của Chokki ra rồi.
 
-570
+568
 00:34:31,069 --> 00:34:33,071
 Cảm ơn anh.
 
-571
+569
 00:34:33,071 --> 00:34:37,208
 Ba địa điểm hắn từng dùng làm nơi ẩn náu là những chỗ này.
 
-572
+570
 00:34:37,208 --> 00:34:39,210
 Toàn bộ hồ sơ hoạt động từ trước tới nay của hắn cũng nằm trong này.
 
-573
+571
 00:34:39,210 --> 00:34:41,212
 Cảm ơn anh.
 
-574
+572
 00:34:41,212 --> 00:34:44,215
 Nếu muốn xác định nơi ở của hắn, tôi cũng có thể liên lạc để dò hỏi giúp.
 
-575
+573
 00:34:44,215 --> 00:34:47,218
 Nếu đột nhiên anh Ali liên lạc tới, Shinjo của phía công an sẽ
 
-576
+574
 00:34:47,218 --> 00:34:49,887
 - nhận ra động tĩnh của chúng ta mất.
 - Đúng vậy.
 
-577
+575
 00:34:49,887 --> 00:34:53,891
 Anh Ali, Chokki có từng liên quan đến cơ quan tình báo của nước nào không?
 
-578
+576
 00:34:53,891 --> 00:34:59,063
 Chuyện đó thì… không. Chỉ là gần đây, hình như hắn có giao dịch với các tay môi giới của nước khác.
 
-579
+577
 00:34:59,063 --> 00:35:01,065
 Môi giới…
 
-580
+578
 00:35:03,401 --> 00:35:06,537
 Hình như hắn còn bán cả thông tin mật của các quốc gia.
 
-581
+579
 00:35:06,537 --> 00:35:10,875
 Vì giao dịch trực tiếp với cơ quan tình báo của các nước rất nguy hiểm, nên hắn thông qua các môi giới,
 
-582
+580
 00:35:10,875 --> 00:35:14,212
 Nhưng Chokki là một đại phú hào cơ mà? Hắn đâu cần phải làm chuyện đó…
 
-583
+581
 00:35:14,212 --> 00:35:19,217
 Không, trước đây hắn đã đầu tư một khoản tiền khổng lồ vào bất động sản Trung Quốc,
 
-584
+582
 00:35:19,217 --> 00:35:21,385
 nhưng bong bóng vỡ tan, hắn phải gánh khoản lỗ khổng lồ.
 
-585
+583
 00:35:21,385 --> 00:35:26,724
 Vâng… Vậy có lẽ hắn đã bán thông tin của Beppan vì chuyện đó.
 
-586
+584
 00:35:28,893 --> 00:35:31,562
 Máy bay sắp cất cánh đấy.
 
-587
+585
 00:35:31,562 --> 00:35:34,398
 Anh Nogi, ngày mai tôi sẽ lên đường về Baruka.
 
-588
+586
 00:35:34,398 --> 00:35:37,902
 - Anh đã chuẩn bị xong rồi sao?
 - Vốn dĩ tôi đến đây chỉ với một thân mình cùng gia đình,
 
-589
+587
 00:35:37,902 --> 00:35:39,904
 Tiền nong có đủ không?
 
-590
+588
 00:35:39,904 --> 00:35:42,707
 Số tiền được nhận ở Ulaanbaatar vẫn còn lại, nên không sao đâu.
 
-591
+589
 00:35:42,707 --> 00:35:45,877
 Vậy sao. Thế thì, hẹn gặp lại ở Baruka.
 
-592
+590
 00:35:57,889 --> 00:36:00,224
 Anh Nogi, tôi có một câu hỏi.
 
-593
+591
 00:36:00,224 --> 00:36:02,226
 Tại sao không đến Thái Lan, mà lại đến nước láng giềng
 
-594
+592
 00:36:02,226 --> 00:36:04,228
 Ý anh là vì sao chúng ta đến Campuchia, đúng không?
 
-595
+593
 00:36:04,228 --> 00:36:06,230
 Chuyện đó thì tôi hiểu được. Chokki là
 
-596
+594
 00:36:06,230 --> 00:36:08,399
 một đại phú hào và là người có quyền lực ở Thái Lan.
 
-597
+595
 00:36:08,399 --> 00:36:12,370
 Vì vậy, khả năng cao là hắn đang bắt tay với cảnh sát để giám sát mọi thứ.
 
-598
+596
 00:36:12,370 --> 00:36:16,207
 Trong tình hình đó, nếu chúng ta đi qua cửa nhập cảnh ở sân bay Bangkok,
 
-599
+597
 00:36:16,207 --> 00:36:19,210
 chúng ta sẽ bị báo lên và Shinjo sẽ phát hiện ra ngay.
 
-600
+598
 00:36:19,210 --> 00:36:21,212
 Đúng vậy đấy.
 
-601
+599
 00:36:25,883 --> 00:36:27,885
 Vì vậy, chúng ta vào nước láng giềng Campuchia,
 
-602
+600
 00:36:27,885 --> 00:36:32,223
 rồi từ thành phố cảng Sihanoukville này, đi thuyền vào Thái Lan. Đó là kế hoạch, đúng không?
 
-603
+601
 00:36:32,223 --> 00:36:35,226
 Vâng. Chúng ta sẽ tới cảng Makam ở đây.
 
-604
+602
 00:36:35,226 --> 00:36:37,228
 À, tới nơi rồi.
 
-605
+603
 00:36:43,534 --> 00:36:45,536
 - Nhưng mà, nhưng mà, rốt cuộc…
 - À, xin lỗi.
 
-606
+604
 00:36:45,536 --> 00:36:48,206
 Chẳng phải ở cảng vẫn phải qua cửa nhập cảnh sao?
 
-607
+605
 00:36:48,206 --> 00:36:50,541
 - À, vâng.
 - Câu hỏi của tôi là thế này.
 
-608
+606
 00:36:50,541 --> 00:36:52,877
 Làm thế nào để vượt qua được chỗ đó?
 
-609
+607
 00:36:52,877 --> 00:36:55,880
 - Tôi sẽ tung ra bảo bối gia truyền.
 - Vâng.
 
-610
+608
 00:38:11,389 --> 00:38:13,391
 Mời vào ạ.
 
-611
+609
 00:38:18,229 --> 00:38:20,231
 Chúng ta sẽ cải trang thành ngư dân.
 
-612
+610
 00:38:27,905 --> 00:38:29,907
 Đó là bảo bối gia truyền nhỉ.
 
-613
+611
 00:38:29,907 --> 00:38:33,878
 Tức là chúng ta đến Sihanoukville để nhận hộ chiếu quốc tịch Thái Lan, đúng không?
 
-614
+612
 00:38:33,878 --> 00:38:35,880
 Vâng.
 
-615
+613
 00:38:35,880 --> 00:38:40,885
 Nhưng tấm ảnh này, khi nhập cảnh sẽ bị vướng ở khâu nhận diện khuôn mặt đấy.
 
-616
+614
 00:38:40,885 --> 00:38:44,221
 Có thể anh Drum, sinh ra ở Baruka, một đất nước không có biển, sẽ thấy khó hiểu, nhưng
 
-617
+615
 00:38:44,221 --> 00:38:47,725
 ngay cả ở Nhật, khi ngư dân Nhật ra khơi đánh cá rồi trở về cảng của Nhật,
 
-618
+616
 00:38:47,725 --> 00:38:49,727
 họ cũng không phải trải qua thủ tục nhập cảnh từng người một đâu.
 
-619
+617
 00:38:49,727 --> 00:38:51,729
 Ở Thái Lan cũng vậy.
 
-620
+618
 00:38:52,897 --> 00:38:55,566
 Nhưng mà, nhưng mà, khi rời khỏi Campuchia thì
 
-621
+619
 00:38:55,566 --> 00:38:57,902
 thì sẽ phải qua kiểm tra xuất cảnh. Tuy nhiên,
 
-622
+620
 00:38:57,902 --> 00:39:01,539
 tôi không nghĩ Campuchia lại áp dụng nhận diện khuôn mặt đến mức đó.
 
-623
+621
 00:39:02,540 --> 00:39:04,542
 Chúng ta thay đồ thôi.
 
-624
+622
 00:39:26,230 --> 00:39:30,901
 Tôi sẽ giải thích tuyến đường tới Thái Lan do thành viên Beppan tại địa phương vạch ra.
 
-625
+623
 00:39:30,901 --> 00:39:33,904
 Trước tiên, đi bộ tới cảng Sihanoukville,
 
-626
+624
 00:39:33,904 --> 00:39:36,707
 tại đó, chúng ta sẽ tìm một tàu đánh cá mang cờ Thái Lan, tàu Kwaamwan,
 
-627
+625
 00:39:36,707 --> 00:39:39,043
 và tìm gặp một thủy thủ tên là Rudy.
 
-628
+626
 00:39:40,878 --> 00:39:43,214
 Con tàu mang tên Kwaamwan đó,
 
-629
+627
 00:39:43,214 --> 00:39:47,218
 hình như đang neo đậu ở phía bên trái, hướng ra khơi.
 
-630
+628
 00:39:51,889 --> 00:39:53,891
 Anh Nogi, có phải là chiếc kia không?
 
-631
+629
 00:40:32,563 --> 00:40:36,567
 Đi thuyền của Rudy, ngược lên phía bắc vịnh Thái Lan để vào Thái Lan.
 
-632
+630
 00:40:36,567 --> 00:40:38,903
 Để tránh bị nhận diện khuôn mặt qua camera an ninh,
 
-633
+631
 00:40:38,903 --> 00:40:40,905
 chúng ta sẽ đeo khẩu trang.
 
-634
+632
 00:40:40,905 --> 00:40:42,907
 Đã rõ.
 
-635
+633
 00:41:22,213 --> 00:41:24,548
 À, xin lỗi, xin lỗi ạ.
 
-636
+634
 00:42:43,794 --> 00:42:47,464
 Chúng ta sẽ chạy thẳng theo quốc lộ 3 khoảng 400 km để tới Bangkok.
 
-637
+635
 00:42:47,464 --> 00:42:49,967
 Tuy nhiên, dọc đường có hơn 20 camera giám sát giống như hệ thống N của Nhật,
 
-638
+636
 00:42:49,967 --> 00:42:53,971
 nên tôi sẽ cần mọi người cúi thấp mặt xuống.
 
-639
+637
 00:43:41,819 --> 00:43:44,154
 Đô vật sumo sao?
 
-640
+638
 00:43:56,467 --> 00:44:00,137
 Hừ… Không phải anh Nozaki đâu.
 
-641
+639
 00:44:00,137 --> 00:44:02,473
 Còn vị đô vật sumo kia thì…
 
-642
+640
 00:45:40,804 --> 00:45:43,807
 Phía trước 200 mét có camera.
 
-643
+641
 00:45:46,143 --> 00:45:49,480
 3, 2, 1, cúi xuống!
 
-644
+642
 00:45:52,816 --> 00:45:54,818
 OK.
 
-645
+643
 00:45:56,820 --> 00:45:59,623
 - Bên đó đã có động tĩnh gì chưa?
 - Vâng. Vừa rồi, khi ở Campuchia,
 
-646
+644
 00:45:59,623 --> 00:46:03,627
 dữ liệu của tôi và anh Drum lúc xuất cảnh khỏi Sihanoukville đã bị hack.
 
-647
+645
 00:46:03,627 --> 00:46:07,131
 - Quả nhiên phía bên kia có liên kết với cảnh sát.
 - Vâng.
 
-648
+646
 00:46:07,131 --> 00:46:09,633
 - Vậy nguồn hack là từ đâu?
 - Tôi đang điều tra.
 
-649
+647
 00:46:09,633 --> 00:46:11,802
 Ảnh trong hộ chiếu thì xử lý thế nào?
 
-650
+648
 00:46:11,802 --> 00:46:13,804
 Chắc giờ không sao nữa rồi. Tôi sẽ khôi phục lại như cũ.
 
-651
+649
 00:46:13,804 --> 00:46:15,806
 Tôi hiểu rồi.
 
-652
+650
 00:47:12,796 --> 00:47:15,299
 Đã quyết định được căn cứ tạm thời của chúng ta.
 
-653
+651
 00:47:15,299 --> 00:47:17,467
 Phòng 307, khách sạn Siam.
 
-654
+652
 00:47:41,792 --> 00:47:45,462
 A~ đói bụng quá. Muốn ăn bánh mochi quá đi.
 
-655
+653
 00:47:45,462 --> 00:47:48,799
 Yên tâm đi. Tôi nghĩ trong phòng có sẵn đấy. Tôi đã dặn họ chuẩn bị rồi.
 
-656
+654
 00:48:31,475 --> 00:48:35,312
 Hayato, tiến độ xác định nơi Chokki bán thông tin thành viên Beppan đến đâu rồi?
 
-657
+655
 00:48:35,312 --> 00:48:37,814
 Blue Walker đã xâm nhập vào thư đám mây của Chokki
 
-658
+656
 00:48:37,814 --> 00:48:40,484
 và giải mã thành công mật khẩu truy cập.
 
-659
+657
 00:48:40,484 --> 00:48:45,122
 Kể từ ngày 22 tháng 4, khi Shinjo gửi cho Nokoru thông tin về sự sống còn của Takada, Wada, Hirose và Kumagai,
 
-660
+658
 00:48:45,122 --> 00:48:48,458
 sau thời điểm đó,
 
-661
+659
 00:48:48,458 --> 00:48:52,129
 chúng tôi đã phát hiện nhiều đối tượng liên lạc thường xuyên với hắn.
 
-662
+660
 00:48:52,129 --> 00:48:54,464
 Tất cả đều đặt căn cứ tại Iran, Trung Quốc,
 
-663
+661
 00:48:54,464 --> 00:48:57,134
 Nga, Bắc Triều Tiên, Syria, và là
 
-664
+662
 00:48:57,134 --> 00:49:00,137
 những tay môi giới mua bán thông tin tình báo.
 
-665
+663
 00:49:00,137 --> 00:49:02,139
 Blue Walker, tiếp tục đi.
 
-666
+664
 00:49:02,139 --> 00:49:07,311
 Vâng. Tuy nhiên, trong mọi nội dung trao đổi đều không có từ ngữ cụ thể nào như "Nhật Bản" hay "thành viên Beppan",
 
-667
+665
 00:49:07,311 --> 00:49:09,813
 các liên lạc để hẹn gặp trực tiếp đàm phán đều dùng tiếng lóng,
 
-668
+666
 00:49:09,813 --> 00:49:12,316
 tức là chỉ được thực hiện bằng mật mã.
 
-669
+667
 00:49:12,316 --> 00:49:14,484
 Quả nhiên hắn rất cảnh giác.
 
-670
+668
 00:49:14,484 --> 00:49:19,122
 Vâng. Thêm nữa, khi kiểm tra hồ sơ tài chính của công ty CTP do Chokki điều hành,
 
-671
+669
 00:49:19,122 --> 00:49:23,126
 đúng như anh Ali đã nói, một khoản vay khổng lồ đã được ghi nhận.
 
-672
+670
 00:49:23,126 --> 00:49:25,462
 Giá trị của thông tin Beppan là không thể đo đếm được.
 
-673
+671
 00:49:25,462 --> 00:49:28,799
 Khoản lỗ này cũng có khả năng được bù đắp hết trong một lần.
 
-674
+672
 00:49:28,799 --> 00:49:31,802
 Shinjo, sau khi giải thoát cho nhóm của ngài Beki,
 
-675
+673
 00:49:31,802 --> 00:49:35,138
 đã nhờ Chokki sắp xếp cho chính mình trốn ra nước ngoài.
 
-676
+674
 00:49:35,138 --> 00:49:38,809
 Chokki đã để mắt tới thông tin về thành viên Beppan mà Shinjo nắm giữ,
 
-677
+675
 00:49:38,809 --> 00:49:42,980
 và nảy ra ý định dùng nó để bù lại khoản lỗ lớn từ đầu tư tại Trung Quốc,
 
-678
+676
 00:49:42,980 --> 00:49:45,315
 nên đã nhận bảo lãnh cho Shinjo.
 
-679
+677
 00:49:45,315 --> 00:49:47,484
 Nhận định đó chắc chắn không sai đâu.
 
-680
+678
 00:49:47,484 --> 00:49:51,455
 Có vẻ nơi bán thông tin chỉ có thể hỏi trực tiếp từ Chokki và Shinjo.
 
-681
+679
 00:49:51,455 --> 00:49:55,459
 Trong ba nơi ẩn náu của Chokki mà anh Ali đã cung cấp,
 
-682
+680
 00:49:55,459 --> 00:49:59,129
 tôi đã xác định Shinjo đang ẩn náu tại khu biệt thự C này.
 
-683
+681
 00:49:59,129 --> 00:50:01,131
 - Lý do là gì?
 - Có ba lý do.
 
-684
+682
 00:50:01,131 --> 00:50:05,135
 Một là, hình ảnh giám sát tại nhà chứa máy bay ở sân bay Bangkok
 
-685
+683
 00:50:05,135 --> 00:50:07,137
 đã được Blue Walker xâm nhập thành công.
 
-686
+684
 00:50:07,137 --> 00:50:09,973
 Ơ, xin chờ một chút. Lần này đoạn hình ảnh không bị cắt sao?
 
-687
+685
 00:50:09,973 --> 00:50:14,978
 Đúng vậy. Nhờ thế mà chúng ta đã ghi lại được chiếc xe anh Shinjo dùng để di chuyển.
 
-688
+686
 00:50:14,978 --> 00:50:17,647
 Tuy nhiên, khi chiếc xe đi vào quốc lộ 4, hướng về Phuket, nơi có khu biệt thự C,
 
-689
+687
 00:50:17,647 --> 00:50:20,317
 kể từ đoạn đường qua 20 km,
 
-690
+688
 00:50:20,317 --> 00:50:23,153
 hầu hết các camera giám sát đều đã bị tắt.
 
-691
+689
 00:50:23,153 --> 00:50:26,623
 Tuy nhiên, qua điều tra phỏng vấn của thành viên Beppan tại địa phương,
 
-692
+690
 00:50:26,623 --> 00:50:29,626
 một người đàn ông cao ráo, trông giống người Nhật, trong trang phục phi công,
 
-693
+691
 00:50:29,626 --> 00:50:33,130
 đã có thông tin nhân chứng nhìn thấy anh ta đi vào bên trong khu biệt thự C.
 
-694
+692
 00:50:33,130 --> 00:50:35,132
 Đó là lý do thứ hai.
 
-695
+693
 00:50:35,132 --> 00:50:40,137
 Thứ ba, vụ hack hộ chiếu lúc xuất cảnh ở Campuchia mà Yusuke đã gài sẵn,
 
-696
+694
 00:50:40,137 --> 00:50:42,139
 đã được thực hiện tại công ty viễn thông do Chokki điều hành,
 
-697
+695
 00:50:42,139 --> 00:50:45,142
 thuộc bộ phận hệ thống thông tin của Sham Rin,
 
-698
+696
 00:50:45,142 --> 00:50:47,144
 và ngay sau đó, việc dữ liệu được chuyển tới
 
-699
+697
 00:50:47,144 --> 00:50:49,146
 khu vực gần khu biệt thự này
 
-700
+698
 00:50:49,146 --> 00:50:51,148
 đã được Blue Walker truy tìm ra.
 
-701
+699
 00:50:51,148 --> 00:50:54,151
 Tập hợp đủ đến mức này thì không thể sai được nữa.
 
-702
+700
 00:50:54,151 --> 00:50:57,287
 Vâng. Tại khu biệt thự C này,
 
-703
+701
 00:50:57,287 --> 00:50:59,289
 có khoảng 20 căn nhà nằm san sát nhau,
 
-704
+702
 00:50:59,289 --> 00:51:01,625
 và rất nhiều cảnh sát được bố trí canh gác.
 
-705
+703
 00:51:01,625 --> 00:51:04,795
 Vấn đề là Shinjo đang trốn ở đâu trong khu này, đúng không.
 
-706
+704
 00:51:04,795 --> 00:51:09,800
 Blue Walker đã hack một số vệ tinh quân sự và thu được hình ảnh, nhưng
 
-707
+705
 00:51:09,800 --> 00:51:11,802
 tường nhà được làm bằng vật liệu đặc biệt,
 
-708
+706
 00:51:11,802 --> 00:51:15,472
 nên việc dò tìm Shinjo bằng tia hồng ngoại cũng được xác định là không thể.
 
-709
+707
 00:51:15,472 --> 00:51:19,142
 Để vượt qua hàng rào bảo vệ của cảnh sát Thái Lan và bắt giữ Shinjo đang có vũ trang,
 
-710
+708
 00:51:19,142 --> 00:51:22,145
 phía chúng ta cũng sẽ cần một số lượng người tương xứng.
 
-711
+709
 00:51:22,145 --> 00:51:24,314
 Đã hiểu. Tôi sẽ xem xét.
 
-712
+710
 00:51:24,314 --> 00:51:27,150
 Cảm ơn ngài. Còn việc xác định nơi ở của hắn thì sao ạ?
 
-713
+711
 00:51:27,150 --> 00:51:31,822
 Dù dùng chiến thuật biển người để giám sát toàn bộ khu vực, chừng nào Shinjo chưa bước một bước ra khỏi nhà,
 
-714
+712
 00:51:31,822 --> 00:51:34,624
 việc xác định được cho là rất khó. Trước tiên, ở bên ngoài…
 
-715
+713
 00:51:34,624 --> 00:51:37,127
-- Anh Nogi, để tôi thử xem.
-- Ơ?
+Anh Nogi, để tôi thử xem.
 
-716
+714
 00:51:38,295 --> 00:51:40,297
 Cho tôi 100.000 baht.
 
-717
+715
 00:51:40,297 --> 00:51:42,299
 Được thôi. Nhưng anh định làm bằng cách nào?
 
-718
+716
 00:54:22,459 --> 00:54:24,461
 Anh Drum, có tìm thấy không?
 
-719
+717
 00:54:42,812 --> 00:54:46,483
 Ai khi ra nước ngoài cũng có món ăn khiến mình nhớ nhà, đúng không.
 
-720
+718
 00:54:46,483 --> 00:54:48,485
 Có chứ. Với tôi là cơm đậu đỏ sekihan.
 
-721
+719
 00:54:49,486 --> 00:54:54,124
 Anh Shinjo cũng rất thích món sekihan do anh Nozaki làm đấy.
 
-722
+720
 00:54:55,825 --> 00:54:57,961
 Và ở Baruka, không bữa nào là thiếu
 
-723
+721
 00:54:57,961 --> 00:55:01,464
 món natto thối um ấy, anh ấy ăn ngấu nghiến luôn.
 
-724
+722
 00:55:03,466 --> 00:55:06,136
 Căn nhà đã mua những thứ này là nhà số 5.
 
-725
+723
 00:55:06,136 --> 00:55:08,471
 Chắc chắn là căn nhà này, không sai đâu.
 
-726
+724
 00:55:08,471 --> 00:55:10,473
 Anh lập công lớn rồi đấy!
 
-727
+725
 00:55:19,149 --> 00:55:22,152
 Đã quyết định được một người hỗ trợ sẽ đến trước.
 
-728
+726
 00:55:22,152 --> 00:55:24,821
 Đó là một thành viên Beppan có mối quan hệ chặt chẽ với cảnh sát địa phương,
 
-729
+727
 00:55:24,821 --> 00:55:28,958
 - phụ trách khu vực Đông Nam Á.
 - Cảm ơn ngài.
 
-730
+728
 00:55:28,958 --> 00:55:31,628
 Hôm nay, lúc 13 giờ, tại khách sạn Mandarin,
 
-731
+729
 00:55:31,628 --> 00:55:35,131
 ở nhà hàng Sara Rim Nam, người đó sẽ đeo chiếc cà vạt thứ năm.
 
-732
+730
 00:55:35,131 --> 00:55:37,801
 - Người đó sẽ chủ động đến tiếp cận cậu.
 - Rõ.
 
-733
-00:56:19,642 --> 00:56:21,644
-Ái!
-
-734
+731
 00:56:21,644 --> 00:56:23,646
 Chắc là tao đến hơi sớm rồi.
 
-735
+732
 00:56:23,646 --> 00:56:25,982
 F, bây giờ thì không sao, nhưng đến giờ hẹn thì tháo nó ra đấy nhé.
 
-736
+733
 00:56:25,982 --> 00:56:30,820
 Biết rồi. Nhưng mà này… háo hức thật đấy. Không biết là người thế nào nhỉ.
 
-737
+734
 00:56:30,820 --> 00:56:32,822
 Thật sự nhờ cả vào mày đấy.
 
-738
+735
 00:56:32,822 --> 00:56:35,125
 Lải nhải quá. Đã bảo là không sao mà.
 
-739
+736
 00:56:37,127 --> 00:56:39,629
-- Ồ?
-- Hả?
+Hả?
 
-740
+737
 00:56:39,629 --> 00:56:41,631
 Tên kia.
 
-741
+738
 00:56:46,469 --> 00:56:48,471
 Chắc không phải hắn đâu.
 
-742
+739
 00:56:48,471 --> 00:56:52,142
 Ban nãy hắn liếc một cái sắc lẹm như dân tình báo nên tao mới tưởng vậy thôi.
 
-743
+740
 00:56:52,142 --> 00:56:54,144
 Cũng có thể là hắn đấy.
 
-744
+741
 00:56:54,144 --> 00:56:57,814
 Hả? Dân tình báo mà lại xăm trổ chi chít khắp người thế kia à?
 
-745
+742
 00:56:57,814 --> 00:56:59,816
 Nghĩ thế nào cũng chỉ là dân anh chị ở đây thôi.
 
-746
+743
 00:56:59,816 --> 00:57:01,818
 Không đâu. Ở đây, xăm mình là một phần của thời trang.
 
-747
+744
 00:57:01,818 --> 00:57:03,820
 Không thể phán đoán chỉ qua vẻ bề ngoài được.
 
-748
+745
 00:57:03,820 --> 00:57:07,824
 Vậy sao… Còn ai nữa không nhỉ…
 
-749
+746
 00:57:12,796 --> 00:57:15,131
 Này, Yusuke.
 
-750
+747
 00:57:16,132 --> 00:57:18,134
 Kia kìa!
 
-751
+748
 00:57:19,803 --> 00:57:21,805
 Giám đốc Nagano…
 
-752
+749
 00:57:21,805 --> 00:57:25,809
 Hắn đi công tác dài hạn ở Đông Nam Á, hóa ra cũng tới Bangkok à.
 
-753
+750
 00:57:25,809 --> 00:57:27,811
 - Này này này, mày định về luôn sao?
 - Tất nhiên rồi.
 
-754
+751
 00:57:27,811 --> 00:57:30,814
 Đáng lẽ tôi phải đang ở Baruka, nếu bị lộ chuyện tôi đang ở Thái Lan thì không biết sẽ ra sao nữa.
 
-755
+752
 00:57:30,814 --> 00:57:32,816
 Chậc… Thế còn cuộc gặp thì sao?
 
-756
+753
 00:57:32,816 --> 00:57:36,820
 Chỉ còn cách nhờ họ đổi địa điểm thôi. Giám đốc Nagano không nhận ra tôi chứ?
 
-757
+754
 00:57:38,822 --> 00:57:41,825
 Yên tâm đi. Hắn đang mải mê nói chuyện kia mà.
 
-758
+755
 00:57:41,825 --> 00:57:43,827
 Người quen sao?
 
-759
+756
 00:57:43,827 --> 00:57:45,962
 Vâng. Dự kiến sắp tới sẽ phát sinh trở ngại cho nhiệm vụ.
 
-760
+757
 00:57:45,962 --> 00:57:47,964
 Vì vậy, tôi đã tạm thời rút lui.
 
-761
+758
 00:57:47,964 --> 00:57:50,800
 Vậy sao. Tôi tạm ngắt máy. 15 phút nữa—
 
-762
+759
 00:57:50,800 --> 00:57:52,802
 Vâng.
 
-763
+760
 00:57:52,802 --> 00:57:55,472
 Đã liên lạc được với phía bên kia.
 
-764
+761
 00:57:55,472 --> 00:57:58,141
 Họ nói sẽ đến phòng của anh lúc 13 giờ 55 phút.
 
-765
+762
 00:57:58,141 --> 00:58:00,810
 - Phòng này sao?
 - Vâng. Có vấn đề gì sao?
 
-766
+763
 00:58:00,810 --> 00:58:05,315
 Không ạ. Thưa Chỉ huy, nếu chỉ còn 5 phút nữa, ngài có thể cho phép anh Drum cùng có mặt không?
 
-767
+764
 00:58:05,315 --> 00:58:08,318
 Được thôi. Hai người cùng là người thực thi chiến dịch mà.
 
-768
+765
 00:58:08,318 --> 00:58:10,320
 Tôi sẽ truyền đạt lại với phía bên kia.
 
-769
+766
 00:58:10,320 --> 00:58:13,823
 Mật mã tiếp cận là 32118.
 
-770
+767
 00:58:29,806 --> 00:58:31,808
 Anh Drum.
 
