@@ -250,14 +250,14 @@ Anh về sớm hơn dự định nhỉ.
 
 48
 00:03:55,304 --> 00:03:58,304
-- Chị Ikuko… bọn em ra ngoài đây ạ.
+- Cô Ikuko… bọn cháu ra ngoài đây ạ.
 - Ừ.
 おぉ郁子さん…出かけてきます。はい。
 
 49
 00:03:58,304 --> 00:04:02,304
 - Hai vợ chồng đi chơi à?
-- Bọn em đi đây ạ.
+- Bọn cháu đi đây ạ.
 二人でお出かけ？いってきます。
 
 50
@@ -322,7 +322,7 @@ Sao vậy?
 
 61
 00:04:55,304 --> 00:04:58,304
-Chị Ikuko đã đưa em đến đó mấy lần rồi.
+Cô Ikuko đã đưa em đến đó mấy lần rồi.
 郁子さんに何回か連れて行ってもらったんです。
 
 62
@@ -1031,8 +1031,8 @@ Không vấn đề gì.
 
 192
 00:16:37,304 --> 00:16:41,304
-tấm ảnh hôm trước chụp cùng chị Ikuko
-và anh Shibahara đã rửa xong rồi đấy.
+tấm ảnh hôm trước chụp cùng cô Ikuko
+và bác Shibahara đã rửa xong rồi đấy.
 先日郁子さんと柴原さんと撮ったお写真できたんですよ。
 
 193
@@ -2461,7 +2461,7 @@ anh sẽ phải để Natsumi
 459
 00:39:58,565 --> 00:40:03,565
 Nếu vậy, ngôi nhà hiện tại gần nhà bố mẹ em,
-lại có chị Ikuko ở bên cạnh,
+lại có cô Ikuko ở bên cạnh,
 だったら実家にも近くて郁子さんが隣にいる今の家が
 
 460

@@ -152,7 +152,7 @@ Chắc chắn cô ấy sẽ làm khéo thôi.
 
 38
 00:02:36,004 --> 00:02:40,004
-Fumiko, vào bếp cùng tôi một lát được không?
+Fumiko, vào bếp cùng cô một lát được không?
 
 39
 00:02:40,004 --> 00:02:42,004
@@ -160,12 +160,12 @@ Vâng ạ.
 
 40
 00:02:47,004 --> 00:02:50,004
-- Mời cậu.
-- Cảm ơn cậu.
+- Mời em.
+- Cảm ơn anh.
 
 41
 00:02:50,004 --> 00:02:56,004
-Chị Ikuko bận lo việc nhà nên bảo chúng ta cứ nói chuyện trước đi.
+Cô Ikuko bận lo việc nhà nên bảo chúng ta cứ nói chuyện trước đi.
 
 42
 00:02:56,004 --> 00:02:58,004
@@ -202,7 +202,7 @@ Chỉ khi muốn phản đối thôi...
 
 50
 00:03:17,004 --> 00:03:22,004
-Ra là vậy. Tôi hiểu rồi. Được thôi.
+Ra là vậy. Anh hiểu rồi. Được thôi.
 
 51
 00:03:22,004 --> 00:03:29,004
@@ -214,7 +214,7 @@ Nhiệm vụ của anh Ebata vốn đã được định sẵn từ trước, đ
 
 53
 00:03:37,004 --> 00:03:40,004
-Điều đó tôi không thể nói.
+Điều đó anh không thể nói.
 
 54
 00:03:40,004 --> 00:03:43,004
@@ -226,7 +226,7 @@ Là nhiệm vụ dài hạn sao?
 
 56
 00:03:48,004 --> 00:03:50,004
-Điều đó tôi không thể nói.
+Điều đó anh không thể nói.
 
 57
 00:03:50,004 --> 00:03:53,004
@@ -234,7 +234,7 @@ Vậy là nhiệm vụ ngắn hạn sao?
 
 58
 00:04:07,004 --> 00:04:12,004
-Tôi đã được dặn là chỉ lên tiếng khi muốn phản đối,
+Anh đã được dặn là chỉ lên tiếng khi muốn phản đối,
 
 59
 00:04:12,004 --> 00:04:15,004
@@ -242,7 +242,7 @@ vì đã được yêu cầu như vậy,
 
 60
 00:04:15,004 --> 00:04:21,004
-nên trước mỗi câu hỏi, tôi sẽ im lặng hoặc đáp rằng không thể nói.
+nên trước mỗi câu hỏi, anh sẽ im lặng hoặc đáp rằng không thể nói.
 
 61
 00:04:21,004 --> 00:04:27,004
@@ -270,7 +270,7 @@ Hay là ngược lại ạ?
 
 67
 00:05:09,004 --> 00:05:11,004
-Điều đó tôi không thể nói.
+Điều đó anh không thể nói.
 
 68
 00:05:11,004 --> 00:05:14,004
@@ -306,7 +306,7 @@ A... xin lỗi, em hỏi nhầm rồi. Ừm...
 
 76
 00:06:08,004 --> 00:06:11,004
-Điều đó tôi không thể nói.
+Điều đó anh không thể nói.
 
 77
 00:06:11,004 --> 00:06:15,004
@@ -334,7 +334,7 @@ Tuy nhiên, chỉ một điều này thôi, xin hãy khắc ghi trong lòng.
 
 83
 00:06:38,004 --> 00:06:44,004
-Công việc của chúng tôi, nhất là trong thời buổi hiện nay,
+Công việc của bọn anh, nhất là trong thời buổi hiện nay,
 
 84
 00:06:44,004 --> 00:06:47,004
@@ -954,7 +954,7 @@ Nhìn bộ mặt như Hannya của người ngồi cạnh, hứng thú cũng tan
 
 234
 00:19:28,010 --> 00:19:30,010
-À... Tôi hiểu mà.
+À... Anh hiểu mà.
 
 235
 00:19:30,010 --> 00:19:33,010

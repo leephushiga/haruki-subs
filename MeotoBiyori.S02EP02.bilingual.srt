@@ -1651,7 +1651,7 @@ Hửm? Họ đến rồi kìa.
 
 322
 00:28:08,054 --> 00:28:11,054
-Cậu trông có vẻ khác đi một chút nhỉ.
+Em trông có vẻ khác đi một chút nhỉ.
 少し雰囲気変わりましたね。
 
 323
@@ -2396,33 +2396,33 @@ Có việc gì làm cho khuây khỏa không nhỉ…
 
 470
 00:43:20,999 --> 00:43:25,999
-Anh Takimasa đã ra khơi, nghĩa là anh Shibahara cũng vậy nhỉ.
+Anh Takimasa đã ra khơi, nghĩa là bác Shibahara cũng vậy nhỉ.
 瀧昌さまが出航ということは柴原さんもよね。
 
 471
 00:43:25,999 --> 00:43:30,999
-Chị Ikuko hẳn cũng đang ở một mình, mình sang trò chuyện thôi.
+Cô Ikuko hẳn cũng đang ở một mình, mình sang trò chuyện thôi.
 郁子さんも一人だろうからおしゃべりしに行こうっと。
 
 472
 00:43:30,999 --> 00:43:33,999
-Có ai ở nhà không ạ, chị Ikuko?
+Có ai ở nhà không ạ, cô Ikuko?
 ごめんください郁子さん。
 
 473
 00:43:33,999 --> 00:43:37,999
-- Ừ, chị đây.
-- Em là Natsumi đây ạ.
+- Ừ, cô đây.
+- Cháu là Natsumi đây ạ.
 は～い。なつ美です。
 
 474
 00:43:37,999 --> 00:43:39,999
-Ôi, Natsumi đấy à, vào nhà đi em.
+Ôi, Natsumi đấy à, vào nhà đi cháu.
 いらっしゃいなつ美ちゃん。
 
 475
 00:43:39,999 --> 00:43:43,999
-Em nghĩ chắc chị ở nhà một mình, nên ghé sang chơi.
+Cháu nghĩ chắc cô ở nhà một mình, nên ghé sang chơi.
 お一人で何されてるかなぁと思って来てしまいました。
 
 476
@@ -2433,7 +2433,7 @@ Em nghĩ chắc chị ở nhà một mình, nên ghé sang chơi.
 
 477
 00:43:45,999 --> 00:43:48,999
-Có khách thì mời cô ấy dùng phòng khách đi chứ.
+Có khách thì mời cháu ấy dùng phòng khách đi chứ.
 お客さんなら客間を使ってもらって。
 
 478

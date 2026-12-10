@@ -418,13 +418,13 @@ Anh đi đường bình an nhé.
 
 81
 00:06:52,004 --> 00:06:56,004
-Ôi, cảm ơn em.
-Chị thích bánh manju lắm.
+Ôi, cảm ơn cháu.
+Cô thích bánh manju lắm.
 あらありがとう。お饅頭大好き。
 
 82
 00:06:56,004 --> 00:06:59,004
-Chị ăn cùng anh Shibahara nhé.
+Cô ăn cùng bác Shibahara nhé.
 柴原さんとお召し上がりください。
 
 83
@@ -444,12 +444,12 @@ Vậy thì tốt quá~
 
 86
 00:07:07,004 --> 00:07:09,004
-Từ từ kể tôi nghe chuyện chuyến đi nhé.
+Từ từ kể cô nghe chuyện chuyến đi nhé.
 ゆっくり土産話を聞かせて。
 
 87
 00:07:09,004 --> 00:07:12,004
-Chị thật sự muốn nghe ạ?
+Cô thật sự muốn nghe ạ?
 えっ？聞いていただけるんですか？
 
 88
@@ -1008,7 +1008,7 @@ Nghe nói Natsumi sẽ chỉ cho mọi người cách làm đấy.
 
 194
 00:16:31,004 --> 00:16:34,004
-Em được bạn em là Fumiko và chị Ikuko dạy cho
+Em được bạn em là Fumiko và cô Ikuko dạy cho
 お友達の芙美子さんと郁子さんから教わった
 
 195
@@ -2389,8 +2389,8 @@ Nhưng mà!
 
 465
 00:35:06,530 --> 00:35:10,530
-Em đã làm đúng như
-chị Ikuko dặn,
+Cháu đã làm đúng như
+cô dặn,
 郁子さんの言われた通りにしたんですが
 
 466
@@ -2524,7 +2524,7 @@ Hai đứa cứ gọi nhau
 
 491
 00:37:02,498 --> 00:37:04,498
-Chị Ikuko, em bước được rồi ạ!
+Cô Ikuko, cháu bước được rồi ạ!
 郁子さん歩けました！
 
 492
@@ -2583,7 +2583,7 @@ như cha mẹ của mình ạ.
 
 502
 00:38:39,498 --> 00:38:42,498
-Vậy thì để tôi đi sửa soạn lại một chút nhé.
+Vậy thì để cô đi sửa soạn lại một chút nhé.
 そしたらおめかししてくるわね。
 
 503
@@ -2593,7 +2593,7 @@ Vâng ạ.
 
 504
 00:38:44,498 --> 00:38:47,498
-Vậy em cũng đi ạ.
+Vậy cháu cũng đi ạ.
 じゃあ私も。
 
 505
@@ -2632,13 +2632,13 @@ Hai đứa là nhân vật chính cơ mà.
 511
 00:39:24,831 --> 00:39:27,498
 Đúng đấy, Natsumi,
-em ngồi xuống đây đi.
+cháu ngồi xuống đây đi.
 そうよなつ美ちゃんここに座って。
 
 512
 00:39:27,498 --> 00:39:32,498
-Nhưng mà… A, hay là chị Ikuko
-và em cùng ngồi thì sao ạ?
+Nhưng mà… A, hay là cô Ikuko
+và cháu cùng ngồi thì sao ạ?
 でも…あっ郁子さんと私が座るのはどうでしょうか？
 
 513
@@ -2653,7 +2653,7 @@ Cứ quyết vậy đi.
 
 515
 00:39:37,498 --> 00:39:40,498
-- A, chị Ikuko.
+- A, cô Ikuko.
 - Vậy sao?
 あっ郁子さん。そう？
 
@@ -2680,7 +2680,7 @@ Chụp được cùng mọi người thế này thật tốt.
 
 520
 00:40:01,498 --> 00:40:04,498
-Vâng ạ. Em rất mong chờ
+Vâng ạ. Cháu rất mong chờ
 được xem ảnh ạ.
 はい。お写真出来上がるのが楽しみです。
 
@@ -2734,7 +2734,7 @@ Thật không thể lường trước được.
 530
 00:40:51,498 --> 00:40:56,498
 Ở nơi hiện tại, gần nhà bố mẹ vợ,
-lại có chị Ikuko ở gần,
+lại có cô Ikuko ở gần,
 実家にも近くて郁子さんが近くにいる今の環境が
 
 531

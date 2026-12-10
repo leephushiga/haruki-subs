@@ -941,7 +941,7 @@ trước tiên là đồ của anh Takimasa nhỉ.
 
 173
 00:13:54,504 --> 00:13:59,504
-Bát đĩa mượn của chị Ikuko
+Bát đĩa mượn của cô Ikuko
 và bát đĩa mang từ nhà bố mẹ đến,
 郁子さんから借りた食器と実家から持ってきた食器と
 
@@ -962,7 +962,7 @@ Cái này và…
 
 177
 00:14:10,504 --> 00:14:14,504
-Mình đã ỷ vào lòng tốt của chị Ikuko
+Mình đã ỷ vào lòng tốt của cô Ikuko
 mà mượn mãi đến tận giờ.
 郁子さんの好意に甘えてずっと借りてたな。
 
@@ -1007,12 +1007,12 @@ thì chẳng tiến triển được gì cả!
 185
 00:14:46,504 --> 00:14:50,504
 Natsumi-chan!
-Chị đến giúp em đây.
+Cô đến giúp cháu đây.
 なつ美ちゃん！手伝いに来たわよ。
 
 186
 00:14:50,504 --> 00:14:54,504
-- Chị Ikuko!
+- Cô Ikuko!
 - Chuẩn bị đến đâu rồi?
 郁子さん！準備進んでる？
 
@@ -1023,7 +1023,7 @@ Vẫn chưa được bao nhiêu ạ.
 
 188
 00:14:56,504 --> 00:15:00,504
-- Nhưng em sẽ cố gắng hết mình!
+- Nhưng cháu sẽ cố gắng hết mình!
 - Ồ, khí thế ghê nhỉ.
 ですが張り切ります！あら気合入ってるわね。
 
@@ -1035,7 +1035,7 @@ có lẽ cũng chẳng làm được nhiều việc đâu.
 
 190
 00:15:04,504 --> 00:15:06,504
-Chị cũng đã nói với Taki-kun rồi,
+Cô cũng đã nói với Taki-kun rồi,
 えっ？瀧君にも話したんだけど
 
 191
@@ -1056,7 +1056,7 @@ Quả đúng là vậy ạ.
 
 194
 00:15:17,504 --> 00:15:21,504
-em trả lại chị số bát đĩa
+cháu trả lại cô số bát đĩa
 đã mượn có được không ạ?
 お借りしていた食器をお返ししてもよろしいですか？
 
@@ -1067,13 +1067,13 @@ Nếu cần thì cứ mang theo cũng được mà.
 
 196
 00:15:24,504 --> 00:15:27,504
-Dù sao em cũng không thể làm thế được ạ.
+Dù sao cháu cũng không thể làm thế được ạ.
 さすがにそういうわけには。
 
 197
 00:15:27,504 --> 00:15:31,504
 Vì chúng chất chứa kỷ niệm mà.
-Em cứ giữ bên mình, thấy sao?
+Cháu cứ giữ bên mình, thấy sao?
 思い出があるから。手元にいかがかしら？
 
 198
@@ -1090,12 +1090,12 @@ có được không ạ?
 200
 00:15:52,504 --> 00:15:56,504
 - Đương nhiên rồi.
-- Em cảm ơn chị ạ.
+- Cháu cảm ơn cô ạ.
 もちろん。ありがとうございます。
 
 201
 00:15:56,504 --> 00:15:58,504
-Em sẽ giữ gìn cẩn thận.
+Cháu sẽ giữ gìn cẩn thận.
 大切にします。
 
 202
@@ -1105,12 +1105,12 @@ Cứ thế này,
 
 203
 00:16:00,504 --> 00:16:04,504
-chị lại nhớ đến lúc Natsumi-chan mới đến đây.
+cô lại nhớ đến lúc Natsumi-chan mới đến đây.
 なつ美ちゃんが来た時のこと思い出すわ。
 
 204
 00:16:04,504 --> 00:16:07,504
-Em đã được chị chăm lo cho mọi bề.
+Cháu đã được cô chăm lo cho mọi bề.
 何から何までお世話になりました。
 
 205
@@ -1120,13 +1120,13 @@ Em đã được chị chăm lo cho mọi bề.
 
 206
 00:16:10,504 --> 00:16:13,504
-Nếu không có chị Ikuko,
-thì em…
+Nếu không có cô Ikuko,
+thì cháu…
 郁子さんがいらっしゃらなかったら私…。
 
 207
 00:16:13,504 --> 00:16:17,504
-Ban đầu em đã căng thẳng lắm phải không.
+Ban đầu cháu đã căng thẳng lắm phải không.
 最初は緊張したわよね。
 
 208
@@ -1147,12 +1147,12 @@ lần đầu gặp mặt cơ mà.
 
 211
 00:16:28,504 --> 00:16:31,504
-Em đã cố gắng rất tốt rồi.
+Cháu đã cố gắng rất tốt rồi.
 よく頑張りました。
 
 212
 00:16:31,504 --> 00:16:33,504
-Chị Ikuko…
+Cô Ikuko…
 郁子さん…。
 
 213
@@ -1162,7 +1162,7 @@ Trời ạ, còn sớm để khóc mà.
 
 214
 00:16:37,504 --> 00:16:42,504
-Chị cũng vậy, chị đã rất vui
+Cô cũng vậy, cô đã rất vui
 khi Natsumi-chan đến đây.
 私だってなつ美ちゃんが来てくれて嬉しかった。
 
@@ -1179,28 +1179,28 @@ Khoảng thời gian ở bên nhau thật vui biết bao.
 
 217
 00:16:50,504 --> 00:16:53,504
-Chị nói thế, em lại càng muốn khóc hơn.
+Cô nói thế, cháu lại càng muốn khóc hơn.
 もっと泣いてしまいます。
 
 218
 00:16:53,504 --> 00:16:56,504
-Chị quý Natsumi-chan lắm đấy.
+Cô quý Natsumi-chan lắm đấy.
 なつ美ちゃん大好き。
 
 219
 00:16:56,504 --> 00:16:59,504
-Em cũng quý chị Ikuko lắm ạ.
+Cháu cũng quý cô Ikuko lắm ạ.
 私も郁子さんが大好きです。
 
 220
 00:17:02,504 --> 00:17:06,504
-Em nghĩ anh Takimasa sẽ liên lạc
+Cháu nghĩ anh Takimasa sẽ liên lạc
 trong vài ngày tới,
 瀧昌様から数日で連絡が来ると思うので
 
 221
 00:17:06,504 --> 00:17:11,504
-nên em sẽ đóng gói thật nhanh
+nên cháu sẽ đóng gói thật nhanh
 để có thể chuyển đi ngay nhé!
 すぐに引っ越せるよう急いで荷造りしますね！
 
@@ -1217,7 +1217,7 @@ Tin tức từ Taki-kun ấy,
 
 224
 00:17:20,504 --> 00:17:23,504
-em nên tính là phải hai tuần mới có đấy.
+cháu nên tính là phải hai tuần mới có đấy.
 ２週間はみた方がいいわ。
 
 225
@@ -1453,7 +1453,7 @@ Vâng.
 
 268
 00:20:15,510 --> 00:20:18,510
-Nhớ cảm ơn chị Ikuko cho đàng hoàng nhé.
+Nhớ cảm ơn cô Ikuko cho đàng hoàng nhé.
 郁子さんにはしっかりお礼しなさいよ。
 
 269
@@ -1470,7 +1470,7 @@ Xin lỗi, tôi đến muộn.
 271
 00:20:26,510 --> 00:20:30,510
 - Có chuyện gì thế?
-- À, không ạ. Mời chị ngồi bên này.
+- À, không ạ. Mời cô ngồi bên này.
 どうかしたの？あっいえ。お隣どうぞ。
 
 272
@@ -1514,7 +1514,7 @@ tôi hoàn toàn ý thức được điều đó, nhưng mà…
 
 279
 00:20:56,510 --> 00:20:59,510
-Chị đã chinh phục ông nhà
+Cô đã chinh phục ông nhà
 bằng cách nào vậy?
 旦那さんどうやって捕まえたんですか？
 
@@ -1571,7 +1571,7 @@ Quý vị có còn nhớ chăng.
 
 290
 00:21:28,510 --> 00:21:31,510
-Chị Ikuko, người từng mắc một cơn trọng bệnh,
+Cô Ikuko, người từng mắc một cơn trọng bệnh,
 かつて大病を患い
 
 291
@@ -1582,13 +1582,13 @@ khó có thể có con được.
 
 292
 00:21:36,510 --> 00:21:41,510
-Khi chị ấy đau lòng vì chuyện đó
+Khi cô ấy đau lòng vì chuyện đó
 và định khước từ cuộc hôn nhân này,
 そのことを気に病み結婚を断ろうとした彼女に
 
 293
 00:21:41,510 --> 00:21:45,510
-ông Shibahara đã nói với chị ấy như thế này.
+ông Shibahara đã nói với cô ấy như thế này.
 柴原さんはこう告げたのでございます。
 
 294
@@ -2722,24 +2722,24 @@ nên chúng con viết thành lá thư này"
 
 505
 00:40:31,499 --> 00:40:33,499
-"Trước tiên, gửi chị Ikuko"
+"Trước tiên, gửi cô Ikuko"
 「まずは郁子さん」
 
 506
 00:40:35,499 --> 00:40:40,499
-"Với em, một người vợ hải quân
+"Với con, một người vợ hải quân
 chẳng biết phương hướng gì,
 「海軍の妻として右も左もわからない私に
 
 507
 00:40:40,499 --> 00:40:43,499
-chị đã dành cho em biết bao
+cô đã dành cho con biết bao
 sự quan tâm và lời khuyên,
 たくさんの気遣いと助言をしていただき
 
 508
 00:40:43,499 --> 00:40:45,499
-em xin cảm ơn chị"
+con xin cảm ơn cô"
 ありがとうございます」
 
 509
@@ -2756,12 +2756,12 @@ thật trọn vẹn và vui vẻ"
 
 511
 00:40:54,499 --> 00:40:57,499
-"Và hơn hết, mỗi khi em bất an,
+"Và hơn hết, mỗi khi con bất an,
 「そして何より不安な時は
 
 512
 00:40:57,499 --> 00:41:01,499
-chị Ikuko luôn ở bên cạnh em,
+cô Ikuko luôn ở bên cạnh con,
 いつも郁子さんが隣にいてくださり
 
 513
