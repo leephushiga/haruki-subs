@@ -398,7 +398,7 @@ quỷ thì cứ ùn ùn kéo ra, đúng là chỗ lý tưởng để thử thàn
 
 100
 00:12:25,286 --> 00:12:28,039
-Vừa khéo quá đi! Ha ha ha!
+Vừa khéo quá đi!
 
 101
 00:12:37,840 --> 00:12:39,425
@@ -838,7 +838,7 @@ Ta ấy mà, cứ thấy người đang cố gắng là lại muốn cổ vũ đ
 
 210
 00:22:31,308 --> 00:22:35,229
-Ha ha ha... Đúng rồi, cứ thế đi!!
+Đúng rồi, cứ thế đi!!
 
 211
 00:22:37,815 --> 00:22:42,027
@@ -1042,7 +1042,7 @@ Nhanh đến thế, có khi cô đã thắng được ta.
 
 261
 00:26:40,432 --> 00:26:45,312
-À ha ha… chắc không được đâu. Vì cô nhỏ bé quá mà.
+À… chắc không được đâu. Vì cô nhỏ bé quá mà.
 
 262
 00:26:48,524 --> 00:26:52,444
@@ -1490,7 +1490,7 @@ nhưng cái vẻ nghèo hèn thảm hại vẫn y như xưa.
 
 373
 00:37:58,860 --> 00:38:04,657
-Lâu rồi không gặp, Zenitsu. Ha ha ha!
+Lâu rồi không gặp, Zenitsu.
 
 374
 00:38:05,742 --> 00:38:09,537
@@ -1711,7 +1711,7 @@ thế mà trông ngươi có vẻ đắc ý lắm nhỉ.
 
 428
 00:43:25,645 --> 00:43:31,651
-Hê, ha ha ha! Mày cũng biết ăn nói ra phết rồi đấy nhỉ...
+Hê, mày cũng biết ăn nói ra phết rồi đấy nhỉ...
 
 429
 00:43:32,193 --> 00:43:34,862
@@ -3569,7 +3569,7 @@ Vũ điệu Hỏa Thần: Phi Luân Dương Viêm!
 
 892
 01:23:02,686 --> 01:23:05,481
-Ha ha ha, chiêu thức thú vị đấy.
+Chiêu thức thú vị đấy.
 
 893
 01:23:05,689 --> 01:23:09,234
@@ -3769,7 +3769,7 @@ Thử cho mình xem đi.
 
 942
 01:28:50,826 --> 01:28:53,203
-Hê hê hê, được thôi!
+Được thôi!
 
 943
 01:28:58,333 --> 01:28:59,835
