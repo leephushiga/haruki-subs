@@ -154,11 +154,11 @@ cảm ơn anh nhiều ạ.
 
 37
 00:02:59,004 --> 00:03:04,004
-《Anh Takimasa đang ở đâu không biết》
+<i>Anh Takimasa đang ở đâu không biết</i>
 
 38
 00:03:04,004 --> 00:03:06,004
-《Chắc giờ này anh ấy đã về nhà trọ rồi…》
+<i>Chắc giờ này anh ấy đã về nhà trọ rồi…</i>
 
 39
 00:03:06,004 --> 00:03:08,004
@@ -543,8 +543,8 @@ Anh Takimasa.
 
 130
 00:12:03,004 --> 00:12:08,004
-《Nếu định nói chuyện đó,
-tìm một nơi yên tĩnh thì hơn》
+<i>Nếu định nói chuyện đó,</i>
+<i>tìm một nơi yên tĩnh thì hơn</i>
 
 131
 00:12:08,004 --> 00:12:11,004
@@ -620,11 +620,11 @@ Lúc nãy anh định nói gì đó mà, đúng không?
 
 147
 00:13:24,004 --> 00:13:27,004
-《Nếu định nói ra, thì sau khi từ nhà bố mẹ của Natsumi trở về
+<i>Nếu định nói ra, thì sau khi từ nhà bố mẹ của Natsumi trở về</i>
 
 148
 00:13:27,004 --> 00:13:31,004
-mới nói thì tốt hơn》
+<i>mới nói thì tốt hơn</i>
 
 149
 00:13:31,004 --> 00:13:33,004
@@ -725,7 +725,7 @@ Lúc đi ngang qua tiệm ohagi, có chuyện gì xảy ra à?
 
 173
 00:15:14,004 --> 00:15:19,004
-《Muốn tạo bất ngờ thì phải giữ bí mật mới được》
+<i>Muốn tạo bất ngờ thì phải giữ bí mật mới được</i>
 
 174
 00:15:19,004 --> 00:15:23,004
@@ -907,27 +907,27 @@ Cảm ơn mẹ, cảm ơn chị Akina ạ.
 
 216
 00:17:43,004 --> 00:17:48,004
-《Seta vẫn đang trong thời gian huấn luyện, hẳn vẫn còn ở trong nước》
+<i>Seta vẫn đang trong thời gian huấn luyện, hẳn vẫn còn ở trong nước</i>
 
 217
 00:17:48,004 --> 00:17:52,004
-《Sắp sang đại lục nên trước đó muốn gặp mặt một lần,
+<i>Sắp sang đại lục nên trước đó muốn gặp mặt một lần,</i>
 
 218
 00:17:52,004 --> 00:17:56,004
-nên mới liên lạc qua đường em gái của cậu ta... hay sao ấy?》
+<i>nên mới liên lạc qua đường em gái của cậu ta... hay sao ấy?</i>
 
 219
 00:17:56,004 --> 00:17:58,004
-《Vì là bạn thơ ấu lại thân thiết,
+<i>Vì là bạn thơ ấu lại thân thiết,</i>
 
 220
 00:17:58,004 --> 00:18:04,004
-nên cảm giác muốn gặp lần cuối cũng hiểu được... hình như vậy...》
+<i>nên cảm giác muốn gặp lần cuối cũng hiểu được... hình như vậy...</i>
 
 221
 00:18:04,004 --> 00:18:07,004
-《Nhưng mà!》
+<i>Nhưng mà!</i>
 
 222
 00:18:07,004 --> 00:18:11,004
@@ -1186,7 +1186,7 @@ Thư hồi âm sẽ là nguồn động viên, chắc cậu ấy sẽ mừng l�
 
 284
 00:21:34,510 --> 00:21:38,510
-《Phù... may quá! Không phải là xin gặp mặt》
+<i>Phù... may quá! Không phải là xin gặp mặt</i>
 
 285
 00:21:38,510 --> 00:21:42,510
@@ -1509,7 +1509,7 @@ Muốn bế thử không?
 
 363
 00:27:21,584 --> 00:27:26,584
-《Mình nên mở lời chuyện chuyển công tác vào lúc nào đây》
+<i>Mình nên mở lời chuyện chuyển công tác vào lúc nào đây</i>
 
 364
 00:27:26,584 --> 00:27:28,584
@@ -1623,7 +1623,7 @@ Hảảả?
 
 391
 00:29:29,584 --> 00:29:32,584
-《Phải chi được như vậy thì tốt biết mấy》
+<i>Phải chi được như vậy thì tốt biết mấy</i>
 
 392
 00:29:37,584 --> 00:29:39,584
@@ -1829,7 +1829,7 @@ Anh Takimasa trông cũng rất tuyệt ạ.
 
 442
 00:33:47,530 --> 00:33:50,530
-《Mình phải nói ra thành lời mới được》
+<i>Mình phải nói ra thành lời mới được</i>
 
 443
 00:33:53,530 --> 00:33:56,530
@@ -1882,16 +1882,16 @@ Sao thế này, cái thắt lưng này không tháo ra được!
 
 455
 00:34:36,530 --> 00:34:40,530
-《Lần đầu tiên em thấy anh Takimasa
-luống cuống đến thế này》
+<i>Lần đầu tiên em thấy anh Takimasa</i>
+<i>luống cuống đến thế này</i>
 
 456
 00:34:40,530 --> 00:34:43,530
-《Phải làm sao đây》
+<i>Phải làm sao đây</i>
 
 457
 00:34:43,530 --> 00:34:45,530
-《Vui quá đi!》
+<i>Vui quá đi!</i>
 
 458
 00:34:45,530 --> 00:34:47,530
@@ -2255,7 +2255,7 @@ Mà nhắc mới nhớ…
 
 542
 00:42:17,498 --> 00:42:22,498
-《Kỳ tháng của mình đã trễ ba ngày rồi》
+<i>Kỳ tháng của mình đã trễ ba ngày rồi</i>
 
 543
 00:42:27,498 --> 00:42:29,498
@@ -2328,7 +2328,7 @@ Thật á?
 
 560
 00:43:40,098 --> 00:43:43,098
-《Giọng nói vừa rồi…》
+<i>Giọng nói vừa rồi…</i>
 
 561
 00:43:43,098 --> 00:43:45,098
@@ -2336,11 +2336,11 @@ Bạn có sao không?
 
 562
 00:43:45,098 --> 00:43:49,098
-《Giống giọng của người ấy》
+<i>Giống giọng của người ấy</i>
 
 563
 00:43:49,098 --> 00:43:51,098
-《Chẳng lẽ là…》
+<i>Chẳng lẽ là…</i>
 
 564
 00:43:59,098 --> 00:44:01,098
@@ -2352,7 +2352,7 @@ Bạn không uống cái đó à?
 
 566
 00:44:16,098 --> 00:44:21,098
-《Chắc là mình nhầm thôi》
+<i>Chắc là mình nhầm thôi</i>
 
 567
 00:44:21,098 --> 00:44:23,098

@@ -150,8 +150,8 @@ A, đau…
 
 36
 00:02:59,304 --> 00:03:03,304
-《Chuyện quan trọng thế này,
-mình không được mừng quýnh lên mới phải》
+<i>Chuyện quan trọng thế này,</i>
+<i>mình không được mừng quýnh lên mới phải</i>
 
 37
 00:03:05,304 --> 00:03:08,304
@@ -291,16 +291,16 @@ Hay mình hỏi đường ai đó đi anh.
 
 68
 00:05:32,304 --> 00:05:34,304
-《Nếu Natsumi đã mang thai thì càng
+<i>Nếu Natsumi đã mang thai thì càng</i>
 
 69
 00:05:34,304 --> 00:05:38,304
-không thể đưa Natsumi theo đến Kure được》
+<i>không thể đưa Natsumi theo đến Kure được</i>
 
 70
 00:05:38,304 --> 00:05:44,304
-《Như vậy em ấy sẽ phải sinh con
-và nuôi con một mình》
+<i>Như vậy em ấy sẽ phải sinh con</i>
+<i>và nuôi con một mình</i>
 
 71
 00:05:44,304 --> 00:05:48,304
@@ -433,16 +433,16 @@ anh xin lỗi em.
 
 100
 00:07:36,304 --> 00:07:40,304
-《Sao tự nhiên thấy khó nói chuyện quá》
+<i>Sao tự nhiên thấy khó nói chuyện quá</i>
 
 101
 00:07:40,304 --> 00:07:44,304
-《Được ngắm trộm anh Takimasa
+<i>Được ngắm trộm anh Takimasa</i>
 ở góc này
 
 102
 00:07:44,304 --> 00:07:46,304
-chắc hiếm lắm đây》
+<i>chắc hiếm lắm đây</i>
 
 103
 00:07:53,304 --> 00:07:56,304
@@ -454,7 +454,7 @@ Vậy mình đi thôi.
 
 105
 00:08:06,304 --> 00:08:09,304
-《Á, đi sau anh ấy một chút》
+<i>Á, đi sau anh ấy một chút</i>
 
 106
 00:08:18,304 --> 00:08:21,304
@@ -557,11 +557,11 @@ hoàn toàn không nhập về được nữa.
 
 128
 00:10:17,304 --> 00:10:20,304
-《Đại lục…》
+<i>Đại lục…</i>
 
 129
 00:10:20,304 --> 00:10:24,304
-《Không lẽ là do hải quân phong tỏa trên biển?》
+<i>Không lẽ là do hải quân phong tỏa trên biển?</i>
 
 130
 00:10:26,304 --> 00:10:29,304
@@ -850,12 +850,12 @@ và bác Shibahara đã rửa xong rồi đấy.
 
 194
 00:16:47,304 --> 00:16:49,304
-《Chuyện đi Kure,
+<i>Chuyện đi Kure,</i>
 
 195
 00:16:49,304 --> 00:16:53,304
 đợi chuẩn bị xong xuôi hơn chút nữa
-rồi hãy nói》
+<i>rồi hãy nói</i>
 
 196
 00:16:56,304 --> 00:17:00,304
@@ -896,7 +896,7 @@ rồi tự ăn.
 
 204
 00:17:41,304 --> 00:17:44,304
-《Mình cũng muốn mang theo đến Kure》
+<i>Mình cũng muốn mang theo đến Kure</i>
 
 205
 00:17:44,304 --> 00:17:48,304
@@ -931,8 +931,8 @@ trong tủ đang ít đi,
 
 212
 00:18:21,304 --> 00:18:24,304
-《Mình đang xếp hành lý
-để đi Kure mà》
+<i>Mình đang xếp hành lý</i>
+<i>để đi Kure mà</i>
 
 213
 00:18:24,304 --> 00:18:26,304
@@ -1175,7 +1175,7 @@ Em đừng bận tâm.
 
 267
 00:22:37,810 --> 00:22:42,810
-《Anh Takimasa đang giấu em chuyện gì sao?》
+<i>Anh Takimasa đang giấu em chuyện gì sao?</i>
 
 268
 00:22:44,810 --> 00:22:46,810
@@ -1486,11 +1486,11 @@ Quên đi.
 
 341
 00:28:40,816 --> 00:28:42,816
-《Muốn hỏi》
+<i>Muốn hỏi</i>
 
 342
 00:28:45,816 --> 00:28:48,816
-《Nhưng không hỏi được》
+<i>Nhưng không hỏi được</i>
 
 343
 00:28:58,816 --> 00:29:01,816
@@ -1498,19 +1498,19 @@ Cứ thế này thì không ổn.
 
 344
 00:29:04,816 --> 00:29:07,816
-《Hôm nay công việc xong sớm,
+<i>Hôm nay công việc xong sớm,</i>
 
 345
 00:29:07,816 --> 00:29:10,816
-mình sẽ nói chuyện đàng hoàng với Natsumi》
+<i>mình sẽ nói chuyện đàng hoàng với Natsumi</i>
 
 346
 00:29:18,816 --> 00:29:21,816
-《Mình vô tình nấp đi mất》
+<i>Mình vô tình nấp đi mất</i>
 
 347
 00:29:21,816 --> 00:29:23,816
-《Đi mua sắm à?》
+<i>Đi mua sắm à?</i>
 
 348
 00:29:25,816 --> 00:29:28,816
@@ -1518,7 +1518,7 @@ Là đôi đũa.
 
 349
 00:29:28,816 --> 00:29:30,816
-《Hộp cơm trưa》
+<i>Hộp cơm trưa</i>
 
 350
 00:29:30,816 --> 00:29:33,816
@@ -1531,13 +1531,13 @@ Là đôi đũa.
 
 352
 00:29:43,816 --> 00:29:48,816
-《Nghĩ kỹ lại thì
-đây chẳng phải là theo dõi sao》
+<i>Nghĩ kỹ lại thì</i>
+<i>đây chẳng phải là theo dõi sao</i>
 
 353
 00:29:48,816 --> 00:29:53,816
-《Theo dõi Natsumi
-thật không hay chút nào》
+<i>Theo dõi Natsumi</i>
+<i>thật không hay chút nào</i>
 
 354
 00:29:53,816 --> 00:29:56,816
@@ -1545,7 +1545,7 @@ Thôi bỏ đi vậy.
 
 355
 00:30:02,816 --> 00:30:05,816
-《Nhưng vẫn thấy bận tâm》
+<i>Nhưng vẫn thấy bận tâm</i>
 
 356
 00:30:07,816 --> 00:30:09,816
@@ -1635,16 +1635,16 @@ Người đó là ai?
 
 376
 00:31:40,530 --> 00:31:44,530
-《Anh Takimasa đang giận sao?》
+<i>Anh Takimasa đang giận sao?</i>
 
 377
 00:31:44,530 --> 00:31:47,530
-《Không lẽ vì mình ở riêng
+<i>Không lẽ vì mình ở riêng</i>
 với một người đàn ông
 
 378
 00:31:47,530 --> 00:31:49,530
-nên anh ấy hiểu lầm?》
+<i>nên anh ấy hiểu lầm?</i>
 
 379
 00:31:49,530 --> 00:31:53,530
@@ -1653,8 +1653,8 @@ Không phải như vậy đâu!
 
 380
 00:31:53,530 --> 00:31:59,530
-《Natsumi hoảng loạn thế này,
-quả nhiên là…》
+<i>Natsumi hoảng loạn thế này,</i>
+<i>quả nhiên là…</i>
 
 381
 00:31:59,530 --> 00:32:03,530
@@ -1889,7 +1889,7 @@ vào những lá thư gửi anh Takimasa,
 
 433
 00:37:14,565 --> 00:37:18,565
-《Vậy ra là vì anh sao…》
+<i>Vậy ra là vì anh sao…</i>
 
 434
 00:37:22,565 --> 00:37:25,565
@@ -2195,18 +2195,18 @@ Hú~ hú~ kìa.
 
 503
 00:44:34,565 --> 00:44:38,565
-《Thời nay liên lạc với nhau
-thì phải dùng điện thoại thông minh chứ!》
+<i>Thời nay liên lạc với nhau</i>
+<i>thì phải dùng điện thoại thông minh chứ!</i>
 
 504
 00:44:40,565 --> 00:44:45,565
-《Giờ nghĩ lại,
-tự nhiên hỏi thư tay thì nặng nề quá》
+<i>Giờ nghĩ lại,</i>
+<i>tự nhiên hỏi thư tay thì nặng nề quá</i>
 
 505
 00:44:48,565 --> 00:44:51,565
-《Nhưng giờ mà nói ra
-thì cũng…》
+<i>Nhưng giờ mà nói ra</i>
+<i>thì cũng…</i>
 
 506
 00:44:55,565 --> 00:44:59,565

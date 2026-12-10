@@ -2485,7 +2485,7 @@ Khi nào anh trở thành cán bộ, tôi sẽ cho anh biết.
 490
 00:35:36,400 --> 00:35:38,903
 Hừ… vậy thì phía tôi cũng vậy thôi.
-はあ… ならこっちもだ
+ならこっちもだ
 
 491
 00:35:38,903 --> 00:35:41,572
@@ -3091,4 +3091,3 @@ những người hoạt động dưới trướng Nozaki là
 00:45:34,898 --> 00:45:39,069
 hai người: Zhang Jingshi và Liu Mingxuan.
 張 競士と劉 ミンシュェンの2人だった
-

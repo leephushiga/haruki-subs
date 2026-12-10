@@ -550,16 +550,16 @@ Mình ngủ thiếp đi từ lúc nào thế này…
 
 128
 00:14:23,004 --> 00:14:25,004
-《Hôm qua, rõ ràng là…》
+<i>Hôm qua, rõ ràng là…</i>
 
 129
 00:14:25,004 --> 00:14:32,004
-《mình vừa ăn bánh senbei vừa đọc sách…
-rồi sau đó thế nào nhỉ?》
+<i>mình vừa ăn bánh senbei vừa đọc sách…</i>
+<i>rồi sau đó thế nào nhỉ?</i>
 
 130
 00:14:32,004 --> 00:14:37,004
-《Chẳng lẽ mình đã ngủ quên…?》
+<i>Chẳng lẽ mình đã ngủ quên…?</i>
 
 131
 00:14:37,004 --> 00:14:40,004
@@ -605,13 +605,13 @@ Tối qua em…
 
 141
 00:15:09,004 --> 00:15:14,004
-《Việc nhà.
-Hầu mẹ chồng ở lớp trà đạo.》
+<i>Việc nhà.</i>
+<i>Hầu mẹ chồng ở lớp trà đạo.</i>
 
 142
 00:15:14,004 --> 00:15:18,004
-《Tỉa tót vườn tược.
-Chuẩn bị cho hội hoa Hanaikada.》
+<i>Tỉa tót vườn tược.</i>
+<i>Chuẩn bị cho hội hoa Hanaikada.</i>
 
 143
 00:15:18,004 --> 00:15:23,004
@@ -623,7 +623,7 @@ Có lẽ nên tính chuyện thuê người giúp việc đi.
 
 145
 00:15:32,004 --> 00:15:35,004
-《Mình đã mua bánh croquette mất rồi》
+<i>Mình đã mua bánh croquette mất rồi</i>
 
 146
 00:15:37,004 --> 00:15:40,004
@@ -635,15 +635,15 @@ Bận đến mức phải mua đồ ăn sẵn thế này…
 
 148
 00:15:47,004 --> 00:15:52,004
-《Trời ạ… còn ngon hơn cả mình nấu nữa》
+<i>Trời ạ… còn ngon hơn cả mình nấu nữa</i>
 
 149
 00:15:52,004 --> 00:15:56,004
-《Mà hơn hết là nhàn tênh!》
+<i>Mà hơn hết là nhàn tênh!</i>
 
 150
 00:15:56,004 --> 00:15:58,004
-《Nếu anh Ryunosuke mà ở đây thì…》
+<i>Nếu anh Ryunosuke mà ở đây thì…</i>
 
 151
 00:15:58,004 --> 00:16:02,004
@@ -659,7 +659,7 @@ Một mình à…
 
 154
 00:16:14,004 --> 00:16:17,004
-《Thấy hơi vui vui rồi đấy》
+<i>Thấy hơi vui vui rồi đấy</i>
 
 155
 00:16:22,004 --> 00:16:28,004
@@ -668,7 +668,7 @@ cũng hơi quá thật.
 
 156
 00:16:39,004 --> 00:16:42,004
-《Tuyệt vời!》
+<i>Tuyệt vời!</i>
 
 157
 00:16:42,004 --> 00:16:46,004
@@ -718,7 +718,7 @@ sẽ chuyển nhà cùng nhau ạ.
 
 167
 00:17:42,004 --> 00:17:45,004
-《Cái phản ứng này…》
+<i>Cái phản ứng này…</i>
 
 168
 00:17:45,004 --> 00:17:47,004
@@ -803,7 +803,7 @@ Vậy sao…
 
 186
 00:19:11,004 --> 00:19:16,004
-《Nghe vẫn hơi khó tin…》
+<i>Nghe vẫn hơi khó tin…</i>
 
 187
 00:19:16,004 --> 00:19:20,004
@@ -894,13 +894,13 @@ làm hải quân vất vả thật nhỉ.
 
 207
 00:21:10,511 --> 00:21:15,511
-《Trong một tuần kể từ khi anh ấy về,
-ngày nghỉ chỉ có một ngày sau khi lên bờ và》
+<i>Trong một tuần kể từ khi anh ấy về,</i>
+<i>ngày nghỉ chỉ có một ngày sau khi lên bờ và</i>
 
 208
 00:21:15,511 --> 00:21:20,511
-《một lần nghỉ nửa ngày,
-nói ra thì cũng không hay lắm nhỉ》
+<i>một lần nghỉ nửa ngày,</i>
+<i>nói ra thì cũng không hay lắm nhỉ</i>
 
 209
 00:21:20,511 --> 00:21:23,511
@@ -1154,7 +1154,7 @@ làm thế này…
 
 266
 00:25:19,511 --> 00:25:23,511
-《Sao hôm nay mình cứ lơ đễnh thế nhỉ?》
+<i>Sao hôm nay mình cứ lơ đễnh thế nhỉ?</i>
 
 267
 00:25:23,511 --> 00:25:26,511
@@ -1185,25 +1185,25 @@ mình đã nói những chuyện gì nhỉ?
 
 273
 00:25:48,511 --> 00:25:52,511
-《Mấy người ngồi phía sau
-ở quán cà phê ấy…》
+<i>Mấy người ngồi phía sau</i>
+<i>ở quán cà phê ấy…</i>
 
 274
 00:25:52,511 --> 00:25:57,511
-《Người phụ nữ đó, xinh đẹp lắm!》
+<i>Người phụ nữ đó, xinh đẹp lắm!</i>
 
 275
 00:25:57,511 --> 00:25:59,511
-《Giống hệt Mata Hari!》
+<i>Giống hệt Mata Hari!</i>
 
 276
 00:25:59,511 --> 00:26:02,844
-《Người đàn ông đó,
-hình như có cầm bút máy!》
+<i>Người đàn ông đó,</i>
+<i>hình như có cầm bút máy!</i>
 
 277
 00:26:02,844 --> 00:26:04,511
-《Và rồi…》
+<i>Và rồi…</i>
 
 278
 00:26:04,511 --> 00:26:08,511
@@ -1287,7 +1287,7 @@ thì chắc hiến binh đã tóm gọn từ lâu rồi.
 
 296
 00:27:54,554 --> 00:27:56,554
-《Đúng là vậy thật!》
+<i>Đúng là vậy thật!</i>
 
 297
 00:27:59,554 --> 00:28:03,554
@@ -1590,7 +1590,7 @@ Là bé mèo Mii-chan đấy ạ.
 
 364
 00:35:14,531 --> 00:35:19,531
-《Trông chẳng khác nào một loài yêu quái mới》
+<i>Trông chẳng khác nào một loài yêu quái mới</i>
 
 365
 00:35:19,531 --> 00:35:21,531
@@ -1603,7 +1603,7 @@ Anh nhất định phải đoán cho trúng… Á!
 
 367
 00:35:24,531 --> 00:35:27,531
-《Mình đã viết chữ KI mất rồi!》
+<i>Mình đã viết chữ KI mất rồi!</i>
 
 368
 00:35:27,531 --> 00:35:29,531
