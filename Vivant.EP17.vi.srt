@@ -1251,7 +1251,6 @@ Vậy chuyện đưa Jamin đến trường, nhờ anh nhé.
 
 312
 00:22:14,866 --> 00:22:17,869
-À…
 “Bí mật chỉ của hai chúng ta thôi, đúng không~?”
 
 313
@@ -1680,8 +1679,7 @@ rồi di chuyển sang phòng bên cạnh, đúng không?
 
 418
 00:32:30,882 --> 00:32:32,884
-- Vâng.
-- Hừ.
+Vâng.
 
 419
 00:32:32,884 --> 00:32:35,553
@@ -3012,105 +3010,101 @@ vậy ngoài ra còn ai tham gia nữa?
 Là đồng đội của tôi.
 
 746
-00:53:06,783 --> 00:53:08,785
-Ồ…
-
-747
 00:53:08,785 --> 00:53:10,787
 Đồng đội, vậy sao.
 
-748
+747
 00:53:10,787 --> 00:53:12,789
 Vâng.
 
-749
+748
 00:53:12,789 --> 00:53:14,791
 Hôm qua, tôi đã nói chuyện với anh ấy.
 
-750
+749
 00:53:14,791 --> 00:53:17,594
 Quả nhiên, chúng ta là anh em không cùng huyết thống.
 
-751
+750
 00:53:17,594 --> 00:53:19,596
 Ý cậu là sao?
 
-752
+751
 00:53:19,596 --> 00:53:21,765
 Khi anh lần đầu tiên đến TENT,
 
-753
+752
 00:53:21,765 --> 00:53:26,436
 em đã lo sợ cha sẽ thay lòng đổi dạ, nên bất an, căm ghét, thậm chí ghen tị.
 
-754
+753
 00:53:26,436 --> 00:53:30,774
 Nhưng giờ đây, em cảm tạ thần linh vì đã có được một người anh còn hơn cả anh em ruột thịt.
 
-755
+754
 00:53:30,774 --> 00:53:34,110
 Nhưng anh thì lại không như vậy.
 
-756
+755
 00:53:34,110 --> 00:53:38,114
 Cậu nói gì vậy. Tôi vốn không có anh em, nay lại có được một người em trai.
 
-757
+756
 00:53:38,114 --> 00:53:40,784
 Tôi đang cảm thấy một niềm vui chưa từng trải qua bao giờ.
 
-758
+757
 00:53:40,784 --> 00:53:42,786
 Vậy thì sao anh không nói thẳng ra?
 
-759
+758
 00:53:42,786 --> 00:53:45,288
 'Đi cứu Kurosu và mọi người, hãy giúp tôi một tay' — nói vậy đi.
 
-760
+759
 00:53:45,288 --> 00:53:47,591
 Vậy thì…
 
-761
+760
 00:53:47,591 --> 00:53:50,427
 Đương nhiên rồi.
 
-762
+761
 00:53:50,427 --> 00:53:53,096
 TENT sẽ dốc toàn bộ lực lượng
 
-763
+762
 00:53:53,096 --> 00:53:55,765
 để hỗ trợ anh.
 
-764
+763
 00:54:01,771 --> 00:54:03,773
 Vậy sao.
 
-765
+764
 00:54:03,773 --> 00:54:07,277
 Cậu đã liều mạng để tiêu diệt TENT,
 
-766
+765
 00:54:07,277 --> 00:54:11,448
 vậy mà giờ đây, chính TENT lại liều mạng để hợp tác với cậu.
 
-767
+766
 00:54:11,448 --> 00:54:13,950
 Một thứ sức mạnh kỳ lạ nào đó…
 
-768
+767
 00:54:15,452 --> 00:54:18,588
 Đúng vậy. Tôi cảm nhận được thiên vận.
 
-769
+768
 00:54:18,588 --> 00:54:21,958
 Họa phúc như sợi dây thừng xoắn chặt vào nhau.
 
-770
+769
 00:54:21,958 --> 00:54:25,795
 Đặt cược vào thiên vận kỳ lạ này,
 
-771
+770
 00:54:25,795 --> 00:54:27,764
 cũng có thể là một điều thú vị đấy nhỉ. Vậy thì…
