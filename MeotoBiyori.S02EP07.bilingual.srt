@@ -713,7 +713,7 @@ Là cái bàn ở đằng kia phải không ạ.
 
 132
 00:09:07,504 --> 00:09:11,504
-Chỗ hẹn hò của chị Fumiko và anh Fukami.
+Chỗ hẹn hò của Fumiko và anh Fukami.
 芙美子さんと深見さんのランデブー。
 
 133
@@ -2014,9 +2014,8 @@ nhưng sau đó anh vẫn chỉ cảm thấy ghê tởm.
 
 372
 00:26:55,517 --> 00:26:58,517
-- <i>Anh hai, anh có thấy cái vừa rồi không?</i>
-- <i>Ơ?</i>
-兄さん今の見た？えっ？
+<i>Anh hai, anh có thấy cái vừa rồi không?</i>
+兄さん今の見た？
 
 373
 00:26:58,517 --> 00:27:00,517
@@ -2372,7 +2371,7 @@ Lâu rồi không gặp.
 
 439
 00:32:13,531 --> 00:32:15,531
-Taki-kun, chúng tôi bây giờ
+Taki-kun, cô bây giờ
 瀧君私たち今
 
 440
@@ -2383,12 +2382,12 @@ chia tay Natsumi-chan đấy.
 
 441
 00:32:18,531 --> 00:32:20,531
-Thật xin lỗi cậu, nhưng mà
+Thật xin lỗi cháu, nhưng mà
 申し訳ないんだけど
 
 442
 00:32:20,531 --> 00:32:22,531
-tối nay cậu ngủ ở nhà chính nhé.
+tối nay cháu ngủ ở nhà chính nhé.
 今晩は母屋で寝てちょうだい。
 
 443
@@ -2766,7 +2765,7 @@ cô Ikuko luôn ở bên cạnh con,
 
 513
 00:41:01,499 --> 00:41:05,499
-không gì khiến em vững lòng hơn thế"
+không gì khiến con vững lòng hơn thế"
 こんなにも心強いことはありませんでした」
 
 514
