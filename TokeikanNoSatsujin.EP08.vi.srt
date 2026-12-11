@@ -11,1664 +11,1664 @@ cách dòng thời gian trôi…
 khác hẳn với bên ngoài.
 
 4
+00:00:28,562 --> 00:00:36,562
+Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
+
+5
 00:01:50,986 --> 00:01:52,154
 Bà Inami,
 
-5
-00:01:53,864 --> 00:01:54,865
-Ngoại phạm của bà…
-
 6
+00:01:53,864 --> 00:01:54,865
+Chứng cứ ngoại phạm của bà…
+
+7
 00:01:54,949 --> 00:01:57,159
 khi tôi định nghi ngờ nó…
 
-7
+8
 00:01:57,243 --> 00:01:59,370
 điều tôi nghĩ ra trước tiên là…
 
-8
+9
 00:02:00,329 --> 00:02:02,248
 làm đồng hồ khu nhà cũ lệch vài giờ…
 
-9
+10
 00:02:02,331 --> 00:02:04,416
 cho chạy nhanh lên hay chậm lại,
 
-10
+11
 00:02:04,500 --> 00:02:05,626
 làm người bên trong…
 
-11
-00:02:05,709 --> 00:02:09,171
-khiến người bên trong nhận nhầm giờ.
-
 12
+00:02:05,709 --> 00:02:09,171
+nhận nhầm giờ.
+
+13
 00:02:09,922 --> 00:02:11,423
 Trong lúc mọi người ngủ…
 
-13
+14
 00:02:11,507 --> 00:02:12,716
 làm tất cả đồng hồ…
 
-14
+15
 00:02:12,800 --> 00:02:14,927
 sai lệch, ý là vậy ạ.
 
-15
+16
 00:02:15,469 --> 00:02:17,847
 Nhưng đồng hồ trong dinh thự…
 
-16
+17
 00:02:17,930 --> 00:02:21,267
 mà chỉnh sai tất cả thì rất tốn công, hơn nữa…
 
-17
+18
 00:02:21,559 --> 00:02:24,687
 bà Inami cũng không thể biết…
 
-18
+19
 00:02:24,770 --> 00:02:26,355
 em đã lén mang theo người…
 
-19
+20
 00:02:26,438 --> 00:02:28,315
 một chiếc đồng hồ bỏ túi…
 
-20
+21
 00:02:28,399 --> 00:02:30,276
 nên cách đó không ổn ạ.
 
-21
+22
 00:02:32,111 --> 00:02:33,362
 Vì vậy chúng tôi…
 
-22
+23
 00:02:33,821 --> 00:02:37,408
 thoát khỏi những định kiến cố hữu hơn nữa.
 
-23
+24
 00:02:38,075 --> 00:02:41,203
 Ví dụ, chính thiết bị tạo ra thời gian…
 
-24
+25
 00:02:41,287 --> 00:02:44,373
 và chi phối nó…
 
-25
+26
 00:02:44,456 --> 00:02:48,252
 lại chạy với tốc độ khác bình thường thì sao?
 
-26
+27
 00:02:50,296 --> 00:02:52,965
 Tôi nói thẳng kết luận cuối cùng nhé.
 
-27
+28
 00:02:53,883 --> 00:02:57,928
 108 chiếc đồng hồ đang chạy trong khu nhà cũ…
 
-28
+29
 00:02:58,012 --> 00:03:01,599
 kể cả đồng hồ bỏ túi trong túi Conan…
 
-29
+30
 00:03:01,682 --> 00:03:03,893
 tất cả, không sót chiếc nào…
 
-30
+31
 00:03:03,976 --> 00:03:08,480
 đều chạy nhanh hơn bên ngoài.
 
-31
+32
 00:03:10,149 --> 00:03:13,819
 Nhanh gấp 1,2 lần đồng hồ bình thường.
 
-32
+33
 00:03:13,903 --> 00:03:15,404
 Nói cách khác…
 
-33
+34
 00:03:15,487 --> 00:03:16,864
 50 phút bên ngoài…
 
-34
+35
 00:03:16,947 --> 00:03:21,076
 trong khu nhà cũ lại tính thành 1 giờ.
 
-35
+36
 00:03:22,995 --> 00:03:26,040
 Tối qua sau khi nghe Fukunishi kể…
 
-36
+37
 00:03:26,123 --> 00:03:28,459
 bảng đối chiếu chứng minh ngoại phạm của bà…
 
-37
+38
 00:03:28,542 --> 00:03:32,338
 tôi đã thử sửa lại bảng ấy.
 
-38
+39
 00:03:39,178 --> 00:03:41,138
 Con số 1,2 lần…
 
-39
+40
 00:03:41,221 --> 00:03:45,517
 để khớp với nhiều dữ kiện thực tế trong quá trình này…
 
-40
+41
 00:03:45,601 --> 00:03:47,728
 là con số được suy ra như vậy.
 
-41
+42
 00:03:48,938 --> 00:03:51,523
 Lấy lúc đoàn của Conan vào khu nhà cũ…
 
-42
+43
 00:03:51,607 --> 00:03:55,736
 6 giờ chiều ngày 30 tháng 7, làm mốc khởi đầu…
 
-43
+44
 00:03:57,279 --> 00:03:58,656
 nếu giờ trong khu nhà cũ…
 
-44
+45
 00:03:58,739 --> 00:04:03,202
 cứ tiếp tục trôi nhanh gấp 1,2 lần bên ngoài…
 
-45
+46
 00:04:03,827 --> 00:04:07,581
 1 phút chênh 10 giây, 1 giờ chênh 10 phút,
 
-46
+47
 00:04:07,665 --> 00:04:11,418
 1 ngày chênh 4 giờ, 3 ngày chênh nửa ngày, như vậy…
 
-47
+48
 00:04:11,502 --> 00:04:15,381
 khoảng chênh lệch trong–ngoài sẽ cứ thế lớn dần.
 
-48
+49
 00:04:24,181 --> 00:04:25,891
 Khéo léo lắm, phải không ạ?
 
-49
+50
 00:04:35,067 --> 00:04:36,902
 Dựa trên sửa đổi này…
 
-50
+51
 00:04:36,986 --> 00:04:40,406
 thời điểm các vụ việc xảy ra trong khu nhà cũ…
 
-51
-00:04:40,489 --> 00:04:43,492
-và kiểm tra lại ngoại phạm của bà.
-
 52
+00:04:40,489 --> 00:04:43,492
+và kiểm tra lại chứng cứ ngoại phạm của bà.
+
+53
 00:04:44,743 --> 00:04:46,120
 Koumyouji Mikoto, tức là…
 
-53
+54
 00:04:46,203 --> 00:04:48,580
 thời điểm Terai Mitsue bị giết…
 
-54
+55
 00:04:48,664 --> 00:04:51,959
 người ta tưởng là 3 giờ rưỡi sáng 31 tháng 7…
 
-55
+56
 00:04:52,042 --> 00:04:53,335
 nhưng…
 
-56
+57
 00:04:53,419 --> 00:04:54,920
 Giờ này mà…
 
-57
+58
 00:04:55,004 --> 00:04:56,338
 nhưng giờ thật là…
 
-58
+59
 00:04:56,422 --> 00:05:00,634
 sớm hơn thế: 1 giờ 55 phút sáng.
 
-59
+60
 00:05:01,510 --> 00:05:03,804
 Cho đến khi bà gọi cuộc điện thoại ấy…
 
-60
+61
 00:05:03,887 --> 00:05:05,723
 bà có thời gian tự do hành động…
 
-61
+62
 00:05:05,806 --> 00:05:09,393
 dài chừng một tiếng rưỡi.
 
-62
+63
 00:05:13,022 --> 00:05:15,941
 Katagi Sakiko và Watanabe Ryosuke bị giết…
 
-63
+64
 00:05:16,025 --> 00:05:19,737
 Niimi Kozue nhìn thấy bóng hung thủ…
 
-64
+65
 00:05:20,237 --> 00:05:24,074
 không phải khoảng 0 giờ ngày 1 tháng 8…
 
-65
+66
 00:05:24,158 --> 00:05:28,078
 mà thật ra là từ 7 giờ tối ngày 31…
 
-66
+67
 00:05:28,162 --> 00:05:30,664
 đến khoảng 7 giờ rưỡi; nếu vậy thì…
 
-67
+68
 00:05:31,040 --> 00:05:34,126
 trước khi tôi và Fukunishi đến Tokeikan…
 
-68
-00:05:34,209 --> 00:05:37,004
-lúc 9 giờ tối tận hai tiếng.
-
 69
+00:05:34,209 --> 00:05:37,004
+tận hai tiếng trước 9 giờ tối.
+
+70
 00:05:37,087 --> 00:05:38,088
 Nghĩa là…
 
-70
+71
 00:05:38,630 --> 00:05:41,008
 bà hoàn toàn có thể gây án.
 
-71
+72
 00:05:41,383 --> 00:05:42,468
 Hơn nữa…
 
-72
-00:05:42,551 --> 00:05:47,723
-Vụ Utsumi Atsushi và Kawarazaki Junichi bị giết ngày 1 tháng 8…
-
 73
+00:05:42,551 --> 00:05:47,723
+Vụ Utsumi Atsushi và Kawarasaki Junichi bị giết ngày 1 tháng 8…
+
+74
 00:05:47,806 --> 00:05:50,809
 khoảng 12 giờ rưỡi đến 1 giờ trưa cũng vậy…
 
-74
+75
 00:05:51,268 --> 00:05:56,648
 thật ra là từ sau 5 giờ 25 sáng cùng ngày.
 
-75
+76
 00:05:56,732 --> 00:05:59,193
 Đêm đó tôi và Fukunishi…
 
-76
+77
 00:05:59,276 --> 00:06:00,861
 cứ theo lời bà khuyên…
 
-77
+78
 00:06:00,944 --> 00:06:03,739
 ở lại Tokeikan…
 
-78
+79
 00:06:03,822 --> 00:06:06,658
 đến 4 giờ sáng mới lên giường ngủ.
 
-79
+80
 00:06:06,950 --> 00:06:08,160
 Sau đó thì…
 
-80
+81
 00:06:08,243 --> 00:06:11,830
 gây án trong khu nhà cũ là hoàn toàn có thể.
 
-81
+82
 00:06:14,416 --> 00:06:17,586
 Uryuu Misao bị giết, Conan bị tấn công…
 
-82
+83
 00:06:17,669 --> 00:06:21,048
 khoảng 1 giờ sáng ngày 2 tháng 8 cũng…
 
-83
+84
 00:06:21,131 --> 00:06:26,678
 giờ thật lại khoảng 3 giờ 50 chiều ngày 1 tháng 8,
 
-84
+85
 00:06:26,887 --> 00:06:28,222
 tôi và Fukunishi…
 
-85
+86
 00:06:28,305 --> 00:06:31,183
 sau khi gặp ông Mabuchi Chouhei ở viện dưỡng lão,
 
-86
+87
 00:06:31,266 --> 00:06:33,852
 đang trên đường trở về Tokeikan.
 
-87
+88
 00:06:33,936 --> 00:06:38,065
 Nghĩa là bà ở Tokeikan một mình.
 
-88
+89
 00:06:40,734 --> 00:06:43,112
 Bà trong mọi vụ án…
 
-89
-00:06:43,195 --> 00:06:47,116
-hoàn toàn không có ngoại phạm đã trở nên rõ ràng.
-
 90
+00:06:43,195 --> 00:06:47,116
+hoàn toàn không có chứng cứ ngoại phạm đã trở nên rõ ràng.
+
+91
 00:06:48,367 --> 00:06:51,245
 Giờ ta làm rõ những thắc mắc vừa nêu nhé?
 
-91
+92
 00:06:51,829 --> 00:06:56,542
 Trước hết là việc bắt mọi người thay linh y.
 
-92
+93
 00:06:56,625 --> 00:07:01,255
 Mục đích là buộc họ tháo đồng hồ đeo tay.
 
-93
+94
 00:07:02,005 --> 00:07:05,342
 Viện cớ “linh hồn ghét vật không thuần khiết”…
 
-94
-00:07:05,425 --> 00:07:07,219
-radio hay máy ghi âm…
-
 95
-00:07:07,302 --> 00:07:10,973
-những dụng cụ giúp biết giờ chính xác vào trong.
+00:07:05,425 --> 00:07:07,219
+không cho mang radio hay máy ghi âm…
 
 96
+00:07:07,302 --> 00:07:10,973
+và những dụng cụ giúp biết giờ chính xác vào trong.
+
+97
 00:07:11,807 --> 00:07:13,559
 Bà đã dặn trước chị Koumyouji…
 
-97
+98
 00:07:13,642 --> 00:07:16,436
 làm như vậy, đúng không ạ?
 
-98
+99
 00:07:17,146 --> 00:07:21,650
 Tiếp theo, vì sao hung thủ dùng đồng hồ làm hung khí…
 
-99
+100
 00:07:21,733 --> 00:07:26,363
 rồi sau khi gây án lại phá hết đồng hồ trong khu nhà cũ?
 
-100
+101
 00:07:27,281 --> 00:07:30,742
 Những chiếc đồng hồ chạy khác tốc độ bên ngoài…
 
-101
+102
 00:07:30,826 --> 00:07:33,537
 đều phải bị phá, không sót chiếc nào.
 
-102
+103
 00:07:33,620 --> 00:07:37,332
 Nhưng nếu sau khi gây án chỉ lo phá đồng hồ…
 
-103
+104
 00:07:37,416 --> 00:07:39,209
 thì quá lộ liễu, không tự nhiên.
 
-104
+105
 00:07:39,293 --> 00:07:43,088
 Nên ngay từ đầu, dùng chúng làm hung khí để phá…
 
-105
+106
 00:07:43,172 --> 00:07:45,215
 chính là cách ngụy trang.
 
-106
+107
 00:07:46,175 --> 00:07:47,676
 Vì sao hung thủ…
 
-107
+108
 00:07:47,759 --> 00:07:51,346
 lại trộn thuốc ngủ vào nước trong can nhựa?
 
-108
+109
 00:07:51,430 --> 00:07:54,224
 Mục đích là làm rối…
 
-109
+110
 00:07:54,308 --> 00:07:57,311
 đồng hồ sinh học của mọi người.
 
-110
+111
 00:07:57,394 --> 00:08:00,564
 Để họ không nhận ra thời gian đang dần lệch đi…
 
-111
+112
 00:08:00,564 --> 00:08:04,151
 bà khiến tất cả luôn trong trạng thái bị thuốc ngủ chi phối.
 
-112
+113
 00:08:04,234 --> 00:08:06,528
 Sao mà rất…
 
-113
+114
 00:08:08,197 --> 00:08:09,990
 buồn ngủ quá.
 
-114
+115
 00:08:10,073 --> 00:08:14,244
 Vì sao phải giết nhiếp ảnh gia Utsumi Atsushi?
 
-115
+116
 00:08:15,078 --> 00:08:16,663
 Máy ảnh đời mới…
 
-116
+117
 00:08:16,747 --> 00:08:20,250
 có đồng hồ tích hợp để in ngày giờ chụp…
 
-117
+118
 00:08:20,334 --> 00:08:22,252
 lên ảnh.
 
-118
+119
 00:08:22,336 --> 00:08:24,463
 Bà nhận ra điều đó nên…
 
-119
+120
 00:08:24,546 --> 00:08:26,465
 Tại sao chuyện này…
 
-120
+121
 00:08:26,548 --> 00:08:31,470
 buộc phải cướp máy ảnh càng sớm càng tốt và tháo pin.
 
-121
+122
 00:08:32,054 --> 00:08:36,975
 Vì vậy bà giết anh ấy, phi tang máy ảnh và phim.
 
-122
+123
 00:08:45,192 --> 00:08:46,360
 Còn nữa ạ.
 
-123
+124
 00:08:46,985 --> 00:08:50,822
 Vì sao sau hai vụ giết người đầu tiên, hung thủ…
 
-124
+125
 00:08:50,906 --> 00:08:53,659
 lại gõ cửa phòng Niimi Kozue?
 
-125
+126
 00:08:54,785 --> 00:08:57,704
 Bà cố tình gõ cửa phòng cô Niimi…
 
-126
+127
 00:08:57,788 --> 00:09:00,707
 để cô ấy nhìn thấy bóng dáng bà…
 
-127
+128
 00:09:00,791 --> 00:09:06,129
 nhằm ghi rõ chính xác giờ trong khu nhà cũ khi hung thủ xuất hiện.
 
-128
-00:09:06,630 --> 00:09:09,383
-Dù bà tạo ngoại phạm hoàn hảo ở bên ngoài đến đâu…
-
 129
+00:09:06,630 --> 00:09:09,383
+Dù bà tạo chứng cứ ngoại phạm hoàn hảo ở bên ngoài đến đâu…
+
+130
 00:09:09,466 --> 00:09:12,552
 nếu giờ xảy ra vụ việc bên trong vẫn mơ hồ…
 
-130
+131
 00:09:12,636 --> 00:09:14,263
 thì cũng chẳng có ý nghĩa gì.
 
-131
+132
 00:09:15,889 --> 00:09:19,559
 Việc bà ấy không giết em cũng vì lý do đó sao ạ?
 
-132
+133
 00:09:20,310 --> 00:09:23,689
 Trong khu nhà cũ, ai bị giết vào ngày nào, mấy giờ…
 
-133
+134
 00:09:23,772 --> 00:09:25,983
 hung thủ xuất hiện khi nào…
 
-134
+135
 00:09:26,066 --> 00:09:29,611
 để em sống sót làm nhân chứng ạ.
 
-135
+136
 00:09:30,279 --> 00:09:31,530
 Không lẽ…
 
-136
+137
 00:09:32,155 --> 00:09:34,283
 thông điệp hấp hối sao ạ?
 
-137
+138
 00:09:34,366 --> 00:09:35,993
 Chính vì vậy…
 
-138
+139
 00:09:36,076 --> 00:09:39,288
 bà không thể lấy mạng Conan…
 
-139
+140
 00:09:39,371 --> 00:09:43,709
 mà nhốt cậu ấy vào phòng rửa mặt, phá đèn cho tối đen…
 
-140
+141
 00:09:43,792 --> 00:09:47,337
 cố làm rối cảm giác thời gian của cậu ấy hết mức.
 
-141
+142
 00:09:47,879 --> 00:09:50,924
 Để kéo cậu ấy về nhịp thời gian bình thường…
 
-142
+143
 00:09:51,008 --> 00:09:53,343
 bà buộc phải làm vậy.
 
-143
+144
 00:09:55,512 --> 00:09:56,888
 Điều cuối cùng.
 
-144
+145
 00:09:57,347 --> 00:10:01,518
 Vì sao hung thủ chôn bốn thi thể trong rừng?
 
-145
+146
 00:10:02,019 --> 00:10:03,603
 Đáp án rất rõ ràng.
 
-146
+147
 00:10:04,521 --> 00:10:07,232
 Giờ tử vong ước tính qua khám nghiệm…
 
-147
+148
 00:10:07,316 --> 00:10:10,152
 bà muốn làm cho càng mơ hồ càng tốt.
 
-148
+149
 00:10:10,235 --> 00:10:11,528
 Đúng không ạ?
 
-149
+150
 00:10:13,363 --> 00:10:16,533
 Khoảng chênh giữa giờ trong khu nhà cũ và giờ thật…
 
-150
+151
 00:10:16,616 --> 00:10:19,661
 càng để lâu càng lớn.
 
-151
+152
 00:10:20,329 --> 00:10:23,415
 1 ngày 4 giờ, 2 ngày 8 giờ,
 
-152
+153
 00:10:23,498 --> 00:10:26,251
 sau 3 ngày, khi dự định rời khu nhà cũ, là 12 giờ,
 
-153
+154
 00:10:26,335 --> 00:10:28,337
 lệch tới nửa ngày ạ.
 
-154
+155
 00:10:28,420 --> 00:10:31,631
 Khi bà giết Katagi Sakiko và Watanabe Ryosuke…
 
-155
+156
 00:10:31,715 --> 00:10:34,384
 khoảng chênh ấy chừng 5 giờ…
 
-156
-00:10:34,468 --> 00:10:39,097
-đến vụ Utsumi Atsushi và Kawarazaki Junichi đã hơn 7 giờ…
-
 157
+00:10:34,468 --> 00:10:39,097
+đến vụ Utsumi Atsushi và Kawarasaki Junichi đã hơn 7 giờ…
+
+158
 00:10:39,181 --> 00:10:41,558
 vụ Uryuu Misao là 9 giờ,
 
-158
+159
 00:10:41,641 --> 00:10:45,187
 còn với Kobayakawa Shigeo thì lớn hơn nữa.
 
-159
+160
 00:10:45,270 --> 00:10:47,939
 Nếu thi thể rơi vào tay cảnh sát…
 
-160
+161
 00:10:48,023 --> 00:10:50,192
 thời gian từ lúc chết càng ngắn…
 
-161
+162
 00:10:50,275 --> 00:10:52,402
 tức thi thể càng mới…
 
-162
+163
 00:10:52,486 --> 00:10:56,948
 thì khoảng giờ tử vong ước tính càng hẹp, có thể dự đoán được.
 
-163
+164
 00:10:57,366 --> 00:11:03,246
 Vì vậy bà lần lượt mang bốn thi thể, mới nhất trước, ra ngoài…
 
-164
+165
 00:11:03,330 --> 00:11:05,582
 rồi giấu trong rừng.
 
-165
+166
 00:11:05,665 --> 00:11:10,879
 Thi thể càng chậm được phát hiện, giờ chết ước tính càng mơ hồ.
 
-166
+167
 00:11:10,962 --> 00:11:12,506
 Làm vậy thì…
 
-167
+168
 00:11:12,589 --> 00:11:15,884
 họ bị giết đúng giờ Conan khai…
 
-168
+169
 00:11:15,967 --> 00:11:18,553
 cảnh sát buộc phải kết luận như thế.
 
-169
+170
 00:11:19,096 --> 00:11:20,764
 Bà đã tính như vậy, đúng không?
 
-170
+171
 00:11:25,894 --> 00:11:27,270
 Thật là…
 
-171
+172
 00:11:30,399 --> 00:11:34,194
 tôi hoàn toàn không biết gì về chuyện đó ạ.
 
-172
+173
 00:11:35,278 --> 00:11:36,947
 Bằng chứng thì tôi có đây.
 
-173
+174
 00:11:46,957 --> 00:11:49,668
 Ta có thể sửa vài chiếc đồng hồ bị phá…
 
-174
+175
 00:11:49,751 --> 00:11:52,337
 rồi kiểm tra tốc độ chạy của kim.
 
-175
+176
 00:11:52,421 --> 00:11:57,509
 Hoặc kiểm tra giếng trời ở đại sảnh cũng được.
 
-176
+177
 00:11:58,802 --> 00:12:01,054
 12 giếng trời ở đại sảnh khu nhà cũ…
 
-177
+178
 00:12:01,138 --> 00:12:04,516
 hẳn có giấu một cơ cấu nào đó.
 
-178
+179
 00:12:05,308 --> 00:12:08,562
 Có lẽ những giếng trời ấy không cho ánh sáng lọt qua…
 
-179
+180
 00:12:08,645 --> 00:12:12,190
 mà bên trong có lắp thiết bị chiếu sáng.
 
-180
+181
 00:12:12,399 --> 00:12:15,735
 Rồi độ sáng được điều chỉnh…
 
-181
+182
 00:12:15,819 --> 00:12:19,739
 theo giờ trong khu nhà cũ.
 
-182
+183
 00:12:23,076 --> 00:12:26,705
 Vì vậy, ngoài 108 chiếc đồng hồ…
 
-183
+184
 00:12:26,788 --> 00:12:29,916
 bà còn phải phá cả những giếng trời ấy.
 
-184
-00:12:32,544 --> 00:12:34,421
-Ý cậu là tôi đã cố tình…
-
 185
+00:12:32,544 --> 00:12:34,421
+Ý ngài là tôi đã cố tình…
+
+186
 00:12:34,504 --> 00:12:37,591
 chế tạo thiết bị như thế sao?
 
-186
+187
 00:12:38,675 --> 00:12:41,178
 Cả những chiếc đồng hồ chạy sai tốc độ cũng vậy.
 
-187
+188
 00:12:42,345 --> 00:12:44,514
 Tôi đời nào làm nổi chuyện…
 
-188
+189
 00:12:44,598 --> 00:12:45,682
 Bà Inami,
 
-189
+190
 00:12:47,309 --> 00:12:52,939
 bà chỉ tận dụng những gì đã có sẵn mà thôi.
 
-190
+191
 00:12:53,565 --> 00:12:55,901
 Tất cả đều do Koga Michinori…
 
-191
+192
 00:12:55,984 --> 00:12:59,446
 cho làm khi xây khu nhà cũ ấy.
 
-192
+193
 00:13:00,155 --> 00:13:04,576
 Một không gian mà dòng thời gian…
 
-193
+194
 00:13:04,659 --> 00:13:07,662
 trôi khác hẳn thế giới bên ngoài — tạo ra nó chính là…
 
-194
+195
 00:13:07,746 --> 00:13:11,917
 mục đích ông ấy xây Tokeikan này.
 
-195
+196
 00:13:16,379 --> 00:13:17,839
 15 năm,
 
-196
+197
 00:13:18,381 --> 00:13:21,760
 không, có lẽ là 16 năm trước.
 
-197
+198
 00:13:22,010 --> 00:13:27,098
 Khi Koga Michinori nhờ Nakamura Seiji thiết kế dinh thự này…
 
-198
+199
 00:13:28,016 --> 00:13:32,312
 trong đầu ông đã có sẵn một tầm nhìn rõ ràng.
 
-199
+200
 00:13:32,854 --> 00:13:34,814
 Tầm nhìn ấy là…
 
-200
+201
 00:13:34,898 --> 00:13:38,235
 “chi phối dòng thời gian”.
 
-201
+202
 00:13:38,735 --> 00:13:40,570
 Nói trắng ra là vậy…
 
-202
+203
 00:13:40,779 --> 00:13:45,367
 Ông muốn đến tương lai trước thế giới bên ngoài…
 
-203
+204
 00:13:45,450 --> 00:13:48,870
 nên định tạo ra một dạng máy thời gian.
 
-204
+205
 00:13:49,246 --> 00:13:51,122
 Sao lại làm thứ như vậy…
 
-205
+206
 00:13:52,749 --> 00:13:54,000
 Tất nhiên…
 
-206
+207
 00:13:54,834 --> 00:13:57,671
 Vì cô con gái duy nhất mang tên “Towa”.
 
-207
+208
 00:14:00,715 --> 00:14:04,427
 Towa cũng như mẹ Tokiyo…
 
-208
+209
 00:14:04,511 --> 00:14:09,266
 mơ làm cô dâu hạnh phúc vào sinh nhật 16 tuổi.
 
-209
+210
 00:14:09,808 --> 00:14:11,476
 Dù vậy…
 
-210
+211
 00:14:11,560 --> 00:14:13,436
 Con bé ấy…
 
-211
+212
 00:14:13,520 --> 00:14:17,190
 Towa sẽ chết trước sinh nhật 16 tuổi!
 
-212
+213
 00:14:17,274 --> 00:14:21,027
 Như để củng cố lời tiên tri của thầy Nonomiya…
 
-213
+214
 00:14:21,111 --> 00:14:26,992
 người ta phát hiện cô bé mắc bệnh khó chữa.
 
-214
+215
 00:14:27,409 --> 00:14:30,662
 Towa sẽ không sống đến tuổi 16.
 
-215
+216
 00:14:31,121 --> 00:14:33,582
 Ước muốn mặc váy cưới giống mẹ…
 
-216
+217
 00:14:33,665 --> 00:14:36,585
 dù nhỏ bé cũng không thành…
 
-217
+218
 00:14:36,668 --> 00:14:39,838
 và cô bé sẽ chết đúng như lời tiên tri.
 
-218
+219
 00:14:40,755 --> 00:14:45,343
 Michinori yêu thương Towa thay cả phần người vợ mất sớm…
 
-219
+220
 00:14:45,427 --> 00:14:48,388
 day dứt khôn nguôi, rồi cuối cùng…
 
-220
+221
 00:14:48,471 --> 00:14:52,183
 một ý nghĩ điên rồ nảy sinh trong tâm trí ông.
 
-221
+222
 00:14:52,934 --> 00:14:56,062
 Trong dòng thời gian này…
 
-222
+223
 00:14:56,146 --> 00:15:00,150
 Towa không sống đến sinh nhật 16 tuổi.
 
-223
+224
 00:15:00,400 --> 00:15:05,071
 Vậy thì tạo ra một không gian…
 
-224
+225
 00:15:05,155 --> 00:15:07,657
 nơi thời gian trôi nhanh hơn bình thường…
 
-225
+226
 00:15:07,741 --> 00:15:10,952
 rồi cho Towa sống trong đó…
 
-226
+227
 00:15:11,036 --> 00:15:17,459
 để con bé thực hiện giấc mơ làm cô dâu vào sinh nhật 16 tuổi.
 
-227
+228
 00:15:26,009 --> 00:15:29,429
 Rồi ngày 5 tháng 8, 15 năm trước,
 
-228
+229
 00:15:29,512 --> 00:15:33,475
 trong khu nhà cũ của Tokeikan vừa hoàn thành…
 
-229
+230
 00:15:33,933 --> 00:15:37,270
 lấy sinh nhật 10 tuổi của Towa làm mốc bắt đầu…
 
-230
+231
 00:15:37,354 --> 00:15:42,525
 108 chiếc đồng hồ bắt đầu chạy theo nhịp riêng.
 
-231
+232
 00:15:47,447 --> 00:15:52,285
 Trong không gian nơi thời gian trôi nhanh gấp 1,2 lần ấy…
 
-232
+233
 00:15:52,369 --> 00:15:56,373
 10 tháng ngoài đời tương đương 1 năm trong đó.
 
-233
+234
 00:16:08,301 --> 00:16:13,098
 Sau 5 năm bên ngoài, trong đó vừa tròn 6 năm.
 
-234
+235
 00:16:13,181 --> 00:16:17,894
 Nhờ vậy, sớm hơn hạn chót lời tiên tri đặt ra đúng 1 năm…
 
-235
+236
 00:16:17,977 --> 00:16:21,690
 Towa có thể đón sinh nhật 16 tuổi bình an.
 
-236
+237
 00:16:22,357 --> 00:16:25,568
 Chuyện như vậy thật sự khả thi sao ạ?
 
-237
+238
 00:16:26,569 --> 00:16:29,698
 Koga Michinori hẳn cũng đã rất khổ tâm.
 
-238
+239
 00:16:30,782 --> 00:16:33,326
 108 chiếc đồng hồ trong khu nhà cũ…
 
-239
+240
 00:16:33,410 --> 00:16:37,247
 có lẽ là đồ đặt làm riêng do cấp dưới Hattori Ikuo chế tạo…
 
-240
+241
 00:16:37,330 --> 00:16:40,291
 còn bộ sưu tập đồng hồ thật chạy đúng giờ…
 
-241
+242
 00:16:40,375 --> 00:16:42,377
 được cất trong tủ kính ở phòng tư liệu…
 
-242
+243
 00:16:42,460 --> 00:16:45,296
 để không ai động vào được, hẳn là vậy.
 
-243
+244
 00:16:45,380 --> 00:16:49,843
 Thiết bị chiếu sáng ở giếng trời cũng là một dấu vết khổ tâm khác…
 
-244
+245
 00:16:49,926 --> 00:16:53,888
 cấu trúc bán hầm giúp cách nhiệt với bên ngoài.
 
-245
+246
 00:16:53,972 --> 00:16:59,477
 Hệ thống điều hòa hoàn hảo giữ nhiệt độ toàn dinh thự ổn định…
 
-246
+247
 00:16:59,561 --> 00:17:02,814
 để cô bé không nhận ra sự thay đổi mùa, hẳn vậy.
 
-247
+248
 00:17:03,398 --> 00:17:07,152
 Nhưng Koga Towa hẳn cũng từng ra ngoài dinh thự chứ…
 
-248
+249
 00:17:07,736 --> 00:17:09,946
 Việc Towa được ra ngoài dạo…
 
-249
+250
 00:17:10,029 --> 00:17:13,450
 chỉ khi ngày đêm trong–ngoài khớp nhau…
 
-250
+251
 00:17:13,533 --> 00:17:16,995
 và nhiệt độ, cảnh vật không mâu thuẫn…
 
-251
+252
 00:17:17,078 --> 00:17:20,331
 trong những khung giờ rất hạn chế mà thôi.
 
-252
+253
 00:17:20,623 --> 00:17:23,668
 Rừng quanh đây nhiều cây thường xanh…
 
-253
+254
 00:17:23,752 --> 00:17:28,131
 ngay cả giả giữa thu thành đầu hè cũng khả thi, phải không?
 
-254
+255
 00:17:28,965 --> 00:17:32,552
 Cho Towa sống đến sinh nhật 16 tuổi chính là…
 
-255
+256
 00:17:32,635 --> 00:17:37,348
 tình yêu lớn nhất dành cho con gái — Michinori tin chắc như vậy.
 
-256
+257
 00:17:37,932 --> 00:17:42,103
 Người bạn thân Mabuchi Chouhei đã nói về ông ấy…
 
-257
+258
 00:17:42,187 --> 00:17:46,900
 Nhưng đâu cần phải làm đến mức ấy…
 
-258
+259
 00:17:46,983 --> 00:17:48,526
 Ừm? “Đến mức đó?”
 
-259
+260
 00:17:48,610 --> 00:17:50,361
 “Đến mức đó” nghĩa là gì ạ?
 
-260
+261
 00:17:50,987 --> 00:17:54,574
 Để thực hiện giấc mơ con gái…
 
-261
+262
 00:17:55,116 --> 00:17:57,577
 Ông ấy cũng đã liều mình vì con.
 
-262
+263
 00:17:57,660 --> 00:18:01,164
 Nhưng Michinori…
 
-263
+264
 00:18:01,498 --> 00:18:06,461
 Ông ấy đã mất hết lý trí rồi.
 
-264
+265
 00:18:07,212 --> 00:18:10,465
 Xây cả dinh thự như thế…
 
-265
+266
 00:18:10,548 --> 00:18:12,675
 Đến mức ấy…
 
-266
+267
 00:18:13,343 --> 00:18:15,220
 đến mức ấy…
 
-267
+268
 00:18:15,303 --> 00:18:19,015
 Bìa đĩa trong phòng quả lắc đều làm thủ công…
 
-268
+269
 00:18:19,098 --> 00:18:22,143
 nhãn đĩa cũng bị dán lại, em thấy rất lạ ạ.
 
-269
+270
 00:18:22,435 --> 00:18:26,397
 Đó cũng là một dấu vết khổ tâm khác của Michinori.
 
-270
+271
 00:18:27,065 --> 00:18:29,901
 Thời lượng bản nhạc ghi trên bìa đĩa…
 
-271
+272
 00:18:29,984 --> 00:18:33,279
 ông không thể để Towa nhìn thấy.
 
-272
+273
 00:18:34,364 --> 00:18:40,161
 Cứ thế, trong Tokeikan, một dòng thời gian khác hẳn bên ngoài trôi đi…
 
-273
+274
 00:18:40,578 --> 00:18:45,542
 Towa, cơ thể suy yếu dần trong cuộc sống tù túng…
 
-274
+275
 00:18:45,625 --> 00:18:48,628
 đối với những chiếc đồng hồ đặt khắp nơi…
 
-275
+276
 00:18:48,711 --> 00:18:51,422
 vừa mang nỗi bực dọc và căm hận…
 
-276
+277
 00:18:51,506 --> 00:18:54,509
 vẫn tiếp tục mơ về sinh nhật 16 tuổi.
 
-277
+278
 00:19:01,474 --> 00:19:03,810
 Rồi 6 năm trôi qua…
 
-278
+279
 00:19:03,893 --> 00:19:08,064
 vào một ngày, chỉ còn vài ngày nữa là đến thời khắc mong đợi…
 
-279
+280
 00:19:08,147 --> 00:19:13,069
 hẳn Towa đã được Terai Akie đưa ra vườn sau thời gian dài.
 
-280
+281
 00:19:13,653 --> 00:19:17,198
 Đó là năm 1979 ở thế giới bên ngoài…
 
-281
+282
 00:19:17,740 --> 00:19:21,536
 ngày 29 tháng 7, mười năm trước.
 
-282
+283
 00:19:27,750 --> 00:19:30,503
 Nhân lúc Akie sơ ý không để ý…
 
-283
+284
 00:19:30,587 --> 00:19:32,672
 Towa một mình đi vào rừng…
 
-284
+285
 00:19:32,755 --> 00:19:37,218
 gặp nhóm bốn đứa trẻ của Fukunishi và trò chuyện với chúng.
 
-285
+286
 00:19:38,553 --> 00:19:40,555
 Cậu là ai?
 
-286
+287
 00:19:41,556 --> 00:19:43,182
 Tớ là Towa.
 
-287
+288
 00:19:43,474 --> 00:19:44,893
 Koga Towa.
 
-288
+289
 00:19:44,976 --> 00:19:47,437
 Cậu làm gì ở đây vậy?
 
-289
+290
 00:19:48,313 --> 00:19:53,693
 Tớ đang dạo trong vườn thì nghe tiếng từ trong rừng.
 
-290
+291
 00:19:54,611 --> 00:19:58,615
 Tiếng cười vui quá nên tớ đến xem thử.
 
-291
+292
 00:19:59,282 --> 00:20:01,242
 Tôi hình dung thế này.
 
-292
+293
 00:20:01,743 --> 00:20:05,413
 Hôm đó tình trạng Towa đột nhiên thay đổi…
 
-293
+294
 00:20:05,496 --> 00:20:08,041
 chắc chắn là vì từ miệng bốn đứa trẻ ấy…
 
-294
+295
 00:20:08,124 --> 00:20:12,128
 cô bé nghe được một sự thật gây sốc.
 
-295
+296
 00:20:12,795 --> 00:20:14,464
 Không phải vậy đâu.
 
-296
+297
 00:20:15,089 --> 00:20:19,010
 Vì năm nay là năm 1980 mà.
 
-297
+298
 00:20:20,762 --> 00:20:21,930
 Sai rồi.
 
-298
+299
 00:20:22,889 --> 00:20:24,057
 Hả?
 
-299
+300
 00:20:25,350 --> 00:20:26,768
 Hôm nay ấy,
 
-300
+301
 00:20:27,685 --> 00:20:31,689
 ngày 29 tháng 7 năm 1979.
 
-301
+302
 00:20:32,941 --> 00:20:34,025
 Đúng không?
 
-302
+303
 00:20:35,068 --> 00:20:36,402
 Ừ.
 
-303
+304
 00:20:36,486 --> 00:20:42,158
 Hôm nay là 29 tháng 7 năm 1979 mà…
 
-304
+305
 00:20:42,241 --> 00:20:44,243
 Chỉ qua cuộc trò chuyện vu vơ ấy…
 
-305
+306
 00:20:44,327 --> 00:20:48,998
 Towa đã biết thời gian chính xác ở thế giới bên ngoài.
 
-306
+307
 00:20:49,415 --> 00:20:50,541
 Dối trá!
 
-307
+308
 00:20:53,544 --> 00:20:54,504
 Dối trá…
 
-308
+309
 00:20:54,587 --> 00:20:55,546
 Dối trá!
 
-309
+310
 00:20:56,506 --> 00:20:57,340
 Không!
 
-310
+311
 00:20:57,423 --> 00:21:01,636
 Đồng thời cô bé nhận ra mình chưa tròn 15 tuổi…
 
-311
+312
 00:21:01,719 --> 00:21:03,638
 đến sinh nhật 16 tuổi…
 
-312
+313
 00:21:03,721 --> 00:21:06,599
 vẫn còn hơn một năm nữa.
 
-313
+314
 00:21:09,727 --> 00:21:11,270
 Cha lừa con sao?
 
-314
+315
 00:21:13,064 --> 00:21:15,316
 Con vẫn 14 tuổi.
 
-315
+316
 00:21:15,400 --> 00:21:17,944
 Dù đến sinh nhật cũng không thể kết hôn được sao!
 
-316
+317
 00:21:19,237 --> 00:21:20,488
 Tại sao?
 
-317
+318
 00:21:20,947 --> 00:21:22,448
 Tại sao?
 
-318
+319
 00:21:22,532 --> 00:21:25,201
 Tại sao cha luôn lừa con vậy!?
 
-319
+320
 00:21:26,327 --> 00:21:29,205
 Cha trả lời con đi, cha!
 
-320
+321
 00:21:30,248 --> 00:21:32,917
 Con nói vớ vẩn gì thế?
 
-321
+322
 00:21:34,877 --> 00:21:38,172
 Làm gì có chuyện đó.
 
-322
+323
 00:21:38,256 --> 00:21:40,216
 Nói dối, nói dối!
 
-323
+324
 00:21:40,299 --> 00:21:43,094
 Mọi người hùa nhau lừa con!
 
-324
+325
 00:21:49,851 --> 00:21:51,227
 Vì sao mình…
 
-325
+326
 00:21:51,310 --> 00:21:55,314
 lại bị đặt trong dòng thời gian khác thế giới bên ngoài?
 
-326
+327
 00:21:55,398 --> 00:21:56,774
 Vì sao mọi người…
 
-327
+328
 00:21:56,858 --> 00:22:00,361
 lại hùa nhau lừa dối mình mãi như vậy?
 
-328
+329
 00:22:00,611 --> 00:22:03,906
 Towa suy nghĩ rồi đi đến đáp án.
 
-329
+330
 00:22:04,574 --> 00:22:06,159
 Đó là vì mình…
 
-330
+331
 00:22:06,242 --> 00:22:11,289
 sẽ không sống nổi đến sinh nhật 16 tuổi thật sự.
 
-331
+332
 00:22:12,498 --> 00:22:16,210
 Rơi xuống tận cùng tuyệt vọng, cô bé…
 
-332
+333
 00:22:21,174 --> 00:22:24,343
 xé rách chiếc váy cưới kỷ vật của mẹ…
 
-333
+334
 00:22:24,427 --> 00:22:26,054
 rồi khoác nó lên người…
 
-334
+335
 00:22:42,320 --> 00:22:44,530
 Sắp đến giữa trưa rồi.
 
-335
+336
 00:22:44,614 --> 00:22:45,740
 Ta phải nhanh lên.
 
-336
+337
 00:22:46,574 --> 00:22:48,284
 Về kế hoạch giết người…
 
-337
+338
 00:22:48,367 --> 00:22:52,413
 cách bà thuyết phục Koumyouji Mikoto hợp tác…
 
-338
+339
 00:22:52,497 --> 00:22:54,332
 tôi chỉ có thể suy đoán, nhưng…
 
-339
+340
 00:22:54,415 --> 00:22:55,333
 chẳng hạn…
 
-340
+341
 00:22:56,084 --> 00:22:56,959
 Nếu khiến cô ấy tin…
 
-341
+342
 00:22:57,043 --> 00:23:01,798
 cái chết của Towa là do hố bẫy họ đào…
 
-342
+343
 00:23:01,881 --> 00:23:03,341
 Cô ấy tin rằng vì họ…
 
-343
+344
 00:23:03,424 --> 00:23:06,803
 mà chị gái Akie phải tự sát…
 
-344
+345
 00:23:06,886 --> 00:23:09,055
 nên đã giúp bà trả thù sao ạ?
 
-345
+346
 00:23:09,138 --> 00:23:10,807
 Giả vờ lấy tin…
 
-346
+347
 00:23:10,890 --> 00:23:14,602
 “Tôi muốn bốn kẻ đó thấm thía tội lỗi trong quá khứ” —
 
-347
+348
 00:23:14,685 --> 00:23:17,188
 bà đã ngỏ lời như thế, đúng không?
 
-348
+349
 00:23:19,565 --> 00:23:23,236
 Khi dự án đặc biệt được triển khai…
 
-349
+350
 00:23:23,319 --> 00:23:26,781
 việc đầu tiên bà làm trước khi thực thi kế hoạch…
 
-350
+351
 00:23:26,864 --> 00:23:27,698
 đó là…
 
-351
+352
 00:23:33,329 --> 00:23:35,456
 Đúng là không có kim thật.
 
-352
+353
 00:23:35,540 --> 00:23:39,752
 tháo kim chiếc đồng hồ lớn trên tháp này.
 
-353
+354
 00:23:39,836 --> 00:23:41,379
 Tháp đồng hồ đó ạ.
 
-354
+355
 00:23:41,462 --> 00:23:44,632
 Lúc nào nhìn cũng thấy nó chỉ giờ lung tung nên…
 
-355
+356
 00:23:44,715 --> 00:23:47,593
 “Lúc nào nhìn cũng thấy chỉ giờ lung tung” ấy…
 
-356
+357
 00:23:47,677 --> 00:23:49,387
 không đơn giản là nó chạy sai.
 
-357
+358
 00:23:50,012 --> 00:23:52,390
 Đáp án giờ đã rõ.
 
-358
+359
 00:23:52,849 --> 00:23:56,811
 Chiếc đồng hồ lớn trên tháp, dựng sau khi Towa mất, cũng…
 
-359
+360
 00:23:56,894 --> 00:23:58,896
 chạy nhanh gấp 1,2 lần nên…
 
-360
+361
 00:23:58,980 --> 00:24:01,774
 mới trông như lúc nào cũng chỉ giờ lung tung ạ.
 
-361
+362
 00:24:04,402 --> 00:24:08,698
 Rồi chiều 30 tháng 7, bà…
 
-362
+363
 00:24:09,240 --> 00:24:12,410
 đón đoàn phóng viên vào.
 
-363
+364
 00:24:13,494 --> 00:24:17,165
 Trong lúc Koumyouji Mikoto bắt mọi người thay linh y…
 
-364
+365
 00:24:17,248 --> 00:24:21,711
 và tháo hết đồng hồ đeo tay, trang sức…
 
-365
+366
 00:24:21,794 --> 00:24:25,214
 vào đúng 6 giờ chiều, mốc bắt đầu…
 
-366
+367
 00:24:25,298 --> 00:24:28,509
 bà đã chỉnh trước để mọi đồng hồ khu nhà cũ…
 
-367
+368
 00:24:28,593 --> 00:24:30,678
 cùng chỉ 6 giờ.
 
-368
+369
 00:24:30,761 --> 00:24:35,224
 Phía bên kia là khu nhà cũ của Tokeikan.
 
-369
+370
 00:24:40,521 --> 00:24:45,193
 Hơn nữa, bà lấy chiếc tay quay ấy từ phòng Yukiya…
 
-370
+371
 00:24:48,070 --> 00:24:51,073
 3 giờ sáng ngày 31,
 
-371
+372
 00:24:51,157 --> 00:24:54,076
 chính xác là 1 giờ rưỡi sáng…
 
-372
+373
 00:24:54,160 --> 00:24:55,912
 lấy cớ họp bàn…
 
-373
+374
 00:24:55,995 --> 00:24:59,540
 gọi Koumyouji Mikoto đến phòng quả lắc…
 
-374
+375
 00:25:04,420 --> 00:25:06,505
 Chị Koumyouji?
 
-375
+376
 00:25:08,299 --> 00:25:13,095
 Nhưng sao bà lại giết chị Koumyouji, người đã hợp tác với bà ạ?
 
-376
+377
 00:25:15,181 --> 00:25:19,101
 Những người biết bí mật khu nhà cũ, chìa khóa của kế hoạch này…
 
-377
+378
 00:25:19,185 --> 00:25:21,395
 ngoài bà Inami ra còn bốn người.
 
-378
+379
 00:25:21,479 --> 00:25:25,066
 Một là Yukiya, người mắc bệnh tâm lý.
 
-379
+380
 00:25:25,149 --> 00:25:30,446
 Một là cụ Nonomiya tuổi cao, đầu óc đã suy yếu.
 
-380
+381
 00:25:30,529 --> 00:25:33,449
 một là ông Mabuchi Chouhei…
 
-381
+382
 00:25:33,532 --> 00:25:37,411
 ông ấy cũng không còn trò chuyện mạch lạc được nữa.
 
-382
+383
 00:25:37,495 --> 00:25:42,375
 Chỉ cần bịt miệng người còn lại là Mikoto…
 
-383
+384
 00:25:42,458 --> 00:25:47,421
 là giấu được chuyện thời gian trong khu nhà cũ chạy khác bên ngoài.
 
-384
+385
 00:25:47,713 --> 00:25:49,799
 Bà đã tính như vậy, đúng không?
 
-385
+386
 00:25:51,634 --> 00:25:56,055
 Hơn nữa, nếu mang thi thể Mikoto ra khỏi khu nhà cũ…
 
-386
+387
 00:25:56,138 --> 00:26:00,601
 còn đổ được nghi ngờ vụ giết người hàng loạt sắp tới lên cô ấy.
 
-387
+388
 00:26:00,685 --> 00:26:02,687
 Hẳn bà cũng kỳ vọng như vậy.
 
-388
+389
 00:26:03,396 --> 00:26:08,985
 Nhưng bà lại đón một vị khách không ngờ tới.
 
-389
+390
 00:26:09,068 --> 00:26:10,695
 Chào bà ạ.
 
-390
+391
 00:26:10,778 --> 00:26:12,822
 Xin lỗi vì đến đột ngột ạ.
 
-391
+392
 00:26:12,905 --> 00:26:15,408
 Là tôi và cậu Fukunishi đây ạ.
 
-392
+393
 00:26:15,491 --> 00:26:18,411
 Dĩ nhiên bà đã đuổi chúng tôi về, nhưng…
 
-393
+394
 00:26:18,494 --> 00:26:22,331
 khi đọc qua cuốn sách tôi để lại…
 
-394
+395
 00:26:22,415 --> 00:26:26,752
 bà nghĩ có thể dùng tôi làm nhân chứng ngoại phạm bên ngoài.
 
-395
+396
 00:26:26,836 --> 00:26:29,171
 Cô ấy hình như có em gái tên Mitsue…
 
-396
+397
 00:26:30,464 --> 00:26:32,258
 3 giờ rưỡi sáng…
 
-397
+398
 00:26:32,883 --> 00:26:35,720
 đúng giờ khu nhà cũ lúc bà giết Koumyouji Mikoto…
 
-398
-00:26:35,803 --> 00:26:39,348
-bà gọi cho tôi để tạo ngoại phạm đầu tiên…
-
 399
+00:26:35,803 --> 00:26:39,348
+bà gọi cho tôi để tạo chứng cứ ngoại phạm đầu tiên…
+
+400
 00:26:39,849 --> 00:26:41,058
 Là bà Inami gọi ạ.
 
-400
-00:26:41,142 --> 00:26:45,438
-Lúc 9 giờ tối hôm đó, hai tiếng trước khi chúng tôi đến…
-
 401
+00:26:41,142 --> 00:26:45,438
+Hai tiếng trước khi chúng tôi đến lúc 9 giờ tối hôm đó…
+
+402
 00:26:45,521 --> 00:26:49,358
 mặc linh y lấy của Mikoto, đeo mặt nạ…
 
-402
+403
 00:26:49,442 --> 00:26:51,986
 bà lẻn vào khu nhà cũ lần nữa…
 
-403
+404
 00:26:53,779 --> 00:26:57,283
 để lại tờ tố cáo ở phòng quả lắc.
 
-404
+405
 00:27:04,790 --> 00:27:07,001
 Sau khi gây án xong…
 
-405
+406
 00:27:07,084 --> 00:27:08,627
 lúc bà ra khỏi nhà chứa tro cốt…
 
-406
+407
 00:27:08,711 --> 00:27:13,799
 hẳn đã bị cụ Nonomiya tình cờ nhìn thấy.
 
-407
+408
 00:27:20,014 --> 00:27:21,599
 À, bà Inami này…
 
-408
+409
 00:27:22,725 --> 00:27:26,645
 bà có thói quen vuốt tóc quanh tai phải không?
 
-409
+410
 00:27:26,729 --> 00:27:28,564
 Tôi để ý chuyện đó đã lâu, nhưng…
 
-410
+411
 00:27:28,647 --> 00:27:31,025
 hôm nay lại không thấy bà làm thế lần nào.
 
-411
+412
 00:27:34,737 --> 00:27:36,864
 Tiếng gì vậy? Tiếng vừa rồi ấy.
 
-412
+413
 00:27:36,947 --> 00:27:38,282
 Tiếng gì ạ?
 
-413
+414
 00:27:38,366 --> 00:27:40,785
 Tôi chẳng nghe thấy gì cả ạ.
 
-414
+415
 00:27:41,077 --> 00:27:44,538
 Ấy là do bà để ý chiếc tai nghe…
 
-415
+416
 00:27:44,622 --> 00:27:46,540
 đeo bí mật trong tai…
 
-416
+417
 00:27:48,501 --> 00:27:49,960
 Không phải vậy sao?
 
-417
+418
 00:27:51,128 --> 00:27:55,508
 Vậy là bà nghe lén khu nhà cũ sao ạ?
-
-418
-00:27:56,342 --> 00:27:57,259
-À.
 
 419
 00:27:57,635 --> 00:27:58,803
@@ -1857,7 +1857,7 @@ và dỗ cậu ấy ngủ…
 
 465
 00:30:46,303 --> 00:30:49,223
-để tạo ngoại phạm cuối cùng ở bên ngoài…
+để tạo chứng cứ ngoại phạm cuối cùng ở bên ngoài…
 
 466
 00:30:49,306 --> 00:30:52,059
@@ -1985,7 +1985,7 @@ chẳng có gì nhiều để nói nữa.
 
 497
 00:32:51,679 --> 00:32:54,264
-A-anh Shimada…
+Shi… anh Shimada…
 
 498
 00:32:55,224 --> 00:32:56,266
@@ -2086,7 +2086,7 @@ và vì thế…
 
 522
 00:34:40,204 --> 00:34:42,748
-cả Kawarazaki lẫn chị Katagi…
+cả Kawarasaki lẫn chị Katagi…
 
 523
 00:34:42,831 --> 00:34:45,751
@@ -2797,135 +2797,122 @@ cũng chẳng còn ai để truy cứu trách nhiệm nữa.
 Nhân tiện anh Shishiya,
 
 700
-00:51:25,041 --> 00:51:26,042
-Ừm?
-
-701
 00:51:26,125 --> 00:51:28,169
 Anh đã kể sự thật cho cảnh sát chưa ạ?
 
-702
-00:51:30,171 --> 00:51:31,255
-Ừm?
-
-703
+701
 00:51:31,839 --> 00:51:33,800
 Chuyện bà Inami là hung thủ ấy ạ?
 
-704
+702
 00:51:34,675 --> 00:51:35,510
 Không.
 
-705
+703
 00:51:36,302 --> 00:51:37,845
 Anh định không nói gì sao ạ?
 
-706
+704
 00:51:39,972 --> 00:51:41,182
 Conan này…
 
-707
+705
 00:51:42,141 --> 00:51:44,352
 anh đâu phải cảnh sát.
 
-708
+706
 00:51:44,602 --> 00:51:47,396
 Anh chỉ muốn biết sự thật thôi.
 
-709
+707
 00:51:47,772 --> 00:51:49,982
 Còn công khai tội của bà ấy, lên án…
 
-710
+708
 00:51:50,066 --> 00:51:54,779
 hay phán xét bà ấy, anh thật sự không hứng thú nữa.
 
-711
+709
 00:52:00,493 --> 00:52:04,205
 Nhưng tùy cảm nhận của cậu và Fukunishi thôi.
 
-712
+710
 00:52:04,288 --> 00:52:06,666
 Nếu thế vẫn chưa nguôi…
 
-713
+711
 00:52:06,749 --> 00:52:09,919
 anh sẽ cùng đi tới cảnh sát hay bất cứ đâu.
 
-714
-00:52:17,343 --> 00:52:18,344
-Ừm?
-
-715
+712
 00:52:45,454 --> 00:52:47,373
 Anh nghĩ thế này…
 
-716
+713
 00:52:48,666 --> 00:52:54,797
 có lẽ Inami Sayoko đã mong được phán xét.
 
-717
+714
 00:52:54,881 --> 00:52:57,133
 Bị phán xét sao ạ?
 
-718
+715
 00:52:57,383 --> 00:52:58,718
 Nghĩa là gì ạ?
 
-719
+716
 00:52:59,802 --> 00:53:02,430
 Sau khi đẩy Fukunishi xuống vườn…
 
-720
+717
 00:53:02,513 --> 00:53:06,434
 nếu muốn, bà ấy hoàn toàn có thể xuống vườn kiểm tra xem cậu ấy chết chưa.
 
-721
+718
 00:53:06,517 --> 00:53:08,686
 Bà ấy cũng có thời gian làm vậy.
 
-722
+719
 00:53:09,020 --> 00:53:12,481
 Vậy mà bà ấy cố tình không làm.
 
-723
+720
 00:53:13,941 --> 00:53:15,192
 Đúng vậy ạ.
 
-724
+721
 00:53:15,985 --> 00:53:20,239
 Nếu Fukunishi sống sót…
 
-725
+722
 00:53:20,698 --> 00:53:23,576
 bà ấy coi đó là sự phán xét dành cho mình…
 
-726
+723
 00:53:23,659 --> 00:53:26,871
 và đã chuẩn bị tinh thần như vậy chăng?
 
-727
+724
 00:53:28,497 --> 00:53:32,084
 Nên khi tháp sụp đổ cũng…
 
-728
+725
 00:53:53,564 --> 00:53:55,066
 Đang chạy.
 
-729
+726
 00:53:57,777 --> 00:53:59,737
-- Anh Shishiya.
-- Ừm?
+Anh Shishiya.
 
-730
+727
 00:54:10,456 --> 00:54:11,958
 Khi Fukunishi khỏe hẳn…
 
-731
+728
 00:54:12,041 --> 00:54:14,627
 ba chúng ta đi Enoshima một chuyến nhé ạ?
 
-732
+729
 00:54:14,877 --> 00:54:17,713
 Em biết một quán nghêu nướng ngon lắm ạ.
 
