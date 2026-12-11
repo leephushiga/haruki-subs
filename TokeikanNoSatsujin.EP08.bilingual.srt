@@ -110,7 +110,7 @@ Vì vậy chúng tôi…
 
 23
 00:02:33,821 --> 00:02:37,408
-thoát khỏi những định kiến cố hữu hơn nữa.
+cần thoát khỏi những định kiến cố hữu hơn nữa.
 もっと固定観念から自由になる必要があった
 
 24

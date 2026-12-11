@@ -55,7 +55,7 @@ Tất cả là vở diễn một mình của chị Koumyouji đấy.
 
 12
 00:00:37,496 --> 00:00:42,376
-“Nữ thần bị xích trong nhà tù thinh lặng”
+“Nữ thần bị xích trong ngục thất lặng im”
 “女神は沈黙の獄舎に繋がれている”
 
 13
@@ -1250,7 +1250,7 @@ Trong rừng đã xảy ra chuyện gì ạ?
 250
 00:21:40,425 --> 00:21:42,552
 Tiểu thư!
-アアッ…お嬢さま！
+お嬢さま！
 
 251
 00:21:50,768 --> 00:21:53,062
@@ -3012,3 +3012,4 @@ Mày là ai!
 00:50:09,215 --> 00:50:11,926
 Đây là án mạng phòng kín.
 これは密室殺人だ
+

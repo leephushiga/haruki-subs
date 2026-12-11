@@ -494,7 +494,7 @@ Cậu xem cái này đi.
 
 123
 00:10:44,978 --> 00:10:48,357
-“Nữ thần bị xích trong nhà tù thinh lặng”
+“Nữ thần bị xích trong ngục thất lặng im”
 
 124
 00:10:49,358 --> 00:10:51,651
@@ -648,7 +648,7 @@ Là gì vậy ạ?
 
 161
 00:13:31,686 --> 00:13:34,439
-Ông Nonomiya hôm qua nói vậy ạ.
+Thầy Nonomiya hôm qua nói vậy ạ.
 
 162
 00:13:34,523 --> 00:13:36,066
@@ -661,12 +661,12 @@ bước ra, nghe nói vậy ạ.
 
 164
 00:13:40,570 --> 00:13:44,824
-Để trả thù ông Nonomiya,
+Để trả thù thầy Nonomiya,
 ông ấy từ địa ngục sống lại ạ.
 
 165
 00:13:45,992 --> 00:13:48,078
-Ông Nonomiya nói chuyện đó sao ạ…
+Thầy Nonomiya nói chuyện đó sao ạ…
 
 166
 00:13:48,161 --> 00:13:49,162
@@ -682,7 +682,7 @@ Vâng.
 
 169
 00:13:54,209 --> 00:13:57,629
-Chuyện tôi kể, xin đừng nói với ông Nonomiya nhé.
+Chuyện tôi kể, xin đừng nói với thầy Nonomiya nhé.
 
 170
 00:13:58,672 --> 00:13:59,965
@@ -2017,7 +2017,7 @@ Vâng, em biết ạ.
 
 499
 00:39:38,126 --> 00:39:41,630
-Lúc nãy chắc chắn hắn ở đây ạ.
+Lúc nãy chắc chắn kẻ đó ở đây ạ.
 
 500
 00:39:42,005 --> 00:39:45,717
@@ -2278,7 +2278,7 @@ Junichi…
 
 564
 00:47:06,824 --> 00:47:08,826
-Uryuu, em đang giấu điều gì đúng không?
+Uryuu, cậu đang giấu điều gì đúng không?
 
 565
 00:47:08,910 --> 00:47:10,954
@@ -2308,3 +2308,4 @@ có thể thành chuyện lớn đấy.
 571
 00:47:19,379 --> 00:47:21,756
 phải xác định chuyện gì, bằng cách nào đã xảy ra ạ.
+

@@ -20,7 +20,7 @@ Mỗi lần khớp số lại cảm thấy có phản hồi ạ!
 
 6
 00:00:18,227 --> 00:00:20,688
-Tôi ghét đồng hồ lắm.
+Em ghét đồng hồ lắm.
 
 7
 00:00:20,771 --> 00:00:22,231
@@ -196,7 +196,7 @@ Cuộn phim chụp thứ bất lợi cho hung thủ,
 
 50
 00:05:05,514 --> 00:05:08,350
-hắn đang tiêu hủy thì bọn tôi đến.
+hung thủ đang tiêu hủy thì bọn tôi đến.
 
 51
 00:05:08,434 --> 00:05:10,936
@@ -208,7 +208,7 @@ Trong lúc chúng ta lúng túng trước cửa,
 
 53
 00:05:14,398 --> 00:05:18,736
-hắn từ cửa ẩn phía phòng số 10 mang đi hai máy ảnh.
+hung thủ từ cửa ẩn phía phòng số 10 mang đi hai máy ảnh.
 
 54
 00:05:18,819 --> 00:05:23,407
@@ -220,7 +220,7 @@ Tại sao?
 
 56
 00:05:24,742 --> 00:05:27,119
-Chắc hắn thấy đi hướng đó nguy hiểm ạ.
+Chắc hung thủ thấy đi hướng đó nguy hiểm ạ.
 
 57
 00:05:27,202 --> 00:05:29,872
@@ -452,7 +452,7 @@ Cả hai máy ảnh…
 
 114
 00:11:32,067 --> 00:11:35,445
-Hắn không biết cách lấy phim nên đập hỏng sao?
+Hung thủ không biết cách lấy phim nên đập hỏng sao?
 
 115
 00:11:39,408 --> 00:11:41,076
@@ -945,19 +945,19 @@ Trả thù ư, thật điên rồ.
 
 237
 00:24:07,947 --> 00:24:10,741
-Các người không đến bắt nạt chị tôi đấy chứ?
+Các người không đến bắt nạt chị em đấy chứ?
 
 238
 00:24:11,242 --> 00:24:12,952
-Nếu vậy, tôi sẽ xử lý các người.
+Nếu vậy, em sẽ xử lý các người.
 
 239
 00:24:15,746 --> 00:24:18,082
-Kẻ nào bắt nạt chị tôi,
+Kẻ nào bắt nạt chị em,
 
 240
 00:24:18,166 --> 00:24:21,961
-tôi sẽ giết hết, giết sạch đấy!
+em sẽ giết hết, giết sạch đấy!
 
 241
 00:24:24,797 --> 00:24:26,215
@@ -965,7 +965,7 @@ Không lẽ…
 
 242
 00:24:27,466 --> 00:24:30,136
-Các ngươi đã giết chị ấy!
+Các ngươi đã giết chị em!
 
 243
 00:24:31,512 --> 00:24:34,223
@@ -1237,7 +1237,7 @@ Em tên là Fukunishi Ryouta ạ.
 
 310
 00:34:16,054 --> 00:34:17,514
-Em chào anh ạ.
+Chào buổi tối ạ.
 
 311
 00:34:25,689 --> 00:34:28,442
@@ -1778,3 +1778,4 @@ Cậu ấy rơi từ tháp xuống sao ạ?
 445
 00:47:48,825 --> 00:47:51,786
 Nào, đi giải bí ẩn thôi.
+

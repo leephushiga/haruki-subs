@@ -1678,7 +1678,7 @@ Không phải linh hồn,
 
 419
 00:35:45,310 --> 00:35:47,771
-mà nghe như chính anh đã nói vậy.
+mà nghe như chính cô đã nói vậy.
 
 420
 00:36:01,869 --> 00:36:03,412
@@ -2836,3 +2836,4 @@ Anh nghĩ ra gì không ạ?
 708
 00:59:58,220 --> 01:00:00,014
 Chẳng nghĩ ra gì cả.
+

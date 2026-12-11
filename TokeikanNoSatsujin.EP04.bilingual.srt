@@ -616,7 +616,7 @@ Cậu xem cái này đi.
 
 123
 00:10:44,978 --> 00:10:48,357
-“Nữ thần bị xích trong nhà tù thinh lặng”
+“Nữ thần bị xích trong ngục thất lặng im”
 “女神は沈黙の獄舎に繋がれている”
 
 124
@@ -808,7 +808,7 @@ Là gì vậy ạ?
 
 161
 00:13:31,686 --> 00:13:34,439
-Ông Nonomiya hôm qua nói vậy ạ.
+Thầy Nonomiya hôm qua nói vậy ạ.
 野之宮さんが昨日言っておられたんですよ
 
 162
@@ -824,13 +824,13 @@ bước ra, nghe nói vậy ạ.
 
 164
 00:13:40,570 --> 00:13:44,824
-Để trả thù ông Nonomiya,
+Để trả thù thầy Nonomiya,
 ông ấy từ địa ngục sống lại ạ.
 自分に復讐するために地獄からよみがえってきたんだと
 
 165
 00:13:45,992 --> 00:13:48,078
-Ông Nonomiya nói chuyện đó sao ạ…
+Thầy Nonomiya nói chuyện đó sao ạ…
 野之宮先生がそんなことを…
 
 166
@@ -850,7 +850,7 @@ Vâng.
 
 169
 00:13:54,209 --> 00:13:57,629
-Chuyện tôi kể, xin đừng nói với ông Nonomiya nhé.
+Chuyện tôi kể, xin đừng nói với thầy Nonomiya nhé.
 僕が話したこと野之宮さんには言わないでくださいね
 
 170
@@ -2515,7 +2515,7 @@ Vâng, em biết ạ.
 
 499
 00:39:38,126 --> 00:39:41,630
-Lúc nãy chắc chắn hắn ở đây ạ.
+Lúc nãy chắc chắn kẻ đó ở đây ạ.
 さっきは確かにここにいたんだ
 
 500
@@ -2841,7 +2841,7 @@ Junichi…
 
 564
 00:47:06,824 --> 00:47:08,826
-Uryuu, em đang giấu điều gì đúng không?
+Uryuu, cậu đang giấu điều gì đúng không?
 瓜生くん何か隠してるね？
 
 565
@@ -2879,3 +2879,4 @@ có thể thành chuyện lớn đấy.
 00:47:19,379 --> 00:47:21,756
 phải xác định chuyện gì, bằng cách nào đã xảy ra ạ.
 何がどのようにして起こったのか見極めないと
+

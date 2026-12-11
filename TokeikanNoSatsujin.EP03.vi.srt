@@ -44,7 +44,7 @@ Tất cả là vở diễn một mình của chị Koumyouji đấy.
 
 12
 00:00:37,496 --> 00:00:42,376
-“Nữ thần bị xích trong nhà tù thinh lặng”
+“Nữ thần bị xích trong ngục thất lặng im”
 
 13
 00:00:42,460 --> 00:00:45,045
@@ -2410,3 +2410,4 @@ Mày là ai!
 602
 00:50:09,215 --> 00:50:11,926
 Đây là án mạng phòng kín.
+

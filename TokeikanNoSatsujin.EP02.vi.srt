@@ -761,7 +761,7 @@ kể lời chứng nghe có vẻ hợp lý để câu chuyện thú vị hơn.
 
 191
 00:12:29,416 --> 00:12:31,835
-Xin hai cậu đừng tự kết luận với nhau nữa ạ.
+Xin hai anh đừng tự kết luận với nhau nữa ạ.
 
 192
 00:12:32,335 --> 00:12:34,171
@@ -1709,7 +1709,7 @@ Trên giường bệnh, khi lần cuối tỉnh lại,
 
 428
 00:28:10,731 --> 00:28:16,070
-“Nữ thần bị xích trong nhà tù thinh lặng”
+“Nữ thần bị xích trong ngục thất lặng im”
 
 429
 00:28:17,738 --> 00:28:23,786
@@ -1901,7 +1901,7 @@ Chúng tôi sẽ thong thả chờ ạ.
 
 476
 00:31:48,157 --> 00:31:53,412
-“Nữ thần bị xích trong nhà tù thinh lặng” à.
+“Nữ thần bị xích trong ngục thất lặng im” à.
 
 477
 00:31:54,121 --> 00:31:57,082
@@ -2478,3 +2478,4 @@ Hãy phá cửa chính đi ạ.
 620
 00:42:40,892 --> 00:42:42,018
 Ra khỏi đây thôi ạ!
+
