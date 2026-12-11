@@ -388,7 +388,7 @@ Cảm ơn.
 78
 00:04:29,300 --> 00:04:32,400
 Anh Shinjo, Chokki…
-新庄さんチョッキ―
+新庄さんチョッキ
 
 79
 00:04:32,400 --> 00:04:33,900
@@ -412,8 +412,8 @@ nhưng Shin-chan và cả cha mẹ cậu ấy đã phải chịu khổ vì chuy�
 
 83
 00:04:41,400 --> 00:04:46,400
-Cha mẹ của anh Shinjo, và anh Chokki,
-新庄さんの御両親そしてチョッキ―さんには
+Cha mẹ của anh Shinjo, và chị Chokki,
+新庄さんの御両親そしてチョッキさんには
 
 84
 00:04:46,400 --> 00:04:50,400
@@ -747,12 +747,12 @@ Bắt giữ…
 
 150
 00:09:07,313 --> 00:09:09,315
-Anh Chokki cũng bị dẫn đi ạ?
+Chị Chokki cũng bị dẫn đi ạ?
 チョッキーさんも連行を？
 
 151
 00:09:09,315 --> 00:09:11,984
-Cậu ấy chỉ cần ở lại một đêm là sẽ được thả, đã sắp xếp xong rồi.
+Chị ấy chỉ cần ở lại một đêm là sẽ được thả, đã sắp xếp xong rồi.
 彼は1日お泊まりすれば釈放される手はずになっている
 
 152
@@ -1948,7 +1948,7 @@ Hiện tại có bốn khả năng có thể nghĩ tới.
 
 388
 00:23:27,539 --> 00:23:29,541
-- Ừ. Một là, hai người Nozaki và Sano
+Ừ. Một là, hai người Nozaki và Sano
 うん 一つは野崎 佐野の二人が
 
 389

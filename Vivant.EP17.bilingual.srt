@@ -915,7 +915,7 @@ Anh lại định bỏ mặc người ta chết sao?
 
 184
 00:11:25,985 --> 00:11:29,955
-Người dám liều mạng sống vì anh ấy.
+Người dám liều mạng sống vì anh.
 あなたのために命を張る人間を
 
 185
@@ -1045,7 +1045,7 @@ Bọn mình sẽ bị giết sao?
 
 210
 00:14:09,500 --> 00:14:16,100
-Nhưng nếu được chết cùng anh Nozaki, em chẳng sao cả.
+Nhưng nếu được chết cùng anh Nozaki, tôi chẳng sao cả.
 でも野崎さんと一緒に死ねるなら僕は平気だよ
 
 211
@@ -1186,7 +1186,7 @@ Vâng.
 
 238
 00:15:50,182 --> 00:15:53,018
-Cảm ơn bà.
+Cảm ơn cô.
 ありがとうございます
 
 239
@@ -1424,7 +1424,7 @@ chúng ta sẽ chẳng thể nào lập được kế hoạch tác chiến sắp
 
 285
 00:18:45,858 --> 00:18:48,360
-Em hiểu rồi. Vậy em sẽ làm.
+Tôi hiểu rồi. Vậy tôi sẽ làm.
 分かりました じゃあ やります
 
 286
@@ -1855,7 +1855,7 @@ chỉ có đúng một lần duy nhất.
 
 370
 00:25:42,707 --> 00:25:46,545
-Tôi có nghe chị Kaoru nói rằng Jamin không thân thiết với anh Nozaki,
+Tôi có nghe cô Kaoru nói rằng Jamin không thân thiết với anh Nozaki,
 薫さんから ジャミーンが野崎さんに懐いていないことは聞いていましたが
 
 371
@@ -2360,22 +2360,19 @@ Trong bản báo cáo mà chỉ người từ cấp 5 trở lên mới được 
 00:35:32,500 --> 00:35:35,500
 - Tôi nghĩ là có ghi trong đó ạ.
 - Cái gì thế này!?
--記載してあるかと思います
--何だ何だこれは！?
+記載してあるかと思います 何だ何だこれは！?
 
 471
 00:35:35,500 --> 00:35:36,500
 - Không lấy được nó sao?
 - Đó không phải là tôi!
--それは手に入らないの？
--そいつは私ではありません！
+それは手に入らないの？ そいつは私ではありません！
 
 472
 00:35:36,500 --> 00:35:42,500
 - Hiện tôi đang tra khóa truy cập vào tập tin mật ạ.
 - Thiết bị đầu cuối bị chiếm quyền điều khiển rồi!
--現在機密ファイルのアクセスキーを調査中です
--端末が乗っ取られました！
+現在機密ファイルのアクセスキーを調査中です 端末が乗っ取られました！
 
 473
 00:35:43,500 --> 00:35:46,500

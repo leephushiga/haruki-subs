@@ -832,7 +832,7 @@ Xin anh đừng hỏi chuyện riêng tư mà.
 
 205
 00:14:43,883 --> 00:14:46,552
-"Anh và chị Riho đã tiến triển đến mức nào rồi?"
+"Anh và cô Riho đã tiến triển đến mức nào rồi?"
 
 206
 00:14:46,552 --> 00:14:48,888
@@ -1749,15 +1749,15 @@ Một, hai, ba!
 
 430
 00:31:24,300 --> 00:31:30,100
-Anh Chokki! Anh có nghe thấy không? Nghe thấy thì trả lời đi!
+Chị Chokki! Chị có nghe thấy không? Nghe thấy thì trả lời đi!
 
 431
 00:31:30,300 --> 00:31:33,400
-Anh Chokki! Nếu có ở đó thì trả lời đi!
+Chị Chokki! Nếu có ở đó thì trả lời đi!
 
 432
 00:31:33,400 --> 00:31:38,400
-Anh Chokki, anh có sao không?
+Chị Chokki, chị có sao không?
 
 433
 00:31:38,400 --> 00:31:39,900
@@ -1765,7 +1765,7 @@ Im lặng nào.
 
 434
 00:31:47,100 --> 00:31:51,000
-Tìm thấy rồi! Anh Chokki! Tôi đến cứu anh ngay đây!
+Tìm thấy rồi! Chị Chokki! Tôi đến cứu chị ngay đây!
 
 435
 00:31:52,800 --> 00:31:56,400
@@ -1809,7 +1809,7 @@ Chokki! Chokki!
 
 445
 00:32:43,800 --> 00:32:46,800
-Anh Chokki, anh có sao không?
+Chị Chokki, chị có sao không?
 
 446
 00:32:46,800 --> 00:32:48,300
@@ -2263,7 +2263,7 @@ Nào, nói đi.
 
 557
 00:42:21,772 --> 00:42:25,409
-Haizz… đúng như tao nghĩ mà…
+Đúng như tao nghĩ mà…
 
 558
 00:42:25,409 --> 00:42:28,078
@@ -2735,11 +2735,11 @@ Chúng tôi sẽ chịu trách nhiệm bồi thường cho những tổn thươn
 
 671
 00:50:27,090 --> 00:50:29,426
-Từ nãy đến giờ hắn vẫn giữ nguyên câu trả lời đó.
+Từ nãy đến giờ cô ta vẫn giữ nguyên câu trả lời đó.
 
 672
 00:50:29,426 --> 00:50:33,430
-Cả email hắn gửi cho các môi giới ở các nước lẫn đối tác mà hắn đã bán thông tin Beppan, đều không có phản ứng—
+Cả email cô ta gửi cho các môi giới ở các nước lẫn đối tác mà cô ta đã bán thông tin Beppan, đều không có phản ứng—
 
 673
 00:50:33,430 --> 00:50:35,766

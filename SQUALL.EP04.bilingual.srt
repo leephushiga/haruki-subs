@@ -149,7 +149,7 @@ Tòa nhà này có đang bàn chuyện bán không ạ?
 
 30
 00:06:45,000 --> 00:06:47,000
-Nếu nó biến mất, anh sẽ yên tâm sao?
+Nếu nó biến mất, em sẽ yên tâm sao?
 なくなれば、安心ですか？
 
 31
@@ -164,7 +164,7 @@ Tôi không cần xem bên trong đâu ạ.
 
 33
 00:07:03,000 --> 00:07:05,000
-Anh muốn nó biến mất mà không cần nhìn sao?
+Em muốn nó biến mất mà không cần nhìn sao?
 見ないまま なくしたいんですか？
 
 34

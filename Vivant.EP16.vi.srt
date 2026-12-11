@@ -1422,7 +1422,7 @@ còn dồn những nhân tài xuất sắc nhất của Shinshi vào điều tra
 
 352
 00:23:45,624 --> 00:23:48,126
-- Cái Fan đó mà…
+- Fan đó mà…
 - Vâng.
 
 353
@@ -2192,11 +2192,11 @@ thậm chí có thể đối mặt với khủng hoảng quốc gia!
 
 541
 00:34:39,477 --> 00:34:41,479
-Thưa Tổng tư lệnh.
+Tổng tư lệnh.
 
 542
 00:34:41,479 --> 00:34:44,315
-Nếu ngài ở vị trí của tôi, ngài sẽ làm gì?
+Nếu ông ở vị trí của tôi, ông sẽ làm gì?
 
 543
 00:34:48,453 --> 00:34:51,789
@@ -3288,4 +3288,3 @@ Anh thừa nhận đi cho rồi, thấy sao?
 812
 00:54:24,194 --> 00:54:27,364
 Anh Nozaki à~
-

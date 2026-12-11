@@ -856,7 +856,7 @@ Nói chuyện ba người thế này, thấy mới mẻ ghê.
 
 167
 00:15:54,130 --> 00:15:57,833
-Hihi… Giống họp lớp nhỉ.
+Giống họp lớp nhỉ.
 同窓会みたいだね。
 
 168
@@ -1046,7 +1046,7 @@ Thật sự xin lỗi cậu.
 
 205
 00:19:06,701 --> 00:19:10,701
-Hihi… Không sao đâu, đừng để bụng.
+Không sao đâu, đừng để bụng.
 いいんだよ 全然 気にしなくて。
 
 206

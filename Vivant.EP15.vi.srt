@@ -590,7 +590,7 @@ Không… thật ra tôi vẫn đang do dự.
 
 145
 00:11:20,646 --> 00:11:22,982
-Hắn là một người đáng tin cậy.
+Anh ấy là người đáng tin cậy.
 
 146
 00:11:22,982 --> 00:11:27,987
@@ -598,7 +598,7 @@ Khi rơi vào thế khó, hãy tìm Chinggis mà bàn bạc.
 
 147
 00:11:27,987 --> 00:11:30,956
-Hắn sẽ cho những lời khuyên khôn ngoan.
+Anh ấy sẽ cho những lời khuyên khôn ngoan.
 
 148
 00:11:30,956 --> 00:11:33,959
@@ -1310,7 +1310,7 @@ Vậy tôi xin phép.
 
 323
 00:24:49,554 --> 00:24:53,225
-- Anh dọa hơi quá rồi đấy.
+- F dọa hơi quá rồi đấy.
 - Thấy chưa, tao đã bảo mà. Hắn tè ra rồi.
 
 324
@@ -2481,4 +2481,3 @@ những người hoạt động dưới trướng Nozaki là
 610
 00:45:34,898 --> 00:45:39,069
 hai người: Zhang Jingshi và Liu Mingxuan.
-

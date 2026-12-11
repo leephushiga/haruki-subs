@@ -121,7 +121,7 @@ Anh vẫn luôn lo lắng.
 
 25
 00:02:47,160 --> 00:02:51,830
-Hihi… Ra vậy, tốt quá rồi.
+Ra vậy, tốt quá rồi.
 そっか よかった。
 
 26
@@ -459,7 +459,7 @@ Sao thế?
 
 91
 00:10:28,368 --> 00:10:32,599
-V-vì đây là công ty. Ha…
+V-vì đây là công ty.
 か… 会社だから。
 
 92
@@ -659,7 +659,7 @@ Hai người thân nhau thật nhỉ.
 
 129
 00:13:34,156 --> 00:13:37,057
-Hề hề. À, đúng rồi.
+À, đúng rồi.
 あっ そうだ。
 
 130
@@ -835,7 +835,7 @@ một Taguchi thoải mái đến vậy.
 
 163
 00:15:58,661 --> 00:16:02,925
-Hihi… Mà hai đứa hợp nhau thật.
+Mà hai đứa hợp nhau thật.
 まあ 気は合うけどね。
 
 164
@@ -856,7 +856,7 @@ tớ đã nghĩ như vậy.
 167
 00:16:16,397 --> 00:16:21,331
 - Ơ? Ơ, sao cậu cười?
-- Không không, hihi…
+- Không không…
 えっ？ えっ なんで 笑うんですか？ いやいや
 
 168
@@ -866,7 +866,7 @@ Không… hai đứa mình được yêu thương quá nhỉ.
 
 169
 00:16:27,364 --> 00:16:32,364
-Hihi… đúng vậy.
+Đúng vậy.
 ですね。
 
 170
