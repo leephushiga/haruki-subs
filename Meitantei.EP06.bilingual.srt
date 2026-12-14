@@ -30,7 +30,7 @@ Mọi người vất vả rồi.
 
 7
 00:00:48,000 --> 00:00:50,000
-Biện pháp cấp cứu thì sao? Ngay lập tức đã được xác nhận là chết lâm sàng…
+Biện pháp cấp cứu thì sao? Ngay lập tức đã được xác nhận tử vong…
 救命措置は？ 即座に 社会死と…。
 
 8
@@ -480,7 +480,7 @@ Có cả Shiki nữa mà. Nhỉ!
 
 97
 00:07:16,000 --> 00:07:19,000
-Em không thể cứ đi theo tiền bối mãi được.
+Em không thể cứ đi theo anh mãi được.
 先輩にばっかり付き合ってられません。
 
 98
@@ -920,7 +920,7 @@ Vâng. Ví và điện thoại đến nay vẫn chưa được tìm thấy.
 
 185
 00:13:48,000 --> 00:13:51,000
-Nguồn điện bị tắt, SIM có vẻ cũng đã bị phá hủy.
+Điện thoại bị tắt nguồn, SIM có vẻ cũng đã bị phá hủy.
 電源が切られ SIMも破壊されているようです。
 
 186
@@ -1085,17 +1085,17 @@ Cháu không cảm thấy cảm giác bất thường có chủ ý sao?
 
 218
 00:16:12,000 --> 00:16:18,000
-Cậu Wagatsuma, cháu đến rồi à.
+Cậu Wagatsuma, cậu đến rồi à.
 ああ… 我妻くん よく来たね。
 
 219
 00:16:18,000 --> 00:16:23,000
-Cả cậu Jonouchi nữa. Ông muốn gặp các cháu lắm.
+Cả cậu Jonouchi nữa. Ông muốn gặp các cậu lắm.
 城之内くんも。 会いたかったよ。
 
 220
 00:16:24,000 --> 00:16:27,000
-Hôm nay chúng cháu đến vì vụ án đang phụ trách…
+Hôm nay chúng em đến vì vụ án đang phụ trách…
 本日は 僕らが担当してる事件のことで…。
 
 221
@@ -1120,7 +1120,7 @@ thám tử Nekota có lẽ có sở thích cắm trại nhỉ?
 
 225
 00:16:57,825 --> 00:17:02,825
-Chính vì vậy nên dù gần như không có đồ đạc, cháu nghĩ anh ấy vẫn sống đủ.
+Chính vì vậy nên dù gần như không có đồ đạc, em nghĩ anh ấy vẫn sống đủ.
 だからこそ 全然 物がなくても 事足りていたんだと思います。
 
 226
@@ -1510,7 +1510,7 @@ Xin lỗi đã để mọi người chờ. Cảm ơn cô ạ.
 
 303
 00:23:11,825 --> 00:23:13,825
-Không có gì, không có gì. Cháu xin phép dùng ạ.
+Không có gì, không có gì. Em xin phép dùng ạ.
 いえいえ いえいえ。 いただきます。
 
 304
@@ -1530,7 +1530,7 @@ Bây giờ "bức tranh" đã hiện ra rồi.
 
 307
 00:23:52,825 --> 00:24:01,825
-Trước hết là bí ẩn thông điệp hấp hối mà cốc bia inox chỉ ra.
+Trước hết là bí ẩn thông điệp lúc hấp hối mà cốc bia inox chỉ ra.
 まず ステンレスのビールジョッキが示す ダイイングメッセージの謎だ。
 
 308
@@ -1610,7 +1610,7 @@ Ngay trước khi mất, anh Nekota
 
 323
 00:25:01,825 --> 00:25:04,825
-muốn cầm một chiếc ly thủy tinh khiến người ta lập tức liên tưởng đến cảnh sát.
+muốn cầm một chiếc cốc thủy tinh (koppu) khiến người ta lập tức liên tưởng đến cảnh sát.
 即座に警察官に連想が働く ガラスコップを持ちたかった。
 
 324
@@ -1955,7 +1955,7 @@ Hung thủ là cảnh sát,
 
 392
 00:29:58,825 --> 00:30:04,825
-là người luôn mang theo vật chứa để nhanh chóng giấu hung khí và đồ quý giá của thám tử Nekota khi bỏ trốn.
+là người luôn mang theo chiếc túi đựng để nhanh chóng giấu hung khí và đồ quý giá của thám tử Nekota khi bỏ trốn.
 逃走の際 凶器や猫田刑事の貴重品を 素早く隠す入れ物を常に持っている人物。
 
 393
@@ -1975,7 +1975,7 @@ hiện đang dùng một chiếc ba lô khác.
 
 396
 00:30:20,825 --> 00:30:22,825
-Và là người duy nhất
+Và
 そして
 
 397
@@ -2140,12 +2140,12 @@ Cảnh sát tỉnh Kanagawa bí mật thành lập bộ phận cảnh sát trong
 
 429
 00:33:06,825 --> 00:33:09,825
-Trưởng ban, nguyên nhân gây nội bộ lục đục,
+Nguyên nhân gây nội bộ lục đục,
 内紛の原因になる
 
 430
 00:33:09,825 --> 00:33:12,825
-chính thức phủ nhận sự tồn tại.
+trưởng phòng chính thức phủ nhận sự tồn tại.
 本部長 公式には存在を否定。
 
 431
@@ -2240,7 +2240,7 @@ Vì vậy ông đã luôn chờ cậu xuất hiện trở lại.
 
 449
 00:35:04,825 --> 00:35:10,825
-Cậu không muốn bị phát hiện mối quan hệ với thám tử Nekota, người đang đối đầu với cậu theo thời gian thực.
+Cậu không muốn bị phát hiện mối quan hệ với thám tử Nekota, người đang đối đầu với cậu ngay lúc đó.
 リアルタイムでもめている猫田刑事との関係に 感づかれたくなかった。
 
 450
@@ -2255,7 +2255,7 @@ chắc sẽ tìm thấy bằng chứng nào đó về việc tiếp xúc với t
 
 452
 00:35:29,825 --> 00:35:34,825
-Ông rốt cuộc là cái quái gì vậy?
+Mày rốt cuộc là cái quái gì vậy?
 あんた 一体 なんなんだ？
 
 453
@@ -2390,7 +2390,7 @@ Hôm trước đã gây phiền phức lớn cho thầy.
 
 479
 00:38:28,825 --> 00:38:32,825
-Không sao… Quan trọng hơn, cháu ổn chứ?
+Không sao… Quan trọng hơn, cậu ổn chứ?
 ああ いや…。 それより 大丈夫かい？
 
 480
@@ -2415,7 +2415,7 @@ Không… là Kaede.
 
 484
 00:38:52,825 --> 00:38:57,825
-Ông nghĩ bắt cháu tự tay bắt cậu Jonouchi thì tàn nhẫn quá.
+Ông nghĩ bắt cậu tự tay bắt cậu Jonouchi thì tàn nhẫn quá.
 君に城之内くんを逮捕させるのは 酷だと思ってね。
 
 485
@@ -2450,7 +2450,7 @@ Vậy mà vào thời điểm đó,
 
 491
 00:39:17,825 --> 00:39:21,825
-nên cháu nghĩ chắc chắn vị thám tử lừng danh đang định qua mặt thám tử.
+nên em nghĩ chắc chắn vị thám tử lừng danh đang định qua mặt thám tử.
 まさに 名探偵が 刑事を出し抜こうとしてると思ったんです。
 
 492

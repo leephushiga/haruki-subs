@@ -30,7 +30,7 @@ Anh Iwata và chị Kaede…?
 
 7
 00:00:29,000 --> 00:00:32,000
-Ừm… là thành viên đoàn kịch của cậu Shiki…
+Tôi là thành viên đoàn kịch của cậu Shiki…
 あっ… あの 四季くんの劇団の…。
 
 8
@@ -260,7 +260,7 @@ Là time travel đấy.
 
 53
 00:04:12,000 --> 00:04:18,000
-Ví dụ, một bệnh nhân ở độ tuổi 70, trong lúc ngủ gà ngủ gật đã trở về thời tiểu học,
+Ví dụ, một bệnh nhân ngoài 70 tuổi, trong lúc ngủ gà ngủ gật đã trở về thời tiểu học,
 例えば ある70代の患者さんは 傾眠中に小学生時代に戻り
 
 54
@@ -395,7 +395,7 @@ Xin lỗi vì làm phiền ngày nghỉ của cháu.
 
 80
 00:06:46,000 --> 00:06:50,000
-Bác nói gì vậy ạ. Được gặp thầy Leon Nemuro cơ mà.
+Thầy nói gì vậy ạ. Được gặp thầy Leon Nemuro cơ mà.
 何をおっしゃいますか。 あのレオン根室先生に会えるんですから。
 
 81
@@ -605,7 +605,7 @@ Tôi cũng thích tác phẩm ngày xưa.
 
 122
 00:09:25,000 --> 00:09:27,000
-Ngay cả bây giờ khi đã thành thám tử,
+Ngay cả bây giờ, khi tôi đã thành thám tử,
 刑事になった今でも
 
 123
@@ -685,7 +685,7 @@ không thể viết truyện trinh thám đúng như tựa đề được.
 
 138
 00:10:38,000 --> 00:10:42,000
-Chìa khóa là hung khí là gì… Chỗ đó làm em tò mò.
+Mấu chốt là hung khí là gì… Chỗ đó làm em tò mò.
 鍵になるのは 何が凶器か…。 そこが気になります。
 
 139
@@ -815,7 +815,7 @@ chỉ có anh Nemuro và anh thôi mà.
 
 164
 00:13:11,000 --> 00:13:16,000
-Ừm… anh Isogai và anh Leon có quan hệ như thế nào ạ?
+Ừm… anh Isogai và thầy Leon có quan hệ như thế nào ạ?
 あの… 磯貝さんとレオンさんって どういったご関係だったんですか？
 
 165
@@ -1000,7 +1000,7 @@ Này, quả nhiên chúng ta đi xem một chút đi.
 
 201
 00:16:00,000 --> 00:16:02,000
-Khoan đã… cậu Kobayashi!
+Khoan đã… em Kobayashi!
 あっ ちょっと… 小林くん！
 
 202
@@ -1130,7 +1130,7 @@ cửa mở khóa và anh Isogai bước ra từ bên trong.
 
 227
 00:17:57,825 --> 00:17:59,825
-Anh Nemuro!?
+Thầy Nemuro!?
 根室さん!?
 
 228
@@ -1140,7 +1140,7 @@ Trong phòng chờ,
 
 229
 00:18:01,825 --> 00:18:05,825
-anh Leon Nemuro chảy máu ở bụng đang nằm ngã.
+thầy Leon Nemuro chảy máu ở bụng đang nằm ngã.
 腹部から血を流した レオン根室さんが倒れていた。
 
 230
@@ -1195,7 +1195,7 @@ Thầy Nemuro thật ra không bị đâm…?
 
 240
 00:18:42,825 --> 00:18:48,825
-Vậy máu giả trên bụng là do ai, ở đâu, với mục đích gì bôi lên…
+Vậy máu giả trên bụng là do kẻ nào, với mục đích gì bôi lên…
 では 腹部の血のりは 一体 どこの誰が なんの目的でつけたのか…。
 
 241
@@ -2020,7 +2020,7 @@ Cậu ấy đã kìm lại không chạy,
 
 405
 00:31:19,825 --> 00:31:23,825
-Từ bác sĩ… Nếu bị bác sĩ cấm vận động quá mức,
+Nếu bị bác sĩ cấm vận động quá mức,
 医者から 過度な運動を止められていたとしたら
 
 406
@@ -2320,7 +2320,7 @@ thật sự là lần đầu tiên sao?
 
 465
 00:38:45,825 --> 00:38:49,825
-Cậu có biết về tác giả "Truyện ngụ ngôn Aesop" không?
+Anh có biết về tác giả "Truyện ngụ ngôn Aesop" không ạ?
 『イソップ物語』の作者のことは ご存じですか？
 
 466
@@ -2330,7 +2330,7 @@ Cảm ơn mọi người đã hợp tác điều tra.
 
 467
 00:38:56,825 --> 00:38:59,825
-Bác Himongaya hôm nay cũng hoạt động tích cực nhỉ.
+Thầy Himongaya hôm nay cũng hoạt động tích cực nhỉ.
 碑文谷さん 今日も大活躍でしたね。
 
 468
@@ -2670,7 +2670,7 @@ Cậu Shiki! Cậu Shiki!
 
 535
 00:47:23,825 --> 00:47:28,825
-Thám tử lừng danh, tôi đến
+Thưa thám tử, cháu đến để
 名探偵さん あなたを
 
 536

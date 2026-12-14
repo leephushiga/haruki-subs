@@ -246,7 +246,7 @@ Hắn thừa nhận đã giả danh chuyên viên ngôn ngữ trị liệu để
 50
 00:04:57,000 --> 00:05:03,000
 về đoạn ghi âm thú tội, hắn khăng khăng rằng "Đó là giả".
-自供音声については ｢偽りだった｣と訴えました。
+自供音声については 「偽りだった」と訴えました。
 
 51
 00:05:03,000 --> 00:05:07,000
@@ -420,7 +420,7 @@ Ngốc nghếch là sao ạ…
 
 85
 00:07:49,000 --> 00:07:58,000
-Dù mất cậu mà hắn bị bắt, cậu tưởng tôi sẽ vui sao?
+Cậu tưởng tôi sẽ vui khi hắn bị bắt mà phải mất cậu sao?
 四季くん失ってまで あいつが逮捕されて 私が喜ぶと思った？
 
 86
@@ -540,7 +540,7 @@ Cả chị Kaede lẫn ông Himongaya, em đều sẽ đợi!
 
 109
 00:10:38,000 --> 00:10:44,000
-<i>Chúng tôi đã làm hết sức, nhưng</i> <i>nồng độ oxy trong máu vẫn không tăng.</i>
+<i>Chúng tôi đã làm hết sức, nhưng nồng độ oxy trong máu vẫn không tăng.</i>
 手は尽くしておりますが 血中酸素濃度が上がっていません。
 
 110
@@ -750,7 +750,7 @@ Anh Isogai ở hội trường muốn xác nhận thầy Nemuro có liên quan h
 
 151
 00:17:49,825 --> 00:17:55,825
-Vậy anh ta mang theo súng điện hình điện thoại để làm gì?
+Vậy anh ta mang theo súng điện hình điện thoại thông minh để làm gì?
 では なんのために スマホ型スタンガンなんか持っていたのか。
 
 152
@@ -990,7 +990,7 @@ Với lại, ông muốn cháu nhớ lại phản ứng của cậu Nemuro khi g
 
 199
 00:23:08,891 --> 00:23:13,891
-Được gặp ông Himongaya đúng là một bất ngờ lớn ạ.
+Được gặp bác Himongaya thật đúng là một bất ngờ.
 碑文谷さんに会えるなんて まさにサプライズです。
 
 200
@@ -1210,7 +1210,7 @@ Căn cứ quân đội Mỹ…
 
 243
 00:27:20,891 --> 00:27:23,891
-Cây súng điện hình điện thoại đưa cho Isogai
+Cây súng điện hình điện thoại thông minh đưa cho Isogai
 磯貝くんに渡したスマホ型スタンガンは
 
 244
@@ -1251,7 +1251,7 @@ Nhưng mà…
 251
 00:28:26,033 --> 00:28:28,033
 "Bức tranh" hiện ra rồi.
-｢絵｣が見えたよ。
+「絵」が見えたよ。
 
 252
 00:28:30,033 --> 00:28:34,033
@@ -1281,12 +1281,12 @@ khi không còn ai để hướng sát ý vào, cậu đã nghĩ ra một điề
 257
 00:28:54,033 --> 00:28:57,033
 "Với tư cách bác sĩ tâm thần,
-｢精神科医として
+「精神科医として
 
 258
 00:28:57,033 --> 00:29:02,033
 khơi dậy cơn giận con người giấu kín và khiến họ trả thù."
-人が隠し持つ怒りをあおり 復讐させよう｣とね。
+人が隠し持つ怒りをあおり 復讐させよう」とね。
 
 259
 00:29:03,033 --> 00:29:06,033
@@ -1621,7 +1621,7 @@ chắc chắn vợ ông giờ này vẫn còn sống ạ.
 325
 00:33:52,033 --> 00:33:55,033
 "Mọi việc trên đời đều là câu chuyện" sao ạ.
-｢世の中の あらゆる出来事は物語｣ですか。
+「世の中の あらゆる出来事は物語」ですか。
 
 326
 00:33:56,033 --> 00:33:58,033
@@ -1811,7 +1811,7 @@ Nghe nói bà luôn nói rằng:
 363
 00:36:58,033 --> 00:37:02,033
 "Hôm nay cháu tôi sẽ đến thăm tôi đấy."
-｢今日は 孫が会いに来てくれるんだよ｣とね。
+「今日は 孫が会いに来てくれるんだよ」とね。
 
 364
 00:37:06,033 --> 00:37:08,033
@@ -2070,7 +2070,7 @@ Vâng…
 
 415
 00:42:21,957 --> 00:42:24,957
-Tiếp theo là quà của cháu và Shiki ạ!
+Tiếp theo là quà của em và Shiki ạ!
 さて 次は 僕と四季からのプレゼントです！
 
 416
@@ -2216,7 +2216,7 @@ Nhưng trang đầu tiên hôm nay cháu muốn ông đọc.
 444
 00:44:36,957 --> 00:44:41,957
 <i>"Câu chuyện mà không thú vị thì chẳng có ý nghĩa gì."</i>
-｢物語は 面白くなければ意味がない｣と。
+「物語は 面白くなければ意味がない」と。
 
 445
 00:44:41,957 --> 00:44:44,957
@@ -2225,17 +2225,17 @@ Nhưng trang đầu tiên hôm nay cháu muốn ông đọc.
 
 446
 00:44:45,957 --> 00:44:49,957
-<i>"Mọi điều đang xảy ra</i> <i>đều là câu chuyện,</i>
-｢今 起こっていることは 全て物語であり
+<i>"Mọi điều đang xảy ra đều là câu chuyện,</i>
+「今 起こっていることは 全て物語であり
 
 447
 00:44:49,957 --> 00:44:52,957
 <i>và tất cả đều là đáp án đúng."</i>
-その全ては正解なんだ｣。
+その全ては正解なんだ」。
 
 448
 00:44:53,957 --> 00:44:57,957
-<i>Cháu có một người</i> <i>đã khiến cháu tin như vậy.</i>
+<i>Cháu có một người đã khiến cháu tin như vậy.</i>
 私には そう信じさせてくれた人がいる。
 
 449
@@ -2245,7 +2245,7 @@ Nhưng trang đầu tiên hôm nay cháu muốn ông đọc.
 
 450
 00:45:01,957 --> 00:45:06,957
-<i>Để đáp lại ông hết lòng,</i> <i>cháu sẽ dệt nên câu chuyện này.</i>
+<i>Để đáp lại ông hết lòng, cháu sẽ dệt nên câu chuyện này.</i>
 そんなおじいちゃんに 精いっぱいのお返しとして 物語を紡ぎます。
 
 451
@@ -2256,7 +2256,7 @@ Nhưng trang đầu tiên hôm nay cháu muốn ông đọc.
 452
 00:45:10,957 --> 00:45:14,957
 <i>"Cháu sẽ dệt nên câu chuyện thế nào nhỉ?"</i>
-｢どんな物語を紡ぐのかな｣と。
+「どんな物語を紡ぐのかな」と。
 
 453
 00:45:14,957 --> 00:45:16,957
