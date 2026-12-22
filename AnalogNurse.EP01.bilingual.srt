@@ -1819,7 +1819,7 @@ Mai kiểm tra à...
 
 357
 00:26:50,000 --> 00:26:54,000
-Kết quả phân tích bằng AI hình ảnh CT của viện trưởng Momoi,
+Theo kết quả phân tích bằng AI hình ảnh CT của viện trưởng Momoi,
 百井病院長のCT画像を AIで解析した結果
 
 358

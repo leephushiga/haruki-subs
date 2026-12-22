@@ -1352,12 +1352,12 @@ Ung thư vú giai đoạn IIB nhỉ.
 
 267
 00:16:59,000 --> 00:17:01,000
-Phẫu thuật cắt bỏ triệt để,
+AI khuyến nghị phẫu thuật cắt bỏ triệt để,
 手術で確実に取り切り
 
 268
 00:17:01,000 --> 00:17:05,000
-AI khuyến nghị điều trị tiêu chuẩn như xạ trị và thuốc nội tiết ạ.
+rồi điều trị tiêu chuẩn như xạ trị và thuốc nội tiết ạ.
 放射線やホルモン剤などの標準治療をAIは推奨しています。
 
 269

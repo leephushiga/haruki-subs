@@ -2072,12 +2072,12 @@ Nếu thất bại thì không thể cứu vãn được.
 408
 00:28:28,066 --> 00:28:31,066
 - Phán đoán của AI thế nào?
-- Với kỹ thuật mổ mới nhất
+- AI cho rằng kỹ thuật mổ mới nhất
 AIの判断は？ 最新の術式では
 
 409
 00:28:31,066 --> 00:28:35,066
-với ca này, đường đi mạch máu phức tạp, rủi ro cao ạ...
+có rủi ro cao với ca này, do đường đi mạch máu phức tạp ạ...
 血管の走行が複雑な本症例に対し 高リスクであると…。
 
 410

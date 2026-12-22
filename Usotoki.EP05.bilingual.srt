@@ -994,12 +994,12 @@ tôi cũng phải làm gì đó.>
 
 200
 00:12:47,000 --> 00:12:54,000
-<Điều tôi làm được là từ chị Shinako...>
+<Điều tôi làm được là nghe ra...>
 私にできることは 品子さんから…
 
 201
 00:12:54,000 --> 00:12:57,000
-<nghe ra lời nói dối.>
+<...lời nói dối từ chị Shinako.>
 嘘を聞き出すこと
 
 202
@@ -2704,27 +2704,27 @@ cũng đúng một nửa nhỉ ạ.
 
 542
 00:42:08,000 --> 00:42:11,000
-Phong tục của dinh thự búp bê là
+Phong tục của dinh thự búp bê là...
 人形屋敷の慣習は
 
 543
 00:42:11,000 --> 00:42:14,000
-để không lặp lại bi kịch tương tự,
+...lời nói dối của ông Ayao,
 再び 同じ悲劇を 繰り返さないため
 
 544
 00:42:14,000 --> 00:42:20,000
-để sống yên bình cùng vợ và ba con gái,
+để không lặp lại bi kịch tương tự,
 妻と３人の娘と共に 穏やかに暮らすための
 
 545
 00:42:20,000 --> 00:42:22,000
-là lời nói dối của ông Ayao...
+để sống yên bình cùng vợ và ba con gái...
 綾尾氏による… 。
 
 546
 00:42:26,000 --> 00:42:29,000
-đấy.
+...đấy.
 嘘だったのよ 。
 
 547

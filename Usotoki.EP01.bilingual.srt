@@ -1599,17 +1599,17 @@ Vâng ạ.
 
 310
 00:20:54,000 --> 00:20:58,000
-Từ khi sinh ra đến hôm nay, cô đã lần nào
+Từ khi sinh ra đến hôm nay, cô đã lần nào nghĩ...
 君は生まれてから今日まで一度でも
 
 311
 00:20:58,000 --> 00:21:00,000
-“Ái chà, rắc rối rồi, phải đi hỏi thám tử thôi”
+...“Ái chà, rắc rối rồi, phải đi hỏi thám tử thôi”...
 ああ困ったなそうだ探偵に相談しよう
 
 312
 00:21:03,000 --> 00:21:06,000
-nghĩ như thế chưa?
+...như thế chưa?
 なんてことがあったかね？
 
 313
@@ -3231,12 +3231,12 @@ Em vừa... từ chối rồi ạ.
 
 627
 00:51:30,000 --> 00:51:33,000
-Người có sức mạnh như em,
+Đâu thể giới thiệu một người có sức mạnh như em...
 君みたいな力を持った人間を
 
 628
 00:51:33,000 --> 00:51:38,000
-đâu thể giới thiệu cho cấp trên của cậu ta... được nhỉ.
+...cho cấp trên của cậu ta được nhỉ.
 あいつの上司に紹介するわけには… いかないな。
 
 629

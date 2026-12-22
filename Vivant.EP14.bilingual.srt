@@ -2979,17 +2979,17 @@ Mời xem hình ảnh này.
 
 593
 00:35:36,734 --> 00:35:39,237
-Cái móc khóa mặt nạ hổ gắn trên chiếc túi đặt ở ghế phụ này,
+Chiếc móc khóa mặt nạ hổ gắn trên chiếc túi ở ghế phụ này
 助手席に積んであるこのバッグに装着してある
 
 594
 00:35:39,237 --> 00:35:41,405
-chính là nó,
+trùng khớp với chiếc
 タイガーマスクのキーホルダーは
 
 595
 00:35:41,405 --> 00:35:43,908
-trùng khớp với chiếc Tojo mang theo lúc bỏ trốn.
+Tojo mang theo lúc bỏ trốn.
 東条が逃亡時に装着していたものと一致します
 
 596

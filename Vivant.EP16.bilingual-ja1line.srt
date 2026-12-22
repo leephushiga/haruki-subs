@@ -1592,17 +1592,17 @@ Vâng. Từ tin đồn Elisha đã phát minh công nghệ nhiệt hạch,
 
 316
 00:21:41,433 --> 00:21:44,803
-các nước phương Tây, lấy Mỹ và EU làm trung tâm,
+các nước phương Tây, lấy Mỹ và EU làm trung tâm, đã phối hợp
 噂からアメリカEUを中心に
 
 317
 00:21:44,803 --> 00:21:49,441
-đã phối hợp với nhau, đối với các nghiên cứu viên tại viện nghiên cứu của Elisha,
+tiến hành điều tra triệt để các nghiên cứu viên tại viện của Elisha
 西側諸国が連携しエリシャの研究所の研究員に対し
 
 318
 00:21:49,441 --> 00:21:53,779
-một cuộc điều tra triệt để nhằm xác minh thật giả của phát minh đã được tiến hành.
+để xác minh thật giả của phát minh.
 発明の真偽を確かめる調査が徹底的に行われました
 
 319
@@ -1850,17 +1850,17 @@ Fan không đáp ứng được nên đang rất sốt ruột.
 
 367
 00:24:32,938 --> 00:24:35,941
-Theo tôi điều tra, có vẻ Fan
+Theo tôi điều tra, có vẻ Fan đang dốc sức
 調査したところどうやら樊は
 
 368
 00:24:35,941 --> 00:24:38,777
-về tổ chức khủng bố đang hoạt động ngầm ở Trung Á,
+điều tra về tổ chức khủng bố
 中央アジアで暗躍しているテロ集団について
 
 369
 00:24:38,777 --> 00:24:41,780
-cô ta đang dốc sức điều tra về chúng.
+đang hoạt động ngầm ở Trung Á.
 必死になって調べているようで
 
 370
@@ -3312,22 +3312,22 @@ là hợp lý nhất.
 
 656
 00:44:41,045 --> 00:44:45,716
-Tôi, một kẻ được giáo dục ở Nhật,
+Một kẻ được giáo dục ở Nhật như tôi
 日本で教育を受けた私は
 
 657
 00:44:45,716 --> 00:44:48,185
-để cài vào Đại sứ quán Nhật tại Bắc Kinh
+là sự tồn tại thích hợp không gì bằng
 北京の日本大使館に
 
 658
 00:44:48,185 --> 00:44:51,188
-làm điệp viên hai mang,
+để cài vào Đại sứ quán Nhật tại Bắc Kinh
 ダブルエージェントとして潜入させるには
 
 659
 00:44:51,188 --> 00:44:53,857
-tôi là sự tồn tại thích hợp không gì bằng.
+làm điệp viên hai mang.
 うってつけの存在だった
 
 660

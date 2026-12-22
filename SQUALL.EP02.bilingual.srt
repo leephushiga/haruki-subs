@@ -432,12 +432,12 @@ Sao chị lại có vẻ mặt như vậy?
 
 85
 00:11:42,000 --> 00:11:44,000
-Đó là tòa nhà cũ mà chồng tôi từng quản lý,
+Đó là tên của một tòa nhà cũ
 夫が管理していた
 
 86
 00:11:44,000 --> 00:11:48,000
-là tên của nó đấy.
+mà chồng tôi từng quản lý.
 古い建物の名前よ
 
 87
