@@ -12,7 +12,8 @@ Chẳng lành chút nào, mùng Một mà trời ráng đỏ thế này.
 
 4
 00:00:39,457 --> 00:00:43,377
-Ơ? / Con không biết sao?
+Ơ?
+Con không biết sao?
 
 5
 00:00:43,461 --> 00:00:49,383
@@ -68,7 +69,8 @@ làm tôi nhớ chuyện xưa quá.
 
 18
 00:01:48,442 --> 00:01:51,362
-Điểm săn giăng ở đâu vậy? / Từ đỉnh núi, suốt...
+Điểm săn giăng ở đâu vậy?
+Từ đỉnh núi, suốt...
 
 19
 00:01:51,445 --> 00:01:53,364
@@ -108,7 +110,8 @@ Như lúc nãy là vừa rồi mà.
 
 28
 00:03:56,445 --> 00:03:59,365
-Chị Tsugiko còn nhớ không? / Quên sao được.
+Chị Tsugiko còn nhớ không?
+Quên sao được.
 
 29
 00:03:59,448 --> 00:04:02,368
@@ -120,7 +123,8 @@ trong ví bố chẳng còn nổi 5 franc,
 
 31
 00:04:05,454 --> 00:04:08,332
-lúc về phải đi bộ về khách sạn nhỉ. / Vâng ạ.
+lúc về phải đi bộ về khách sạn nhỉ.
+Vâng ạ.
 
 32
 00:04:08,374 --> 00:04:11,335
@@ -228,7 +232,8 @@ Bố vợ, mẹ vợ, chúc mừng năm mới ạ.
 
 58
 00:05:27,411 --> 00:05:30,330
-Chúc mừng năm mới ạ. / Chúc mừng năm mới.
+Chúc mừng năm mới ạ.
+Chúc mừng năm mới.
 
 59
 00:05:30,414 --> 00:05:34,334
@@ -288,7 +293,8 @@ kế toán của mọi ngân hàng sẽ minh bạch hết ạ.
 
 73
 00:06:24,384 --> 00:06:27,304
-Đó chính là mục đích nhỉ. / Dạ đúng ạ.
+Đó chính là mục đích nhỉ.
+Dạ đúng ạ.
 
 74
 00:06:27,387 --> 00:06:30,307
@@ -308,7 +314,8 @@ Ngân hàng top đầu càng giàu, ngân hàng trung và thấp càng khó khă
 
 78
 00:06:57,417 --> 00:07:02,422
-Thôi, chúc ngủ ngon ạ. / Chúc ngủ ngon.
+Thôi, chúc ngủ ngon ạ.
+Chúc ngủ ngon.
 
 79
 00:07:31,368 --> 00:07:35,330
@@ -376,7 +383,8 @@ Sau Ginpei là Tsugiko...
 
 95
 00:08:48,403 --> 00:08:52,407
-rồi Mitsuko. / Ừ.
+rồi Mitsuko.
+Ừ.
 
 96
 00:08:56,411 --> 00:08:59,414
@@ -420,7 +428,8 @@ Việc chuẩn bị giỗ 17 năm của bố tôi đến đâu rồi?
 
 106
 00:10:55,447 --> 00:10:57,449
-Dạ, đang suôn sẻ ạ. / Ừ.
+Dạ, đang suôn sẻ ạ.
+Ừ.
 
 107
 00:11:09,419 --> 00:11:13,340
@@ -428,7 +437,8 @@ Xin mời chủ tịch Manpyo gửi lời chúc năm mới ạ.
 
 108
 00:11:30,440 --> 00:11:36,363
-Chúc mừng năm mới. / Chúc mừng năm mới ạ.
+Chúc mừng năm mới.
+Chúc mừng năm mới ạ.
 
 109
 00:11:36,446 --> 00:11:39,366
@@ -488,7 +498,8 @@ nhằm thúc đẩy tái cơ cấu tài chính.
 
 123
 00:12:33,420 --> 00:12:38,341
-Sáp nhập ạ? / Đúng vậy.
+Sáp nhập ạ?
+Đúng vậy.
 
 124
 00:12:38,425 --> 00:12:43,346
@@ -700,7 +711,8 @@ Vâng.
 
 176
 00:17:33,386 --> 00:17:37,390
-Anh vẫn làm việc à? / Sắp xong rồi.
+Anh vẫn làm việc à?
+Sắp xong rồi.
 
 177
 00:17:50,403 --> 00:17:55,325
@@ -796,7 +808,8 @@ Mẹ thật đáng thương.
 
 200
 00:20:33,441 --> 00:20:35,360
-Anh về rồi ạ. / Anh về rồi ạ.
+Anh về rồi ạ.
+Anh về rồi ạ.
 
 201
 00:20:35,443 --> 00:20:40,365
@@ -1808,7 +1821,8 @@ Vậy tôi xin phép ạ.
 
 453
 00:41:33,408 --> 00:41:36,411
-Gọi thường vụ Akutagawa cho tôi. / Dạ.
+Gọi thường vụ Akutagawa cho tôi.
+Dạ.
 
 454
 00:41:37,412 --> 00:41:40,373
@@ -1816,7 +1830,8 @@ Hôm qua tôi đã đi chơi golf ở Koganei ạ.
 
 455
 00:41:40,415 --> 00:41:44,377
-Đối tác là ai? / Cục trưởng Cục Ngân hàng Haruta ạ.
+Đối tác là ai?
+Cục trưởng Cục Ngân hàng Haruta ạ.
 
 456
 00:41:44,419 --> 00:41:47,380
@@ -1884,7 +1899,8 @@ Tôi đã chuyển vào tài khoản đó sớm hơn bất cứ nơi nào ạ.
 
 472
 00:42:34,427 --> 00:42:39,349
-Số 41 này, kiểm tra lại giúp tôi. / Dạ, tôi hiểu ạ.
+Số 41 này, kiểm tra lại giúp tôi.
+Dạ, tôi hiểu ạ.
 
 473
 00:42:39,432 --> 00:42:42,352
@@ -1896,11 +1912,13 @@ Anh ạ.
 
 475
 00:42:46,439 --> 00:42:49,359
-Có chuyện gì vậy ạ? / Anh đến gửi tài liệu cho bố.
+Có chuyện gì vậy ạ?
+Anh đến gửi tài liệu cho bố.
 
 476
 00:42:49,442 --> 00:42:52,362
-Bố đang ở Tokyo mà ạ. / Anh biết.
+Bố đang ở Tokyo mà ạ.
+Anh biết.
 
 477
 00:42:52,445 --> 00:42:55,365
@@ -1932,7 +1950,8 @@ Anh sướng thật, làm công việc cháy hết đam mê của mình.
 
 484
 00:43:24,394 --> 00:43:26,354
-Em cũng... / Không.
+Em cũng...
+Không.
 
 485
 00:43:26,396 --> 00:43:29,357
@@ -1964,7 +1983,8 @@ Em không có thần kinh trơ trẽn như bố đâu.
 
 492
 00:43:46,416 --> 00:43:50,378
-Thần kinh trơ trẽn? / Vâng.
+Thần kinh trơ trẽn?
+Vâng.
 
 493
 00:43:50,420 --> 00:43:54,382
@@ -2032,7 +2052,8 @@ Từ nay Ginpei cũng giúp anh nhé.
 
 509
 00:44:43,431 --> 00:44:45,433
-Vâng ạ. / Ừ.
+Vâng ạ.
+Ừ.
 
 510
 00:44:47,435 --> 00:44:52,440
@@ -2104,7 +2125,8 @@ tôi muốn nghe ý kiến của Cục trưởng Haruta.
 
 527
 00:45:54,419 --> 00:45:57,338
-Cục trưởng Haruta. / À, chào anh.
+Cục trưởng Haruta.
+À, chào anh.
 
 528
 00:45:57,422 --> 00:45:59,340
@@ -2116,7 +2138,8 @@ Chúc mừng ngài ạ.
 
 530
 00:46:03,428 --> 00:46:06,347
-Hai vị mới gặp lần đầu ạ? / Vâng.
+Hai vị mới gặp lần đầu ạ?
+Vâng.
 
 531
 00:46:06,431 --> 00:46:09,309
@@ -2136,7 +2159,8 @@ Tôi là Watanuki ạ.
 
 535
 00:46:17,358 --> 00:46:21,321
-Tôi là Manpyo, mong được giúp đỡ. / Tôi xin nhận ạ.
+Tôi là Manpyo, mong được giúp đỡ.
+Tôi xin nhận ạ.
 
 536
 00:46:21,362 --> 00:46:23,364
@@ -2164,7 +2188,8 @@ Giờ Ngân hàng Daido
 
 542
 00:46:43,384 --> 00:46:47,388
-Vậy tôi xin phép ạ. / À, vâng.
+Vậy tôi xin phép ạ.
+À, vâng.
 
 543
 00:46:51,392 --> 00:46:53,353
@@ -2188,7 +2213,8 @@ Vẫn bận rộn như thường.
 
 548
 00:47:05,406 --> 00:47:09,285
-Hình như ông với Teppei quen ở Mỹ? / Vâng, đúng vậy ạ.
+Hình như ông với Teppei quen ở Mỹ?
+Vâng, đúng vậy ạ.
 
 549
 00:47:09,369 --> 00:47:12,288
@@ -2228,7 +2254,8 @@ Không, không đâu.
 
 558
 00:47:39,399 --> 00:47:42,318
-Thưa chủ tịch, có điện thoại ạ. / Ừm.
+Thưa chủ tịch, có điện thoại ạ.
+Ừm.
 
 559
 00:47:42,402 --> 00:47:44,404
@@ -2292,7 +2319,8 @@ bộ trưởng nghĩ thế nào
 
 574
 00:49:03,399 --> 00:49:07,278
-về vấn đề này ạ? / À, ừm.
+về vấn đề này ạ?
+À, ừm.
 
 575
 00:49:07,362 --> 00:49:10,281
