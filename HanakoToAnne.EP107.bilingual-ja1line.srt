@@ -263,7 +263,7 @@ Không tìm thì sao biết được!
 
 51
 00:06:39,232 --> 00:06:41,167
-Không có Ikuya thì khó khăn nhỉ.
+- Không có Ikuya thì khó khăn nhỉ.
 - Ơ?
 郁弥がいないと困るだろう。 えっ？
 

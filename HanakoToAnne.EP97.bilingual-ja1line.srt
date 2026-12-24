@@ -296,7 +296,7 @@ Chúng tôi đã mang đến tòa soạn.
 
 57
 00:05:53,954 --> 00:05:56,289
-Các cậu bán đứng chúng tôi sao!?
+- Các cậu bán đứng chúng tôi sao!?
 - Ryuichi!
 俺たちを売ったのか！？ 龍一さん！
 
@@ -574,7 +574,7 @@ Dừng lại… về đi!
 
 108
 00:09:03,543 --> 00:09:07,213
-Quá đáng rồi!
+- Quá đáng rồi!
 - Anh ơi…
 度が過ぎる！ 兄やん…。
 
@@ -718,7 +718,7 @@ Nghe nói Kano Renko và sinh viên
 
 134
 00:11:06,132 --> 00:11:08,935
-Xin cho biết chi tiết!
+- Xin cho biết chi tiết!
 - Tôi đã nói không biết gì
 詳しく聞かせて下さい！ 何にも知らんって
 

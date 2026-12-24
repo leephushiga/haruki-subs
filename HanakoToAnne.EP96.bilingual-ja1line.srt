@@ -62,7 +62,7 @@ Renko!
 
 13
 00:02:41,294 --> 00:02:44,197
-Renko! Ayumu!
+- Renko! Ayumu!
 - Để anh. Bác Kano!
 蓮子～！歩！ 僕が。 嘉納さん！
 
@@ -119,7 +119,7 @@ Renko!
 
 24
 00:03:15,262 --> 00:03:19,132
-Renko! Xin bác dừng lại đi!
+- Renko! Xin bác dừng lại đi!
 - Renko!
 蓮子～！ もう やめて下さい！蓮子！
 
@@ -405,7 +405,7 @@ tệ đến vậy!
 
 77
 00:09:37,811 --> 00:09:40,246
-Thư… thư tuyệt giao!?
+- Thư… thư tuyệt giao!?
 - Ông chủ!
 ぜ… 絶縁状！？ 旦那様！
 

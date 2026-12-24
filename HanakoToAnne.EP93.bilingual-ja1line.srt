@@ -87,7 +87,7 @@ rồi gửi ạ.
 
 17
 00:03:02,249 --> 00:03:06,119
-Toàn tên con gái nhỉ.
+- Toàn tên con gái nhỉ.
 - Đúng vậy ạ.
 女の子の名前ばっかりだね。 そうなの。
 
@@ -203,7 +203,7 @@ hãy sinh ra thật khỏe mạnh nhé.
 
 38
 00:04:16,590 --> 00:04:19,493
-Sinh ra khỏe mạnh nhé.
+- Sinh ra khỏe mạnh nhé.
 - Nhé.
 生まれておいで～。 ね～。
 
@@ -302,7 +302,7 @@ Chị của cô chắc chắn
 
 56
 00:05:37,604 --> 00:05:41,474
-đang dịch ngay cả lúc sinh nở.
+- đang dịch ngay cả lúc sinh nở.
 - Đúng vậy ạ.
 出産の最中でも翻訳してるよ。 あれは。そうですね。
 
@@ -654,7 +654,7 @@ nên chuẩn bị tinh thần đấy.
 
 121
 00:12:47,166 --> 00:12:50,970
-Đau khủng khiếp luôn.
+- Đau khủng khiếp luôn.
 - Chà…
 ものすごく痛いから。 てっ…。
 

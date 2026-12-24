@@ -149,7 +149,7 @@ tiếp tục giúp đỡ.
 
 28
 00:03:43,957 --> 00:03:49,262
-Vậy cạn ly!
+- Vậy cạn ly!
 - Cạn ly!
 では 乾杯！ 乾杯！
 
@@ -345,7 +345,7 @@ Ayumu. Bố thật giỏi nhỉ.
 
 64
 00:07:10,430 --> 00:07:13,433
-Giỏi.
+- Giỏi.
 - Giỏi.
 りっぱ。 立派。
 
@@ -442,7 +442,7 @@ mong anh giúp đỡ! Giám đốc!
 
 82
 00:08:23,503 --> 00:08:26,239
-Giám đốc.
+- Giám đốc.
 - Cả Ayumu nữa!
 しゃちょ。 歩まで！
 
@@ -543,7 +543,7 @@ Tuyệt vời! May mà bố tán thành.
 
 101
 00:09:48,254 --> 00:09:53,593
-Nhưng lễ cưới tổ chức ở Tokyo đấy.
+- Nhưng lễ cưới tổ chức ở Tokyo đấy.
 - Ơ…
 ただし 結婚式は 東京で挙げろ。 えっ…。
 
@@ -675,7 +675,7 @@ Em là… của anh.
 
 126
 00:12:54,307 --> 00:12:59,312
-Khoan khoan khoan…
+- Khoan khoan khoan…
 - Kính chào quý khách.
 ちょちょちょ…。 いらっしゃいませ。
 

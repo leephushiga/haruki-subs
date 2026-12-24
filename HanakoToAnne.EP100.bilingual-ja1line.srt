@@ -158,7 +158,7 @@ Vì Renko không ra ngoài được,
 
 30
 00:03:20,600 --> 00:03:24,938
-Chà, trông ngon quá.
+- Chà, trông ngon quá.
 - Đây ạ.
 まあ おいしそう。 は～い。
 
@@ -257,7 +257,7 @@ Quả nhiên tên gọi rất quan trọng”.
 
 48
 00:04:36,610 --> 00:04:40,480
-Quả nhiên tên gọi quan trọng nhỉ.
+- Quả nhiên tên gọi quan trọng nhỉ.
 - Hana.
 やっぱり 名前は 大事よね。 はなちゃん。
 
@@ -337,7 +337,7 @@ Anh Ryuichi sao vậy?
 
 63
 00:06:05,232 --> 00:06:08,902
-Hình như anh bị bám theo.
+- Hình như anh bị bám theo.
 - Sao cơ!?
 つけられていたようだ。 えっ！？
 
@@ -802,7 +802,7 @@ tôi không nói với ai đâu.
 
 149
 00:12:14,934 --> 00:12:19,606
-Lo lắng nhỉ.
+- Lo lắng nhỉ.
 - Dạ.
 悩みますよね。 はい。
 
