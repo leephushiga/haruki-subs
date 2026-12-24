@@ -5,12 +5,12 @@ Trong khu nhà cũ đó…
 
 2
 00:00:21,105 --> 00:00:24,233
-cách dòng thời gian trôi…
+cách thời gian trôi qua ở đó…
 時間の流れ方そのものが
 
 3
 00:00:26,068 --> 00:00:28,362
-khác hẳn với bên ngoài.
+khác hẳn bên ngoài nhỉ ạ.
 外とは違っていたんですね
 
 4
@@ -455,7 +455,7 @@ hoàn toàn không có chứng cứ ngoại phạm đã trở nên rõ ràng.
 
 92
 00:06:48,367 --> 00:06:51,245
-Giờ ta làm rõ những thắc mắc vừa nêu nhé?
+Giờ tôi làm rõ những thắc mắc vừa nêu nhé?
 さっき列挙した疑問を解いていきましょうか
 
 93
@@ -675,7 +675,7 @@ hung thủ xuất hiện khi nào…
 
 136
 00:09:26,066 --> 00:09:29,611
-để em sống sót làm nhân chứng ạ.
+bà để em sống sót để làm nhân chứng ạ.
 証言できる人間として生き残らせるため
 
 137
@@ -870,7 +870,7 @@ Bằng chứng thì tôi có đây.
 
 175
 00:11:46,957 --> 00:11:49,668
-Ta có thể sửa vài chiếc đồng hồ bị phá…
+Tôi có thể sửa vài chiếc đồng hồ bị phá…
 壊された時計を何個か修理して
 
 176
@@ -1105,7 +1105,7 @@ day dứt khôn nguôi, rồi cuối cùng…
 
 222
 00:14:48,471 --> 00:14:52,183
-một ý nghĩ điên rồ nảy sinh trong tâm trí ông.
+một cơn ác mộng đã nảy sinh trong tâm trí ông.
 彼の心にひとつの悪夢が生まれた
 
 223
@@ -1455,7 +1455,7 @@ Tớ đang dạo trong vườn thì nghe tiếng từ trong rừng.
 
 292
 00:19:54,611 --> 00:19:58,615
-Tiếng cười vui quá nên tớ đến xem thử.
+Nghe giọng vui quá nên tớ đến xem thử.
 とても楽しそうな声だったからつい見に来てしまって
 
 293
@@ -1600,7 +1600,7 @@ Tại sao cha luôn lừa con vậy!?
 
 321
 00:21:26,327 --> 00:21:29,205
-Cha trả lời con đi, cha!
+Trả lời đi, cha!
 ねえ答えてよお父さま！
 
 322
@@ -1900,7 +1900,7 @@ Một là Yukiya, người mắc bệnh tâm lý.
 
 381
 00:25:25,149 --> 00:25:30,446
-Một là cụ Nonomiya tuổi cao, đầu óc đã suy yếu.
+Một là thầy Nonomiya tuổi cao, đầu óc đã suy yếu.
 ひとりは年老いて頭の働きが弱ってきている野之宮老人
 
 382
@@ -1980,7 +1980,7 @@ bà nghĩ có thể dùng tôi làm nhân chứng ngoại phạm bên ngoài.
 
 397
 00:26:26,836 --> 00:26:29,171
-Cô ấy hình như có em gái tên Mitsue…
+Cô ấy hình như có một người em gái tên là Mitsue…
 光江という名前の妹がいたはずなんだが…
 
 398
@@ -2035,7 +2035,7 @@ lúc bà ra khỏi nhà chứa tro cốt…
 
 408
 00:27:08,711 --> 00:27:13,799
-hẳn đã bị cụ Nonomiya tình cờ nhìn thấy.
+hẳn đã bị thầy Nonomiya tình cờ nhìn thấy.
 たまたま野之宮老人は目撃してしまったのでしょう
 
 409
@@ -2105,12 +2105,12 @@ hẳn được giấu dưới bàn tròn ở đại sảnh.
 
 422
 00:28:03,349 --> 00:28:04,433
-Lý do Kobayakawa bị giết…
+Biết đâu…
 ひょっとしたら
 
 423
 00:28:04,517 --> 00:28:08,729
-cũng nằm ở đó.
+lý do Kobayakawa bị giết cũng nằm ở đó.
 小早川茂郎が殺された理由はその辺りかもしれない
 
 424
@@ -2416,7 +2416,7 @@ Nhưng còn một vấn đề lớn nữa.
 
 484
 00:31:56,040 --> 00:31:58,459
-Watanabe Ryosuke, người bị giết đầu tiên…
+Watanabe Ryosuke, người đầu tiên bị giết trong nhóm sinh viên…
 初めに殺した渡辺涼介は
 
 485
@@ -2577,12 +2577,12 @@ Bà Inami,
 
 516
 00:33:50,112 --> 00:33:55,659
-vì sao bà lại căm hận cậu thiếu niên ấy…
+vì sao bà lại căm hận cậu thiếu niên
 あなたはどうしてそれほどまでにあの少年のことを
 
 517
 00:33:55,743 --> 00:33:58,746
-Koga Yukiya, đến mức đó vậy?
+Koga Yukiya đến mức đó vậy?
 古峨由季弥くんのことを憎んでいたのですか？
 
 518
@@ -2672,12 +2672,12 @@ chẳng làm được gì cả.
 
 535
 00:36:13,046 --> 00:36:15,424
-Chuyện mùa hè năm đó…
+Tôi sẽ kể về chuyện
 あの夏の出来事を
 
 536
 00:36:16,466 --> 00:36:18,093
-tôi sẽ kể hết ạ.
+mùa hè năm đó ạ.
 お話ししましょう
 
 537
@@ -2837,7 +2837,7 @@ Tại sao vậy ạ?
 
 568
 00:38:24,678 --> 00:38:28,098
-Ai cứu cháu với…
+Ai đó cứu cháu với…
 誰か助けて…
 
 569
@@ -2932,27 +2932,27 @@ mà sống suốt chín năm sau đó ạ.
 
 587
 00:39:44,174 --> 00:39:46,968
-Theo di nguyện của ông chủ…
+Theo di nguyện của ông chủ,
 旦那さまの遺言に従い
 
 588
 00:39:47,719 --> 00:39:50,138
-tôi chăm sóc cậu chủ Yukiya…
+tôi chăm sóc cậu chủ Yukiya,
 由季弥さまのお世話をし
 
 589
 00:39:50,222 --> 00:39:55,644
-ngày ngày lên dây cót cho những chiếc đồng hồ…
+ngày ngày lên dây cót cho những chiếc đồng hồ chạy sai
 毎日旧館のあの狂った時計たちの
 
 590
 00:39:55,727 --> 00:39:57,479
-chạy sai trong khu nhà cũ ạ.
+trong khu nhà cũ ạ.
 ネジを巻き続ける
 
 591
 00:40:17,707 --> 00:40:19,417
-Với tôi…
+Với tôi,
 私には
 
 592
@@ -3127,17 +3127,17 @@ và hôm nay chính là “5 tháng 8 năm 1992”.
 
 626
 00:43:00,996 --> 00:43:02,163
-Của tiểu thư Towa…
+“Thời gian cạn” của tiểu thư Towa…
 永遠さまの
 
 627
 00:43:02,247 --> 00:43:04,749
-Nếu suy luận của tôi đúng…
+nếu suy luận của tôi đúng…
 僕の考えが正しければ
 
 628
 00:43:04,833 --> 00:43:07,002
-thì “thời gian cạn” hẳn là…
+thì hẳn là…
 “時間が果てる”のは
 
 629
@@ -3473,7 +3473,7 @@ sau khi làm xong phần móng…
 695
 00:50:58,890 --> 00:51:01,601
 Còn kiến trúc sư Nakamura Seiji…
-ンン…設計者である中村青司は
+設計者である中村青司は
 
 696
 00:51:01,684 --> 00:51:03,811

@@ -126,7 +126,7 @@ Cậu phải chuộc lỗi cho các bạn chứ!
 26
 00:01:47,441 --> 00:01:48,359
 Dừng lại đi!
-やめてくれ！アアッ！
+やめてくれ！
 
 27
 00:01:51,695 --> 00:01:53,322
@@ -176,7 +176,7 @@ Chương 15 — Hồi kết của cơn ác mộng (tiếp nối phần trước)
 36
 00:03:36,300 --> 00:03:38,218
 Cậu có sao không?
-アア…大丈夫かい？
+大丈夫かい？
 
 37
 00:03:38,302 --> 00:03:39,345
@@ -215,12 +215,12 @@ Trên giường phòng ngủ có một thi thể phụ nữ.
 
 44
 00:04:06,455 --> 00:04:07,831
-Cô Katagi…
+Cô Katagi cũng là
 樫さんという…
 
 45
 00:04:07,915 --> 00:04:09,917
-cô ấy cũng là sinh viên đại học W nhỉ.
+sinh viên đại học W nhỉ.
 彼女もＷ大の学生だってね
 
 46
@@ -688,7 +688,7 @@ Chị Koumyouji…
 138
 00:11:30,857 --> 00:11:33,652
 Thầy Nonomiya…
-アアッ…野之宮先生
+野之宮先生
 
 139
 00:11:34,528 --> 00:11:38,115
@@ -797,7 +797,7 @@ Bà Inami?
 
 160
 00:13:09,122 --> 00:13:11,541
-Không được ạ! Xin cậu quay lại ạ!
+Không được ạ! Xin cậu chủ quay lại ạ!
 いけません！お戻りください！
 
 161
@@ -823,7 +823,7 @@ Cậu chủ Yukiya!
 165
 00:13:29,518 --> 00:13:32,729
 Cậu chủ Yukiya!
-アアッ…由季弥さま！
+由季弥さま！
 
 166
 00:13:33,438 --> 00:13:35,524
@@ -844,7 +844,7 @@ Cậu chủ Yukiya!
 169
 00:13:42,572 --> 00:13:44,282
 Chị ơi!
-アッ！お姉さん！
+お姉さん！
 
 170
 00:14:28,000 --> 00:14:31,800
@@ -1028,7 +1028,7 @@ Kết thúc rồi, chị Sayoko.
 
 206
 00:16:33,952 --> 00:16:36,329
-Chị không phải buồn nữa đâu!
+Chị ấy không phải buồn nữa đâu!
 もうお姉さん悲しまなくて済むんだよ！
 
 207
@@ -1118,7 +1118,7 @@ Hung thủ là Koga Yukiya, cuối cùng tự sát sau cơn điên loạn.
 
 224
 00:17:57,535 --> 00:18:00,872
-như vậy rồi vụ án sẽ khép lại nhỉ.
+Cứ như vậy, vụ án sẽ khép lại nhỉ.
 ということでいずれは一件落着だろうね
 
 225
@@ -1303,7 +1303,7 @@ Tất cả đều do một mình Koga Yukiya gây ra sao ạ…
 
 261
 00:21:10,603 --> 00:21:12,271
-Em vẫn không sao tin nổi ạ.
+Em vẫn không thể nào chấp nhận nổi ạ.
 やっぱり納得できません
 
 262
@@ -1743,7 +1743,7 @@ chính là kẻ giết người khoác linh y, đeo mặt nạ đấy.
 
 349
 00:26:51,027 --> 00:26:54,196
-Ông lão Nonomiya vẫn không biết sợ, lại đến nhà chứa tro cốt,
+Thầy Nonomiya vẫn không biết sợ, lại đến nhà chứa tro cốt,
 野之宮老人は懲りもせずにまた納骨堂へ行って
 
 350
@@ -1848,12 +1848,12 @@ Kết thúc rồi, chị Sayoko.
 
 370
 00:27:58,928 --> 00:28:01,472
-Chị không phải buồn nữa đâu!
+Chị ấy không phải buồn nữa đâu!
 もうお姉さん悲しまなくて済むんだよ！
 
 371
 00:28:01,555 --> 00:28:03,641
-“Nghe tiếng chị đã chết”,
+“Nghe thấy tiếng chị đã chết”,
 “死んだ姉の声が聞こえる”と
 
 372
@@ -2073,7 +2073,7 @@ Vâng, như đã hứa, tôi kể suy nghĩ của mình ạ.
 
 415
 00:32:07,009 --> 00:32:08,719
-“Nữ thần thinh lặng”.
+“Nữ thần Thinh Lặng”.
 “沈黙の女神”
 
 416
@@ -2473,17 +2473,17 @@ Bà Inami,
 
 495
 00:38:01,697 --> 00:38:03,657
-chính bà là…
+chính bà mới là…
 あなたこそが
 
 496
 00:38:03,740 --> 00:38:07,411
-giết họ để trả thù cho vụ hố bẫy —
+người giết họ để trả thù cho vụ hố bẫy —
 落とし穴の復讐のために彼らを殺す
 
 497
 00:38:07,494 --> 00:38:12,624
-chính là người có động cơ thật sự đó ạ.
+người có động cơ thật sự đó ạ.
 その真の動機を持つ人物であるということです
 
 498
@@ -2715,7 +2715,7 @@ Một, tại sao hung thủ lại tha cho riêng Conan,
 
 543
 00:41:32,032 --> 00:41:36,328
-chỉ làm cậu ấy ngất rồi nhốt trong nhà vệ sinh phòng quả lắc?
+chỉ làm cậu ấy ngất rồi nhốt trong phòng rửa mặt của phòng quả lắc?
 気絶をさせたまま振子の部屋の洗面所に閉じ込めたのか
 
 544
@@ -2775,7 +2775,7 @@ việc mọi người đều phải thay linh y giống cô ấy.
 
 555
 00:42:16,326 --> 00:42:20,747
-Cấu trúc kỳ lạ của khu nhà cũ: nửa chìm dưới đất, không có cửa sổ.
+Cấu trúc kỳ lạ của khu nhà cũ: bán hầm, không có cửa sổ.
 半地下構造で窓がない旧館の奇妙な構造
 
 556
