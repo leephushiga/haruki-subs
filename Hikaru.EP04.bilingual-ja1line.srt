@@ -6,7 +6,7 @@ Sao hôm đó cậu không đến?
 2
 00:00:04,204 --> 00:00:07,541
 Lần sau, đúng giờ này sau 6 ngày nữa tớ sẽ đến đây.
-回想 次は ６日後の同じ刻に ここに来る。
+次は ６日後の同じ刻に ここに来る。
 
 3
 00:00:07,541 --> 00:00:09,877
@@ -64,9 +64,9 @@ Haru ơi, Haru ơi! Haru ơi, Haru ơi!
 ハルよ ハルよ！ ハルよ ハルよ！
 
 14
-00:00:41,941 --> 00:00:45,441
-Harukitv Fansub
-Harukitv Fansub
+00:00:41,541 --> 00:00:46,041
+Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
+本字幕はHarukitv Fansubの翻訳です。訳抜けや誤訳にお気づきの際は、コメントでお知らせください。より良い字幕づくりにご協力いただけると幸いです。
 
 15
 00:03:35,215 --> 00:03:39,086
@@ -842,37 +842,37 @@ Chú ơi, chú ơi…
 
 166
 00:15:43,342 --> 00:15:45,411
-Ngươi cũng vậy!
+Á…!
 あっ！ あ～っ！
 
 167
 00:15:45,411 --> 00:15:47,547
-Thời đó, bị lấy mất mũ
+Ngươi cũng vậy!
 お前もじゃ！
 
 168
 00:15:47,547 --> 00:15:50,883
-là nỗi nhục tương đương cảm giác bị cởi đồ lót ngày nay.
+Thời đó, bị lấy mất mũ
 当時 かぶり物を取られるということは
 
 169
 00:15:50,883 --> 00:15:57,190
-Lần này thật chúc mừng ngài ạ.
+là nỗi nhục tương đương cảm giác bị cởi đồ lót ngày nay.
 今でいうなら 下着を脱がされたと 同じ感覚の恥辱であった。
 
 170
 00:16:04,831 --> 00:16:09,302
-Dù sao Đông cung là cháu ngoại của ngài,
+Lần này thật chúc mừng ngài ạ.
 この度は まことに おめでとうござりまする。
 
 171
 00:16:09,302 --> 00:16:13,172
-có sự phò tá của Hữu đại thần Kaneie, sự hưng thịnh của Đông cung là rõ ràng.
+Dù sao Đông cung là cháu ngoại của ngài,
 何と言っても 東宮は 御孫君におわし
 
 172
 00:16:13,172 --> 00:16:19,512
-Có sự phò tá của Hữu đại thần Kaneie, sự hưng thịnh của Đông cung là rõ ràng ạ.
+có sự phò tá của Hữu đại thần Kaneie, sự hưng thịnh của Đông cung là rõ ràng.
 右大臣 兼家公のお支えがあれば 東宮のご隆盛は明らか。
 
 173
@@ -1058,129 +1058,129 @@ Vì cô ấy không thích ai cả… chăng?
 
 209
 00:19:57,530 --> 00:19:59,865
-Tôi nghĩ Kaguya-hime có sự giận dữ và khinh miệt đối với người quyền quý.
+Đối với Kaguya-hime,
 かぐや姫には
 
 210
 00:19:59,865 --> 00:20:05,538
-Vì cô ấy trêu đùa cả thiên hoàng mà.
+Tôi nghĩ Kaguya-hime có sự giận dữ và khinh miệt đối với người quyền quý.
 やんごとない人々への怒りや蔑みが あったのではないかと思います。
 
 211
 00:20:05,538 --> 00:20:08,207
-Thật đáng sợ nhỉ.
+Vì cô ấy trêu đùa cả thiên hoàng mà.
 帝さえも 翻弄していますから。
 
 212
 00:20:08,207 --> 00:20:10,142
-Tôi nghĩ suy nghĩ của Kaguya-hime "Thân phận cao thấp có gì quan trọng?"
+Thật đáng sợ nhỉ.
 恐れ多いことねえ。
 
 213
 00:20:10,142 --> 00:20:15,347
-thật oai phong ạ.
+Tôi nghĩ suy nghĩ của Kaguya-hime "Thân phận cao thấp có gì quan trọng?"
 「身分が高い低いなど 何ほどのこと？」 という かぐや姫の考えは
 
 214
 00:20:15,347 --> 00:20:19,151
-Mahiro, cô quên cha tôi là Tả đại thần, thân phận cao quý sao?
+thật oai phong ạ.
 まことに さっそうとしていると 私は思いました。
 
 215
 00:20:21,153 --> 00:20:29,462
-Chỉ là lời đùa thôi!
+Mahiro, cô quên cha tôi là Tả đại thần, thân phận cao quý sao?
 まひろさんは 私の父が左大臣で 身分が高いということを お忘れかしら？
 
 216
 00:20:33,232 --> 00:20:37,903
-Mọi người đừng im lặng như vậy ạ.
+Chỉ là lời đùa thôi!
 ほんのざれ言！
 
 217
 00:20:37,903 --> 00:20:40,806
-Tôi xin lỗi ạ.
+Mọi người đừng im lặng như vậy ạ.
 皆様 そんなふうに 黙らないでくださいませ。
 
 218
 00:20:44,777 --> 00:20:48,247
-Vận nhà ta cũng mở ra rồi.
+Tôi xin lỗi ạ.
 申し訳ございませんでした。
 
 219
 00:20:48,247 --> 00:20:51,917
-- Cha, chúc mừng cha ạ.
-- Chúc mừng ạ.
+Vận nhà ta cũng mở ra rồi.
 我が家の運も 開けてまいりました。
 
 220
 00:20:51,917 --> 00:20:58,591
-Làm sao để thiên hoàng tiếp theo thoái vị nhanh chóng,
+- Cha, chúc mừng cha ạ.
+- Chúc mừng ạ.
 父上 おめでとうございます。 おめでとうございます。
 
 221
 00:20:58,591 --> 00:21:02,461
-đó là chỗ khó nhất.
+Làm sao để thiên hoàng tiếp theo thoái vị nhanh chóng,
 次の帝を どうやって 素早く退位させるか
 
 222
 00:21:02,461 --> 00:21:05,197
-Các con cũng vắt óc suy nghĩ đi.
-- Dạ.
+đó là chỗ khó nhất.
 それが 一番難しいところだ。
 
 223
 00:21:05,197 --> 00:21:08,534
-Chỉ đáp lời thì không được.
+Các con cũng vắt óc suy nghĩ đi.
+- Dạ.
 お前たちも知恵を絞れ。 はっ。
 
 224
 00:21:08,534 --> 00:21:10,870
-Michitaka, có kế hay không?
+Chỉ đáp lời thì không được.
 返事だけでは駄目だ。
 
 225
 00:21:10,870 --> 00:21:14,740
-Con sẽ tung tin đồn khắp nơi rằng thiên hoàng vô cùng háo sắc, không hiểu đạo làm người,
+Michitaka, có kế hay không?
 道隆 よい案はないか？
 
 226
 00:21:14,740 --> 00:21:20,880
-cứ thế này đất nước sẽ diệt vong.
+Con sẽ tung tin đồn khắp nơi rằng thiên hoàng vô cùng háo sắc, không hiểu đạo làm người,
 ちまたに 帝は 無類の女好きで 人の道をわきまえず
 
 227
 00:21:20,880 --> 00:21:24,216
-Việc chuẩn bị đã xong, khi ngài lên ngôi sẽ lập tức làm ạ.
+cứ thế này đất nước sẽ diệt vong.
 このままでは 国は滅びると うわさを流します。
 
 228
 00:21:24,216 --> 00:21:29,889
-Chỉ vậy thôi sao.
+Việc chuẩn bị đã xong, khi ngài lên ngôi sẽ lập tức làm ạ.
 その手はずは整っておりますので ご即位あらば すぐにも。
 
 229
 00:21:29,889 --> 00:21:32,591
-Michikane thì sao?
+Chỉ vậy thôi sao.
 そ… それだけか。
 
 230
 00:21:34,226 --> 00:21:37,897
-Nếu triều thiên hoàng tiếp theo con vẫn làm Tàng nhân, hầu cận gần bệ hạ,
+Michikane thì sao?
 道兼は どうじゃ。
 
 231
 00:21:37,897 --> 00:21:43,235
-con sẽ cố nắm bắt tâm ý ngài.
+Nếu triều thiên hoàng tiếp theo con vẫn làm Tàng nhân, hầu cận gần bệ hạ,
 次の帝の御代でも 私が蔵人になれば 帝のおそば近くに仕え
 
 232
 00:21:43,235 --> 00:21:45,905
-Thấy rõ bệ hạ thiếu năng lực, con sẽ khẽ nói
+con sẽ cố nắm bắt tâm ý ngài.
 お気持ちをとらえるように努めます。
 
 233
 00:21:45,905 --> 00:21:48,807
-nhường ngôi tốt hơn cho tâm trí ngài ạ.
+Thấy rõ bệ hạ thiếu năng lực, con sẽ khẽ nói
 帝のお力不足は 見えておりますので それとなく
 
 234

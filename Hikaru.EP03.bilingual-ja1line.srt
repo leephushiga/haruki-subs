@@ -19,9 +19,9 @@ Sao ạ?
 え？
 
 5
-00:00:17,117 --> 00:00:20,617
-Harukitv Fansub
-Harukitv Fansub
+00:00:16,717 --> 00:00:21,217
+Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
+本字幕はHarukitv Fansubの翻訳です。訳抜けや誤訳にお気づきの際は、コメントでお知らせください。より良い字幕づくりにご協力いただけると幸いです。
 
 6
 00:00:22,956 --> 00:00:25,259
@@ -562,66 +562,67 @@ Fujiwara no Tadanobu là con trai Đại nạp ngôn.
 
 109
 00:12:14,100 --> 00:12:16,936
-Fujiwara no Tadanobu là con trai Đại nạp ngôn.
+Bận không đọc được nên chỉ còn cách mang theo.
 忙しくて読めないから 持ち歩くしかない。
 
 110
 00:12:16,936 --> 00:12:21,107
-Bận không đọc được nên chỉ còn cách mang theo.
+- Đôi khi đánh rơi ở nhà vệ sinh.
+- Tồi tệ thật…
 たまに かわやで落としたりする。 ひどいな…。
 
 111
 00:12:21,107 --> 00:12:24,010
-- Đôi khi đánh rơi ở nhà vệ sinh.
-- Tồi tệ thật…
+Đó là thư bị đánh rơi không có vận may.
 それは 落とされた文に運がない。
 
 112
 00:12:24,010 --> 00:12:27,614
-Đó là thư bị đánh rơi không có vận may.
+Đừng đến gần phụ nữ không có vận may.
 運がない女には 近づかないことだ。
 
 113
 00:12:27,614 --> 00:12:30,650
-Đừng đến gần phụ nữ không có vận may.
+Thư tình là đàn ông gửi trước phải không?
 恋の文は 男が先に送るものだろ？
 
 114
 00:12:30,650 --> 00:12:34,454
-Thư tình là đàn ông gửi trước phải không?
+- Phụ nữ cũng gửi đến.
+- Ừ nhỉ.
 女子からも来るんだ。 まあね。
 
 115
 00:12:36,956 --> 00:12:43,730
-- Phụ nữ cũng gửi đến.
-- Ừ nhỉ.
+Như tớ chữ kém, thơ cũng kém thì khổ nhỉ.
 俺のように 字が下手で 歌も下手だと困るな。
 
 116
 00:12:43,730 --> 00:12:47,600
-Như tớ chữ kém, thơ cũng kém thì khổ nhỉ.
+Không cần gửi thư hay thơ, đến thăm luôn là được.
 別に 文だの歌だの送らないでも 訪ねてしまえばいいんだよ。
 
 117
 00:12:47,600 --> 00:12:49,669
-Không cần gửi thư hay thơ, đến thăm luôn là được.
+- Ồ…
+- Quả là Kinto.
 おお～。 さすが公任。
 
 118
 00:12:49,669 --> 00:12:52,972
-- Ồ…
-- Quả là Kinto.
+- Michinaga thì sao?
+- Sao?
 道長は どうなんだ？ ん？
 
 119
 00:12:52,972 --> 00:12:56,309
-- Michinaga thì sao?
-- Sao?
+Cậu cũng giấu người nào không?
 お前も 隠し持っていたりするんじゃないか？
 
 120
 00:12:56,309 --> 00:12:59,312
-Cậu cũng giấu người nào không?
+- Sao?
+- Á…!
 え？ うわ～！ あ…。
 
 121
@@ -998,32 +999,32 @@ Con xin tuân lệnh ạ.
 
 192
 00:18:56,936 --> 00:18:59,639
-Ngài Michinaga.
+Dạ!
 はは～っ！
 
 193
 00:19:06,212 --> 00:19:09,915
-Teishi, tự đứng dậy đi con.
+Ngài Michinaga.
 あっ。 道長様。
 
 194
 00:19:12,084 --> 00:19:16,389
-Giỏi lắm, Teishi.
+Teishi, tự đứng dậy đi con.
 定子 自分でお起きなさい。
 
 195
 00:19:28,234 --> 00:19:30,569
-Quả là chị dâu.
+Giỏi lắm, Teishi.
 偉いわ 定子。
 
 196
 00:19:30,569 --> 00:19:33,239
-Takako là người mẹ thông minh.
+Quả là chị dâu.
 さすが義姉上。
 
 197
 00:19:33,239 --> 00:19:35,574
-Takako là người mẹ thông minh ạ.
+Takako là người mẹ thông minh.
 貴子は 利口な母なのです。
 
 198
@@ -1255,74 +1256,74 @@ Ngài Đầu trung tướng thật khó ưa.
 
 243
 00:24:13,252 --> 00:24:17,122
-Ngài Đầu trung tướng thật khó ưa.
+Nghi ngờ chúng ta, thật vô lễ tột độ.
 私たちを疑うなんて 無礼極まりないわ。
 
 244
 00:24:17,122 --> 00:24:19,124
-Nghi ngờ chúng ta, thật vô lễ tột độ.
+Vô lễ, vô lễ, vô lễ…
 無礼 無礼 無礼…。
 
 245
 00:24:19,124 --> 00:24:23,829
-Vô lễ, vô lễ, vô lễ…
+- Chỉ muốn phô trương lập trường của mình thôi.
+- Tên đáng ghét.
 己の立場を誇示したかっただけよ。 嫌なやつ～。
 
 246
 00:24:26,265 --> 00:24:29,168
-- Chỉ muốn phô trương lập trường của mình thôi.
-- Tên đáng ghét.
+Sao vậy ạ?
 いかがされましたか？
 
 247
 00:24:29,168 --> 00:24:35,607
-Sao vậy ạ?
+Việc kiểm tra Nội thị sở có lẽ là tôi hiểu lầm.
 内侍所の検分は 私の勘違いであったやもしれぬ。
 
 248
 00:24:35,607 --> 00:24:39,945
-Việc kiểm tra Nội thị sở có lẽ là tôi hiểu lầm.
+- Việc kiểm tra kết thúc rồi sao ạ?
+- Ừ.
 検分は もう終わりになさるのですか？ ああ。
 
 249
 00:24:39,945 --> 00:24:43,282
-- Việc kiểm tra kết thúc rồi sao ạ?
-- Ừ.
+Bệ hạ đang dần hồi phục.
 お上は 次第に回復されておる。
 
 250
 00:24:43,282 --> 00:24:48,120
-Bệ hạ đang dần hồi phục.
+Nếu bị đầu độc, ngài phải càng ngày càng nặng hơn.
 毒を盛られておいでなら もっと どんどんお悪くなるはず。
 
 251
 00:24:48,120 --> 00:24:50,622
-Nếu bị đầu độc, ngài phải càng ngày càng nặng hơn.
+Tôi đã vội kết luận.
 私の早とちりであった。
 
 252
 00:24:50,622 --> 00:24:55,427
-Tôi đã vội kết luận.
+Dù sao bệ hạ có dấu hiệu hồi phục là tốt rồi ạ.
 とにもかくにも お上に 回復の兆しが あるのは よろしゅうございました。
 
 253
 00:24:55,427 --> 00:25:02,735
-Dù sao bệ hạ có dấu hiệu hồi phục là tốt rồi ạ.
+Sự phẫn nộ của các nữ phòng cũng không nhỏ. Sau này sẽ khó làm việc…
 女房たちの憤りも ただならぬ。 これから やりにくくなるな…。
 
 254
 00:25:02,735 --> 00:25:07,239
-Sự phẫn nộ của các nữ phòng cũng không nhỏ. Sau này sẽ khó làm việc…
+Ngài Đầu trung tướng là người chính trực.
 頭中将様は 筋の通ったお方。
 
 255
 00:25:07,239 --> 00:25:11,577
-Ngài Đầu trung tướng là người chính trực.
+Tôi sẽ theo ngài đến cùng.
 私は どこまでも ついてまいります。
 
 256
 00:25:11,577 --> 00:25:14,279
-Tôi sẽ theo ngài đến cùng.
+À…
 あそ…。
 
 257
