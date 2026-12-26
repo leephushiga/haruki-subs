@@ -1,0 +1,401 @@
+[Script Info]
+Title: Mare EP01 - Song Ngu che hardsub
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cover,Arial,10,&H00000000,&H00000000,&H00000000,&H14000000,0,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: SongNgu,Be Vietnam Pro,36,&H00FFFFFF,&H000000FF,&H00000000,&H0D000000,0,0,0,0,100,100,0,0,3,16,0,2,110,110,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.93,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:02.00,0:00:05.93,SongNgu,,0,0,0,,Nào, hãy bay lên,\N「さあ翔け出そうよ、」
+Dialogue: 0,0:00:05.93,0:00:08.74,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:05.93,0:00:08.74,SongNgu,,0,0,0,,ngay lúc này.\N「今すぐに」
+Dialogue: 0,0:00:08.74,0:00:16.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:08.74,0:00:16.41,SongNgu,,0,0,0,,Dù tương lai giờ còn xa,\N「未来が今は遠くても」
+Dialogue: 0,0:00:16.41,0:00:19.75,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:16.41,0:00:19.75,SongNgu,,0,0,0,,dù những đêm khóc một mình\N「ひとりぼっちのままで」
+Dialogue: 0,0:00:19.75,0:00:23.62,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:19.75,0:00:23.62,SongNgu,,0,0,0,,cứ nối dài,\N「泣く夜が続いても」
+Dialogue: 0,0:00:23.62,0:00:30.09,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:23.62,0:00:30.09,SongNgu,,0,0,0,,hướng về con người thật của mình,\N「本当のわたしへ」
+Dialogue: 0,0:00:30.09,0:00:35.76,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:30.09,0:00:35.76,SongNgu,,0,0,0,,gió càng mạnh, càng lạnh,\N「風が強く冷たいほど」
+Dialogue: 0,0:00:35.76,0:00:40.44,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:35.76,0:00:40.44,SongNgu,,0,0,0,,càng dạy ta biết\N「教えてくれる」
+Dialogue: 0,0:00:40.44,0:00:44.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:40.44,0:00:44.11,SongNgu,,0,0,0,,người mình phải gặp.\N「出会うべき人のことを」
+Dialogue: 0,0:00:44.11,0:00:49.78,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:44.11,0:00:49.78,SongNgu,,0,0,0,,Xin hãy nhẹ nhàng mở ra\N「どうか希望の地図を」
+Dialogue: 0,0:00:49.78,0:00:54.45,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:49.78,0:00:54.45,SongNgu,,0,0,0,,tấm bản đồ hy vọng.\N「そっと開いてみてね」
+Dialogue: 0,0:00:54.45,0:00:58.32,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:54.45,0:00:58.32,SongNgu,,0,0,0,,Những tương lai ấm áp\N「あたたかい未来たちが」
+Dialogue: 0,0:00:58.32,0:01:00.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:00:58.32,0:01:00.26,SongNgu,,0,0,0,,đang chờ\N「僕らを」
+Dialogue: 0,0:01:00.26,0:01:04.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:00.26,0:01:04.26,SongNgu,,0,0,0,,chúng ta.\N「待っているよ」
+Dialogue: 0,0:01:04.26,0:01:11.40,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:04.26,0:01:11.40,SongNgu,,0,0,0,,Nào, hãy lên đường, đừng sợ hãi,\N「さあ旅にでよう、おそれずに」
+Dialogue: 0,0:01:11.40,0:01:19.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:11.40,0:01:19.07,SongNgu,,0,0,0,,dù chỉ là một bước nhỏ.\N「小さな一歩だとしても」
+Dialogue: 0,0:01:19.07,0:01:22.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:19.07,0:01:22.41,SongNgu,,0,0,0,,Nơi ta nhất định sẽ gặp,\N「出会うはずの場所が」
+Dialogue: 0,0:01:22.41,0:01:26.28,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:22.41,0:01:26.28,SongNgu,,0,0,0,,những người ta nhất định sẽ gặp\N「出会うはずの人たちが」
+Dialogue: 0,0:01:26.28,0:01:28.58,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:26.28,0:01:28.58,SongNgu,,0,0,0,,đang chờ\N「あなたを」
+Dialogue: 0,0:01:28.58,0:01:32.38,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:28.58,0:01:32.38,SongNgu,,0,0,0,,bạn.\N「待っている」
+Dialogue: 0,0:01:34.39,0:01:38.29,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:34.39,0:01:38.29,SongNgu,,0,0,0,,Mare. Chữ “Mare” có nghĩa là\N希。希という字には
+Dialogue: 0,0:01:38.29,0:01:42.10,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:38.29,0:01:42.10,SongNgu,,0,0,0,,mong ước điều hiếm có,\Nめったにないものを望むという意味がある。
+Dialogue: 0,0:01:42.10,0:01:45.77,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:42.10,0:01:45.77,SongNgu,,0,0,0,,tức là ước mơ.\Nそれはすなわち夢である。
+Dialogue: 0,0:01:45.77,0:01:51.44,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:45.77,0:01:51.44,SongNgu,,0,0,0,,Đời người cần một ước mơ thật lớn.\N人生にはでっかい夢が必要である。
+Dialogue: 0,0:01:51.44,0:01:56.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:51.44,0:01:56.11,SongNgu,,0,0,0,,Ngày 10 tháng 8 năm 1983.\N1983年8月10日。
+Dialogue: 0,0:01:56.11,0:01:59.98,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:56.11,0:01:59.98,SongNgu,,0,0,0,,Tại Tokyo, một cặp vợ chồng nghèo\N東京に住むある貧乏な夫婦のもとに
+Dialogue: 0,0:01:59.98,0:02:03.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:01:59.98,0:02:03.39,SongNgu,,0,0,0,,sinh được một bé gái.\N一人の女の子が生まれました。
+Dialogue: 0,0:02:03.39,0:02:06.29,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:03.39,0:02:06.29,SongNgu,,0,0,0,,Tên bé là Mare.\N名前は希。
+Dialogue: 0,0:02:06.29,0:02:10.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:06.29,0:02:10.26,SongNgu,,0,0,0,,Mare... Hiếm có thật. Tên hay đấy.\N希。めったにないいい名前ね。
+Dialogue: 0,0:02:10.26,0:02:14.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:10.26,0:02:14.03,SongNgu,,0,0,0,,Mare, hãy mơ giấc mơ thật lớn nhé!\N希でっかい夢を見ろよ!
+Dialogue: 0,0:02:14.03,0:02:18.40,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:14.03,0:02:18.40,SongNgu,,0,0,0,,- Ước mơ của em là cầu thủ J-League.\N- Ước mơ của em là nghệ sĩ piano.\N僕の夢はJリーガーです。私の夢はピアニストです。
+Dialogue: 0,0:02:18.40,0:02:20.44,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:18.40,0:02:20.44,SongNgu,,0,0,0,,Ước mơ của em là người nổi tiếng.\N僕の夢は芸能人です。
+Dialogue: 0,0:02:20.44,0:02:24.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:20.44,0:02:24.07,SongNgu,,0,0,0,,“Em ghét ước mơ nhất.\N「私は夢が大嫌いです。
+Dialogue: 0,0:02:24.07,0:02:28.74,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:24.07,0:02:28.74,SongNgu,,0,0,0,,Ước mơ không đáng tin chỉ làm gia đình bất hạnh.\N当てにならない夢は家族を不幸にするだけです。
+Dialogue: 0,0:02:28.74,0:02:35.52,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:28.74,0:02:35.52,SongNgu,,0,0,0,,Con người đừng mơ mộng, hãy sống chăm chỉ, nghiêm túc, an toàn.\N人間は夢なんか見ないで地道に真面目に安全に。
+Dialogue: 0,0:02:35.52,0:02:38.42,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:35.52,0:02:38.42,SongNgu,,0,0,0,,Em sẽ làm công chức...”\N私は公務員になって」...。
+Dialogue: 0,0:02:38.42,0:02:43.09,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:38.42,0:02:43.09,SongNgu,,0,0,0,,Mare, mang cái tên đầy hy vọng,\N希望という夢あふれる名前を持つ希は
+Dialogue: 0,0:02:43.09,0:02:48.96,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:43.09,0:02:48.96,SongNgu,,0,0,0,,đã lớn thành cô bé ghét ước mơ hơn bất cứ thứ gì.\N夢が何よりも嫌いな少女に成長していたのでございます。
+Dialogue: 0,0:02:48.96,0:02:53.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:02:48.96,0:02:53.26,SongNgu,,0,0,0,,“Cuộc sống là chăm chỉ từng bước một.”\N「人生は地道にコツコツです」。
+Dialogue: 0,0:03:01.58,0:03:05.05,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:01.58,0:03:05.05,SongNgu,,0,0,0,,Ôi, hỏng rồi.\Nあ~こりゃ駄目やな。
+Dialogue: 0,0:03:05.05,0:03:08.38,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:05.05,0:03:08.38,SongNgu,,0,0,0,,Hỏng ạ? Không chạy được nữa sao?\N駄目?動かないんですか?
+Dialogue: 0,0:03:08.38,0:03:11.29,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:08.38,0:03:11.29,SongNgu,,0,0,0,,Ừ. Khổ rồi đây.\Nうん。参ったな。
+Dialogue: 0,0:03:11.29,0:03:17.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:11.29,0:03:17.39,SongNgu,,0,0,0,,- Chuyến xe buýt tiếp theo khi nào ạ?\N- Hả? À... ba tiếng nữa.\N次のバスいつですか?えっ?ああ...3時間あとやね。
+Dialogue: 0,0:03:17.39,0:03:21.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:17.39,0:03:21.06,SongNgu,,0,0,0,,Ba tiếng? Ba tiếng nữa mới có xe ạ?\N3時間?3時間来ないんですか?
+Dialogue: 0,0:03:21.06,0:03:24.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:21.06,0:03:24.73,SongNgu,,0,0,0,,- Hay gọi taxi?\N- Làm gì có tiền.\Nタクシー呼ぼうか。そんなお金ないよ。
+Dialogue: 0,0:03:24.73,0:03:30.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:24.73,0:03:30.41,SongNgu,,0,0,0,,Không có thật... Được! Đi bộ thôi!\Nないか...。よし!歩こう!
+Dialogue: 0,0:03:30.41,0:03:33.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:30.41,0:03:33.07,SongNgu,,0,0,0,,Hả? Đi bộ á?\Nはっ?歩く?
+Dialogue: 0,0:03:33.07,0:03:37.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:33.07,0:03:37.41,SongNgu,,0,0,0,,Chị nói gì vậy? Mang đống hành lý này sao đi bộ nổi.\N何言ってんだよ希。こんな荷物持って歩ける訳ないだろ。
+Dialogue: 0,0:03:37.41,0:03:39.45,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:37.41,0:03:39.45,SongNgu,,0,0,0,,Thôi đi mà!\Nやめようよ!
+Dialogue: 0,0:03:39.45,0:03:42.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:39.45,0:03:42.08,SongNgu,,0,0,0,,Đi bộ thật à?\N歩くの?
+Dialogue: 0,0:03:42.08,0:03:45.42,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:42.08,0:03:45.42,SongNgu,,0,0,0,,- Đi thôi!\N- Khoan đã...\N行くよ!ちょっと...。
+Dialogue: 0,0:03:45.42,0:03:47.72,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:45.42,0:03:47.72,SongNgu,,0,0,0,,Không thể nào...\Nうそだろ~。
+Dialogue: 0,0:03:49.76,0:03:54.10,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:49.76,0:03:54.10,SongNgu,,0,0,0,,Vài tháng sau bài văn ấy, gia đình Mare\Nあの作文から数か月後希たち一家は
+Dialogue: 0,0:03:54.10,0:03:58.97,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:54.10,0:03:58.97,SongNgu,,0,0,0,,chuyển từ Tokyo đến bán đảo Noto xa xôi.\N東京から遠く離れた能登半島に引っ越してきました。
+Dialogue: 0,0:03:58.97,0:04:04.27,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:03:58.97,0:04:04.27,SongNgu,,0,0,0,,Lý do là... xin quý vị chờ thêm một chút.\Nその理由は...もう少しお待ち下さいませ。
+Dialogue: 0,0:04:06.04,0:04:09.38,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:06.04,0:04:09.38,SongNgu,,0,0,0,,Khoan... không nổi nữa! Nghỉ chút, nghỉ chút.\Nちょ...もう無理!休憩休憩。
+Dialogue: 0,0:04:09.38,0:04:14.05,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:09.38,0:04:14.05,SongNgu,,0,0,0,,- Lại nữa à?\N- Đội mũ cho tử tế vào.\Nまた?ちゃんと帽子かぶって。
+Dialogue: 0,0:04:14.05,0:04:18.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:14.05,0:04:18.39,SongNgu,,0,0,0,,Mà chỗ này chẳng có gì cả.\Nしかし何もねえ所だな。
+Dialogue: 0,0:04:18.39,0:04:20.72,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:18.39,0:04:20.72,SongNgu,,0,0,0,,Mở cửa hàng ở đây chắc kiếm được tiền nhỉ?\N店でも出したら儲かんじゃねえのか?
+Dialogue: 0,0:04:20.72,0:04:24.42,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:20.72,0:04:24.42,SongNgu,,0,0,0,,Vì không có khách nên mới không có cửa hàng đấy.\N客がいないから店がないんでしょ。
+Dialogue: 0,0:04:27.60,0:04:31.37,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:27.60,0:04:31.37,SongNgu,,0,0,0,,Bố ơi, đi thôi.\Nお父さん行こうよ。
+Dialogue: 0,0:04:31.37,0:04:34.74,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:31.37,0:04:34.74,SongNgu,,0,0,0,,Cứ bước từng bước chăm chỉ\N1歩ずつコツコツ歩いていけば
+Dialogue: 0,0:04:34.74,0:04:38.61,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:34.74,0:04:38.61,SongNgu,,0,0,0,,- nhất định sẽ tới!\N- Không nổi đâu, Mare.\N絶対着くから!いや無理だよ希。
+Dialogue: 0,0:04:38.61,0:04:40.61,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:38.61,0:04:40.61,SongNgu,,0,0,0,,- Đi thôi bố!\N- Hành lý của bố\N行こうお父さん!お父さんの荷物
+Dialogue: 0,0:04:40.61,0:04:43.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:40.61,0:04:43.41,SongNgu,,0,0,0,,- nặng lắm!\N- A! Xe kìa!\N重たいんだよ!あっ!車!
+Dialogue: 0,0:04:43.41,0:04:45.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:43.41,0:04:45.41,SongNgu,,0,0,0,,Xe à?\N車?
+Dialogue: 0,0:04:48.08,0:04:51.42,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:48.08,0:04:51.42,SongNgu,,0,0,0,,Cho chúng cháu đi nhờ với ạ!\N乗せて下さ~い!
+Dialogue: 0,0:04:51.42,0:04:55.42,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:04:51.42,0:04:55.42,SongNgu,,0,0,0,,Cho chúng cháu đi nhờ với ạ!\N乗せて下さ~い!
+Dialogue: 0,0:05:00.70,0:05:03.60,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:00.70,0:05:03.60,SongNgu,,0,0,0,,- Đi đâu đấy?\N- Làng Sotoura ạ!\Nどこ行くが?外浦村です!
+Dialogue: 0,0:05:03.60,0:05:05.57,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:03.60,0:05:05.57,SongNgu,,0,0,0,,Nhà cháu từ Tokyo chuyển tới,\N東京から引っ越してきたんですけど
+Dialogue: 0,0:05:05.57,0:05:08.57,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:05.57,0:05:08.57,SongNgu,,0,0,0,,nhưng xe buýt bị chết máy giữa đường.\Nバスがエンストしてしまって。
+Dialogue: 0,0:05:08.57,0:05:11.34,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:08.57,0:05:11.34,SongNgu,,0,0,0,,- Lên xe đi.\N- Cháu cảm ơn bà ạ!\N乗れ。ありがとうございます!
+Dialogue: 0,0:05:11.34,0:05:14.34,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:11.34,0:05:14.34,SongNgu,,0,0,0,,Được cứu rồi...\N助かった~。
+Dialogue: 0,0:05:18.25,0:05:24.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:18.25,0:05:24.39,SongNgu,,0,0,0,,Hả? Khoan, chết máy á?\Nえっ?ちょっとエンスト?
+Dialogue: 0,0:05:24.39,0:05:29.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:24.39,0:05:29.26,SongNgu,,0,0,0,,Thật luôn hả? Chẳng được tích sự gì.\Nマジかよ。使えねえな。
+Dialogue: 0,0:05:29.26,0:05:35.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:29.26,0:05:35.03,SongNgu,,0,0,0,,Đi đi! Sao không nổ máy!\N行け!動かんさけ!
+Dialogue: 0,0:05:35.03,0:05:37.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:35.03,0:05:37.73,SongNgu,,0,0,0,,Để cháu đẩy ạ!\N押します!
+Dialogue: 0,0:05:39.40,0:05:43.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:39.40,0:05:43.07,SongNgu,,0,0,0,,- Đẩy nào, đẩy nào.\N- Thôi khỏi, cứ đi đi!\N押そう押そう。押そう。いいさか行け!
+Dialogue: 0,0:05:43.07,0:05:45.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:43.07,0:05:45.41,SongNgu,,0,0,0,,Thôi mà, thôi mà. Giờ tính sao ở chỗ này đây?\Nいいっていいって。どうすんのよこんなとこで。
+Dialogue: 0,0:05:45.41,0:05:50.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:45.41,0:05:50.11,SongNgu,,0,0,0,,- Mặc kệ tôi đi.\N- Một, hai... cố lên!\Nほっといてくだし。せ~のよいしょ!
+Dialogue: 0,0:05:53.08,0:05:56.75,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:53.08,0:05:56.75,SongNgu,,0,0,0,,Tôi đã bảo thôi rồi mà.\Nいいって言うとるがいね。
+Dialogue: 0,0:05:56.75,0:06:04.56,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:05:56.75,0:06:04.56,SongNgu,,0,0,0,,Từng bước, từng bước, chăm chỉ nào!\N一歩一歩コツコツと~!
+Dialogue: 0,0:06:04.56,0:06:07.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:04.56,0:06:07.03,SongNgu,,0,0,0,,Nổ máy rồi!\Nかかった!
+Dialogue: 0,0:06:07.03,0:06:10.37,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:07.03,0:06:10.37,SongNgu,,0,0,0,,Đi đi! Được rồi! Đi đi!\N行け行け!よし!行け行け!
+Dialogue: 0,0:06:10.37,0:06:16.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:10.37,0:06:16.07,SongNgu,,0,0,0,,Dừng lại là chết máy nữa đấy! Bà cứ đi thẳng đi ạ!\N止まったらまたエンストしちゃう!そのまま行って!
+Dialogue: 0,0:06:19.04,0:06:23.91,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:19.04,0:06:23.91,SongNgu,,0,0,0,,- Hay quá!\N- Thế còn nhà mình thì sao!\Nやった~!俺らどうすんのよ!
+Dialogue: 0,0:06:23.91,0:06:27.72,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:23.91,0:06:27.72,SongNgu,,0,0,0,,Trước bản thân, hãy nghĩ cho người khác.\N自分よりもまずは人の事。
+Dialogue: 0,0:06:27.72,0:06:32.59,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:27.72,0:06:32.59,SongNgu,,0,0,0,,Mare là một cô bé như thế đấy.\N希はそういう子なのでございます。
+Dialogue: 0,0:06:33.00,0:06:38.00,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:33.00,0:06:38.00,SongNgu,,0,0,0,,Phụ đề song ngữ Nhật - Việt được thực hiện bởi HarukiTV Fansub.
+Dialogue: 0,0:06:43.26,0:06:47.74,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:43.26,0:06:47.74,SongNgu,,0,0,0,,Cuối cùng cũng tới.\Nやっと着いた。
+Dialogue: 0,0:06:47.74,0:06:52.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:47.74,0:06:52.41,SongNgu,,0,0,0,,Nơi gia đình Mare chuyển đến từ Tokyo là\N希たちが東京から引っ越してきたのは
+Dialogue: 0,0:06:52.41,0:06:56.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:52.41,0:06:56.08,SongNgu,,0,0,0,,làng Sotoura trên bán đảo Noto.\N能登半島の外浦村。
+Dialogue: 0,0:06:56.08,0:07:01.35,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:06:56.08,0:07:01.35,SongNgu,,0,0,0,,Một ngôi làng nhỏ, cách thành phố Wajima khoảng 30 phút lái xe.\N輪島市から車で30分ほどの小さな村です。
+Dialogue: 0,0:07:01.35,0:07:05.22,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:01.35,0:07:05.22,SongNgu,,0,0,0,,Nơi này đẹp thật. Không khí cũng trong lành.\Nいい所ね。空気もおいしい。
+Dialogue: 0,0:07:05.22,0:07:09.69,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:05.22,0:07:09.69,SongNgu,,0,0,0,,Sắp chết rồi... buồn nôn quá. Tìm thấy rồi!\Nもう死ぬ...吐く。あった!
+Dialogue: 0,0:07:09.69,0:07:13.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:09.69,0:07:13.03,SongNgu,,0,0,0,,Bên này này, trụ sở làng.\Nこっちだよ村役場。
+Dialogue: 0,0:07:13.03,0:07:18.70,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:13.03,0:07:18.70,SongNgu,,0,0,0,,Thông báo từ hợp tác xã ngư nghiệp.\N「漁業組合からのお知らせです。
+Dialogue: 0,0:07:18.70,0:07:25.57,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:18.70,0:07:25.57,SongNgu,,0,0,0,,Ngoài khơi cảng, phía tây bắc khoảng 200 mét,\N港の沖合北西200m付近に
+Dialogue: 0,0:07:25.57,0:07:30.04,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:25.57,0:07:30.04,SongNgu,,0,0,0,,có một sợi dây thừng đang nổi,\Nロープが浮いておりますので
+Dialogue: 0,0:07:30.04,0:07:35.72,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:30.04,0:07:35.72,SongNgu,,0,0,0,,các tàu thuyền qua lại xin hết sức chú ý...\N航行する船舶は十分注意して」...。
+Dialogue: 0,0:07:35.72,0:07:37.65,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:35.72,0:07:37.65,SongNgu,,0,0,0,,Không có nhà là sao?\N家がない?
+Dialogue: 0,0:07:37.65,0:07:41.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:37.65,0:07:41.39,SongNgu,,0,0,0,,Tôi rất xin lỗi. Hoàn cảnh đột ngột thay đổi.\N申し訳ありません。急に事情が変わりまして。
+Dialogue: 0,0:07:41.39,0:07:43.32,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:41.39,0:07:43.32,SongNgu,,0,0,0,,Sao lại thế ạ?\Nええっ!どうしてですか?
+Dialogue: 0,0:07:43.32,0:07:46.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:43.32,0:07:46.26,SongNgu,,0,0,0,,Trời, khổ rồi! Bà Takada cứ khăng khăng\Nいや~参った!高田のばあちゃん
+Dialogue: 0,0:07:46.26,0:07:49.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:46.26,0:07:49.06,SongNgu,,0,0,0,,nhất quyết không cho thuê.\N絶対貸されんて言い張っとるわ。
+Dialogue: 0,0:07:49.06,0:07:51.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:49.06,0:07:51.73,SongNgu,,0,0,0,,Nhà phụ của nhà Takada vốn định cho thuê,\N高田家の離れをお貸しする予定が
+Dialogue: 0,0:07:51.73,0:07:54.40,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:51.73,0:07:54.40,SongNgu,,0,0,0,,nhưng hôm qua con trai bà ở Osaka\N昨日になって大阪の息子さんから
+Dialogue: 0,0:07:54.40,0:07:56.34,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:54.40,0:07:56.34,SongNgu,,0,0,0,,gọi điện báo sắp kết hôn.\N「結婚する」と電話があったんです。
+Dialogue: 0,0:07:56.34,0:07:58.74,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:56.34,0:07:58.74,SongNgu,,0,0,0,,Thế là bà mừng quýnh lên,\Nそしたらばあちゃん舞い上がってしもうて
+Dialogue: 0,0:07:58.74,0:08:00.68,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:07:58.74,0:08:00.68,SongNgu,,0,0,0,,bảo có khi con trai sẽ dẫn vợ về,\N嫁さん連れて帰ってくるかもしれんさけ
+Dialogue: 0,0:08:00.68,0:08:03.01,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:00.68,0:08:03.01,SongNgu,,0,0,0,,nên không cho thuê nhà phụ nữa.\N離れは貸されんて言うとるげんて。
+Dialogue: 0,0:08:03.01,0:08:05.35,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:03.01,0:08:05.35,SongNgu,,0,0,0,,- Sao lại...\N- Nó không về đâu.\Nそんな...。来んわいね
+Dialogue: 0,0:08:05.35,0:08:08.25,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:05.35,0:08:08.25,SongNgu,,0,0,0,,Gái công sở thành phố sao về cái vùng quê này.\N都会のキャリアウーマンやこんな田舎に。
+Dialogue: 0,0:08:08.25,0:08:11.69,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:08.25,0:08:11.69,SongNgu,,0,0,0,,Đừng nói vậy chứ. Bà ấy đang kỳ vọng mà...\Nほんな事言わんとこ。ばあちゃんせっかく期待して...。
+Dialogue: 0,0:08:11.69,0:08:16.52,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:11.69,0:08:16.52,SongNgu,,0,0,0,,Ngốc thật, tiền thuê nhà mới có lợi cho bà Takada chứ.\Nだらやね家賃収入や入った方や高田のばあちゃんのためやがいね。
+Dialogue: 0,0:08:16.52,0:08:19.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:16.52,0:08:19.03,SongNgu,,0,0,0,,- Nhưng mà...\N- Đừng nói mấy lời ngọt ngào nữa.\Nほやけど...。もう甘ったるい事言うて。
+Dialogue: 0,0:08:19.03,0:08:21.36,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:19.03,0:08:21.36,SongNgu,,0,0,0,,Chính vì thế anh mới chẳng ra gì.\Nほやさけあんたは駄目ねんわ。
+Dialogue: 0,0:08:21.36,0:08:24.03,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:21.36,0:08:24.03,SongNgu,,0,0,0,,Mở mắt ra nhìn thẳng vào thực tế đi.\Nもっと目開けて現実をっちゃ見んかいね。
+Dialogue: 0,0:08:24.03,0:08:25.97,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:24.03,0:08:25.97,SongNgu,,0,0,0,,Haru, Kou, thôi nào, thôi nào.\Nはるちゃんコウちゃんやめまやめま。
+Dialogue: 0,0:08:25.97,0:08:29.90,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:25.97,0:08:29.90,SongNgu,,0,0,0,,Dù sao đây cũng là trách nhiệm của anh, anh phải giải quyết cho chúng tôi chứ!\Nとにかくそちらの責任なんだからなんとかして下さいよ!
+Dialogue: 0,0:08:29.90,0:08:33.37,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:29.90,0:08:33.37,SongNgu,,0,0,0,,Còn căn nhà trống nào khác không ạ?\Nあのほかにも空いてる家はないんでしょうか?
+Dialogue: 0,0:08:33.37,0:08:37.25,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:33.37,0:08:37.25,SongNgu,,0,0,0,,Nhà trống thì có, nhưng người chịu cho kẻ có hoàn cảnh rắc rối thuê\N空き家はあっても訳ありの人間に貸す住人は
+Dialogue: 0,0:08:37.25,0:08:40.05,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:37.25,0:08:40.05,SongNgu,,0,0,0,,- thì hiếm lắm.\N- Hoàn cảnh rắc rối?\Nなかなかいませんので。訳あり?
+Dialogue: 0,0:08:40.05,0:08:44.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:40.05,0:08:44.39,SongNgu,,0,0,0,,Một gia đình không họ hàng, không người quen, không rõ lai lịch,\N親戚も知り合いもいない素性も分からない人間が
+Dialogue: 0,0:08:44.39,0:08:47.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:44.39,0:08:47.06,SongNgu,,0,0,0,,đột nhiên chuyển đến,\Nいきなり移住ときたら
+Dialogue: 0,0:08:47.06,0:08:51.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:47.06,0:08:51.73,SongNgu,,0,0,0,,- bị cảnh giác như tội phạm cũng...\N- Tội phạm!?\N犯罪者かと警戒されても...。犯罪者!?
+Dialogue: 0,0:08:51.73,0:08:55.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:51.73,0:08:55.06,SongNgu,,0,0,0,,Phải rồi, tự dưng đến nơi thế này...\Nほういやわざわざこんなとこに...。
+Dialogue: 0,0:08:55.06,0:08:57.97,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:55.06,0:08:57.97,SongNgu,,0,0,0,,- Tiền án tiền sự à?\N- Sợ quá đi!\N前科者かいね?おとろし~!
+Dialogue: 0,0:08:57.97,0:09:00.34,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:08:57.97,0:09:00.34,SongNgu,,0,0,0,,Không phải! Chúng tôi không phải tội phạm!\N違います!犯罪者じゃありません!
+Dialogue: 0,0:09:00.34,0:09:02.67,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:00.34,0:09:02.67,SongNgu,,0,0,0,,Vì nhà tôi đã phá sản cá nhân,\N自己破産してしまったものですから
+Dialogue: 0,0:09:02.67,0:09:05.34,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:02.67,0:09:05.34,SongNgu,,0,0,0,,- nên muốn đến nơi dễ sống hơn một chút...\N- Phá sản cá nhân!?\N少しでも住みやすい所へと...。自己破産!?
+Dialogue: 0,0:09:05.34,0:09:08.24,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:05.34,0:09:08.24,SongNgu,,0,0,0,,- Càng đáng ngờ hơn...\N- Anh Kontani,\N余計怪しいって...。紺谷さん
+Dialogue: 0,0:09:08.24,0:09:12.01,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:08.24,0:09:12.01,SongNgu,,0,0,0,,hôm nay tôi để cái này ở đây nhé.\N今日のがここに置くさけね。
+Dialogue: 0,0:09:12.01,0:09:14.35,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:12.01,0:09:14.35,SongNgu,,0,0,0,,A!\Nあっ!
+Dialogue: 0,0:09:14.35,0:09:17.02,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:14.35,0:09:17.02,SongNgu,,0,0,0,,Ồ...\Nおや...。
+Dialogue: 0,0:09:17.02,0:09:22.52,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:17.02,0:09:22.52,SongNgu,,0,0,0,,Đúng rồi. Nhà bà Bun ngày xưa từng làm nhà trọ.\Nほうや。文さんとこ昔民宿やっとったがいね。
+Dialogue: 0,0:09:22.52,0:09:25.36,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:22.52,0:09:25.36,SongNgu,,0,0,0,,- Chắc còn phòng trống đấy.\N- Khoan đã.\N空いとる部屋あるげんろ。ちょっと待つまま。
+Dialogue: 0,0:09:25.36,0:09:28.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:25.36,0:09:28.26,SongNgu,,0,0,0,,- Cho người không rõ lai lịch...\N- Cháu xin bà ạ!\N素性も分からん人らちに...。お願いします!
+Dialogue: 0,0:09:28.26,0:09:30.23,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:28.26,0:09:30.23,SongNgu,,0,0,0,,Không có chỗ ở thì nhà cháu khổ lắm ạ.\N住むとこなかったら困るんです。
+Dialogue: 0,0:09:30.23,0:09:35.04,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:30.23,0:09:35.04,SongNgu,,0,0,0,,Về Tokyo cũng không có nơi để đi, cũng không còn tiền đi nơi khác nữa.\N東京に戻っても行くとこないしよそに行くお金ももうないし。
+Dialogue: 0,0:09:35.04,0:09:38.91,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:35.04,0:09:38.91,SongNgu,,0,0,0,,Nhà cháu muốn cùng nhau chăm chỉ làm lại từ đầu ở đây.\N地道にコツコツ家族でここでやり直したいんです。
+Dialogue: 0,0:09:38.91,0:09:41.61,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:38.91,0:09:41.61,SongNgu,,0,0,0,,Đây là nơi cuối cùng rồi ạ.\Nここが最後なんです。
+Dialogue: 0,0:09:43.38,0:09:46.28,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:43.38,0:09:46.28,SongNgu,,0,0,0,,Xin bà cho nhà cháu thuê phòng ạ.\N部屋を貸して下さい。
+Dialogue: 0,0:09:46.28,0:09:48.98,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:46.28,0:09:48.98,SongNgu,,0,0,0,,Cháu xin bà ạ!\Nお願いします!
+Dialogue: 0,0:09:51.05,0:09:54.92,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:51.05,0:09:54.92,SongNgu,,0,0,0,,Cháu xin bà ạ!\Nお願いします!
+Dialogue: 0,0:09:54.92,0:09:57.93,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:54.92,0:09:57.93,SongNgu,,0,0,0,,Cháu xin bà ạ!\Nお願いします!
+Dialogue: 0,0:09:57.93,0:10:01.70,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:09:57.93,0:10:01.70,SongNgu,,0,0,0,,- Bố, mẹ, nhanh lên!\N- A!\Nお父さんお母さん早く!あっ!
+Dialogue: 0,0:10:01.70,0:10:05.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:01.70,0:10:05.07,SongNgu,,0,0,0,,- Em không sao chứ?\N- Em không sao.\N大丈夫か?大丈夫。
+Dialogue: 0,0:10:05.07,0:10:08.94,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:05.07,0:10:08.94,SongNgu,,0,0,0,,Còn xa không ạ?\Nまだですかね?
+Dialogue: 0,0:10:08.94,0:10:10.94,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:08.94,0:10:10.94,SongNgu,,0,0,0,,Ở đây ạ?\Nここですか?
+Dialogue: 0,0:10:10.94,0:10:16.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:10.94,0:10:16.08,SongNgu,,0,0,0,,Nhanh lên! Ittetsu, tuyệt quá!\N早く!一徹すごいよ!
+Dialogue: 0,0:10:16.08,0:10:19.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:16.08,0:10:19.11,SongNgu,,0,0,0,,Nhà tôi không làm nhà trọ nữa rồi.\Nうちはもう民宿やめとるげさけ。
+Dialogue: 0,0:10:19.11,0:10:22.75,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:19.11,0:10:22.75,SongNgu,,0,0,0,,Chỉ cho ở hai ba ngày thôi đấy.\N2~3日しか泊められんげんよ。
+Dialogue: 0,0:10:22.75,0:10:26.45,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:22.75,0:10:26.45,SongNgu,,0,0,0,,Tiền trọ phải trả đàng hoàng đấy nhé.\N宿代はちゃんともろうげしね。
+Dialogue: 0,0:10:30.09,0:10:34.96,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:30.09,0:10:34.96,SongNgu,,0,0,0,,Tạm thời vậy là tốt rồi. Nhờ Mare cả. Cảm ơn con nhé.\Nとりあえずよかった。希のおかげ。ありがとね。
+Dialogue: 0,0:10:34.96,0:10:39.26,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:34.96,0:10:39.26,SongNgu,,0,0,0,,Vào thôi. Ittetsu, vào thôi.\N入ろう。一徹入ろう。
+Dialogue: 0,0:10:42.67,0:10:48.44,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:42.67,0:10:48.44,SongNgu,,0,0,0,,Bố, mẹ, Ittetsu.\Nお父さんお母さん一徹。
+Dialogue: 0,0:10:48.44,0:10:51.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:48.44,0:10:51.11,SongNgu,,0,0,0,,Sao thế con?\N何?
+Dialogue: 0,0:10:51.11,0:10:56.45,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:51.11,0:10:56.45,SongNgu,,0,0,0,,Cùng cố gắng nhé! Ở đây nhất định làm lại từ đầu nhé!\N頑張ろうね!ここで絶対やり直そうね!
+Dialogue: 0,0:10:56.45,0:11:01.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:10:56.45,0:11:01.06,SongNgu,,0,0,0,,Mare vững vàng thật. Mẹ yên tâm lắm.\N希はしっかりしてるね。心強いよ。
+Dialogue: 0,0:11:01.06,0:11:04.39,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:01.06,0:11:04.39,SongNgu,,0,0,0,,Nhưng chuyện từ nay bố mẹ sẽ lo,\Nでもこれからの事はお母さんたちが考えるから
+Dialogue: 0,0:11:04.39,0:11:06.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:04.39,0:11:06.73,SongNgu,,0,0,0,,con không cần lo đâu.\N心配しなくていいのよ。
+Dialogue: 0,0:11:06.73,0:11:12.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:06.73,0:11:12.07,SongNgu,,0,0,0,,- Mẹ đi xác nhận thủ tục trường học nhé.\N- Dạ.\N学校の手続き確認してくるね。うん。
+Dialogue: 0,0:11:12.07,0:11:14.97,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:12.07,0:11:14.97,SongNgu,,0,0,0,,Mẹ đi nhé.\N行ってらっしゃい。
+Dialogue: 0,0:11:19.74,0:11:25.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:19.74,0:11:25.08,SongNgu,,0,0,0,,Thôi, ở đây chịu đựng một thời gian vậy. Nhỉ.\Nまあここもしばらくの辛抱だ。なっ。
+Dialogue: 0,0:11:25.08,0:11:29.38,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:25.08,0:11:29.38,SongNgu,,0,0,0,,Rồi sẽ có ngày bố lại làm nên chuyện ở Tokyo cho xem.\Nまたそのうち東京で一旗揚げてやっからな。
+Dialogue: 0,0:11:31.75,0:11:37.43,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:31.75,0:11:37.43,SongNgu,,0,0,0,,Bố ơi, ngồi xuống đây một chút.\Nお父さんちょっとここ座って。
+Dialogue: 0,0:11:37.43,0:11:41.76,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:37.43,0:11:41.76,SongNgu,,0,0,0,,- Sao thế?\N- Cứ ngồi xuống đi ạ.\N何で?いいから座りなさい。
+Dialogue: 0,0:11:41.76,0:11:44.06,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:41.76,0:11:44.06,SongNgu,,0,0,0,,Đây ạ.\Nここ。
+Dialogue: 0,0:11:46.43,0:11:55.11,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:46.43,0:11:55.11,SongNgu,,0,0,0,,Gì thế này. Bố nghe này, một cộng một bằng hai.\N何だよ。あのね1足す1は2なんだよ。
+Dialogue: 0,0:11:55.11,0:11:58.78,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:55.11,0:11:58.78,SongNgu,,0,0,0,,- Hả?\N- Đột nhiên thành một trăm\Nはい?いきなり100になるのは
+Dialogue: 0,0:11:58.78,0:12:01.38,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:11:58.78,0:12:01.38,SongNgu,,0,0,0,,chỉ dành cho người đặc biệt thôi.\N特別な人だけなの。
+Dialogue: 0,0:12:01.38,0:12:07.72,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:01.38,0:12:07.72,SongNgu,,0,0,0,,Người bình thường chăm chỉ làm việc từng bước là tốt nhất.\N普通の人は地道にコツコツ働くのが一番なの。
+Dialogue: 0,0:12:07.72,0:12:13.59,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:07.72,0:12:13.59,SongNgu,,0,0,0,,Không sao đâu. Bố bình thường bây giờ chỉ là hình dạng tạm thời thôi.\N大丈夫だよ。今の普通なお父さんはな仮の姿だから。
+Dialogue: 0,0:12:13.59,0:12:16.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:13.59,0:12:16.73,SongNgu,,0,0,0,,Ái! Gì vậy?\Nいてっ!何だよ。
+Dialogue: 0,0:12:16.73,0:12:20.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:16.73,0:12:20.07,SongNgu,,0,0,0,,Bố nghĩ tại ai mà thành ra thế này?\N誰のせいでこうなってると思ってんの。
+Dialogue: 0,0:12:20.07,0:12:23.94,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:20.07,0:12:23.94,SongNgu,,0,0,0,,Tại bố cứ mơ giấc mơ thật lớn đấy.\Nお父さんがでっかい夢ばかり見るからでしょ。
+Dialogue: 0,0:12:23.94,0:12:26.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:23.94,0:12:26.41,SongNgu,,0,0,0,,Toàn làm mấy việc đáng ngờ,\Nうさんくさい仕事ばっかりして
+Dialogue: 0,0:12:26.41,0:12:30.28,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:26.41,0:12:30.28,SongNgu,,0,0,0,,cuối cùng thành ra như bỏ trốn trong đêm.\Nとうとう夜逃げみたいになっちゃったじゃん。
+Dialogue: 0,0:12:30.28,0:12:32.58,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:30.28,0:12:32.58,SongNgu,,0,0,0,,Chăm chỉ làm việc đi ạ!\Nコツコツ働け!
+Dialogue: 0,0:12:45.09,0:12:47.09,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:45.09,0:12:47.09,SongNgu,,0,0,0,,Được rồi!\Nよし!
+Dialogue: 0,0:12:52.77,0:12:56.10,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:52.77,0:12:56.10,SongNgu,,0,0,0,,Bà đi đâu thế ạ? Đi làm ạ?\Nどこ行くんですか?お仕事ですか?
+Dialogue: 0,0:12:56.10,0:12:59.44,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:12:56.10,0:12:59.44,SongNgu,,0,0,0,,Cháu giúp bà ạ!\Nお手伝いします!
+Dialogue: 0,0:13:51.69,0:13:54.43,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:13:51.69,0:13:54.43,SongNgu,,0,0,0,,Đây là...\Nここは...。
+Dialogue: 0,0:13:54.43,0:14:01.24,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:13:54.43,0:14:01.24,SongNgu,,0,0,0,,Ruộng muối. Ruộng để làm muối.\N塩田や。塩をっちゃ作る塩の田んぼ。
+Dialogue: 0,0:14:01.24,0:14:05.71,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:01.24,0:14:05.71,SongNgu,,0,0,0,,Ruộng muối...\N塩の田んぼ...。
+Dialogue: 0,0:14:05.71,0:14:09.04,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:05.71,0:14:09.04,SongNgu,,0,0,0,,Tuyệt quá!\Nすごい!
+Dialogue: 0,0:14:22.39,0:14:29.73,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:22.39,0:14:29.73,SongNgu,,0,0,0,,Chăm chỉ từng bước. Đó mới là con người đúng đắn.\N地道にコツコツ。これがまっとうな人間だよ。
+Dialogue: 0,0:14:29.73,0:14:34.60,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:29.73,0:14:34.60,SongNgu,,0,0,0,,Bun và Genji. Cuộc gặp gỡ với hai vợ chồng này\N文と元治。この夫婦との出会いが
+Dialogue: 0,0:14:34.60,0:14:40.07,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:34.60,0:14:40.07,SongNgu,,0,0,0,,sẽ làm thay đổi lớn vận mệnh của Mare.\N希の運命を大きく変えていく事になるのでございます。
+Dialogue: 0,0:14:40.07,0:14:44.41,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:40.07,0:14:44.41,SongNgu,,0,0,0,,Nào, quý vị, hành trình kỳ lạ của cô bé ghét ước mơ\Nさあ皆様夢が大嫌いな少女が
+Dialogue: 0,0:14:44.41,0:14:49.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:44.41,0:14:49.08,SongNgu,,0,0,0,,cho đến khi tìm thấy ước mơ và nở hoa,\N夢を見つけて花開かせるまでの珍道中
+Dialogue: 0,0:14:49.08,0:14:54.08,Cover,,0,0,0,,{\pos(640,714)\an2\p1\1c&H000000&\1a&H14&\bord0\shad0}m -410 0 l 410 0 410 -124 -410 -124
+Dialogue: 1,0:14:49.08,0:14:54.08,SongNgu,,0,0,0,,xin mời quý vị cùng theo dõi.\Nどうぞおつきあい下さいませ。
