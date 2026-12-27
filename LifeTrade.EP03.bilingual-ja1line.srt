@@ -319,13 +319,13 @@ Sao tôi lại hoán đổi với một người như thế này chứ…
 
 64
 00:06:09,820 --> 00:06:13,030
-Đó là câu của tôi ạ!
+- Đó là câu của tôi ạ!
+- Phiền quá, tôi cúp máy đây!
 こっちのセリフです！ うざ もう 切るからね！
 
 65
 00:06:13,030 --> 00:06:15,880
-- Phiền quá, tôi cúp máy đây!
-- Việc nhà trong danh sách, chị làm cho tử tế…
+Việc nhà trong danh sách, chị làm cho tử tế…
 あの リストの家事を ちゃんと…。
 
 66
@@ -1161,13 +1161,12 @@ Này, mày có nghe không!
 
 231
 00:22:05,970 --> 00:22:07,330
-- Vậy An, anh lại đến nhé.
-- Cảm ơn anh ạ.
+Vậy An, anh lại đến nhé.
 じゃあ アンちゃん また来るからね～。
 
 232
 00:22:07,330 --> 00:22:09,330
-Khoan đã!
+Cảm ơn anh ạ.
 ありがとうございました。
 
 233
@@ -1188,7 +1187,8 @@ Khoan đã!
 
 236
 00:22:19,950 --> 00:22:21,970
-- Cô học lớp mấy? - Kiko!?
+- Cô học lớp mấy?
+- Kiko!?
 君 何年生？ 希子！？
 
 237
