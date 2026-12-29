@@ -197,7 +197,7 @@ Mời vào ạ.
 
 40
 00:02:44,000 --> 00:02:47,000
-ghi lại đêm Eri qua đời ạ.
+ghi lại đêm Eri qua đời.
 市民病院の防犯カメラに映っていたものです。
 
 41
@@ -252,7 +252,7 @@ Anh trai cô làm gì ở tầng đó vào giờ này vậy?
 
 51
 00:03:36,000 --> 00:03:39,000
-Cô có nhớ ra điều gì không ạ?
+Cô có nhớ ra điều gì không?
 何か思い当たることは？
 
 52
@@ -267,7 +267,7 @@ Tiếp theo là hình ảnh lúc 1 giờ 45 phút sáng,
 
 54
 00:03:47,000 --> 00:03:52,000
-gần cửa cấp cứu ban đêm ạ.
+gần cửa cấp cứu ban đêm.
 午前１時45分 夜間救急通用口付近の映像です。
 
 55
@@ -292,7 +292,7 @@ Người nhận cuộc gọi này… là em ạ.
 
 59
 00:04:09,000 --> 00:04:12,000
-Lúc đó anh trai cô đã nói gì ạ?
+Lúc đó anh trai cô đã nói gì?
 その時 お兄さんは なんと？
 
 60
@@ -338,7 +338,7 @@ Cô có biết công ty của anh trai cô, Bất động sản Radimar,
 
 68
 00:04:59,000 --> 00:05:02,000
-đã cưỡng ép thu mua đất không ạ?
+đã cưỡng ép thu mua đất không?
 強引な地上げをしていたことは ご存じですか？
 
 69
@@ -445,13 +445,13 @@ Không sao ạ.
 
 89
 00:06:34,000 --> 00:06:36,000
-Giờ cô về Tokyo luôn sao ạ?
+Giờ cô về Tokyo luôn sao?
 これから 東京へお帰りですか？
 
 90
 00:06:40,000 --> 00:06:44,000
 - Mẹ em đâu ạ?
-- Hình như bà đã về nhà trước rồi ạ.
+- Hình như bà đã về nhà trước rồi.
 -母は？ -先に ご自宅に戻られたようです。
 
 91
@@ -461,12 +461,12 @@ Vậy ạ.
 
 92
 00:06:58,000 --> 00:07:01,000
-Sắp có lệnh bắt anh trai cô rồi ạ.
+Sắp có lệnh bắt anh trai cô rồi.
 お兄さんに 間もなく逮捕状が出ます。
 
 93
 00:07:05,000 --> 00:07:09,000
-Về nghi vấn liên quan đến dự án khu nghỉ dưỡng Shiomisaki ạ.
+Về nghi vấn liên quan đến dự án khu nghỉ dưỡng Shiomisaki.
 汐見崎のリゾート開発に関する容疑です。
 
 94
@@ -481,7 +481,7 @@ cả vụ cháy và cái chết đáng ngờ của Eri cũng…
 
 96
 00:07:19,000 --> 00:07:22,000
-Cô về nhà cẩn thận nhé ạ.
+Cô về nhà cẩn thận nhé.
 お気を付けて お帰りください。
 
 97
