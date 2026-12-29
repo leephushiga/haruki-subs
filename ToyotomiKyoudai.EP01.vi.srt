@@ -242,7 +242,7 @@ Thế là mọi việc êm đẹp. Hê hê hê...
 
 57
 00:06:37,641 --> 00:06:39,841
-Ha ha ha! Không, không sao đâu.
+Không, không sao đâu.
 
 58
 00:06:45,917 --> 00:06:48,617
@@ -279,8 +279,7 @@ Vụ cá cược là tớ thắng.
 
 66
 00:07:12,179 --> 00:07:15,883
-Ha ha, cái gì mà cách tốt nhất cho cả hai chứ.
-Ha ha ha.
+Cái gì mà cách tốt nhất cho cả hai chứ.
 
 67
 00:07:15,883 --> 00:07:19,084
@@ -693,7 +692,7 @@ May quá nhỉ, chúng ta là đàn bà xấu xí bẩn thỉu.
 
 161
 00:14:31,105 --> 00:14:33,774
-Ha ha ha. Các người... Ơ, cả em nữa sao!?
+Các người. Ơ, cả em nữa sao!?
 
 162
 00:14:33,774 --> 00:14:38,614
@@ -2595,7 +2594,7 @@ Xin ngài tha tội!
 
 599
 00:47:45,280 --> 00:47:49,618
-Ha ha, ta đã nói được rồi mà.
+Ta đã nói được rồi mà.
 
 600
 00:47:49,618 --> 00:47:54,487
@@ -2648,7 +2647,7 @@ Xin cho tôi khám người ngài.
 
 611
 00:48:47,443 --> 00:48:54,218
-Ha ha ha, được, cứ tùy ý ngươi.
+Được, cứ tùy ý ngươi.
 
 612
 00:48:59,453 --> 00:49:04,426
@@ -3028,4 +3027,3 @@ Yamato Dainagon.
 00:59:17,936 --> 00:59:25,236
 Câu chuyện hoành tráng rong ruổi thời Chiến Quốc
 mở màn từ vùng đất Nakamura này.
-
