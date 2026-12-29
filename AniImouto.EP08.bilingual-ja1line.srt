@@ -157,7 +157,7 @@ Xin lỗi ạ. Từ sáng nay không liên lạc được với chủ tịch ạ
 
 32
 00:01:54,000 --> 00:01:57,000
-Xin lỗi, anh liên lạc lại với chủ tịch giúp được không ạ?
+Xin lỗi, cô liên lạc lại với chủ tịch giúp được không ạ?
 すみませんが もう一度 社長に連絡してもらえますか？
 
 33
