@@ -146,7 +146,7 @@ Dạ.
 
 37
 00:02:18,000 --> 00:02:22,000
-để lấy lời khai về anh trai.
+<i>để bị cảnh sát lấy lời khai về anh trai.</i>
 
 38
 00:02:34,000 --> 00:02:36,000
@@ -324,7 +324,7 @@ Mục đích vẫn là để
 
 81
 00:06:10,000 --> 00:06:13,000
-hối lộ cho dự án khu nghỉ dưỡng Shiomisaki và vụ phóng hỏa đó…
+việc chạy hối lộ cho dự án khu nghỉ dưỡng Shiomisaki và vụ phóng hỏa đó…
 
 82
 00:06:13,000 --> 00:06:15,000
@@ -483,7 +483,7 @@ cắt ống thở oxy của Eri cũng là anh ấy…
 
 120
 00:09:32,000 --> 00:09:34,000
-Nao…
+Cô Nao…
 
 121
 00:09:34,000 --> 00:09:36,000
@@ -503,7 +503,7 @@ Xin lỗi anh…
 
 125
 00:09:45,000 --> 00:09:47,000
-Đừng thế nữa, Nao.
+Đừng thế nữa, cô Nao.
 
 126
 00:10:00,000 --> 00:10:02,000
@@ -559,7 +559,7 @@ bị gã đó giết thật sao…?
 
 139
 00:11:54,000 --> 00:11:59,000
-<i>Cả nhà… rồi cả bà nữa…</i>
+<i>Cả căn nhà… rồi cả bà nữa…</i>
 
 140
 00:12:04,000 --> 00:12:07,000
@@ -571,7 +571,7 @@ bị gã đó giết thật sao…?
 
 142
 00:12:12,000 --> 00:12:14,000
-có phải gã đó không?
+<i>có phải gã đó không?</i>
 
 143
 00:12:15,000 --> 00:12:19,000
@@ -639,7 +639,7 @@ Eri…?
 
 159
 00:13:38,000 --> 00:13:43,000
-<i>Đã một tuần kể từ ngày tôi đến đồn cảnh sát lấy lời khai…</i>
+<i>Đã một tuần kể từ ngày tôi bị cảnh sát lấy lời khai…</i>
 
 160
 00:13:43,000 --> 00:13:47,000
@@ -647,7 +647,7 @@ Eri…?
 
 161
 00:13:47,000 --> 00:13:52,000
-lòng tôi càng đau thắt vì cảm thấy có lỗi với anh ấy.
+<i>lòng tôi càng đau thắt vì cảm thấy có lỗi với anh Sonoda.</i>
 
 162
 00:13:52,000 --> 00:13:55,000
@@ -661,7 +661,7 @@ lòng tôi càng đau thắt vì cảm thấy có lỗi với anh ấy.
 
 164
 00:13:59,000 --> 00:14:03,000
-<i>Dù vậy, tôi tự nhủ mình không được nghỉ việc.</i>
+<i>Dù vậy, tôi tự nhủ nhất định không nghỉ làm.</i>
 
 165
 00:14:04,000 --> 00:14:09,000
@@ -741,7 +741,7 @@ Mẹ sinh ra và lớn lên ở làng đó,
 
 184
 00:16:14,000 --> 00:16:20,000
-rồi làm điều dưỡng, kết hôn với bố con,
+rồi làm điều dưỡng, kết hôn với bố của Ryosuke,
 
 185
 00:16:20,000 --> 00:16:23,000
@@ -809,7 +809,7 @@ không giống như ông ấy đã chết, mà như biến mất vậy…
 
 201
 00:18:05,000 --> 00:18:11,000
-Dù vậy mẹ vẫn phải một mình nuôi con mà sống tiếp,
+Dù vậy mẹ vẫn phải một mình nuôi Ryosuke mà sống tiếp,
 
 202
 00:18:11,000 --> 00:18:14,000
@@ -833,11 +833,11 @@ Có lẽ mẹ đã muốn có
 
 207
 00:18:46,000 --> 00:18:52,000
-một điều gì đó lấp đầy nỗi cô đơn không sao chịu nổi vì mất đi người quan trọng,
+một điều gì đó để lấp đầy nỗi cô đơn không sao chịu nổi
 
 208
 00:18:52,000 --> 00:18:55,000
-mẹ nghĩ vậy.
+vì mất đi người quan trọng.
 
 209
 00:18:55,000 --> 00:18:58,000
@@ -865,7 +865,7 @@ Mẹ không muốn tước đi tương lai của anh ấy.
 
 215
 00:19:22,000 --> 00:19:29,000
-Mẹ nghĩ dù có nói ra, một người đã có Ryosuke như mẹ cũng chẳng thể ở bên anh ấy được.
+Mẹ nghĩ dù có nói ra, mẹ đã có Ryosuke rồi thì cũng chẳng thể ở bên anh ấy được.
 
 216
 00:19:31,000 --> 00:19:36,000
@@ -1049,7 +1049,7 @@ Con bé mấy tuổi rồi?
 
 260
 00:23:54,066 --> 00:24:00,066
-Sao em lại… giấu anh đến tận bây giờ!?
+Sao em lại… không nói cho anh biết đến tận bây giờ!?
 
 261
 00:24:04,066 --> 00:24:10,066
@@ -1101,7 +1101,7 @@ là đứa con ngoan, chẳng khiến mẹ phải bận tâm chút nào.
 
 273
 00:25:13,066 --> 00:25:16,066
-Đâu phải con chẳng làm mẹ lo đâu.
+Đâu phải con chẳng khiến mẹ phải bận tâm đâu.
 
 274
 00:25:17,066 --> 00:25:23,066
@@ -1137,7 +1137,7 @@ tiền nhập học trường Y mà Nao vất vả thi đỗ
 
 282
 00:26:11,066 --> 00:26:17,066
-đưa hết cho Ryosuke…
+đưa cho Ryosuke…
 
 283
 00:26:18,066 --> 00:26:20,066
@@ -1169,7 +1169,7 @@ Mẹ quá đáng lắm.
 
 290
 00:27:17,066 --> 00:27:21,066
-Mẹ có biết con đã phải nhẫn nhịn đến mức nào không.
+Mẹ có biết bấy lâu nay con đã phải nhẫn nhịn đến mức nào không.
 
 291
 00:27:25,066 --> 00:27:28,066
@@ -1265,7 +1265,7 @@ Mong anh từ nay
 
 314
 00:29:57,066 --> 00:30:01,066
-Em nhờ anh với tư cách bác sĩ sao?
+Anh giúp với tư cách bác sĩ sao?
 
 315
 00:30:03,066 --> 00:30:07,066
@@ -1426,7 +1426,7 @@ Rồi tình cờ dự án khu nghỉ dưỡng Shiomisaki lại thành công,
 
 354
 00:34:26,000 --> 00:34:29,000
-nên hắn được giao phụ trách pháp nhân ở Nhật ạ.
+nên hắn được giao phụ trách công ty ở Nhật ạ.
 
 355
 00:34:29,000 --> 00:34:33,000
@@ -1612,7 +1612,7 @@ Vậy nhỉ.
 
 400
 00:41:25,132 --> 00:41:30,132
-Hôm nay lúc 5 giờ 13 phút chiều, tại sảnh Sân bay quốc tế mới Tokyo,
+Hôm nay lúc 5 giờ 13 phút chiều, tại sảnh Sân bay Quốc tế Tokyo Mới,
 
 401
 00:41:30,132 --> 00:41:33,132
@@ -1641,7 +1641,7 @@ Cuối cùng cũng tóm được Haruki Ryosuke rồi!
 
 407
 00:41:45,132 --> 00:41:49,132
-Có điều, cuối cùng cũng tìm được nhân viên phụ trách an ninh ở Bệnh viện Thành phố, nhưng…
+Có điều, cuối cùng cũng tìm được nhân viên phụ trách an ninh ở bệnh viện thành phố, nhưng…
 
 408
 00:41:49,132 --> 00:41:51,132
@@ -1649,7 +1649,7 @@ Sao vậy?
 
 409
 00:41:51,132 --> 00:41:54,132
-Người bảo vệ nói anh ta nhận chỉ thị từ một người,
+Người bảo vệ nói đã nhận chỉ thị từ một người,
 
 410
 00:41:54,132 --> 00:41:57,132
@@ -1665,7 +1665,7 @@ Bác sĩ Sakaki ạ.
 
 413
 00:42:32,132 --> 00:42:34,132
-Đã lâu không gặp.
+Đã lâu không gặp ạ.
 
 414
 00:42:40,132 --> 00:42:44,132
