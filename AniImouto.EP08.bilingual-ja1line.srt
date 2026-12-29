@@ -1,43 +1,43 @@
 1
 00:00:04,000 --> 00:00:06,000
-Nửa đêm đột nhiên có điện thoại…
+Nửa đêm bỗng có cuộc gọi…
 夜中に突然 電話があって…。
 
 2
 00:00:06,000 --> 00:00:08,000
-- Từ ai?
-- Anh…
+- Ai gọi vậy?
+- Anh trai em…
 -誰から？ -兄…。
 
 3
 00:00:08,000 --> 00:00:10,000
-Đợi đã. Em có chuyện muốn hỏi.
+Khoan đã. Em có chuyện muốn hỏi anh.
 待って。 聞きたいことがある。
 
 4
 00:00:10,000 --> 00:00:12,000
-Ba năm trước, sao anh lại gọi điện?
+Ba năm trước, sao anh lại gọi điện cho em chứ?
 ３年前 なんで 電話なんか かけてきたの？
 
 5
 00:00:12,000 --> 00:00:15,000
-Đêm bệnh nhân của em, Sonoda Eri, qua đời đấy.
+Đó là đêm bệnh nhân của em, Sonoda Eri, qua đời.
 私の患者さんの園田絵里さんが 亡くなった夜だよ。
 
 6
 00:00:15,000 --> 00:00:18,000
-À… thầy và anh trai em…
+À… thầy với anh trai em…
 あの… 先生と兄は…。
 
 7
 00:00:18,000 --> 00:00:20,000
-Có chuyện nên quên đi đấy.
+Có những chuyện quên đi thì hơn đấy.
 忘れたほうがいいこともあるんだよ。
 
 8
 00:00:20,000 --> 00:00:23,000
 - Chuyện đó…?
-- Tất nhiên tôi không nói.
+- Tất nhiên là tôi chưa nói.
 -あのことは…？ -もちろん 言ってない。
 
 9
@@ -47,27 +47,27 @@ Nếu Eri thật sự bị giết…
 
 10
 00:00:27,000 --> 00:00:30,000
-tôi nhất định tìm ra. Vì cô nữa…
+tôi nhất định sẽ tìm cho ra. Cũng vì cô nữa…
 絶対に突き止める。 あなたのためにも…。
 
 11
 00:00:30,000 --> 00:00:33,000
-Hình ảnh bị xóa, một phần nhưng khôi phục thành công ạ.
+Hình ảnh bị xóa đã khôi phục được một phần rồi ạ.
 消去された映像が 一部ですが 復旧に成功しました。
 
 12
 00:00:33,000 --> 00:00:36,000
-Hỏa hoạn đó có khả năng không chỉ là hỏa hoạn ạ.
+Vụ cháy đó có thể không đơn thuần là hỏa hoạn.
 あの火事は ただの火事ではない可能性があります。
 
 13
 00:00:36,000 --> 00:00:38,000
-À… anh trai tôi đâu ạ?
+À… anh trai tôi đâu rồi ạ?
 あの… 兄は？
 
 14
 00:00:38,000 --> 00:00:42,000
-Từ sáng nay hoàn toàn không liên lạc được ạ… Cô có biết gì không ạ?
+Từ sáng nay tôi không liên lạc được ạ… Cô có biết gì không ạ?
 今朝から 全く連絡が取れなくて…。 何か ご存じありませんか？
 
 15
@@ -77,7 +77,7 @@ Từ sáng nay hoàn toàn không liên lạc được ạ… Cô có biết gì
 
 16
 00:00:44,000 --> 00:00:46,000
-Anh Gao! Tiền mặt và thỏa thuận đều biến mất rồi ạ.
+Chị ơi! Tiền mặt với bản thỏa thuận đều mất rồi ạ.
 ᗒ高さん！ 現金も協定書もなくなっています。
 
 17
@@ -92,7 +92,7 @@ Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót ho
 
 19
 00:01:01,000 --> 00:01:03,000
-Nao, sao vậy…?
+Nao, sao con…?
 奈緒 どうして…？
 
 20
@@ -102,27 +102,27 @@ Mẹ mới…
 
 21
 00:01:08,000 --> 00:01:12,000
-Mẹ, giờ có liên lạc,
+Mẹ, con vừa nhận được tin,
 お母さん 今 連絡があったんだけど
 
 22
 00:01:12,000 --> 00:01:18,000
-anh trai… xuất hiện trong camera an ninh Bệnh viện thành phố…
+anh trai… có mặt trong camera an ninh Bệnh viện thành phố…
 お兄ちゃんが… 市民病院の防犯カメラに映ってたって…。
 
 23
 00:01:21,000 --> 00:01:24,000
-Nao, bình tĩnh nghe tôi.
+Nao, bình tĩnh nghe tôi nói.
 奈緒さん 落ち着いて聞いて。
 
 24
 00:01:25,000 --> 00:01:28,000
-Giờ tôi ở đồn cảnh sát…
+Tôi đang ở đồn cảnh sát…
 今 警察にいて…。
 
 25
 00:01:28,000 --> 00:01:32,000
-Tôi được cho xem hình ảnh camera an ninh đêm Eri chết.
+Họ cho tôi xem hình ảnh camera an ninh đêm Eri qua đời.
 絵里が死んだ夜の防犯カメラの映像を 見せられた。
 
 26
@@ -137,22 +137,22 @@ Anh trai cô… có mặt trong camera.
 
 28
 00:01:42,000 --> 00:01:46,000
-Nên anh trai…
+Vậy nên anh trai…
 だから お兄ちゃんが…。
 
 29
 00:01:46,000 --> 00:01:48,000
-Tôi là Ariga ở đồn cảnh sát Shiomisaki ạ.
+Tôi là Ariga, ở đồn cảnh sát Shiomisaki ạ.
 汐見崎警察署の有賀といいます。
 
 30
 00:01:48,000 --> 00:01:51,000
-Tôi muốn hỏi chuyện chủ tịch Haruki ạ.
+Tôi muốn hỏi chuyện với chủ tịch Haruki ạ.
 春木社長に お話を伺いたいのですが。
 
 31
 00:01:51,000 --> 00:01:54,000
-Xin lỗi ạ. Từ sáng nay không liên lạc được với chủ tịch ạ.
+Xin lỗi ạ. Từ sáng nay tôi không liên lạc được với chủ tịch ạ.
 申し訳ありません。 今朝から 社長と連絡が取れないんです。
 
 32
@@ -162,12 +162,12 @@ Xin lỗi, cô liên lạc lại với chủ tịch giúp được không ạ?
 
 33
 00:01:57,000 --> 00:01:59,000
-Xin nhờ ạ.
+Nhờ cô giúp ạ.
 お願いします。
 
 34
 00:02:00,000 --> 00:02:03,000
-Chị là gia đình Haruki Ryosuke đúng không ạ?
+Cô là người nhà của Haruki Ryosuke đúng không ạ?
 春木亮介さんのご家族ですよね？
 
 35
@@ -177,12 +177,12 @@ Dạ.
 
 36
 00:02:12,000 --> 00:02:18,000
-<i>Hôm đó tôi và mẹ bị gọi đến đồn cảnh sát Shiomisaki,</i>
+<i>Hôm đó tôi và mẹ bị gọi lên đồn cảnh sát Shiomisaki,</i>
 その日 私と母は 汐見崎の警察署に呼ばれ
 
 37
 00:02:18,000 --> 00:02:22,000
-bị thẩm vấn về anh trai.
+để lấy lời khai về anh trai.
 兄のことで 事情聴取を受けることになった
 
 38
@@ -192,12 +192,12 @@ Mời vào ạ.
 
 39
 00:02:40,000 --> 00:02:44,000
-Đây là đêm Eri qua đời,
+Đây là hình ảnh camera an ninh Bệnh viện thành phố
 これは 絵里さんが亡くなった その夜
 
 40
 00:02:44,000 --> 00:02:47,000
-thứ xuất hiện trong camera an ninh Bệnh viện thành phố ạ.
+ghi lại đêm Eri qua đời ạ.
 市民病院の防犯カメラに映っていたものです。
 
 41
@@ -212,27 +212,27 @@ thứ xuất hiện trong camera an ninh Bệnh viện thành phố ạ.
 
 43
 00:02:59,000 --> 00:03:03,000
-Xem ở đây sẽ hiểu,
+Cô xem đoạn này sẽ thấy,
 ここを見てもらえると 分かると思いますが
 
 44
 00:03:03,000 --> 00:03:07,000
-anh trai cô lên thang máy ở tầng 7, xuống tầng 5,
+anh trai cô đi thang máy từ tầng 7 xuống tầng 5,
 お兄さんは ７階フロアでエレベーターに乗り ５階で降り
 
 45
 00:03:07,000 --> 00:03:11,000
-được cho là hướng về phòng bệnh Eri ạ.
+có vẻ đang đi về phía phòng bệnh của Eri ạ.
 絵里さんの病室のほうへ向かっていると 思われます。
 
 46
 00:03:11,000 --> 00:03:14,000
-Thời gian là 1 giờ 39 phút đêm khuya.
+Lúc đó là 1 giờ 39 phút đêm khuya.
 時刻は 深夜１時39分。
 
 47
 00:03:14,000 --> 00:03:20,000
-Hôm đó cô về nhà nên không ở khu bệnh nhân nội trú.
+Hôm đó cô đã về nhà nên không có ở khu nội trú.
 あなたは この日 自宅へ戻っていたので 入院病棟にはいなかった。
 
 48
@@ -242,17 +242,17 @@ Dạ.
 
 49
 00:03:22,000 --> 00:03:27,000
-Tầng 7 là tầng đặc biệt có phòng viện trưởng đúng không ạ.
+Tầng 7 là tầng đặc biệt, nơi có phòng viện trưởng, đúng không ạ?
 ７階は 院長室などがある特別フロアですよね。
 
 50
 00:03:30,000 --> 00:03:36,000
-Anh trai cô ở tầng đó, giờ này làm gì vậy ạ?
+Anh trai cô làm gì ở tầng đó vào giờ này vậy ạ?
 お兄さんは そのフロアで こんな時間に何をしていたんでしょうか？
 
 51
 00:03:36,000 --> 00:03:39,000
-Cô có nhớ gì không ạ?
+Cô có nhớ ra điều gì không ạ?
 何か思い当たることは？
 
 52
@@ -262,22 +262,22 @@ Em không biết ạ…
 
 53
 00:03:45,000 --> 00:03:47,000
-Tiếp theo, đây là
+Tiếp theo là hình ảnh lúc 1 giờ 45 phút sáng,
 次に こちらですが
 
 54
 00:03:47,000 --> 00:03:52,000
-hình ảnh gần lối ra vào cấp cứu ban đêm lúc 1 giờ 45 phút sáng ạ.
+gần cửa cấp cứu ban đêm ạ.
 午前１時45分 夜間救急通用口付近の映像です。
 
 55
 00:03:52,000 --> 00:03:55,000
-Ở đây anh trai cô gọi điện cho ai đó.
+Ở đây, anh trai cô đang gọi điện cho ai đó.
 ここで お兄さんは 誰かに電話をかけている。
 
 56
 00:03:55,000 --> 00:03:59,000
-Nao? Giờ em ở đâu? Anh có chuyện muốn nói một chút.
+Nao? Giờ em đang ở đâu? Anh có chuyện muốn nói với em một chút.
 奈緒？ 今 どこにいる？ ちょっと話したいことがある。
 
 57
@@ -287,28 +287,28 @@ Cô Haruki?
 
 58
 00:04:04,000 --> 00:04:09,000
-Người nhận điện thoại này… là em ạ.
+Người nhận cuộc gọi này… là em ạ.
 この電話を受けたのは… 私です。
 
 59
 00:04:09,000 --> 00:04:12,000
-Lúc đó anh trai cô nói gì ạ?
+Lúc đó anh trai cô đã nói gì ạ?
 その時 お兄さんは なんと？
 
 60
 00:04:12,000 --> 00:04:18,000
-- Anh ấy hoảng hốt hỏi em “Em ở bệnh viện sao” ạ…
+- Anh ấy có vẻ hoảng, hỏi em: “Em đang ở bệnh viện à?” ạ…
 - Ừ.
 -慌てた様子で 私に｢病院にいるのか｣と…。 -うん。
 
 61
 00:04:18,000 --> 00:04:21,000
-Em ở nhà nên nói vậy,
+Em đang ở nhà nên nói vậy,
 私は自宅にいたので そう伝えたら
 
 62
 00:04:21,000 --> 00:04:23,000
-điện thoại tắt ngay ạ.
+thì cuộc gọi ngắt ngay ạ.
 すぐに切れてしまいました。
 
 63
@@ -318,47 +318,47 @@ Ra vậy.
 
 64
 00:04:25,000 --> 00:04:29,000
-Thám tử, anh trai em đã làm gì ạ?
+Thưa thám tử, anh trai em đã làm gì ạ?
 刑事さん 兄は何をしたんでしょうか？
 
 65
 00:04:34,000 --> 00:04:38,000
-Chuyện Eri qua đời và anh trai em…
+Chuyện Eri qua đời với anh trai em…
 絵里ちゃんが亡くなったことと 兄は…。
 
 66
 00:04:40,000 --> 00:04:42,000
-Viện trưởng và anh trai em…
+Viện trưởng với anh trai em…
 院長と兄は…。
 
 67
 00:04:54,000 --> 00:04:59,000
-Cô biết công ty anh trai cô, Bất động sản Radimar,
+Cô có biết công ty của anh trai cô, Bất động sản Radimar,
 あなたは お兄さんの会社 ラディマール不動産が
 
 68
 00:04:59,000 --> 00:05:02,000
-đã gom đất cưỡng ép không ạ?
+đã cưỡng ép thu mua đất không ạ?
 強引な地上げをしていたことは ご存じですか？
 
 69
 00:05:04,000 --> 00:05:08,000
-Và hỏa hoạn nhà Sonoda.
+Rồi vụ cháy nhà Sonoda.
 そして 園田さんの家の火災。
 
 70
 00:05:08,000 --> 00:05:12,000
-Từ đó việc mua đất cả khu vực tiến triển nhanh chóng,
+Từ đó, việc thu mua đất cả khu vực tiến triển rất nhanh,
 それ以降 あの一帯の土地買収は急速に進み
 
 71
 00:05:12,000 --> 00:05:16,000
-dẫn phát triển khu nghỉ dưỡng đến thành công.
+giúp dự án khu nghỉ dưỡng thành công.
 リゾート開発を成功へと導いた。
 
 72
 00:05:16,000 --> 00:05:21,000
-Hỏa hoạn đó và anh trai em có quan hệ gì sao ạ?
+Vụ cháy đó có liên quan gì đến anh trai em sao ạ?
 あの火事と兄は 何か関係があるんですか？
 
 73
@@ -373,69 +373,69 @@ Anh trai…?
 
 75
 00:05:39,000 --> 00:05:43,000
-Xin phép ạ. Anh Yamamoto, một chút được không ạ?
+Xin phép ạ. Anh Yamamoto, một lát được không ạ?
 失礼します。 山本さん ちょっといいですか？
 
 76
 00:05:43,000 --> 00:05:45,000
-Xin phép một chút ạ.
+Xin phép cô một chút ạ.
 ちょっと失礼します。
 
 77
 00:06:00,000 --> 00:06:03,000
-- Viện trưởng đã thú nhận ạ.
+- Viện trưởng đã thú tội rồi ạ.
 - Thật sao?
 -院長が自白しました。 -本当か？
 
 78
 00:06:03,000 --> 00:06:06,000
-Ông ấy được Haruki Ryosuke nhờ làm trung gian hối lộ nghị viên tỉnh Tsuchiya,
+Haruki Ryosuke đã nhờ ông ấy làm trung gian hối lộ nghị viên tỉnh Tsuchiya,
 春木亮介から 県会議員の土屋氏への贈賄の仲介を頼まれ
 
 79
 00:06:06,000 --> 00:06:08,000
-chính ông ấy cũng nhận tiền mặt ạ.
+và chính ông ấy cũng nhận tiền mặt ạ.
 自らも現金を受け取ったと。
 
 80
 00:06:08,000 --> 00:06:10,000
-Mục đích vẫn là
+Mục đích vẫn là để
 目的は やはり
 
 81
 00:06:10,000 --> 00:06:13,000
-vận động hối lộ phát triển khu nghỉ dưỡng Shiomisaki và vụ phóng hỏa đó…
+hối lộ cho dự án khu nghỉ dưỡng Shiomisaki và vụ phóng hỏa đó…
 汐見崎リゾート開発の賄賂工作 および 例の放火事件の…。
 
 82
 00:06:13,000 --> 00:06:15,000
-- Che giấu sao.
+- Để ém nhẹm sao.
 - Dạ.
 -もみ消しか。 -はい。
 
 83
 00:06:15,000 --> 00:06:19,000
-Báo cáo trưởng phòng ngay, đưa lên trụ sở thành vụ đưa nhận hối lộ giúp tôi.
+Báo cáo ngay với trưởng phòng và đưa lên trụ sở thành vụ đưa nhận hối lộ.
 すぐに課長に報告して 本部に贈収賄事件として上げてくれ。
 
 84
 00:06:19,000 --> 00:06:23,000
-Bên này tiếp tục truy cái chết đáng ngờ của Eri và phóng hỏa.
+Bên này tiếp tục điều tra cái chết đáng ngờ của Eri và vụ phóng hỏa.
 こっちは引き続き 絵里さんの不審死と放火を追う。
 
 85
 00:06:23,000 --> 00:06:25,000
-Tôi hiểu rồi ạ.
+Rõ ạ.
 了解です。
 
 86
 00:06:27,000 --> 00:06:29,000
-Không, xin lỗi nhé.
+À, xin lỗi cô nhé.
 いや すいませんね。
 
 87
 00:06:29,000 --> 00:06:32,000
-Làm cô đến, lại ở cùng đến muộn.
+Làm phiền cô phải đến, lại ở lại đến tận giờ này.
 ご足労いただいた上に 遅くまで お付き合いいただいて。
 
 88
@@ -445,43 +445,43 @@ Không sao ạ.
 
 89
 00:06:34,000 --> 00:06:36,000
-Giờ cô về Tokyo sao ạ?
+Giờ cô về Tokyo luôn sao ạ?
 これから 東京へお帰りですか？
 
 90
 00:06:40,000 --> 00:06:44,000
 - Mẹ em đâu ạ?
-- Hình như đã về nhà trước ạ.
+- Hình như bà đã về nhà trước rồi ạ.
 -母は？ -先に ご自宅に戻られたようです。
 
 91
 00:06:44,000 --> 00:06:46,000
-Vậy sao ạ.
+Vậy ạ.
 そうですか。
 
 92
 00:06:58,000 --> 00:07:01,000
-Lệnh bắt anh trai cô sắp được ban hành ạ.
+Sắp có lệnh bắt anh trai cô rồi ạ.
 お兄さんに 間もなく逮捕状が出ます。
 
 93
 00:07:05,000 --> 00:07:09,000
-Nghi ngờ liên quan phát triển khu nghỉ dưỡng Shiomisaki ạ.
+Về nghi vấn liên quan đến dự án khu nghỉ dưỡng Shiomisaki ạ.
 汐見崎のリゾート開発に関する容疑です。
 
 94
 00:07:09,000 --> 00:07:12,000
-Thôi, có lẽ kèm theo đó,
+Và có lẽ, kèm theo đó,
 まあ 恐らく それに伴い
 
 95
 00:07:12,000 --> 00:07:15,000
-về hỏa hoạn và cái chết đáng ngờ của Eri cũng…
+cả vụ cháy và cái chết đáng ngờ của Eri cũng…
 火事と 絵里さんの不審死についても…。
 
 96
 00:07:19,000 --> 00:07:22,000
-Cô cẩn thận về nhà nhé ạ.
+Cô về nhà cẩn thận nhé ạ.
 お気を付けて お帰りください。
 
 97
@@ -491,12 +491,12 @@ A lô, Nao?
 
 98
 00:07:36,000 --> 00:07:40,000
-Mẹ? Giờ con xong rồi.
+Mẹ? Con xong rồi.
 お母さん？ 今 終わった。
 
 99
 00:07:41,000 --> 00:07:43,000
-Giờ mẹ ở nhà sao?
+Mẹ đang ở nhà sao?
 今 家？
 
 100
@@ -506,12 +506,12 @@ Giờ mẹ ở nhà sao?
 
 101
 00:07:45,000 --> 00:07:47,000
-Con đến đó nhé?
+Con qua chỗ mẹ nhé?
 そっち 行こうか？
 
 102
 00:07:47,000 --> 00:07:51,000
-Thôi. Mẹ ổn mà.
+Thôi, mẹ ổn mà.
 いいわよ。 私は大丈夫だから。
 
 103
@@ -521,23 +521,23 @@ Nhưng mà…
 
 104
 00:07:53,000 --> 00:07:56,000
-Ngày mai con cũng có việc đúng không?
+Mai con cũng phải đi làm đúng không?
 あなた 明日も仕事があるんでしょう？
 
 105
 00:07:56,000 --> 00:08:00,000
-- Vậy về Tokyo đi.
+- Vậy về Tokyo đi con.
 - Nhưng mà…
 -だったら 東京に帰りなさい。 -だけど…。
 
 106
 00:08:00,000 --> 00:08:02,000
-Về đi.
+Về đi con.
 帰りなさい。
 
 107
 00:08:02,000 --> 00:08:07,000
-Chính lúc thế này con phải làm việc tử tế.
+Chính lúc này con càng phải làm việc cho tử tế.
 こんな時だからこそ あなたは ちゃんと仕事をして。
 
 108
@@ -547,27 +547,27 @@ Con hiểu rồi.
 
 109
 00:08:15,000 --> 00:08:17,000
-À, mẹ…
+À, mẹ ơi…
 あの お母さん…。
 
 110
 00:08:17,000 --> 00:08:19,000
-Sao vậy?
+Sao con?
 何？
 
 111
 00:08:19,000 --> 00:08:25,000
-<i>Tôi phân vân có nói chuyện anh trai bị bắt không…</i>
+<i>Tôi cứ phân vân không biết có nên nói chuyện anh trai sắp bị bắt không…</i>
 兄の逮捕のことを 言おうかどうか… 迷った
 
 112
 00:08:28,000 --> 00:08:32,000
-Mẹ nghỉ ngơi thong thả nhé. Con lại liên lạc.
+Mẹ nghỉ ngơi cho khỏe nhé. Con sẽ liên lạc lại.
 ゆっくり休んで。 また連絡するから。
 
 113
 00:08:53,000 --> 00:08:55,000
-Anh chờ tôi sao?
+Anh chờ tôi à?
 待っていてくれたの？
 
 114
@@ -577,12 +577,12 @@ Anh chờ tôi sao?
 
 115
 00:09:03,000 --> 00:09:09,000
-Anh trai tôi… hình như lệnh bắt được ban hành.
+Anh trai tôi… hình như sắp có lệnh bắt anh ấy.
 兄に… 逮捕状が出るみたい。
 
 116
 00:09:11,000 --> 00:09:15,000
-Về phát triển khu nghỉ dưỡng Shiomisaki với viện trưởng…
+Về chuyện dự án khu nghỉ dưỡng Shiomisaki với viện trưởng…
 汐見崎のリゾート開発のことで 院長と…。
 
 117
@@ -592,12 +592,12 @@ Xin lỗi anh.
 
 118
 00:09:20,000 --> 00:09:24,000
-Người làm nhà anh cháy,
+Người đốt nhà anh,
 あなたの家を火事にしたのも
 
 119
 00:09:24,000 --> 00:09:28,000
-ống máy thở oxy của Eri cũng…
+cắt ống thở oxy của Eri cũng là anh ấy…
 絵里ちゃんの酸素吸入器の管を…。
 
 120
@@ -627,7 +627,7 @@ Xin lỗi anh…
 
 125
 00:09:45,000 --> 00:09:47,000
-Thôi đi, Nao.
+Đừng thế nữa, Nao.
 やめてよ 奈緒さん。
 
 126
@@ -682,7 +682,7 @@ Xin lỗi anh…
 
 136
 00:10:58,000 --> 00:11:05,000
-<i>Căn phòng đó sau 3 năm vẫn như thời gian dừng lại.</i>
+<i>Sau 3 năm quay lại, căn phòng ấy vẫn như thời gian đã ngừng trôi.</i>
 ３年ぶりの その部屋は やはり 時が止まったようだった
 
 137
@@ -692,47 +692,47 @@ Eri…
 
 138
 00:11:34,000 --> 00:11:36,000
-bị người đàn ông đó giết sao…?
+bị gã đó giết thật sao…?
 あの男に殺された…？
 
 139
 00:11:54,000 --> 00:11:59,000
-<i>Nhà cũng… và bà cũng…</i>
+<i>Cả nhà… rồi cả bà nữa…</i>
 家も… そして ばあちゃんも…
 
 140
 00:12:04,000 --> 00:12:07,000
-<i>Tuyệt đối không thể tha.</i>
+<i>Tuyệt đối không thể tha thứ được.</i>
 絶対に許せない
 
 141
 00:12:07,000 --> 00:12:12,000
-<i>Nhưng vốn thư tố cáo đó viết là</i>
+<i>Nhưng ngay từ đầu, người viết lá thư tố cáo đó</i>
 でも そもそも あの告発文を書いたのは
 
 142
 00:12:12,000 --> 00:12:14,000
-người đàn ông đó sao?
+có phải gã đó không?
 あの男なのか？
 
 143
 00:12:15,000 --> 00:12:19,000
-Người giúp em thanh thản chỉ có bác sĩ Nao.
+Chỉ có bác sĩ Nao mới giúp em được thanh thản.
 私を楽にしてくれるのは 奈緒先生しかいない。
 
 144
 00:12:21,000 --> 00:12:23,000
-Khách ơi!
+Quý khách ơi!
 お客さま！
 
 145
 00:12:23,000 --> 00:12:26,000
-<i>Nếu vậy sao anh ta xông đến chỗ bác sĩ Sawabe…</i>
+<i>Vậy thì tại sao hắn lại xông đến chỗ bác sĩ Sawabe…</i>
 だったら なぜ 沢辺先生のところへ乗り込んだのか…
 
 146
 00:12:29,000 --> 00:12:31,000
-Thầy muốn đuổi Nao đúng không ạ?
+Thầy muốn đuổi Nao đi, đúng không ạ?
 あなた 奈緒を追い出したいんでしょう？
 
 147
@@ -742,17 +742,17 @@ Anh chỉ lo cho em thôi.
 
 148
 00:12:34,000 --> 00:12:38,000
-<i>Hơn hết, sao người đàn ông đó và Eri…</i>
+<i>Hơn hết, tại sao gã đó lại dính dáng đến Eri…</i>
 何より なぜ あの男と絵里が…
 
 149
 00:12:38,000 --> 00:12:44,000
-Có lời khai điều dưỡng “thấy em gái anh gặp Haruki Ryosuke
+Có điều dưỡng khai rằng đã thấy em gái cậu gặp Haruki Ryosuke
 ｢妹さんが 病院の屋上で 春木亮介と会っているのを見た｣という
 
 150
 00:12:44,000 --> 00:12:46,000
-trên sân thượng bệnh viện”.
+trên sân thượng bệnh viện.
 看護師の証言がありました。
 
 151
@@ -767,7 +767,7 @@ Houzai nghĩa là gì?
 
 153
 00:12:50,000 --> 00:12:52,000
-Em gái cậu mới 19 đúng không?
+Em gái cậu lúc đó mới 19, đúng không?
 まだ19だったんだろ？ 妹さん。
 
 154
@@ -777,12 +777,12 @@ Nhưng…
 
 155
 00:12:55,000 --> 00:12:57,000
-không nên truy sâu.
+Cậu đừng đào sâu thêm nữa.
 深追いはしないほうがいい。
 
 156
 00:12:59,000 --> 00:13:05,000
-<i>Tại sao Eri phải bị giết…</i>
+<i>Vì sao Eri lại bị giết cơ chứ…</i>
 絵里は なぜ 殺されなければ…
 
 157
@@ -797,17 +797,17 @@ Eri…?
 
 159
 00:13:38,000 --> 00:13:43,000
-<i>Một tuần từ ngày bị thẩm vấn ở đồn cảnh sát…</i>
+<i>Đã một tuần kể từ ngày tôi đến đồn cảnh sát lấy lời khai…</i>
 警察で事情聴取を受けた日から １週間…
 
 160
 00:13:43,000 --> 00:13:47,000
-<i>Càng nghĩ về anh ấy,</i>
+<i>Càng nghĩ về anh trai,</i>
 兄のことを考えれば考えるほど
 
 161
 00:13:47,000 --> 00:13:52,000
-lòng tôi như vỡ vì áy náy với anh ấy.
+lòng tôi càng đau thắt vì cảm thấy có lỗi với anh ấy.
 彼への申し訳なさで 胸が張り裂けそうだった
 
 162
@@ -818,33 +818,33 @@ lòng tôi như vỡ vì áy náy với anh ấy.
 
 163
 00:13:55,000 --> 00:13:59,000
-- Chị nghe một chút được không ạ?
+- Bác sĩ, tôi hỏi một chút được không ạ?
 - Dạ.
 -ちょっと聞いていただけます？ -はい。
 
 164
 00:13:59,000 --> 00:14:03,000
-<i>Dù vậy, tôi nghĩ chỉ công việc là không nghỉ.</i>
+<i>Dù vậy, tôi tự nhủ mình không được nghỉ việc.</i>
 それでも 仕事だけは休むまいと思った
 
 165
 00:14:04,000 --> 00:14:09,000
-<i>Chỉ hỗ trợ họ là chỗ dựa của tôi.</i>
+<i>Chỉ có việc chăm sóc họ mới là chỗ dựa của tôi.</i>
 彼らを支えることだけが 私の支えだった
 
 166
 00:14:10,000 --> 00:14:13,000
-Tin nhanh vụ đưa nhận hối lộ ạ.
+Tin nhanh về vụ đưa và nhận hối lộ.
 贈収賄事件の速報です。
 
 167
 00:14:13,000 --> 00:14:18,000
-Cảnh sát tỉnh Shizuoka truy nã nghi phạm Haruki Ryosuke, chủ tịch Bất động sản Radimar,
+Cảnh sát tỉnh Shizuoka đã phát lệnh truy nã Haruki Ryosuke,
 静岡県警は ラディマール不動産社長 春木亮介容疑者を
 
 168
 00:14:18,000 --> 00:14:21,000
-với nghi ngờ hối lộ ạ.
+Chủ tịch Bất động sản Radimar, vì nghi ngờ đưa hối lộ.
 贈賄容疑で指名手配しました。
 
 169
@@ -859,12 +859,12 @@ Mời vào.
 
 171
 00:14:45,000 --> 00:14:47,000
-Xin phép thầy ạ.
+Em xin phép ạ.
 失礼します。
 
 172
 00:14:54,000 --> 00:14:57,000
-Lệnh bắt anh trai cô hình như đã ban hành nhỉ.
+Hình như lệnh bắt anh trai cô đã được ban hành rồi nhỉ.
 お兄さんに逮捕状が出たようだね。
 
 173
@@ -879,7 +879,7 @@ Dạ.
 
 175
 00:15:03,000 --> 00:15:05,000
-Em cũng có chuyện muốn hỏi thầy Sawabe ạ…
+Em cũng có chuyện muốn hỏi thầy ạ…
 私も 沢辺先生にお聞きしたいことが…。
 
 176
@@ -894,7 +894,7 @@ Mời vào.
 
 178
 00:15:21,000 --> 00:15:25,000
-Mẹ cô nói muốn nói chuyện với cô.
+Mẹ cô nói muốn nói chuyện với cô đấy.
 お母さんが 君と話がしたいそうだ。
 
 179
@@ -904,17 +904,17 @@ Nao,
 
 180
 00:15:44,000 --> 00:15:51,000
-con nhớ làng hồi nhỏ sống cùng ông bà không?
+con còn nhớ ngôi làng hồi nhỏ con sống cùng ông bà không?
 子供の頃 おじいちゃんやおばあちゃんと 一緒に住んでた村のこと 覚えてる？
 
 181
 00:15:54,000 --> 00:15:59,000
-Làng Mihama con sống đến 8 tuổi ấy.
+Cái làng Mihama mà con sống đến năm 8 tuổi ấy.
 あなたが８歳まで住んでいた 御浜村のこと。
 
 182
 00:16:00,000 --> 00:16:03,000
-Tất nhiên con nhớ.
+Tất nhiên là con nhớ ạ.
 もちろん 覚えてるよ。
 
 183
@@ -924,27 +924,27 @@ Mẹ sinh ra và lớn lên ở làng đó,
 
 184
 00:16:14,000 --> 00:16:20,000
-thành điều dưỡng, kết hôn với bố con,
+rồi làm điều dưỡng, kết hôn với bố con,
 看護師になって お父さんと結婚して
 
 185
 00:16:20,000 --> 00:16:23,000
-Ryosuke ra đời.
+sau đó Ryosuke ra đời.
 亮介が生まれた。
 
 186
 00:16:26,000 --> 00:16:31,000
-Vụ việc Ryosuke gây ra khi học lớp 7…
+Còn vụ việc Ryosuke gây ra hồi lớp 7…
 その亮介が 中学１年の時に起こした事件…。
 
 187
 00:16:37,000 --> 00:16:41,000
-<i>Vụ việc đó tôi nhớ rõ.</i>
+<i>Chuyện đó tôi nhớ rất rõ.</i>
 その事件のことは はっきり覚えていた
 
 188
 00:16:42,000 --> 00:16:45,000
-<i>Anh trai đâm người và bị bắt…</i>
+<i>Anh trai đã đâm người rồi bị bắt…</i>
 お兄ちゃんが人を刺して 捕まった…
 
 189
@@ -959,12 +959,12 @@ bác sĩ Sawabe.
 
 191
 00:17:01,000 --> 00:17:05,000
-Bố thật của con.
+Là bố ruột của con đấy.
 あなたの… 本当のお父さん。
 
 192
 00:17:12,000 --> 00:17:16,000
-Hả… đợi một chút.
+Hả… mẹ đợi chút đã.
 えっ… ちょっと待って。
 
 193
@@ -974,77 +974,77 @@ Mẹ nói gì vậy?
 
 194
 00:17:18,000 --> 00:17:25,000
-Vì bố con, mẹ nói chết trước khi con sinh…
+Nhưng mẹ từng nói bố con đã mất trước khi con ra đời mà…
 だって 私のお父さんは 私が生まれる前に死んだって…。
 
 195
 00:17:26,000 --> 00:17:34,000
-Bố Ryosuke chết tai nạn biển trước khi con sinh.
+Bố của Ryosuke mất trong một tai nạn trên biển trước khi con ra đời.
 亮介の父親は あなたが生まれる前に 海の事故で死んだ。
 
 196
 00:17:34,000 --> 00:17:41,000
-Nhưng người đó và bố con là người khác.
+Nhưng ông ấy và bố con là hai người khác nhau.
 でも その人と あなたのお父さんは 別の人。
 
 197
 00:17:47,000 --> 00:17:53,000
-Hồi đó mẹ mới giữa tuổi 20,
+Hồi đó mẹ mới chừng hai mươi lăm,
 その頃 私は まだ20代の半ばで
 
 198
 00:17:53,000 --> 00:17:57,000
-chồng đột nhiên biến mất trước mắt…
+thì chồng đột ngột biến mất ngay trước mắt mẹ…
 夫が 突然 目の前から いなくなってしまって…。
 
 199
 00:17:57,000 --> 00:17:59,000
-Điều đó thật sự
+Thật sự, cảm giác ấy
 それは 本当に
 
 200
 00:17:59,000 --> 00:18:03,000
-hơn là chết, như biến mất vậy…
+không giống như ông ấy đã chết, mà như biến mất vậy…
 死んだっていうより 消えちゃったみたいで…。
 
 201
 00:18:05,000 --> 00:18:11,000
-Dù vậy phải ôm con sống tiếp,
+Dù vậy mẹ vẫn phải một mình nuôi con mà sống tiếp,
 それでも 子供を抱えて生きていかなきゃいけなくて
 
 202
 00:18:11,000 --> 00:18:14,000
-mỗi ngày đều liều mạng.
+ngày nào cũng cố gắng hết sức.
 毎日が必死だった。
 
 203
 00:18:15,000 --> 00:18:22,000
-Lúc đó bác sĩ Sawabe đến phòng khám làm bác sĩ nội trú.
+Đúng lúc đó, bác sĩ Sawabe đến phòng khám với vai trò bác sĩ nội trú.
 そんな時 沢辺先生が 研修医として診療所に来たの。
 
 204
 00:18:22,000 --> 00:18:27,000
-Hẹn nửa năm từ bệnh viện đại học Tokyo…
+Ông ấy từ bệnh viện đại học ở Tokyo đến, dự định chỉ ở nửa năm…
 半年間の約束で 東京の大学病院から…。
 
 205
 00:18:38,000 --> 00:18:43,000
-Hồi đó mẹ và anh ấy đều quá trẻ.
+Hồi đó cả mẹ lẫn anh ấy đều còn quá trẻ.
 あの頃 私も彼も若すぎた。
 
 206
 00:18:44,000 --> 00:18:46,000
-Mẹ
+Có lẽ mẹ đã muốn có
 私は
 
 207
 00:18:46,000 --> 00:18:52,000
-thứ gì lấp nỗi cô đơn không làm sao được vì mất người quan trọng,
+một điều gì đó lấp đầy nỗi cô đơn không sao chịu nổi vì mất đi người quan trọng,
 大切な人を失った どうしようもない寂しさを 埋めてくれる何かが
 
 208
 00:18:52,000 --> 00:18:55,000
-có lẽ mẹ đã muốn.
+mẹ nghĩ vậy.
 欲しかったのかもしれない。
 
 209
@@ -1054,42 +1054,42 @@ Và…
 
 210
 00:18:58,000 --> 00:19:01,000
-mẹ mang thai con.
+Rồi mẹ mang thai con.
 あなたを身ごもった。
 
 211
 00:19:03,000 --> 00:19:07,000
-Nhưng mẹ không nói được điều đó với anh ấy.
+Nhưng mẹ không thể nói chuyện đó với anh ấy.
 でも そのことを彼には言えなかった。
 
 212
 00:19:08,000 --> 00:19:10,000
-Tại sao?
+Tại sao ạ?
 どうして？
 
 213
 00:19:12,000 --> 00:19:17,000
-Anh ấy là bác sĩ giỏi, tương lai được kỳ vọng…
+Anh ấy là một bác sĩ giỏi, tương lai rất hứa hẹn…
 彼は 優秀なドクターで 将来を嘱望されていて…。
 
 214
 00:19:17,000 --> 00:19:22,000
-Mẹ không muốn cướp tương lai của anh ấy.
+Mẹ không muốn tước đi tương lai của anh ấy.
 その彼の未来を奪いたくなかった。
 
 215
 00:19:22,000 --> 00:19:29,000
-Dù nói, mẹ có Ryosuke không thể ở cùng anh ấy, mẹ nghĩ vậy.
+Mẹ nghĩ dù có nói ra, một người đã có Ryosuke như mẹ cũng chẳng thể ở bên anh ấy được.
 言ったところで 亮介のいる私が 彼と一緒になれるわけないと思った。
 
 216
 00:19:31,000 --> 00:19:36,000
-Anh ấy về Tokyo,
+Anh ấy trở về Tokyo,
 彼は東京に戻り
 
 217
 00:19:36,000 --> 00:19:40,000
-con ra đời.
+rồi con ra đời.
 あなたが生まれた。
 
 218
@@ -1099,58 +1099,58 @@ Ryosuke lúc đó mới 5 tuổi,
 
 219
 00:19:45,000 --> 00:19:49,000
-hình như mơ hồ nhận ra có gì kỳ lạ.
+nhưng dường như đã mơ hồ cảm nhận được điều gì đó bất thường.
 なんとなく おかしいって気付いてるみたいだった。
 
 220
 00:19:50,000 --> 00:19:55,000
-Biết rõ chắc từ khi vào tiểu học.
+Chắc từ khi vào tiểu học, nó đã biết rõ rồi.
 はっきりと知ったのは 多分 小学生になってから。
 
 221
 00:19:56,000 --> 00:19:59,000
-Này Ryosuke, mẹ mày ấy…
+Này Ryosuke, mẹ mày ấy mà…
 なあ 亮介 おまえの母さんってさ…。
 
 222
 00:19:59,000 --> 00:20:02,000
-đang cặp với bác sĩ phòng khám đúng không?
+đang cặp kè với bác sĩ ở phòng khám, đúng không?
 診療所の先生と できてるんだろ？
 
 223
 00:20:02,000 --> 00:20:04,000
-- Hả, thật sao!?
+- Hả, thật hả!?
 - Thật sao?
 -えっ マジで!? -マジで？
 
 224
 00:20:04,000 --> 00:20:06,000
-Nao là con ai, mày biết không?
+Thế Nao là con ai, mày biết không?
 奈緒って 誰の子か知ってる？
 
 225
 00:20:08,000 --> 00:20:10,000
-Đứa trẻ đó liều mạng.
+Thằng bé đã cố hết sức mình.
 あの子 必死だった。
 
 226
 00:20:10,000 --> 00:20:12,000
-Theo cách của nó,
+Theo cách riêng của nó,
 あの子なりに
 
 227
 00:20:12,000 --> 00:20:18,000
-nó nghĩ không muốn Nao chưa biết gì nghe chuyện thừa.
+nó không muốn Nao khi ấy còn chưa hiểu chuyện phải nghe những điều không đáng nghe.
 まだ物心つかない奈緒に 余計なことを聞かせたくなかったんだと思う。
 
 228
 00:20:26,000 --> 00:20:31,000
-Nó rất yêu Nao,
+Nó thương Nao lắm,
 奈緒のことを すごくかわいがって
 
 229
 00:20:31,000 --> 00:20:34,000
-coi như báu vật quan trọng.
+coi con bé như báu vật vậy.
 大切な宝物みたいに思ってた。
 
 230
@@ -1160,90 +1160,90 @@ Không thể nào…
 
 231
 00:20:39,000 --> 00:20:43,000
-Con có thể không nhớ,
+Có thể con không nhớ,
 あなたは覚えてないかもしれないけど
 
 232
 00:20:43,000 --> 00:20:46,000
-hai đứa là anh em thân thiết.
+nhưng hồi đó hai đứa thân nhau lắm.
 ２人は 仲のいいきょうだいだった。
 
 233
 00:20:49,000 --> 00:20:57,000
-Năm Ryosuke lên cấp hai, đột nhiên bác sĩ Sawabe gọi điện.
+Năm Ryosuke lên cấp hai, bác sĩ Sawabe bất ngờ gọi điện cho mẹ.
 亮介が中学に上がった年 突然 沢辺先生から電話があったの。
 
 234
 00:21:00,000 --> 00:21:08,000
-Hình như nghe tin đồn Nao từ bác sĩ ở phòng khám hồi đó…
+Hình như anh ấy nghe được tin đồn về Nao từ vị bác sĩ ở phòng khám hồi ấy…
 その頃 診療所にいた先生から 奈緒のうわさを聞いたらしくて…。
 
 235
 00:21:08,000 --> 00:21:10,000
-Tin đồn sao?
+Tin đồn gì vậy mẹ?
 うわさ？
 
 236
 00:21:10,000 --> 00:21:16,000
-Nao có phải con anh ấy không…
+Rằng Nao có thể là con của anh ấy…
 奈緒が彼の子じゃないかって…。
 
 237
 00:21:20,000 --> 00:21:23,000
-Và vụ việc đó xảy ra.
+Rồi chuyện đó xảy ra.
 そして あの事件が起こった。
 
 238
 00:21:42,000 --> 00:21:44,000
-Đến làm gì?
+Đến đây làm gì?
 何しに来た？
 
 239
 00:21:47,000 --> 00:21:49,000
-Với mẹ tôi, anh làm gì?
+Mày đã làm gì mẹ tao?
 母さんに 何を？
 
 240
 00:21:50,000 --> 00:21:54,000
-Ryosuke sao! Thật ra…
+Ryosuke đấy à! Thật ra thì…
 亮介くんか！ 実は…。
 
 241
 00:21:54,000 --> 00:21:57,000
-Về đi! Về ngay đi!
+Cút về đi! Về ngay đi!
 帰れよ！ 今すぐ帰れよ！
 
 242
 00:21:57,000 --> 00:21:59,000
-- Đợi một chút…
-- Về đi!
+- Đợi đã, nghe tôi nói…
+- Cút về!
 -ちょっと待ってくれ…。 -帰れ！
 
 243
 00:21:59,000 --> 00:22:01,000
-Vì mày tự ý làm,
+Tại mày tự ý làm chuyện đó mà
 おまえが勝手なことしたせいで
 
 244
 00:22:01,000 --> 00:22:04,000
-mẹ… Nao…!
+mẹ tao… Nao…!
 母さんは… 奈緒は…！
 
 245
 00:22:04,000 --> 00:22:06,000
-Em gái…!
+Em gái tao…!
 妹は…！
 
 246
 00:22:06,000 --> 00:22:08,000
-- Ryosuke, dừng lại!
-- Vì mày!
+- Ryosuke, dừng lại đi!
+- Tất cả là tại mày!
 -亮介くん やめてくれ！ -おまえのせいで！
 
 247
 00:22:08,000 --> 00:22:10,000
 - Ryosuke…
-- Về ngay đi!
+- Cút về ngay!
 -亮介くん…。 -今すぐ帰れ！
 
 248
@@ -1253,12 +1253,12 @@ Dừng lại!
 
 249
 00:22:44,000 --> 00:22:47,000
-Ryosuke! Con làm gì vậy!?
+Ryosuke! Con đang làm gì vậy!?
 亮介！ 何してるの!?
 
 250
 00:22:47,000 --> 00:22:50,000
-Bác sĩ! Anh ổn không ạ!?
+Bác sĩ! Anh có sao không ạ!?
 先生！ 大丈夫ですか!?
 
 251
@@ -1268,282 +1268,282 @@ Bác sĩ!
 
 252
 00:23:02,066 --> 00:23:06,066
-Thật sự xin lỗi anh ạ.
+Em thật sự xin lỗi anh ạ.
 本当に申し訳ありません。
 
 253
 00:23:06,066 --> 00:23:09,066
-Không…
+Không sao đâu…
 いや…。
 
 254
 00:23:10,066 --> 00:23:16,066
-Em gái Ryosuke nói là…
+Em gái mà Ryosuke vừa nói…
 亮介くんが言ってた 妹っていうのは…。
 
 255
 00:23:19,066 --> 00:23:23,066
-Nó có em gái sao…
+Nó có em gái à…
 彼に妹がいるって…。
 
 256
 00:23:28,066 --> 00:23:30,066
-Đúng vậy.
+Ừ.
 そう。
 
 257
 00:23:33,066 --> 00:23:36,066
-Con anh.
+Là con anh.
 あなたの子。
 
 258
 00:23:44,066 --> 00:23:46,066
-Mấy tuổi?
+Con bé mấy tuổi rồi?
 いくつ？
 
 259
 00:23:46,066 --> 00:23:49,066
-8 tuổi.
+8 tuổi rồi.
 ８歳。
 
 260
 00:23:54,066 --> 00:24:00,066
-Sao… đến giờ không cho tôi biết!?
+Sao em lại… giấu anh đến tận bây giờ!?
 どうして… 今まで教えてくれなかったの!?
 
 261
 00:24:04,066 --> 00:24:10,066
-Khi sinh đứa trẻ đó, em quyết định.
+Khi sinh con bé, em đã quyết định rồi.
 あの子を産んだ時 私 決めたの。
 
 262
 00:24:10,066 --> 00:24:15,066
-Em bằng trách nhiệm của mình nuôi đứa trẻ đó.
+Em sẽ tự chịu trách nhiệm nuôi con bé.
 私は 自分の責任で あの子を育てるって。
 
 263
 00:24:15,066 --> 00:24:18,066
-Nên…
+Vậy nên…
 だから…。
 
 264
 00:24:19,066 --> 00:24:24,066
-Xin quên chuyện chúng em đi ạ.
+Xin anh hãy quên mẹ con em đi.
 私たちのことは もう忘れてください。
 
 265
 00:24:27,066 --> 00:24:34,066
-Dù vậy bác sĩ Sawabe nói muốn hỗ trợ Nao.
+Dù vậy, bác sĩ Sawabe vẫn ngỏ ý muốn hỗ trợ Nao.
 それでも沢辺先生は 奈緒のことを援助したいって言ってくれた。
 
 266
 00:24:34,066 --> 00:24:37,066
-Nhưng mẹ từ chối.
+Nhưng mẹ đã từ chối.
 でも 断った。
 
 267
 00:24:37,066 --> 00:24:39,066
-Tại sao…
+Sao mẹ lại từ chối vậy ạ?
 どうして…。
 
 268
 00:24:39,066 --> 00:24:48,066
-Lúc đó anh ấy đã kết hôn, hình như cũng có con.
+Khi ấy anh ấy đã có vợ, hình như cũng đã có con rồi.
 その時 彼は もう 結婚していたし お子さんもいるみたいだった。
 
 269
 00:24:52,066 --> 00:24:58,066
-Sau vụ việc, chuyển đến Shiomisaki,
+Sau chuyện đó, từ khi chuyển đến Shiomisaki,
 事件の後 汐見崎に引っ越してから
 
 270
 00:24:58,066 --> 00:25:02,066
-Ryosuke ngày càng hư hỏng.
+Ryosuke càng ngày càng nổi loạn.
 亮介は どんどん荒れていった。
 
 271
 00:25:02,066 --> 00:25:04,066
-Ngay lúc đó Nao
+Ngay cả lúc ấy, Nao vẫn
 そんな時でも 奈緒は
 
 272
 00:25:04,066 --> 00:25:10,066
-nghiêm túc, tử tế, hoàn toàn không tốn công.
+là đứa con ngoan, chẳng khiến mẹ phải bận tâm chút nào.
 真面目で ちゃんとした子で 全然 手がかからなかった。
 
 273
 00:25:13,066 --> 00:25:16,066
-Không phải không tốn công đâu.
+Đâu phải con chẳng làm mẹ lo đâu.
 手がかからなかったわけじゃないよ。
 
 274
 00:25:17,066 --> 00:25:23,066
-Vì anh trai chỉ làm mẹ lo,
+Tại anh cứ làm mẹ lo hoài,
 お兄ちゃんが 心配ばっかりかけるから
 
 275
 00:25:23,066 --> 00:25:27,066
-con nghĩ ít nhất con phải tử tế,
+nên con nghĩ ít ra mình cũng phải ngoan ngoãn,
 私ぐらい ちゃんとしてないと
 
 276
 00:25:27,066 --> 00:25:35,066
-không thì mẹ tội nghiệp.
+không thì tội mẹ lắm.
 お母さんが かわいそうって 思っただけ。
 
 277
 00:25:35,066 --> 00:25:37,066
-Chỉ vậy thôi.
+Chỉ có vậy thôi.
 それだけ。
 
 278
 00:25:45,066 --> 00:25:52,066
-Khi Nao nói muốn vào khoa y, mẹ thật sự ngạc nhiên.
+Khi Nao nói muốn thi vào khoa Y, mẹ ngạc nhiên lắm.
 奈緒が医学部に行きたいって言い出した時 本当に驚いた。
 
 279
 00:25:54,066 --> 00:26:01,066
-Mẹ nghĩ con biết bố thật của con là bác sĩ chăng.
+Mẹ cứ nghĩ, hay là con đã biết bố ruột mình là bác sĩ rồi.
 あなたの本当のお父さんが医者だってことを 知ってるのかと。
 
 280
 00:26:04,066 --> 00:26:06,066
-Vậy mà mẹ
+Vậy mà mẹ lại lấy
 それなのに 私は
 
 281
 00:26:06,066 --> 00:26:11,066
-Nao liều mạng thi đại học,
+tiền nhập học trường Y mà Nao vất vả thi đỗ
 奈緒が必死で大学受験して
 
 282
 00:26:11,066 --> 00:26:17,066
-tiền nhập học đại học y đỗ, đưa Ryosuke…
+đưa hết cho Ryosuke…
 受かった医大の入学金を 亮介に…。
 
 283
 00:26:18,066 --> 00:26:20,066
-Số tiền này…!
+Tiền này là sao…!?
 このお金は…！
 
 284
 00:26:23,066 --> 00:26:25,066
-Mang đi đi!
+Cầm lấy đi!
 持っていきなさい！
 
 285
 00:26:25,066 --> 00:26:28,066
-Nhanh! Nhanh!
+Nhanh lên! Nhanh lên!
 早く！ 早く！
 
 286
 00:26:42,066 --> 00:26:49,066
-Mẹ đã đặt gánh nặng lên Nao mãi nhỉ.
+Mẹ đã bắt con gánh vác quá nhiều, đúng không.
 私は 奈緒に 負担をかけ続けてきたよね。
 
 287
 00:26:54,066 --> 00:26:56,066
-Dựa vào con.
+Mẹ cứ dựa dẫm vào con mãi.
 あなたに甘えて。
 
 288
 00:27:10,066 --> 00:27:12,066
-Đúng vậy.
+Đúng thế đấy.
 そうだよ。
 
 289
 00:27:13,066 --> 00:27:15,066
-Tệ thật.
+Mẹ quá đáng lắm.
 ひどいよ。
 
 290
 00:27:17,066 --> 00:27:21,066
-Con đã chịu đựng đến giờ bao nhiêu.
+Mẹ có biết con đã phải nhẫn nhịn đến mức nào không.
 どれだけ 私 今まで我慢してきたか。
 
 291
 00:27:25,066 --> 00:27:28,066
-Đúng nhỉ.
+Ừ, mẹ biết chứ.
 そうだね。
 
 292
 00:27:28,066 --> 00:27:30,066
-Xin lỗi con, Nao.
+Mẹ xin lỗi con, Nao.
 ごめんね 奈緒。
 
 293
 00:27:33,066 --> 00:27:40,066
-Đến giờ không nói được, thật sự xin lỗi con…
+Mãi đến giờ mới nói ra được, mẹ thật sự xin lỗi con…
 今まで言えなくて 本当に ごめんなさい…。
 
 294
 00:27:41,066 --> 00:27:44,066
-Làm con đau khổ nhiều…
+Đã để con phải chịu bao nhiêu đau khổ…
 たくさんつらい思いをさせて…。
 
 295
 00:27:50,066 --> 00:27:53,066
-Nhưng nhé, Nao…
+Nhưng này Nao…
 でもね 奈緒…。
 
 296
 00:27:54,066 --> 00:27:59,066
-Con không thua bất kỳ nghịch cảnh nào, đến được đây,
+Con đã không chịu thua bất kỳ nghịch cảnh nào để đi đến ngày hôm nay,
 あなたが どんな逆境にも負けないで ここまで来たこと
 
 297
 00:27:59,066 --> 00:28:03,066
-giờ vẫn liều mạng đứng vững,
+đến giờ vẫn đang gồng mình đứng vững,
 今も必死で立っていること
 
 298
 00:28:03,066 --> 00:28:06,066
-mẹ tự hào.
+mẹ thật sự tự hào về con.
 私は誇りに思ってる。
 
 299
 00:28:12,066 --> 00:28:14,066
-Mẹ…
+Mẹ ơi…
 お母さん…。
 
 300
 00:28:23,066 --> 00:28:28,066
-Mẹ hiểu cảm giác không tha Ryosuke.
+Mẹ hiểu con không thể tha thứ cho Ryosuke.
 亮介のことを許せない気持ちは分かる。
 
 301
 00:28:28,066 --> 00:28:34,066
-Nhưng người làm đứa trẻ đó thành vậy là mẹ.
+Nhưng người khiến thằng bé ra nông nỗi này là mẹ.
 でも あの子をあんなふうにしたのは 私。
 
 302
 00:28:35,066 --> 00:28:38,066
-Là mẹ nên…
+Là lỗi của mẹ nên…
 私だから…。
 
 303
 00:28:38,066 --> 00:28:40,066
-Chỉ điều đó hãy hiểu cho nó.
+Chỉ riêng điều đó, con hãy hiểu cho anh con.
 それだけは分かってあげて。
 
 304
 00:29:09,066 --> 00:29:12,066
-Cuối cùng nói được rồi.
+Cuối cùng cũng nói ra được rồi.
 やっと話せた。
 
 305
 00:29:13,066 --> 00:29:16,066
-Cô ấy nói sao?
+Nao nói sao?
 彼女は なんて？
 
 306
 00:29:16,066 --> 00:29:19,066
-Chắc vẫn bối rối.
+Chắc con bé vẫn còn bối rối lắm.
 まだ戸惑ってると思う。
 
 307
 00:29:21,066 --> 00:29:24,066
-Đương nhiên nhỉ.
+Cũng phải thôi.
 当たり前よね。
 
 308
@@ -1553,97 +1553,97 @@ Bác sĩ Sawabe.
 
 309
 00:29:31,066 --> 00:29:34,066
-Nao thẳng thắn như vậy,
+Nao thẳng thắn như anh thấy đấy,
 奈緒は あのとおり 真っすぐで
 
 310
 00:29:34,066 --> 00:29:38,066
-cố gắng đến mức cố quá,
+luôn cố gắng đến mức quá sức mình,
 頑張りすぎるくらい 頑張ってしまう
 
 311
 00:29:38,066 --> 00:29:41,066
-là đứa trẻ như vậy ạ.
+con bé là đứa như vậy ạ.
 そういう子なんです。
 
 312
 00:29:45,066 --> 00:29:50,066
-Xin anh
+Mong anh từ nay
 どうぞ 奈緒のこと
 
 313
 00:29:50,066 --> 00:29:53,066
-giúp đỡ Nao ạ.
+để mắt giúp đỡ Nao ạ.
 よろしくお願いします。
 
 314
 00:29:57,066 --> 00:30:01,066
-Đó là với tư cách bác sĩ sao?
+Em nhờ anh với tư cách bác sĩ sao?
 それは 医者として？
 
 315
 00:30:03,066 --> 00:30:07,066
-Hay với tư cách bố,
+Hay là với tư cách một người cha,
 それとも 父親として
 
 316
 00:30:07,066 --> 00:30:10,066
-tôi nghĩ vậy được chăng.
+anh được phép nghĩ như vậy không?
 そう思ってもいいのかな。
 
 317
 00:30:40,066 --> 00:30:42,066
-Đột nhiên xin lỗi.
+Xin lỗi vì đột ngột thế này.
 突然ごめん。
 
 318
 00:30:43,066 --> 00:30:46,066
-Tôi có chuyện muốn hỏi.
+Tôi có việc muốn hỏi.
 聞きたいことあるんだけど。
 
 319
 00:31:05,066 --> 00:31:10,066
-Truy nã nghi phạm Haruki Ryosuke với nghi ngờ hối lộ ạ.
+Đã phát lệnh truy nã nghi phạm Haruki Ryosuke vì nghi ngờ đưa hối lộ.
 春木亮介容疑者を 贈賄容疑で指名手配しました。
 
 320
 00:31:10,066 --> 00:31:12,066
-Có lẽ kèm theo đó,
+Có lẽ cùng với đó,
 恐らく それに伴い
 
 321
 00:31:12,066 --> 00:31:15,066
-về hỏa hoạn và cái chết đáng ngờ của Eri cũng…
+cả vụ cháy và cái chết đáng ngờ của cô Eri cũng sẽ…
 火事と 絵里さんの不審死についても…。
 
 322
 00:31:15,066 --> 00:31:18,066
-Người làm đứa trẻ đó thành vậy là mẹ.
+Người khiến thằng bé ra nông nỗi này là mẹ.
 あの子をあんなふうにしたのは 私。
 
 323
 00:31:18,066 --> 00:31:20,066
-Chỉ điều đó hãy hiểu cho nó.
+Chỉ riêng điều đó, con hãy hiểu cho anh con.
 それだけは分かってあげて。
 
 324
 00:31:25,066 --> 00:31:31,066
-Tôi nghe từ mẹ. Chuyện bố thật của tôi.
+Em nghe mẹ kể rồi. Chuyện bố ruột của em.
 お母さんから聞いた。 私の本当のお父さんのこと。
 
 325
 00:31:36,066 --> 00:31:39,066
-Chuyện anh trai đến giờ nữa.
+Cả chuyện của anh từ trước đến nay nữa.
 お兄ちゃんの今までのことも。
 
 326
 00:31:42,066 --> 00:31:44,066
-Tôi muốn nói chuyện với anh trai.
+Em muốn nói chuyện với anh.
 お兄ちゃんと話がしたい。
 
 327
 00:31:44,066 --> 00:31:47,066
-Xin liên lạc. Nao.
+Anh liên lạc với em nhé. Nao.
 連絡ください。 奈緒。
 
 328
@@ -1653,13 +1653,13 @@ Dạ.
 
 329
 00:32:01,000 --> 00:32:05,000
-- Anh giữ cho em sao.
-- Đương nhiên rồi.
+- Anh vẫn giữ nó cho em à.
+- Dĩ nhiên rồi.
 -取っておいてくれたんだ。 -当たり前じゃん。
 
 330
 00:32:15,000 --> 00:32:18,000
-Sao vậy? Đột nhiên điện thoại.
+Sao thế anh? Tự nhiên lại cầm điện thoại vậy?
 どうしたの？ 急に携帯なんて。
 
 331
@@ -1669,72 +1669,72 @@ Sao vậy? Đột nhiên điện thoại.
 
 332
 00:32:25,000 --> 00:32:31,000
-Này, chuyện Eri rốt cuộc thế nào rồi?
+Này, rốt cuộc chuyện của Eri thế nào rồi?
 ねえ 絵里ちゃんのことって 結局 どうなったの？
 
 333
 00:32:32,000 --> 00:32:37,000
-Em xem tin anh trai bác sĩ Nao bị truy nã đấy.
+Em thấy tin anh trai của bác sĩ Nao đang bị truy nã.
 奈緒先生のお兄さん 指名手配されてるってニュース 見たよ。
 
 334
 00:32:41,000 --> 00:32:44,000
-Bác sĩ Nao thế nào rồi?
+Bác sĩ Nao dạo này thế nào rồi?
 奈緒先生は どうしてるの？
 
 335
 00:32:45,000 --> 00:32:48,000
-Chuyện Eri không phải bác sĩ Nao…
+Chuyện của Eri không phải do bác sĩ Nao…
 絵里ちゃんのことは 奈緒先生じゃ…。
 
 336
 00:32:48,000 --> 00:32:52,000
-Tôi không biết.
+Anh cũng không biết.
 俺には 分からない。
 
 337
 00:32:54,000 --> 00:32:59,000
-Nhưng tôi muốn biết sự thật.
+Nhưng anh muốn biết sự thật.
 でも 本当のことが知りたい。
 
 338
 00:33:03,000 --> 00:33:09,000
-Không vậy thì không kết thúc được gì.
+Không làm vậy thì chẳng có gì kết thúc được cả.
 そうしないと 何も終われないから。
 
 339
 00:33:13,000 --> 00:33:18,000
-Rika, cảm ơn em nhé.
+Rika, cảm ơn em
 梨花 ありがとうな。
 
 340
 00:33:18,000 --> 00:33:22,000
-Đã yêu thương Eri.
+vì đã luôn thương Eri,
 絵里をかわいがってくれて。
 
 341
 00:33:22,000 --> 00:33:26,000
-Giờ vẫn nghĩ cho em ấy.
+đến giờ vẫn nghĩ cho con bé.
 今でも 思ってくれて。
 
 342
 00:33:26,000 --> 00:33:31,000
-Luôn chỉ nhờ vả, xin lỗi em.
+Lúc nào anh cũng chỉ nhờ vả em, xin lỗi nhé.
 いつも頼み事ばっかで ごめん。
 
 343
 00:33:36,000 --> 00:33:39,000
-Thật đấy.
+Ừ, đúng thế thật.
 本当だよ。
 
 344
 00:33:39,000 --> 00:33:41,000
-Shuji ngốc…
+Shuji đồ ngốc…
 馬鹿修司…。
 
 345
 00:33:47,000 --> 00:33:52,000
-Sớm làm gì cho Eri đi.
+Anh mau giải quyết chuyện của Eri cho con bé đi.
 早くどうにかしてあげなよ。 絵里ちゃんのこと。
 
 346
@@ -1744,79 +1744,80 @@ Sớm làm gì cho Eri đi.
 
 347
 00:34:02,000 --> 00:34:05,000
-Vẫn chưa tìm thấy sao! Haruki ấy.
+Vẫn chưa tìm thấy Haruki sao?!
 まだ見つからないのか！ 春木は。
 
 348
 00:34:05,000 --> 00:34:07,000
-Phía cảnh sát tỉnh cũng hình như đang vất vả ạ.
+Bên cảnh sát tỉnh hình như cũng đang đau đầu ạ.
 県警のほうでも 手を焼いているようで。
 
 349
 00:34:07,000 --> 00:34:10,000
-Thượng Hải sao? Chẳng phải đã trốn từ lâu sao?
+Còn Thượng Hải thì sao? Chẳng phải hắn đã cao chạy xa bay từ lâu rồi à?
 上海は？ とっくに高飛びしてんじゃないのか？
 
 350
 00:34:10,000 --> 00:34:13,000
-Chuyện là trụ sở Trung Quốc nói không biết ạ.
+Nhưng trụ sở chính ở Trung Quốc cứ bảo không biết gì ạ.
 それが 中国本社は知らぬ存ぜぬで。
 
 351
 00:34:13,000 --> 00:34:16,000
-Cắt đuôi thằn lằn chăng ạ?
+Kiểu cắt đuôi thằn lằn để thoát thân phải không ạ?
 トカゲの尻尾切りじゃないんですか？
 
 352
 00:34:18,000 --> 00:34:22,000
-Haruki Ryosuke vốn là người được trụ sở Trung Quốc thuê kiểu làm thêm ạ.
+Vốn dĩ Haruki Ryosuke chỉ được trụ sở chính ở Trung Quốc thuê như nhân viên làm thêm thôi ạ.
 春木亮介は 元々バイトのような形で 中国本社に雇われた人間です。
 
 353
 00:34:22,000 --> 00:34:26,000
-Rồi tình cờ phát triển khu nghỉ dưỡng Shiomisaki thuận lợi,
+Rồi tình cờ dự án khu nghỉ dưỡng Shiomisaki lại thành công,
 それが たまたま 汐見崎のリゾート開発がうまくいったんで
 
 354
 00:34:26,000 --> 00:34:29,000
-được giao pháp nhân Nhật Bản ạ.
+nên hắn được giao phụ trách pháp nhân ở Nhật ạ.
 日本法人を任せられた。
 
 355
 00:34:29,000 --> 00:34:33,000
-Tức là vật tế người sao.
+Nói trắng ra là vật tế thần à.
 つまりは 人身御供ってことか。
 
 356
 00:34:33,000 --> 00:34:35,000
-Tiền và địa vị đều là giả tạo ạ.
+Tiền bạc lẫn địa vị đều chỉ là vẻ bề ngoài thôi ạ.
 金もステータスも見せかけですよ。
 
 357
 00:34:35,000 --> 00:34:40,000
-Vậy mà ra vẻ chủ tịch, tự mãn. Kết quả là thế này.
+Vậy mà cứ ra vẻ chủ tịch, vênh váo. Rồi kết quả thành ra thế này.
 それを 社長面して いい気になって。 その結果が これだ。
 
 358
 00:34:42,000 --> 00:34:46,000
-Còn lại chỉ em gái nhỉ.
+Giờ chỉ còn cô em gái thôi nhỉ.
 あとは 妹だけだな。
 
 359
 00:34:47,000 --> 00:34:52,000
-Ghi vào hồ sơ hẹn hướng dẫn dinh dưỡng và siêu âm bụng giúp tôi nhé.
+Ghi vào hồ sơ bệnh án lịch hẹn tư vấn dinh dưỡng, với cả siêu âm bụng nữa giúp tôi nhé.
 カルテに栄養指導の予約と あと 腹部のエコーも入れておいてください。
 
 360
 00:34:52,000 --> 00:34:54,000
-- Tôi hiểu rồi ạ.
-- Hội chẩn chiều cũng mong giúp đỡ ạ.
+- Dạ, em hiểu rồi ạ.
+- Hội chẩn chiều nay cũng
 -分かりました。 -午後のカンファレンスも
 
 361
 00:34:54,000 --> 00:34:56,000
-Xin nhờ ạ.
-よろしくお願いします。 お願いします。
+- mong mọi người giúp đỡ nhé.
+- Dạ, xin nhờ ạ.
+-よろしくお願いします。 -お願いします。
 
 362
 00:35:07,000 --> 00:35:09,000
@@ -1830,37 +1831,37 @@ A lô?
 
 364
 00:35:13,000 --> 00:35:18,000
-Anh? Anh đúng không?
+Anh à? Là anh đúng không?
 お兄ちゃん？ お兄ちゃんなんでしょ？
 
 365
 00:35:21,000 --> 00:35:24,000
-Anh ở đâu vậy?
+Anh đang ở đâu vậy?
 どこにいるの？
 
 366
 00:36:47,132 --> 00:36:51,132
-Không thể nào, lúc thế này gọi điện.
+Không thể tin nổi. Lúc này mà em còn gọi điện à.
 あり得ないだろ こんな時に電話してくるなんて。
 
 367
 00:36:53,132 --> 00:36:57,132
-Đừng quay lại. Cứ nhìn phía trước.
+Đừng quay lại. Cứ nhìn thẳng phía trước.
 振り向くな。 そのまま 前 見てろ。
 
 368
 00:37:07,132 --> 00:37:10,132
-Gì vậy? Chuyện ấy.
+Thế chuyện em muốn nói là gì?
 なんだよ？ 話って。
 
 369
 00:37:13,132 --> 00:37:16,132
-Em nghe từ mẹ rồi.
+Em nghe mẹ kể rồi.
 聞いたよ お母さんから。
 
 370
 00:37:21,132 --> 00:37:24,132
-Chuyện bố thật của em.
+Chuyện về bố ruột của em.
 私の本当のお父さんのこと。
 
 371
@@ -1870,82 +1871,82 @@ Vậy à.
 
 372
 00:37:33,132 --> 00:37:36,132
-Chuyện vết thương đó của bác sĩ Sawabe nữa.
+Cả chuyện vết thương của bác sĩ Sawabe nữa.
 沢辺先生の あの傷のことも。
 
 373
 00:37:40,132 --> 00:37:43,132
-Nhưng mẹ nói.
+Nhưng mẹ bảo rằng
 でも お母さん 言ってた。
 
 374
 00:37:44,132 --> 00:37:51,132
-Anh gây vụ việc đó là lỗi của mẹ.
+anh gây ra chuyện như thế là do lỗi của mẹ.
 お兄ちゃんが あんな事件を起こしたのは 自分のせいだって。
 
 375
 00:37:54,132 --> 00:37:58,132
-Từ đó cuộc đời anh thay đổi.
+Từ đó cuộc đời anh thay đổi hẳn rồi.
 あれから お兄ちゃんの人生は 変わってしまったって。
 
 376
 00:38:01,132 --> 00:38:05,132
-Người thay đổi là mẹ.
+Chính mẹ đã làm cuộc đời anh thay đổi.
 変えたのは 自分だって。
 
 377
 00:38:09,132 --> 00:38:12,132
-Em gọi anh ra để nói chuyện đó sao.
+Em gọi anh ra đây chỉ để nói mấy chuyện đó thôi à?
 そんなこと言うために 呼び出したのか。
 
 378
 00:38:13,132 --> 00:38:15,132
-Không chỉ vậy.
+Không chỉ có vậy đâu.
 それだけじゃない。
 
 379
 00:38:17,132 --> 00:38:20,132
-Chuyện Sonoda Eri.
+Còn chuyện của Sonoda Eri.
 園田絵里さんのこと。
 
 380
 00:38:25,132 --> 00:38:27,132
-Cho em biết đi.
+Anh nói cho em biết đi.
 教えて。
 
 381
 00:38:28,132 --> 00:38:30,132
-Hỏa hoạn đó cũng…
+Vụ hỏa hoạn đó…
 あの火事も…。
 
 382
 00:38:33,132 --> 00:38:35,132
-chuyện Eri cũng…
+chuyện của Eri nữa…
 絵里さんのことも…。
 
 383
 00:38:39,132 --> 00:38:41,132
-là anh sao?
+đều là do anh sao?
 お兄ちゃんなの？
 
 384
 00:38:47,132 --> 00:38:49,132
-Nếu vậy em…
+Nếu đúng vậy thì em…
 だとしたら 私…。
 
 385
 00:38:52,132 --> 00:38:55,132
-Phòng điều tra 2 cảnh sát tỉnh Shizuoka ạ.
+Chúng tôi là Phòng Điều tra số 2, Cảnh sát tỉnh Shizuoka.
 静岡県警 捜査第二課です。
 
 386
 00:38:55,132 --> 00:38:57,132
-Anh Haruki Ryosuke đúng không ạ?
+Anh là Haruki Ryosuke, đúng không?
 春木亮介さんですね？
 
 387
 00:38:57,132 --> 00:39:02,132
-Lệnh bắt với nghi ngờ hối lộ nghị viên tỉnh Tsuchiya đã ban hành ạ.
+Đã có lệnh bắt giữ anh vì bị nghi hối lộ nghị viên tỉnh Tsuchiya.
 土屋県議会議員に対する贈賄の容疑で 逮捕状が出ています。
 
 388
@@ -1955,7 +1956,7 @@ Lệnh bắt với nghi ngờ hối lộ nghị viên tỉnh Tsuchiya đã ban h
 
 389
 00:39:04,132 --> 00:39:06,132
-Chúng tôi bắt anh ạ.
+Chúng tôi bắt giữ anh ngay bây giờ.
 逮捕します。
 
 390
@@ -1965,7 +1966,7 @@ Nao?
 
 391
 00:40:34,132 --> 00:40:37,132
-Anh bị bắt rồi.
+Anh ấy bị bắt rồi mẹ ạ.
 お兄ちゃん 捕まったよ。
 
 392
@@ -1975,12 +1976,12 @@ Vậy à.
 
 393
 00:40:43,132 --> 00:40:46,132
-Mẹ với tư cách người mẹ
+Là một người mẹ, mẹ nghĩ
 私は 母親として
 
 394
 00:40:46,132 --> 00:40:51,132
-nghĩ phải chịu bất kỳ trách nhiệm nào.
+mình phải chịu mọi trách nhiệm.
 どんな責任も負わなければならないと 思ってる。
 
 395
@@ -1990,47 +1991,47 @@ Nhưng hơn hết,
 
 396
 00:40:54,132 --> 00:40:59,132
-chính đứa trẻ đó phải chuộc tội của mình.
+chính anh con phải tự chuộc lấy tội lỗi của mình.
 あの子自身が 自分の罪を償わなければ。
 
 397
 00:41:01,132 --> 00:41:05,132
-Con cũng nghĩ vậy là tốt.
+Con cũng nghĩ như vậy là tốt rồi ạ.
 私も これで良かったと思ってる。
 
 398
 00:41:07,132 --> 00:41:09,132
-Đúng nhỉ.
+Vậy nhỉ.
 そうね。
 
 399
 00:41:11,132 --> 00:41:14,132
-Đúng vậy nhỉ.
+Ừ, đúng vậy nhỉ.
 そうよね。
 
 400
 00:41:25,132 --> 00:41:30,132
-Hôm nay 5 giờ 13 phút chiều, tại sảnh Sân bay quốc tế mới Tokyo,
+Hôm nay lúc 5 giờ 13 phút chiều, tại sảnh Sân bay quốc tế mới Tokyo,
 本日 午後５時13分 東京国際新空港ロビーにて
 
 401
 00:41:30,132 --> 00:41:33,132
-hình như đã bắt Haruki Ryosuke.
+nghe nói họ đã bắt được Haruki Ryosuke.
 春木亮介を逮捕したそうだ。
 
 402
 00:41:33,132 --> 00:41:37,132
-Được rồi! Lần này phanh phui toàn bộ phóng hỏa một phát!
+Được rồi! Lần này phải phanh phui toàn bộ vụ phóng hỏa một thể!
 よーし！ これで一気に放火の全貌を暴くぞ！
 
 403
 00:41:37,132 --> 00:41:39,132
-Về cái chết đáng ngờ của Eri cũng ạ.
+Cả về cái chết đáng ngờ của Eri nữa ạ.
 絵里さんの不審死についても。
 
 404
 00:41:39,132 --> 00:41:41,132
-Ừ! Được rồi!
+Ừ! Tốt lắm!
 おう！ よし！
 
 405
@@ -2041,12 +2042,12 @@ Về cái chết đáng ngờ của Eri cũng ạ.
 
 406
 00:41:43,132 --> 00:41:45,132
-Cuối cùng bắt Haruki Ryosuke rồi!
+Cuối cùng cũng tóm được Haruki Ryosuke rồi!
 やっと 春木亮介 パクったぞ！
 
 407
 00:41:45,132 --> 00:41:49,132
-Chuyện là cuối cùng tìm thấy nhân viên phụ trách an ninh Bệnh viện thành phố, nhưng…
+Có điều, cuối cùng cũng tìm được nhân viên phụ trách an ninh ở Bệnh viện Thành phố, nhưng…
 それが ようやく 市民病院の 警備担当職員が見つかったんですが…。
 
 408
@@ -2056,60 +2057,60 @@ Sao vậy?
 
 409
 00:41:51,132 --> 00:41:54,132
-Bảo vệ nhận chỉ thị từ một người,
+Người bảo vệ nói anh ta nhận chỉ thị từ một người,
 警備員は ある者から指示を受け
 
 410
 00:41:54,132 --> 00:41:57,132
-đã xóa hình ảnh camera an ninh ạ.
+rồi xóa đoạn ghi hình camera an ninh ạ.
 防犯カメラ映像を消去したと。
 
 411
 00:41:57,132 --> 00:41:59,132
-Một người sao? Ai vậy?
+Một người nào đó? Ai?
 ある者？ 誰だ？
 
 412
 00:42:28,132 --> 00:42:32,132
-Bác sĩ Sakaki.
+Bác sĩ Sakaki ạ.
 榊先生。
 
 413
 00:42:32,132 --> 00:42:34,132
-Lâu rồi không gặp ạ.
+Đã lâu không gặp.
 ご無沙汰しています。
 
 414
 00:42:40,132 --> 00:42:44,132
-Người quay video này là anh sao ạ?
+Người quay đoạn video này là cậu sao?
 この動画を撮ったのは あなたですか？
 
 415
 00:42:44,132 --> 00:42:48,132
-Nên em định nhờ thử.
+Nên em định thử nhờ
 だからね 頼んでみようかな。
 
 416
 00:42:48,132 --> 00:42:50,132
-Phù thủy.
+phù thủy xem sao.
 魔法使いに。
 
 417
 00:42:53,132 --> 00:42:59,132
-Người giúp em thanh thản chỉ có bác sĩ Nao.
+Chỉ bác sĩ Nao mới giúp em thanh thản được thôi.
 私を楽にしてくれるのは 奈緒先生しかいない。
 
 418
 00:42:59,132 --> 00:43:01,132
-Bác sĩ không từ chối được đâu.
+Bác sĩ ấy sẽ không từ chối được đâu.
 先生は 断れないよ。
 
 419
 00:43:01,132 --> 00:43:04,132
-Vì em có điểm yếu của chị ấy.
+Vì em nắm được điểm yếu của chị ấy mà.
 だって 私に弱みがあるから。
 
 420
 00:43:05,132 --> 00:43:09,132
-Bác sĩ Sakaki, là anh đúng không ạ.
+Bác sĩ Sakaki, chính là cậu đúng không?
 榊先生 あなたですよね。
