@@ -1,6 +1,6 @@
 1
 00:00:04,000 --> 00:00:06,000
-Nửa đêm bỗng có cuộc gọi…
+Đêm đó, bỗng có một cuộc gọi…
 
 2
 00:00:06,000 --> 00:00:08,000
@@ -9,52 +9,59 @@ Nửa đêm bỗng có cuộc gọi…
 
 3
 00:00:08,000 --> 00:00:10,000
-Khoan đã. Em có chuyện muốn hỏi anh.
+Đợi đã. Anh có chuyện muốn hỏi.
 
 4
 00:00:10,000 --> 00:00:12,000
-Ba năm trước, sao anh lại gọi điện cho em chứ?
+Ba năm trước,
+sao thầy lại gọi điện cho em?
 
 5
 00:00:12,000 --> 00:00:15,000
-Đó là đêm bệnh nhân của em, Sonoda Eri, qua đời.
+Đó là đêm bệnh nhân của em,
+Sonoda Eri, qua đời.
 
 6
 00:00:15,000 --> 00:00:18,000
-À… thầy với anh trai em…
+Thưa thầy… thầy và anh trai em…
 
 7
 00:00:18,000 --> 00:00:20,000
-Có những chuyện quên đi thì hơn đấy.
+Có những chuyện tốt nhất nên quên đi.
 
 8
 00:00:20,000 --> 00:00:23,000
 - Chuyện đó…?
-- Tất nhiên là tôi chưa nói.
+- Tất nhiên tôi chưa nói.
 
 9
 00:00:23,000 --> 00:00:27,000
-Nếu Eri thật sự bị giết…
+Nếu Eri thật sự
+đã bị giết…
 
 10
 00:00:27,000 --> 00:00:30,000
-tôi nhất định sẽ tìm cho ra. Cũng vì cô nữa…
+Anh nhất định sẽ tìm ra sự thật.
+Vì cả em nữa…
 
 11
 00:00:30,000 --> 00:00:33,000
-Hình ảnh bị xóa đã khôi phục được một phần rồi ạ.
+Video đã bị xóa, dù chỉ một phần,
+chúng tôi đã khôi phục thành công.
 
 12
 00:00:33,000 --> 00:00:36,000
-Vụ cháy đó có thể không đơn thuần là hỏa hoạn.
+Vụ cháy đó có khả năng
+không chỉ là một vụ cháy bình thường.
 
 13
 00:00:36,000 --> 00:00:38,000
-À… anh trai tôi đâu rồi ạ?
+Anh trai tôi sao rồi ạ?
 
 14
 00:00:38,000 --> 00:00:42,000
-Từ sáng nay tôi không liên lạc được ạ… Cô có biết gì không ạ?
+- Từ sáng nay tôi không liên lạc được với anh ấy…
+- Cô có biết gì không ạ?
 
 15
 00:00:42,000 --> 00:00:44,000
@@ -62,1635 +69,1774 @@ Từ sáng nay tôi không liên lạc được ạ… Cô có biết gì không
 
 16
 00:00:44,000 --> 00:00:46,000
-Chị ơi! Tiền mặt với bản thỏa thuận đều mất rồi ạ.
+Kou-san!
+Tiền mặt và bản thỏa thuận đều biến mất rồi.
 
 17
+00:00:46,000 --> 00:00:48,000
+Hả…?
+
+18
 00:00:48,000 --> 00:00:50,000
 Nao…?
 
-18
+19
 00:00:50,300 --> 00:00:58,300
 Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
 
-19
-00:01:01,000 --> 00:01:03,000
-Nao, sao con…?
-
 20
-00:01:03,000 --> 00:01:05,000
-Mẹ mới…
+00:01:01,000 --> 00:01:03,000
+Nao, sao con lại…?
 
 21
+00:01:03,000 --> 00:01:05,000
+Mẹ mới là người…
+
+22
 00:01:08,000 --> 00:01:12,000
 Mẹ, con vừa nhận được tin,
 
-22
-00:01:12,000 --> 00:01:18,000
-anh trai… có mặt trong camera an ninh Bệnh viện thành phố…
-
 23
-00:01:21,000 --> 00:01:24,000
-Nao, bình tĩnh nghe tôi nói.
+00:01:12,000 --> 00:01:18,000
+anh hai…
+bị camera an ninh của bệnh viện thành phố quay lại…
 
 24
-00:01:25,000 --> 00:01:28,000
-Tôi đang ở đồn cảnh sát…
+00:01:21,000 --> 00:01:24,000
+Nao, bình tĩnh nghe anh nói.
 
 25
-00:01:28,000 --> 00:01:32,000
-Họ cho tôi xem hình ảnh camera an ninh đêm Eri qua đời.
+00:01:25,000 --> 00:01:28,000
+Anh đang ở đồn cảnh sát…
 
 26
-00:01:33,000 --> 00:01:37,000
-Anh trai cô… có mặt trong camera.
+00:01:28,000 --> 00:01:32,000
+Họ cho anh xem video camera an ninh
+đêm Eri qua đời.
 
 27
-00:01:38,000 --> 00:01:40,000
-Ý con là sao?
+00:01:33,000 --> 00:01:37,000
+Anh trai em… xuất hiện trong đó.
 
 28
-00:01:42,000 --> 00:01:46,000
-Vậy nên anh trai…
+00:01:38,000 --> 00:01:40,000
+Nghĩa là sao?
 
 29
-00:01:46,000 --> 00:01:48,000
-Tôi là Ariga, ở đồn cảnh sát Shiomisaki ạ.
+00:01:42,000 --> 00:01:46,000
+Vậy nên anh hai mới…
 
 30
-00:01:48,000 --> 00:01:51,000
-Tôi muốn hỏi chuyện với chủ tịch Haruki ạ.
+00:01:46,000 --> 00:01:48,000
+Tôi là Ariga thuộc đồn cảnh sát Shiomizaki.
 
 31
-00:01:51,000 --> 00:01:54,000
-Xin lỗi ạ. Từ sáng nay tôi không liên lạc được với chủ tịch ạ.
+00:01:48,000 --> 00:01:51,000
+Tôi muốn hỏi chuyện giám đốc Haruki.
 
 32
-00:01:54,000 --> 00:01:57,000
-Xin lỗi, cô liên lạc lại với chủ tịch giúp được không ạ?
+00:01:51,000 --> 00:01:54,000
+- Xin lỗi anh.
+- Từ sáng nay tôi không liên lạc được với giám đốc.
 
 33
-00:01:57,000 --> 00:01:59,000
-Nhờ cô giúp ạ.
+00:01:54,000 --> 00:01:57,000
+Xin lỗi, chị có thể
+liên lạc lại với giám đốc giúp tôi không?
 
 34
-00:02:00,000 --> 00:02:03,000
-Cô là người nhà của Haruki Ryosuke đúng không ạ?
+00:01:57,000 --> 00:01:59,000
+Làm ơn ạ.
 
 35
-00:02:03,000 --> 00:02:05,000
-Dạ.
+00:02:00,000 --> 00:02:03,000
+Cô là người nhà của anh Haruki Ryosuke, đúng không?
 
 36
-00:02:12,000 --> 00:02:18,000
-<i>Hôm đó tôi và mẹ bị gọi lên đồn cảnh sát Shiomisaki,</i>
+00:02:03,000 --> 00:02:05,000
+…Vâng ạ.
 
 37
-00:02:18,000 --> 00:02:22,000
-<i>để bị cảnh sát lấy lời khai về anh trai.</i>
+00:02:12,000 --> 00:02:18,000
+〈Ngày hôm đó, tôi và mẹ
+bị gọi tới đồn cảnh sát Shiomizaki,
 
 38
-00:02:34,000 --> 00:02:36,000
-Mời vào ạ.
+00:02:18,000 --> 00:02:22,000
+để lấy lời khai
+về chuyện của anh trai〉
 
 39
-00:02:40,000 --> 00:02:44,000
-Đây là hình ảnh camera an ninh Bệnh viện thành phố
+00:02:34,000 --> 00:02:36,000
+Mời cô.
 
 40
-00:02:44,000 --> 00:02:47,000
-ghi lại đêm Eri qua đời.
+00:02:40,000 --> 00:02:44,000
+Đây là hình ảnh đêm Eri qua đời,
 
 41
-00:02:51,000 --> 00:02:54,000
-Đây là anh trai cô đúng không?
+00:02:44,000 --> 00:02:47,000
+được camera an ninh của bệnh viện thành phố ghi lại.
 
 42
-00:02:56,000 --> 00:02:58,000
-Đúng vậy ạ…
+00:02:51,000 --> 00:02:54,000
+Đây đúng là anh trai cô chứ?
 
 43
-00:02:59,000 --> 00:03:03,000
-Cô xem đoạn này sẽ thấy,
+00:02:56,000 --> 00:02:58,000
+Là anh trai tôi…
 
 44
-00:03:03,000 --> 00:03:07,000
-anh trai cô đi thang máy từ tầng 7 xuống tầng 5,
+00:02:59,000 --> 00:03:03,000
+Nếu cô nhìn chỗ này, cô sẽ hiểu,
 
 45
-00:03:07,000 --> 00:03:11,000
-có vẻ đang đi về phía phòng bệnh của Eri.
+00:03:03,000 --> 00:03:07,000
+anh trai cô lên thang máy ở tầng 7, xuống tầng 5,
 
 46
-00:03:11,000 --> 00:03:14,000
-Lúc đó là 1 giờ 39 phút đêm khuya.
+00:03:07,000 --> 00:03:11,000
+rồi dường như đi về phía
+phòng bệnh của Eri.
 
 47
-00:03:14,000 --> 00:03:20,000
-Hôm đó cô đã về nhà nên không có ở khu nội trú.
+00:03:11,000 --> 00:03:14,000
+Thời điểm là 1 giờ 39 phút sáng.
 
 48
+00:03:14,000 --> 00:03:20,000
+Hôm đó cô đã về nhà
+nên không có mặt ở khu nội trú.
+
+49
 00:03:20,000 --> 00:03:22,000
 Vâng.
 
-49
-00:03:22,000 --> 00:03:27,000
-Tầng 7 là tầng đặc biệt, nơi có phòng viện trưởng, đúng không?
-
 50
-00:03:30,000 --> 00:03:36,000
-Anh trai cô làm gì ở tầng đó vào giờ này vậy?
+00:03:22,000 --> 00:03:27,000
+Tầng 7 là tầng đặc biệt
+có phòng viện trưởng và các phòng khác, đúng không ạ?
 
 51
-00:03:36,000 --> 00:03:39,000
-Cô có nhớ ra điều gì không?
+00:03:30,000 --> 00:03:36,000
+Anh trai cô làm gì ở tầng đó
+vào giờ ấy?
 
 52
-00:03:41,000 --> 00:03:43,000
-Tôi không biết gì cả.
+00:03:36,000 --> 00:03:39,000
+Cô có nghĩ ra điều gì không?
 
 53
-00:03:45,000 --> 00:03:47,000
-Tiếp theo là hình ảnh lúc 1 giờ 45 phút sáng,
+00:03:41,000 --> 00:03:43,000
+Tôi không biết…
 
 54
-00:03:47,000 --> 00:03:52,000
-gần cửa cấp cứu ban đêm.
+00:03:45,000 --> 00:03:47,000
+Tiếp theo, đây là
 
 55
-00:03:52,000 --> 00:03:55,000
-Ở đây, anh trai cô đang gọi điện cho ai đó.
+00:03:47,000 --> 00:03:52,000
+hình ảnh gần lối ra vào cấp cứu ban đêm
+lúc 1 giờ 45 phút.
 
 56
-00:03:55,000 --> 00:03:59,000
-Nao? Giờ em đang ở đâu? Anh có chuyện muốn nói với em một chút.
+00:03:52,000 --> 00:03:55,000
+Tại đây, anh trai cô
+đang gọi điện cho ai đó.
 
 57
+00:03:55,000 --> 00:03:59,000
+Nao? Em đang ở đâu?
+Anh có chuyện muốn nói.
+
+58
 00:04:01,000 --> 00:04:03,000
 Cô Haruki?
 
-58
-00:04:04,000 --> 00:04:09,000
-Người nhận cuộc gọi này… là em ạ.
-
 59
-00:04:09,000 --> 00:04:12,000
-Lúc đó anh trai cô đã nói gì?
+00:04:04,000 --> 00:04:09,000
+Người nhận cuộc gọi đó… là tôi.
 
 60
-00:04:12,000 --> 00:04:18,000
-- Anh ấy có vẻ hoảng, hỏi em: “Em đang ở bệnh viện à?” ạ…
-- Ừ.
+00:04:09,000 --> 00:04:12,000
+Khi đó anh trai cô nói gì?
 
 61
-00:04:18,000 --> 00:04:21,000
-Em đang ở nhà nên nói vậy,
+00:04:12,000 --> 00:04:18,000
+- Anh ấy hoảng hốt hỏi tôi:
+“Em có ở bệnh viện không?”
+- Ừm.
 
 62
-00:04:21,000 --> 00:04:23,000
-thì cuộc gọi ngắt ngay ạ.
+00:04:18,000 --> 00:04:21,000
+Tôi đang ở nhà nên nói vậy,
 
 63
+00:04:21,000 --> 00:04:23,000
+thì anh ấy cúp máy ngay.
+
+64
 00:04:23,000 --> 00:04:25,000
 Ra vậy.
 
-64
-00:04:25,000 --> 00:04:29,000
-Thưa thám tử, anh trai em đã làm gì ạ?
-
 65
-00:04:34,000 --> 00:04:38,000
-Chuyện Eri qua đời với anh trai em…
+00:04:25,000 --> 00:04:29,000
+Thưa điều tra viên, anh trai tôi đã làm gì?
 
 66
-00:04:40,000 --> 00:04:42,000
-Viện trưởng với anh trai em…
+00:04:34,000 --> 00:04:38,000
+Chuyện Eri qua đời và anh trai tôi…
 
 67
-00:04:54,000 --> 00:04:59,000
-Cô có biết công ty của anh trai cô, Bất động sản Radimar,
+00:04:40,000 --> 00:04:42,000
+Viện trưởng và anh trai tôi…
 
 68
+00:04:54,000 --> 00:04:59,000
+Cô có biết công ty của anh trai cô,
+Radimaru Bất động sản,
+
+69
 00:04:59,000 --> 00:05:02,000
 đã cưỡng ép thu mua đất không?
 
-69
-00:05:04,000 --> 00:05:08,000
-Rồi vụ cháy nhà Sonoda.
-
 70
-00:05:08,000 --> 00:05:12,000
-Từ đó, việc thu mua đất cả khu vực tiến triển rất nhanh,
+00:05:02,000 --> 00:05:04,000
+Hả…?
 
 71
-00:05:12,000 --> 00:05:16,000
-giúp dự án khu nghỉ dưỡng thành công.
+00:05:04,000 --> 00:05:08,000
+Và vụ cháy nhà của gia đình Sonoda.
 
 72
-00:05:16,000 --> 00:05:21,000
-Vụ cháy đó có liên quan gì đến anh trai em sao ạ?
+00:05:08,000 --> 00:05:12,000
+Sau đó, việc thu mua đất
+quanh khu vực ấy tiến triển nhanh chóng,
 
 73
+00:05:12,000 --> 00:05:16,000
+dẫn dự án phát triển khu nghỉ dưỡng
+đến thành công.
+
+74
+00:05:16,000 --> 00:05:21,000
+Vụ cháy đó có liên quan gì
+đến anh trai tôi không?
+
+75
 00:05:22,000 --> 00:05:24,000
 Không thể nào…
 
-74
-00:05:27,000 --> 00:05:29,000
-Anh trai…?
-
-75
-00:05:39,000 --> 00:05:43,000
-Xin phép ạ. Anh Yamamoto, một lát được không ạ?
-
 76
-00:05:43,000 --> 00:05:45,000
-Xin phép cô một chút ạ.
+00:05:27,000 --> 00:05:29,000
+Anh trai mình…?
 
 77
-00:06:00,000 --> 00:06:03,000
-- Viện trưởng đã thú tội rồi ạ.
-- Thật sao?
+00:05:39,000 --> 00:05:43,000
+- Xin lỗi, anh Yamamoto, nói một chút được không?
+- Hử?
 
 78
-00:06:03,000 --> 00:06:06,000
-Haruki Ryosuke đã nhờ ông ấy làm trung gian hối lộ nghị viên tỉnh Tsuchiya,
+00:05:43,000 --> 00:05:45,000
+Tôi xin phép một lát.
 
 79
-00:06:06,000 --> 00:06:08,000
-và chính ông ấy cũng nhận tiền mặt ạ.
+00:06:00,000 --> 00:06:03,000
+- Viện trưởng đã thú nhận rồi.
+- Thật sao?
 
 80
-00:06:08,000 --> 00:06:10,000
-Mục đích vẫn là để
+00:06:03,000 --> 00:06:06,000
+Ông ta nói được Haruki Ryosuke nhờ
+làm trung gian hối lộ nghị viên tỉnh Tsuchiya,
 
 81
-00:06:10,000 --> 00:06:13,000
-việc chạy hối lộ cho dự án khu nghỉ dưỡng Shiomisaki và vụ phóng hỏa đó…
+00:06:06,000 --> 00:06:08,000
+và bản thân cũng nhận tiền mặt.
 
 82
-00:06:13,000 --> 00:06:15,000
-- Để ém nhẹm sao.
-- Dạ.
+00:06:08,000 --> 00:06:10,000
+Mục đích quả nhiên là
 
 83
-00:06:15,000 --> 00:06:19,000
-Báo cáo ngay với trưởng phòng và đưa lên trụ sở thành vụ đưa nhận hối lộ.
+00:06:10,000 --> 00:06:13,000
+vận động hối lộ cho dự án
+khu nghỉ dưỡng Shiomizaki, và vụ phóng hỏa kia…
 
 84
-00:06:19,000 --> 00:06:23,000
-Bên này tiếp tục điều tra cái chết đáng ngờ của Eri và vụ phóng hỏa.
+00:06:13,000 --> 00:06:15,000
+- Để bưng bít à?
+- Vâng.
 
 85
-00:06:23,000 --> 00:06:25,000
-Rõ ạ.
+00:06:15,000 --> 00:06:19,000
+Báo ngay cho trưởng phòng,
+đưa lên tổng bộ thành vụ hối lộ.
 
 86
+00:06:19,000 --> 00:06:23,000
+Bên này tiếp tục truy vụ Eri chết bất thường
+và vụ phóng hỏa.
+
+87
+00:06:23,000 --> 00:06:25,000
+Rõ.
+
+88
 00:06:27,000 --> 00:06:29,000
 À, xin lỗi cô nhé.
 
-87
-00:06:29,000 --> 00:06:32,000
-Làm phiền cô phải đến, lại ở lại đến tận giờ này.
-
-88
-00:06:32,000 --> 00:06:34,000
-Không sao ạ.
-
 89
-00:06:34,000 --> 00:06:36,000
-Giờ cô về Tokyo luôn sao?
+00:06:29,000 --> 00:06:32,000
+Đã phiền cô đến đây,
+lại giữ cô tới muộn thế này.
 
 90
-00:06:40,000 --> 00:06:44,000
-- Mẹ em đâu ạ?
-- Hình như bà đã về nhà trước rồi.
+00:06:32,000 --> 00:06:34,000
+Không sao đâu ạ…
 
 91
+00:06:34,000 --> 00:06:36,000
+Giờ cô về Tokyo à?
+
+92
+00:06:37,000 --> 00:06:39,000
+À…
+
+93
+00:06:40,000 --> 00:06:44,000
+- Mẹ tôi đâu rồi ạ?
+- Có vẻ bà đã về nhà trước rồi.
+
+94
 00:06:44,000 --> 00:06:46,000
 Vậy ạ.
 
-92
-00:06:58,000 --> 00:07:01,000
-Sắp có lệnh bắt anh trai cô rồi.
-
-93
-00:07:05,000 --> 00:07:09,000
-Về nghi vấn liên quan đến dự án khu nghỉ dưỡng Shiomisaki.
-
-94
-00:07:09,000 --> 00:07:12,000
-Và có lẽ, kèm theo đó,
-
 95
-00:07:12,000 --> 00:07:15,000
-cả vụ cháy và cái chết đáng ngờ của Eri cũng…
+00:06:58,000 --> 00:07:01,000
+Sắp có lệnh bắt anh trai cô.
 
 96
-00:07:19,000 --> 00:07:22,000
-Cô về nhà cẩn thận nhé.
+00:07:02,000 --> 00:07:04,000
+Hả…?
 
 97
-00:07:33,000 --> 00:07:36,000
-A lô, Nao?
+00:07:05,000 --> 00:07:09,000
+Với cáo buộc liên quan đến
+dự án khu nghỉ dưỡng Shiomizaki.
 
 98
-00:07:36,000 --> 00:07:40,000
-Mẹ? Con xong rồi.
+00:07:09,000 --> 00:07:12,000
+Có lẽ kèm theo đó,
 
 99
-00:07:41,000 --> 00:07:43,000
-Mẹ đang ở nhà sao?
+00:07:12,000 --> 00:07:15,000
+cả vụ cháy và cái chết bất thường của Eri cũng…
 
 100
+00:07:19,000 --> 00:07:22,000
+Cô về cẩn thận nhé.
+
+101
+00:07:33,000 --> 00:07:36,000
+Alo, Nao?
+
+102
+00:07:36,000 --> 00:07:40,000
+Mẹ à? Con vừa xong.
+
+103
+00:07:41,000 --> 00:07:43,000
+Mẹ đang ở nhà à?
+
+104
 00:07:43,000 --> 00:07:45,000
 Ừ.
 
-101
+105
 00:07:45,000 --> 00:07:47,000
 Con qua chỗ mẹ nhé?
 
-102
+106
 00:07:47,000 --> 00:07:51,000
-Thôi, mẹ ổn mà.
+Thôi khỏi. Mẹ ổn mà.
 
-103
+107
 00:07:51,000 --> 00:07:53,000
-Nhưng mà…
+Nhưng…
 
-104
+108
 00:07:53,000 --> 00:07:56,000
-Mai con cũng phải đi làm đúng không?
+Mai con còn phải đi làm, đúng không?
 
-105
+109
 00:07:56,000 --> 00:08:00,000
-- Vậy về Tokyo đi con.
+- Vậy thì về Tokyo đi.
 - Nhưng mà…
 
-106
+110
 00:08:00,000 --> 00:08:02,000
 Về đi con.
 
-107
+111
 00:08:02,000 --> 00:08:07,000
-Chính lúc này con càng phải làm việc cho tử tế.
+Chính lúc thế này,
+con càng phải làm việc cho đàng hoàng.
 
-108
+112
 00:08:11,000 --> 00:08:13,000
 Con hiểu rồi.
 
-109
-00:08:15,000 --> 00:08:17,000
-À, mẹ ơi…
-
-110
-00:08:17,000 --> 00:08:19,000
-Sao con?
-
-111
-00:08:19,000 --> 00:08:25,000
-<i>Tôi cứ phân vân không biết có nên nói chuyện anh trai sắp bị bắt không…</i>
-
-112
-00:08:28,000 --> 00:08:32,000
-Mẹ nghỉ ngơi cho khỏe nhé. Con sẽ liên lạc lại.
-
 113
-00:08:53,000 --> 00:08:55,000
-Anh chờ tôi à?
+00:08:15,000 --> 00:08:17,000
+À, mẹ này…
 
 114
+00:08:17,000 --> 00:08:19,000
+Gì vậy con?
+
+115
+00:08:19,000 --> 00:08:25,000
+〈Tôi phân vân có nên nói chuyện
+anh sắp bị bắt hay không…〉
+
+116
+00:08:28,000 --> 00:08:32,000
+Mẹ nghỉ ngơi đi nhé. Con sẽ liên lạc lại.
+
+117
+00:08:53,000 --> 00:08:55,000
+Anh đợi em à?
+
+118
 00:08:56,000 --> 00:08:58,000
 Ừ.
 
-115
+119
 00:09:03,000 --> 00:09:09,000
-Anh trai tôi… hình như sắp có lệnh bắt anh ấy.
+Anh trai em… hình như sắp có lệnh bắt.
 
-116
+120
+00:09:09,000 --> 00:09:11,000
+Hả?
+
+121
 00:09:11,000 --> 00:09:15,000
-Về chuyện dự án khu nghỉ dưỡng Shiomisaki với viện trưởng…
+Về dự án khu nghỉ dưỡng Shiomizaki,
+cùng với viện trưởng…
 
-117
+122
 00:09:18,000 --> 00:09:20,000
-Xin lỗi anh.
+Em xin lỗi.
 
-118
+123
 00:09:20,000 --> 00:09:24,000
 Người đốt nhà anh,
 
-119
-00:09:24,000 --> 00:09:28,000
-cắt ống thở oxy của Eri cũng là anh ấy…
-
-120
-00:09:32,000 --> 00:09:34,000
-Cô Nao…
-
-121
-00:09:34,000 --> 00:09:36,000
-Thật sự xin lỗi anh.
-
-122
-00:09:37,000 --> 00:09:39,000
-Xin lỗi anh…
-
-123
-00:09:40,000 --> 00:09:42,000
-Xin lỗi anh…
-
 124
-00:09:43,000 --> 00:09:45,000
-Xin lỗi anh…
+00:09:24,000 --> 00:09:28,000
+và ống máy thở oxy của Eri cũng…
 
 125
-00:09:45,000 --> 00:09:47,000
-Đừng thế nữa, cô Nao.
+00:09:32,000 --> 00:09:34,000
+Nao…
 
 126
-00:10:00,000 --> 00:10:02,000
-Xin lỗi anh…
+00:09:34,000 --> 00:09:36,000
+Em thật sự xin lỗi.
 
 127
-00:10:04,000 --> 00:10:06,000
-Xin lỗi anh…
+00:09:37,000 --> 00:09:39,000
+Em xin lỗi…
 
 128
-00:10:08,000 --> 00:10:10,000
-Xin lỗi anh…
+00:09:40,000 --> 00:09:42,000
+Em xin lỗi…
 
 129
-00:10:10,000 --> 00:10:14,000
-Xin lỗi anh… Xin lỗi anh…
+00:09:43,000 --> 00:09:45,000
+Em xin lỗi…
 
 130
-00:10:14,000 --> 00:10:16,000
-Xin lỗi anh…!
+00:09:45,000 --> 00:09:47,000
+Đừng nói nữa, Nao.
 
 131
-00:10:16,000 --> 00:10:19,000
-Xin lỗi anh, xin lỗi anh…
+00:10:00,000 --> 00:10:02,000
+Em xin lỗi…
 
 132
-00:10:19,000 --> 00:10:21,000
-Xin lỗi anh…
+00:10:04,000 --> 00:10:06,000
+Em xin lỗi…
 
 133
-00:10:23,000 --> 00:10:27,000
-Xin lỗi anh… Xin lỗi anh…
+00:10:08,000 --> 00:10:10,000
+Em xin lỗi…
 
 134
-00:10:28,000 --> 00:10:31,000
-Xin lỗi anh… Xin lỗi anh…
+00:10:10,000 --> 00:10:14,000
+Em xin lỗi… Em xin lỗi…
 
 135
-00:10:31,000 --> 00:10:33,000
-Xin lỗi anh…
+00:10:14,000 --> 00:10:16,000
+Em xin lỗi…!
 
 136
-00:10:58,000 --> 00:11:05,000
-<i>Sau 3 năm quay lại, căn phòng ấy vẫn như thời gian đã ngừng trôi.</i>
+00:10:16,000 --> 00:10:19,000
+Em xin lỗi, em xin lỗi…
 
 137
+00:10:19,000 --> 00:10:21,000
+Em xin lỗi…
+
+138
+00:10:23,000 --> 00:10:27,000
+Em xin lỗi… Em xin lỗi…
+
+139
+00:10:28,000 --> 00:10:31,000
+Em xin lỗi… Em xin lỗi…
+
+140
+00:10:31,000 --> 00:10:33,000
+Em xin lỗi…
+
+141
+00:10:58,000 --> 00:11:05,000
+〈Căn phòng sau ba năm ấy,
+quả nhiên như thời gian đã ngừng lại〉
+
+142
 00:11:28,000 --> 00:11:30,000
 Eri…
 
-138
-00:11:34,000 --> 00:11:36,000
-bị gã đó giết thật sao…?
-
-139
-00:11:54,000 --> 00:11:59,000
-<i>Cả căn nhà… rồi cả bà nữa…</i>
-
-140
-00:12:04,000 --> 00:12:07,000
-<i>Tuyệt đối không thể tha thứ được.</i>
-
-141
-00:12:07,000 --> 00:12:12,000
-<i>Nhưng ngay từ đầu, người viết lá thư tố cáo đó</i>
-
-142
-00:12:12,000 --> 00:12:14,000
-<i>có phải gã đó không?</i>
-
 143
-00:12:15,000 --> 00:12:19,000
-Chỉ có bác sĩ Nao mới giúp em được thanh thản.
+00:11:34,000 --> 00:11:36,000
+bị gã đó giết sao…?
 
 144
-00:12:21,000 --> 00:12:23,000
-Quý khách ơi!
+00:11:54,000 --> 00:11:59,000
+〈Nhà… rồi cả bà nữa…〉
 
 145
-00:12:23,000 --> 00:12:26,000
-<i>Vậy thì tại sao hắn lại xông đến chỗ bác sĩ Sawabe…</i>
+00:12:04,000 --> 00:12:07,000
+〈Tuyệt đối không thể tha thứ〉
 
 146
-00:12:29,000 --> 00:12:31,000
-Thầy muốn đuổi Nao đi, đúng không ạ?
+00:12:07,000 --> 00:12:12,000
+〈Nhưng ngay từ đầu,
+người viết đơn tố cáo đó
 
 147
-00:12:31,000 --> 00:12:33,000
-Anh chỉ lo cho em thôi.
+00:12:12,000 --> 00:12:14,000
+có phải gã đó không?〉
 
 148
-00:12:34,000 --> 00:12:38,000
-<i>Hơn hết, tại sao gã đó lại dính dáng đến Eri…</i>
+00:12:15,000 --> 00:12:19,000
+Người có thể giải thoát cho em
+chỉ có bác sĩ Nao.
 
 149
-00:12:38,000 --> 00:12:44,000
-Có điều dưỡng khai rằng đã thấy em gái cậu gặp Haruki Ryosuke
+00:12:21,000 --> 00:12:23,000
+Thưa quý khách!
 
 150
-00:12:44,000 --> 00:12:46,000
-trên sân thượng bệnh viện.
+00:12:23,000 --> 00:12:26,000
+〈Vậy tại sao lại xông đến
+chỗ thầy Sawabe…〉
 
 151
-00:12:46,000 --> 00:12:48,000
-Houzai?
+00:12:29,000 --> 00:12:31,000
+Thầy muốn đuổi Nao đi, đúng không?
 
 152
-00:12:48,000 --> 00:12:50,000
-Houzai nghĩa là gì?
+00:12:31,000 --> 00:12:33,000
+Tôi chỉ lo cho cậu thôi.
 
 153
-00:12:50,000 --> 00:12:52,000
-Em gái cậu lúc đó mới 19, đúng không?
+00:12:34,000 --> 00:12:38,000
+〈Hơn hết, tại sao gã đó và Eri lại…〉
 
 154
+00:12:38,000 --> 00:12:44,000
+“Tôi đã thấy em gái cậu gặp Haruki Ryosuke
+trên sân thượng bệnh viện” —
+
+155
+00:12:44,000 --> 00:12:46,000
+đã có lời khai của y tá như vậy.
+
+156
+00:12:46,000 --> 00:12:48,000
+Huozai?
+
+157
+00:12:48,000 --> 00:12:50,000
+Huozai nghĩa là gì?
+
+158
+00:12:50,000 --> 00:12:52,000
+Em gái cậu mới 19 tuổi, đúng không?
+
+159
 00:12:52,000 --> 00:12:54,000
 Nhưng…
 
-155
+160
 00:12:55,000 --> 00:12:57,000
-Cậu đừng đào sâu thêm nữa.
+Tốt nhất đừng đào sâu thêm.
 
-156
+161
 00:12:59,000 --> 00:13:05,000
-<i>Vì sao Eri lại bị giết cơ chứ…</i>
+〈Tại sao Eri lại phải bị giết…〉
 
-157
+162
 00:13:14,000 --> 00:13:18,000
-Anh ơi, đủ rồi. Thôi mà…
+Anh hai, đủ rồi. Thôi mà…
 
-158
+163
 00:13:20,000 --> 00:13:22,000
 Eri…?
 
-159
-00:13:38,000 --> 00:13:43,000
-<i>Đã một tuần kể từ ngày tôi bị cảnh sát lấy lời khai…</i>
-
-160
-00:13:43,000 --> 00:13:47,000
-<i>Càng nghĩ về anh trai,</i>
-
-161
-00:13:47,000 --> 00:13:52,000
-<i>lòng tôi càng đau thắt vì cảm thấy có lỗi với anh Sonoda.</i>
-
-162
-00:13:52,000 --> 00:13:55,000
-- Bác sĩ.
-- Xin chào ạ.
-
-163
-00:13:55,000 --> 00:13:59,000
-- Bác sĩ, tôi hỏi một chút được không ạ?
-- Dạ.
-
 164
-00:13:59,000 --> 00:14:03,000
-<i>Dù vậy, tôi tự nhủ nhất định không nghỉ làm.</i>
+00:13:38,000 --> 00:13:43,000
+〈Một tuần kể từ ngày
+tôi bị cảnh sát lấy lời khai…〉
 
 165
-00:14:04,000 --> 00:14:09,000
-<i>Chỉ có việc chăm sóc họ mới là chỗ dựa của tôi.</i>
+00:13:43,000 --> 00:13:47,000
+〈Càng nghĩ về anh trai,
+cảm giác có lỗi với anh ấy
 
 166
-00:14:10,000 --> 00:14:13,000
-Tin nhanh về vụ đưa và nhận hối lộ.
+00:13:47,000 --> 00:13:52,000
+càng khiến ngực tôi như muốn vỡ tung〉
 
 167
-00:14:13,000 --> 00:14:18,000
-Cảnh sát tỉnh Shizuoka đã phát lệnh truy nã Haruki Ryosuke,
+00:13:52,000 --> 00:13:55,000
+- Thưa bác sĩ.
+- Chào cô.
 
 168
-00:14:18,000 --> 00:14:21,000
-Chủ tịch Bất động sản Radimar, vì nghi ngờ đưa hối lộ.
+00:13:55,000 --> 00:13:59,000
+- Cô nghe tôi nói một chút được không?
+- Vâng ạ.
 
 169
+00:13:59,000 --> 00:14:03,000
+〈Dù vậy, tôi quyết không nghỉ làm〉
+
+170
+00:14:04,000 --> 00:14:09,000
+〈Chỉ có việc nâng đỡ họ
+mới là chỗ dựa của tôi〉
+
+171
+00:14:10,000 --> 00:14:13,000
+Tin nóng về vụ hối lộ.
+
+172
+00:14:13,000 --> 00:14:18,000
+Cảnh sát tỉnh Shizuoka đã truy nã
+giám đốc Radimaru Bất động sản,
+
+173
+00:14:18,000 --> 00:14:21,000
+nghi phạm Haruki Ryosuke, vì tội đưa hối lộ.
+
+174
 00:14:21,000 --> 00:14:25,000
 Nghi phạm Haruki Ryosuke từ năm 2026…
 
-170
+175
 00:14:43,000 --> 00:14:45,000
 Mời vào.
 
-171
-00:14:45,000 --> 00:14:47,000
-Em xin phép ạ.
-
-172
-00:14:54,000 --> 00:14:57,000
-Hình như lệnh bắt anh trai cô đã được ban hành rồi nhỉ.
-
-173
-00:14:57,000 --> 00:14:59,000
-Dạ.
-
-174
-00:15:00,000 --> 00:15:03,000
-À, thầy…
-
-175
-00:15:03,000 --> 00:15:05,000
-Em cũng có chuyện muốn hỏi thầy ạ…
-
 176
-00:15:07,000 --> 00:15:09,000
+00:14:45,000 --> 00:14:47,000
 Xin phép ạ.
 
 177
+00:14:54,000 --> 00:14:57,000
+Có vẻ đã có lệnh bắt anh trai em rồi nhỉ.
+
+178
+00:14:57,000 --> 00:14:59,000
+…Vâng ạ.
+
+179
+00:15:00,000 --> 00:15:03,000
+Thưa thầy…
+
+180
+00:15:03,000 --> 00:15:05,000
+Em cũng có chuyện muốn hỏi thầy Sawabe…
+
+181
+00:15:07,000 --> 00:15:09,000
+Xin phép ạ.
+
+182
 00:15:09,000 --> 00:15:11,000
 Mời vào.
 
-178
-00:15:21,000 --> 00:15:25,000
-Mẹ cô nói muốn nói chuyện với cô đấy.
-
-179
-00:15:42,000 --> 00:15:44,000
-Nao,
-
-180
-00:15:44,000 --> 00:15:51,000
-con còn nhớ ngôi làng hồi nhỏ con sống cùng ông bà không?
-
-181
-00:15:54,000 --> 00:15:59,000
-Cái làng Mihama mà con sống đến năm 8 tuổi ấy.
-
-182
-00:16:00,000 --> 00:16:03,000
-Tất nhiên là con nhớ ạ.
-
 183
-00:16:10,000 --> 00:16:14,000
-Mẹ sinh ra và lớn lên ở làng đó,
+00:15:21,000 --> 00:15:25,000
+Mẹ em nói muốn nói chuyện với em.
 
 184
-00:16:14,000 --> 00:16:20,000
-rồi làm điều dưỡng, kết hôn với bố của Ryosuke,
+00:15:42,000 --> 00:15:44,000
+Nao này,
 
 185
-00:16:20,000 --> 00:16:23,000
-sau đó Ryosuke ra đời.
+00:15:44,000 --> 00:15:51,000
+con còn nhớ ngôi làng nơi hồi nhỏ con sống
+cùng ông bà không?
 
 186
-00:16:26,000 --> 00:16:31,000
-Còn vụ việc Ryosuke gây ra hồi lớp 7…
+00:15:51,000 --> 00:15:53,000
+Hả?
 
 187
-00:16:37,000 --> 00:16:41,000
-<i>Chuyện đó tôi nhớ rất rõ.</i>
+00:15:54,000 --> 00:15:59,000
+Làng Mihama, nơi con sống
+đến năm 8 tuổi ấy.
 
 188
-00:16:42,000 --> 00:16:45,000
-<i>Anh trai đã đâm người rồi bị bắt…</i>
+00:16:00,000 --> 00:16:03,000
+Tất nhiên con nhớ chứ.
 
 189
-00:16:47,000 --> 00:16:53,000
-Người Ryosuke đâm lúc đó là…
+00:16:10,000 --> 00:16:14,000
+Mẹ sinh ra và lớn lên ở ngôi làng đó,
 
 190
-00:16:55,000 --> 00:16:57,000
-bác sĩ Sawabe.
+00:16:14,000 --> 00:16:20,000
+trở thành y tá, kết hôn với bố con,
 
 191
-00:17:01,000 --> 00:17:05,000
-Là bố ruột của con đấy.
+00:16:20,000 --> 00:16:23,000
+rồi Ryosuke ra đời.
 
 192
-00:17:12,000 --> 00:17:16,000
-Hả… mẹ đợi chút đã.
+00:16:26,000 --> 00:16:31,000
+Vụ việc Ryosuke gây ra
+khi học năm nhất trung học…
 
 193
-00:17:16,000 --> 00:17:18,000
-Mẹ nói gì vậy?
+00:16:33,000 --> 00:16:35,000
+Aaa!
 
 194
-00:17:18,000 --> 00:17:25,000
-Nhưng mẹ từng nói bố con đã mất trước khi con ra đời mà…
+00:16:37,000 --> 00:16:41,000
+〈Tôi nhớ rõ vụ việc đó〉
 
 195
-00:17:26,000 --> 00:17:34,000
-Bố của Ryosuke mất trong một tai nạn trên biển trước khi con ra đời.
+00:16:42,000 --> 00:16:45,000
+〈Anh hai đã đâm người và bị bắt…〉
 
 196
-00:17:34,000 --> 00:17:41,000
-Nhưng ông ấy và bố con là hai người khác nhau.
+00:16:47,000 --> 00:16:53,000
+Người Ryosuke đâm khi đó là…
 
 197
-00:17:47,000 --> 00:17:53,000
-Hồi đó mẹ mới chừng hai mươi lăm,
+00:16:55,000 --> 00:16:57,000
+thầy Sawabe.
 
 198
-00:17:53,000 --> 00:17:57,000
-thì chồng đột ngột biến mất ngay trước mắt mẹ…
+00:16:58,000 --> 00:17:00,000
+Hả…?
 
 199
-00:17:57,000 --> 00:17:59,000
-Thật sự, cảm giác ấy
+00:17:01,000 --> 00:17:05,000
+Bố ruột của con.
 
 200
-00:17:59,000 --> 00:18:03,000
-không giống như ông ấy đã chết, mà như biến mất vậy…
+00:17:12,000 --> 00:17:16,000
+Hả… đợi đã.
 
 201
-00:18:05,000 --> 00:18:11,000
-Dù vậy mẹ vẫn phải một mình nuôi Ryosuke mà sống tiếp,
+00:17:16,000 --> 00:17:18,000
+Mẹ đang nói gì vậy?
 
 202
-00:18:11,000 --> 00:18:14,000
-ngày nào cũng cố gắng hết sức.
+00:17:18,000 --> 00:17:25,000
+Bố con đã chết trước khi con sinh ra mà…
 
 203
-00:18:15,000 --> 00:18:22,000
-Đúng lúc đó, bác sĩ Sawabe đến phòng khám với vai trò bác sĩ nội trú.
+00:17:26,000 --> 00:17:34,000
+Bố của Ryosuke đã chết trong tai nạn trên biển
+trước khi con sinh ra.
 
 204
-00:18:22,000 --> 00:18:27,000
-Ông ấy từ bệnh viện đại học ở Tokyo đến, dự định chỉ ở nửa năm…
+00:17:34,000 --> 00:17:41,000
+Nhưng người đó và bố của con
+là hai người khác nhau.
 
 205
-00:18:38,000 --> 00:18:43,000
-Hồi đó cả mẹ lẫn anh ấy đều còn quá trẻ.
+00:17:47,000 --> 00:17:53,000
+Khi đó mẹ mới ngoài hai mươi,
 
 206
-00:18:44,000 --> 00:18:46,000
-Có lẽ mẹ đã muốn có
+00:17:53,000 --> 00:17:57,000
+chồng mẹ đột nhiên
+biến mất khỏi trước mắt mẹ…
 
 207
-00:18:46,000 --> 00:18:52,000
-một điều gì đó để lấp đầy nỗi cô đơn không sao chịu nổi
+00:17:57,000 --> 00:17:59,000
+Thật sự,
 
 208
-00:18:52,000 --> 00:18:55,000
-vì mất đi người quan trọng.
+00:17:59,000 --> 00:18:03,000
+không giống đã chết,
+mà như thể biến mất vậy…
 
 209
-00:18:55,000 --> 00:18:58,000
-Và…
+00:18:05,000 --> 00:18:11,000
+Dù vậy, mẹ vẫn phải sống
+và nuôi con nhỏ,
 
 210
-00:18:58,000 --> 00:19:01,000
-Rồi mẹ mang thai con.
+00:18:11,000 --> 00:18:14,000
+mỗi ngày đều vô cùng chật vật.
 
 211
-00:19:03,000 --> 00:19:07,000
-Nhưng mẹ không thể nói chuyện đó với anh ấy.
+00:18:15,000 --> 00:18:22,000
+Đúng lúc đó, thầy Sawabe đến trạm y tế
+với tư cách bác sĩ nội trú.
 
 212
-00:19:08,000 --> 00:19:10,000
-Tại sao ạ?
+00:18:22,000 --> 00:18:27,000
+Từ bệnh viện đại học ở Tokyo,
+theo thỏa thuận nửa năm…
 
 213
-00:19:12,000 --> 00:19:17,000
-Anh ấy là một bác sĩ giỏi, tương lai rất hứa hẹn…
+00:18:38,000 --> 00:18:43,000
+Khi đó mẹ và ông ấy đều quá trẻ.
 
 214
-00:19:17,000 --> 00:19:22,000
-Mẹ không muốn tước đi tương lai của anh ấy.
+00:18:44,000 --> 00:18:46,000
+Mẹ…
 
 215
-00:19:22,000 --> 00:19:29,000
-Mẹ nghĩ dù có nói ra, mẹ đã có Ryosuke rồi thì cũng chẳng thể ở bên anh ấy được.
+00:18:46,000 --> 00:18:52,000
+có lẽ đã muốn một điều gì đó
+lấp đầy nỗi cô đơn không biết làm sao
 
 216
-00:19:31,000 --> 00:19:36,000
-Anh ấy trở về Tokyo,
+00:18:52,000 --> 00:18:55,000
+khi mất đi người quan trọng.
 
 217
+00:18:55,000 --> 00:18:58,000
+Và rồi…
+
+218
+00:18:58,000 --> 00:19:01,000
+mẹ mang thai con.
+
+219
+00:19:03,000 --> 00:19:07,000
+Nhưng mẹ không thể nói điều đó với ông ấy.
+
+220
+00:19:08,000 --> 00:19:10,000
+Tại sao?
+
+221
+00:19:12,000 --> 00:19:17,000
+Ông ấy là bác sĩ giỏi,
+được kỳ vọng rất nhiều trong tương lai…
+
+222
+00:19:17,000 --> 00:19:22,000
+Mẹ không muốn cướp đi
+tương lai của ông ấy.
+
+223
+00:19:22,000 --> 00:19:29,000
+Mẹ nghĩ dù có nói, một người đã có Ryosuke như mẹ
+cũng không thể đến với ông ấy.
+
+224
+00:19:31,000 --> 00:19:36,000
+Ông ấy trở về Tokyo,
+
+225
 00:19:36,000 --> 00:19:40,000
 rồi con ra đời.
 
-218
-00:19:42,000 --> 00:19:45,000
-Ryosuke lúc đó mới 5 tuổi,
-
-219
-00:19:45,000 --> 00:19:49,000
-nhưng dường như đã mơ hồ cảm nhận được điều gì đó bất thường.
-
-220
-00:19:50,000 --> 00:19:55,000
-Chắc từ khi vào tiểu học, nó đã biết rõ rồi.
-
-221
-00:19:56,000 --> 00:19:59,000
-Này Ryosuke, mẹ mày ấy mà…
-
-222
-00:19:59,000 --> 00:20:02,000
-đang cặp kè với bác sĩ ở phòng khám, đúng không?
-
-223
-00:20:02,000 --> 00:20:04,000
-- Hả, thật hả!?
-- Thật sao?
-
-224
-00:20:04,000 --> 00:20:06,000
-Thế Nao là con ai, mày biết không?
-
-225
-00:20:08,000 --> 00:20:10,000
-Thằng bé đã cố hết sức mình.
-
 226
-00:20:10,000 --> 00:20:12,000
-Theo cách riêng của nó,
+00:19:42,000 --> 00:19:45,000
+Khi đó Ryosuke mới 5 tuổi,
 
 227
-00:20:12,000 --> 00:20:18,000
-nó không muốn Nao khi ấy còn chưa hiểu chuyện phải nghe những điều không đáng nghe.
+00:19:45,000 --> 00:19:49,000
+nhưng dường như thằng bé đã mơ hồ
+nhận ra có điều gì đó không ổn.
 
 228
-00:20:26,000 --> 00:20:31,000
-Nó thương Nao lắm,
+00:19:50,000 --> 00:19:55,000
+Chắc nó biết rõ sự thật
+từ khi vào tiểu học.
 
 229
-00:20:31,000 --> 00:20:34,000
-coi con bé như báu vật vậy.
+00:19:56,000 --> 00:19:59,000
+Này Ryosuke, mẹ mày ấy…
 
 230
+00:19:59,000 --> 00:20:02,000
+đang qua lại với bác sĩ ở trạm y tế, đúng không?
+
+231
+00:20:02,000 --> 00:20:04,000
+- Hả, thật á!?
+- Thật không?
+
+232
+00:20:04,000 --> 00:20:06,000
+Nao là con của ai, mày biết không?
+
+233
+00:20:08,000 --> 00:20:10,000
+Thằng bé đã cố gắng hết sức.
+
+234
+00:20:10,000 --> 00:20:12,000
+Theo cách của nó,
+
+235
+00:20:12,000 --> 00:20:18,000
+mẹ nghĩ nó không muốn Nao,
+lúc ấy còn chưa hiểu chuyện,
+phải nghe những lời thừa thãi.
+
+236
+00:20:26,000 --> 00:20:31,000
+Nó rất yêu thương Nao,
+
+237
+00:20:31,000 --> 00:20:34,000
+coi con như báu vật quý giá.
+
+238
 00:20:37,000 --> 00:20:39,000
 Không thể nào…
 
-231
+239
 00:20:39,000 --> 00:20:43,000
 Có thể con không nhớ,
 
-232
-00:20:43,000 --> 00:20:46,000
-nhưng hồi đó hai đứa thân nhau lắm.
-
-233
-00:20:49,000 --> 00:20:57,000
-Năm Ryosuke lên cấp hai, bác sĩ Sawabe bất ngờ gọi điện cho mẹ.
-
-234
-00:21:00,000 --> 00:21:08,000
-Hình như anh ấy nghe được tin đồn về Nao từ vị bác sĩ ở phòng khám hồi ấy…
-
-235
-00:21:08,000 --> 00:21:10,000
-Tin đồn gì vậy mẹ?
-
-236
-00:21:10,000 --> 00:21:16,000
-Rằng Nao có thể là con của anh ấy…
-
-237
-00:21:20,000 --> 00:21:23,000
-Rồi chuyện đó xảy ra.
-
-238
-00:21:42,000 --> 00:21:44,000
-Đến đây làm gì?
-
-239
-00:21:47,000 --> 00:21:49,000
-Mày đã làm gì mẹ tao?
-
 240
-00:21:50,000 --> 00:21:54,000
-Ryosuke đấy à! Thật ra thì…
+00:20:43,000 --> 00:20:46,000
+nhưng hai đứa từng là anh em rất thân thiết.
 
 241
-00:21:54,000 --> 00:21:57,000
-Cút về đi! Về ngay đi!
+00:20:49,000 --> 00:20:57,000
+Năm Ryosuke lên trung học,
+thầy Sawabe bất ngờ gọi điện.
 
 242
-00:21:57,000 --> 00:21:59,000
-- Đợi đã, nghe tôi nói…
-- Cút về!
+00:21:00,000 --> 00:21:08,000
+Hình như ông ấy nghe tin đồn về Nao
+từ bác sĩ khi đó ở trạm y tế…
 
 243
-00:21:59,000 --> 00:22:01,000
-Tại mày tự ý làm chuyện đó mà
+00:21:08,000 --> 00:21:10,000
+Tin đồn?
 
 244
-00:22:01,000 --> 00:22:04,000
-mẹ tao… Nao…!
+00:21:10,000 --> 00:21:16,000
+Rằng Nao có phải con của ông ấy không…
 
 245
-00:22:04,000 --> 00:22:06,000
-Em gái tao…!
+00:21:20,000 --> 00:21:23,000
+Và rồi vụ việc đó xảy ra.
 
 246
-00:22:06,000 --> 00:22:08,000
-- Ryosuke, dừng lại đi!
-- Tất cả là tại mày!
+00:21:42,000 --> 00:21:44,000
+Ông đến đây làm gì?
 
 247
-00:22:08,000 --> 00:22:10,000
-- Ryosuke…
-- Cút về ngay!
+00:21:45,000 --> 00:21:47,000
+Hả?
 
 248
+00:21:47,000 --> 00:21:49,000
+Ông đã làm gì mẹ tôi?
+
+249
+00:21:50,000 --> 00:21:54,000
+Ryosuke đấy à! Thật ra…
+
+250
+00:21:54,000 --> 00:21:57,000
+Về đi! Về ngay đi!
+
+251
+00:21:57,000 --> 00:21:59,000
+- Đợi đã…
+- Về đi!
+
+252
+00:21:59,000 --> 00:22:01,000
+Vì ông tự tiện làm những chuyện đó,
+
+253
+00:22:01,000 --> 00:22:04,000
+mẹ tôi… Nao…!
+
+254
+00:22:04,000 --> 00:22:06,000
+Em gái tôi…!
+
+255
+00:22:06,000 --> 00:22:08,000
+- Ryosuke, dừng lại!
+- Tại ông cả!
+
+256
+00:22:08,000 --> 00:22:10,000
+- Ryosuke…
+- Về ngay đi!
+
+257
 00:22:10,000 --> 00:22:12,000
 Dừng lại!
 
-249
+258
+00:22:16,000 --> 00:22:18,000
+Aaa!
+
+259
 00:22:44,000 --> 00:22:47,000
 Ryosuke! Con đang làm gì vậy!?
 
-250
-00:22:47,000 --> 00:22:50,000
-Bác sĩ! Anh có sao không ạ!?
-
-251
-00:22:50,000 --> 00:22:52,000
-Bác sĩ!
-
-252
-00:23:02,066 --> 00:23:06,066
-Em thật sự xin lỗi anh ạ.
-
-253
-00:23:06,066 --> 00:23:09,066
-Không sao đâu…
-
-254
-00:23:10,066 --> 00:23:16,066
-Em gái mà Ryosuke vừa nói…
-
-255
-00:23:19,066 --> 00:23:23,066
-Nó có em gái à…
-
-256
-00:23:28,066 --> 00:23:30,066
-Ừ.
-
-257
-00:23:33,066 --> 00:23:36,066
-Là con anh.
-
-258
-00:23:44,066 --> 00:23:46,066
-Con bé mấy tuổi rồi?
-
-259
-00:23:46,066 --> 00:23:49,066
-8 tuổi rồi.
-
 260
-00:23:54,066 --> 00:24:00,066
-Sao em lại… không nói cho anh biết đến tận bây giờ!?
+00:22:47,000 --> 00:22:50,000
+Thầy! Thầy có sao không!?
 
 261
-00:24:04,066 --> 00:24:10,066
-Khi sinh con bé, em đã quyết định rồi.
+00:22:50,000 --> 00:22:52,000
+Thầy ơi!
 
 262
-00:24:10,066 --> 00:24:15,066
-Em sẽ tự chịu trách nhiệm nuôi con bé.
+00:23:02,066 --> 00:23:06,066
+Em thật sự xin lỗi.
 
 263
+00:23:06,066 --> 00:23:09,066
+Không sao…
+
+264
+00:23:10,066 --> 00:23:16,066
+Em gái mà Ryosuke nói là…
+
+265
+00:23:19,066 --> 00:23:23,066
+Nó có em gái sao…
+
+266
+00:23:28,066 --> 00:23:30,066
+Đúng vậy.
+
+267
+00:23:33,066 --> 00:23:36,066
+Là con của anh.
+
+268
+00:23:38,066 --> 00:23:42,066
+Hả…!?
+
+269
+00:23:44,066 --> 00:23:46,066
+Con bé mấy tuổi?
+
+270
+00:23:46,066 --> 00:23:49,066
+Tám tuổi.
+
+271
+00:23:54,066 --> 00:24:00,066
+Tại sao…
+đến giờ em mới cho anh biết!?
+
+272
+00:24:04,066 --> 00:24:10,066
+Khi sinh con bé, em đã quyết định.
+
+273
+00:24:10,066 --> 00:24:15,066
+Em sẽ nuôi con bé
+bằng trách nhiệm của chính mình.
+
+274
 00:24:15,066 --> 00:24:18,066
 Vậy nên…
 
-264
+275
 00:24:19,066 --> 00:24:24,066
-Xin anh hãy quên mẹ con em đi.
+Xin anh hãy quên chuyện của chúng ta đi.
 
-265
+276
 00:24:27,066 --> 00:24:34,066
-Dù vậy, bác sĩ Sawabe vẫn ngỏ ý muốn hỗ trợ Nao.
+Dù vậy, thầy Sawabe vẫn nói
+muốn hỗ trợ cho Nao.
 
-266
+277
 00:24:34,066 --> 00:24:37,066
 Nhưng mẹ đã từ chối.
 
-267
-00:24:37,066 --> 00:24:39,066
-Sao mẹ lại từ chối vậy ạ?
-
-268
-00:24:39,066 --> 00:24:48,066
-Khi ấy anh ấy đã có vợ, hình như cũng đã có con rồi.
-
-269
-00:24:52,066 --> 00:24:58,066
-Sau chuyện đó, từ khi chuyển đến Shiomisaki,
-
-270
-00:24:58,066 --> 00:25:02,066
-Ryosuke càng ngày càng nổi loạn.
-
-271
-00:25:02,066 --> 00:25:04,066
-Ngay cả lúc ấy, Nao vẫn
-
-272
-00:25:04,066 --> 00:25:10,066
-là đứa con ngoan, chẳng khiến mẹ phải bận tâm chút nào.
-
-273
-00:25:13,066 --> 00:25:16,066
-Đâu phải con chẳng khiến mẹ phải bận tâm đâu.
-
-274
-00:25:17,066 --> 00:25:23,066
-Tại anh cứ làm mẹ lo hoài,
-
-275
-00:25:23,066 --> 00:25:27,066
-nên con nghĩ ít ra mình cũng phải ngoan ngoãn,
-
-276
-00:25:27,066 --> 00:25:35,066
-không thì tội mẹ lắm.
-
-277
-00:25:35,066 --> 00:25:37,066
-Chỉ có vậy thôi.
-
 278
-00:25:45,066 --> 00:25:52,066
-Khi Nao nói muốn thi vào khoa Y, mẹ ngạc nhiên lắm.
+00:24:37,066 --> 00:24:39,066
+Tại sao…
 
 279
-00:25:54,066 --> 00:26:01,066
-Mẹ cứ nghĩ, hay là con đã biết bố ruột mình là bác sĩ rồi.
+00:24:39,066 --> 00:24:48,066
+Khi đó ông ấy đã kết hôn,
+và hình như cũng có con rồi.
 
 280
-00:26:04,066 --> 00:26:06,066
-Vậy mà mẹ lại lấy
+00:24:52,066 --> 00:24:58,066
+Sau vụ việc, từ khi chuyển đến Shiomizaki,
 
 281
-00:26:06,066 --> 00:26:11,066
-tiền nhập học trường Y mà Nao vất vả thi đỗ
+00:24:58,066 --> 00:25:02,066
+Ryosuke ngày càng trở nên bất cần.
 
 282
-00:26:11,066 --> 00:26:17,066
-đưa cho Ryosuke…
+00:25:02,066 --> 00:25:04,066
+Ngay cả lúc đó, Nao vẫn
 
 283
-00:26:18,066 --> 00:26:20,066
-Tiền này là sao…!?
+00:25:04,066 --> 00:25:10,066
+là đứa trẻ nghiêm túc, ngoan ngoãn,
+không hề khiến mẹ phải lo.
 
 284
-00:26:23,066 --> 00:26:25,066
-Cầm lấy đi!
+00:25:13,066 --> 00:25:16,066
+Không phải con không khiến mẹ lo đâu.
 
 285
+00:25:17,066 --> 00:25:23,066
+Vì anh hai toàn làm mẹ lo lắng,
+
+286
+00:25:23,066 --> 00:25:27,066
+nên con nghĩ ít nhất mình phải ngoan ngoãn,
+
+287
+00:25:27,066 --> 00:25:35,066
+không thì mẹ sẽ tội nghiệp lắm.
+
+288
+00:25:35,066 --> 00:25:37,066
+Chỉ vậy thôi.
+
+289
+00:25:45,066 --> 00:25:52,066
+Khi Nao nói muốn vào trường y,
+mẹ thật sự rất bất ngờ.
+
+290
+00:25:54,066 --> 00:26:01,066
+Mẹ tự hỏi liệu con có biết
+bố ruột của mình là bác sĩ hay không.
+
+291
+00:26:04,066 --> 00:26:06,066
+Dù vậy, mẹ lại…
+
+292
+00:26:06,066 --> 00:26:11,066
+khi Nao cố gắng hết sức thi đại học,
+
+293
+00:26:11,066 --> 00:26:17,066
+đã đưa tiền nhập học của trường y
+mà con thi đỗ cho Ryosuke…
+
+294
+00:26:18,066 --> 00:26:20,066
+Số tiền này…!
+
+295
+00:26:23,066 --> 00:26:25,066
+Mang đi đi!
+
+296
 00:26:25,066 --> 00:26:28,066
 Nhanh lên! Nhanh lên!
 
-286
+297
 00:26:42,066 --> 00:26:49,066
-Mẹ đã bắt con gánh vác quá nhiều, đúng không.
+Mẹ đã liên tục đặt gánh nặng lên Nao nhỉ.
 
-287
+298
 00:26:54,066 --> 00:26:56,066
-Mẹ cứ dựa dẫm vào con mãi.
+Mẹ đã dựa dẫm vào con.
 
-288
+299
 00:27:10,066 --> 00:27:12,066
-Đúng thế đấy.
+Đúng vậy.
 
-289
+300
 00:27:13,066 --> 00:27:15,066
 Mẹ quá đáng lắm.
 
-290
-00:27:17,066 --> 00:27:21,066
-Mẹ có biết bấy lâu nay con đã phải nhẫn nhịn đến mức nào không.
-
-291
-00:27:25,066 --> 00:27:28,066
-Ừ, mẹ biết chứ.
-
-292
-00:27:28,066 --> 00:27:30,066
-Mẹ xin lỗi con, Nao.
-
-293
-00:27:33,066 --> 00:27:40,066
-Mãi đến giờ mới nói ra được, mẹ thật sự xin lỗi con…
-
-294
-00:27:41,066 --> 00:27:44,066
-Đã để con phải chịu bao nhiêu đau khổ…
-
-295
-00:27:50,066 --> 00:27:53,066
-Nhưng này Nao…
-
-296
-00:27:54,066 --> 00:27:59,066
-Con đã không chịu thua bất kỳ nghịch cảnh nào để đi đến ngày hôm nay,
-
-297
-00:27:59,066 --> 00:28:03,066
-đến giờ vẫn đang gồng mình đứng vững,
-
-298
-00:28:03,066 --> 00:28:06,066
-mẹ thật sự tự hào về con.
-
-299
-00:28:12,066 --> 00:28:14,066
-Mẹ ơi…
-
-300
-00:28:23,066 --> 00:28:28,066
-Mẹ hiểu con không thể tha thứ cho Ryosuke.
-
 301
-00:28:28,066 --> 00:28:34,066
-Nhưng người khiến thằng bé ra nông nỗi này là mẹ.
+00:27:17,066 --> 00:27:21,066
+Mẹ có biết con đã nhẫn nhịn
+đến mức nào không?
 
 302
-00:28:35,066 --> 00:28:38,066
-Là lỗi của mẹ nên…
+00:27:25,066 --> 00:27:28,066
+Đúng vậy nhỉ.
 
 303
-00:28:38,066 --> 00:28:40,066
-Chỉ riêng điều đó, con hãy hiểu cho anh con.
+00:27:28,066 --> 00:27:30,066
+Mẹ xin lỗi, Nao.
 
 304
-00:29:09,066 --> 00:29:12,066
-Cuối cùng cũng nói ra được rồi.
+00:27:33,066 --> 00:27:40,066
+Mẹ thật sự xin lỗi
+vì đến giờ mới nói được…
 
 305
-00:29:13,066 --> 00:29:16,066
-Nao nói sao?
+00:27:41,066 --> 00:27:44,066
+Mẹ đã khiến con phải chịu nhiều đau khổ…
 
 306
-00:29:16,066 --> 00:29:19,066
-Chắc con bé vẫn còn bối rối lắm.
+00:27:50,066 --> 00:27:53,066
+Nhưng này, Nao…
 
 307
+00:27:54,066 --> 00:27:59,066
+Con đã không thua bất kỳ nghịch cảnh nào
+để đi đến được đây,
+
+308
+00:27:59,066 --> 00:28:03,066
+giờ vẫn đang cố gắng đứng vững,
+
+309
+00:28:03,066 --> 00:28:06,066
+mẹ rất tự hào về con.
+
+310
+00:28:12,066 --> 00:28:14,066
+Mẹ…
+
+311
+00:28:23,066 --> 00:28:28,066
+Mẹ hiểu cảm giác không thể tha thứ cho Ryosuke.
+
+312
+00:28:28,066 --> 00:28:34,066
+Nhưng người khiến thằng bé thành ra như vậy là mẹ.
+
+313
+00:28:35,066 --> 00:28:38,066
+Là mẹ…
+
+314
+00:28:38,066 --> 00:28:40,066
+Chỉ điều đó, con hãy hiểu cho nó.
+
+315
+00:29:09,066 --> 00:29:12,066
+Cuối cùng cũng nói được rồi.
+
+316
+00:29:13,066 --> 00:29:16,066
+Cô ấy nói sao?
+
+317
+00:29:16,066 --> 00:29:19,066
+Chắc con bé vẫn đang bối rối.
+
+318
 00:29:21,066 --> 00:29:24,066
 Cũng phải thôi.
 
-308
+319
 00:29:28,066 --> 00:29:31,066
-Bác sĩ Sawabe.
+Thầy Sawabe.
 
-309
+320
 00:29:31,066 --> 00:29:34,066
-Nao thẳng thắn như anh thấy đấy,
+Nao là đứa trẻ thẳng thắn như vậy,
 
-310
+321
 00:29:34,066 --> 00:29:38,066
-luôn cố gắng đến mức quá sức mình,
+cố gắng đến mức cố quá sức,
 
-311
+322
 00:29:38,066 --> 00:29:41,066
-con bé là đứa như vậy ạ.
+là một đứa trẻ như thế.
 
-312
+323
 00:29:45,066 --> 00:29:50,066
-Mong anh từ nay
+Xin thầy hãy
 
-313
+324
 00:29:50,066 --> 00:29:53,066
-để mắt giúp đỡ Nao ạ.
+chăm sóc Nao giúp tôi.
 
-314
+325
 00:29:57,066 --> 00:30:01,066
-Anh giúp với tư cách bác sĩ sao?
+Với tư cách bác sĩ sao?
 
-315
+326
+00:30:01,066 --> 00:30:03,066
+Hả?
+
+327
 00:30:03,066 --> 00:30:07,066
-Hay là với tư cách một người cha,
+Hay là với tư cách người cha,
 
-316
+328
 00:30:07,066 --> 00:30:10,066
-anh được phép nghĩ như vậy không?
+tôi có thể nghĩ như vậy không?
 
-317
+329
 00:30:40,066 --> 00:30:42,066
 Xin lỗi vì đột ngột thế này.
 
-318
-00:30:43,066 --> 00:30:46,066
-Tôi có việc muốn hỏi.
-
-319
-00:31:05,066 --> 00:31:10,066
-Đã phát lệnh truy nã nghi phạm Haruki Ryosuke vì nghi ngờ đưa hối lộ.
-
-320
-00:31:10,066 --> 00:31:12,066
-Có lẽ cùng với đó,
-
-321
-00:31:12,066 --> 00:31:15,066
-cả vụ cháy và cái chết đáng ngờ của cô Eri cũng sẽ…
-
-322
-00:31:15,066 --> 00:31:18,066
-Người khiến thằng bé ra nông nỗi này là mẹ.
-
-323
-00:31:18,066 --> 00:31:20,066
-Chỉ riêng điều đó, con hãy hiểu cho anh con.
-
-324
-00:31:25,066 --> 00:31:31,066
-Em nghe mẹ kể rồi. Chuyện bố ruột của em.
-
-325
-00:31:36,066 --> 00:31:39,066
-Cả chuyện của anh từ trước đến nay nữa.
-
-326
-00:31:42,066 --> 00:31:44,066
-Em muốn nói chuyện với anh.
-
-327
-00:31:44,066 --> 00:31:47,066
-Anh liên lạc với em nhé. Nao.
-
-328
-00:31:59,000 --> 00:32:01,000
-Dạ.
-
-329
-00:32:01,000 --> 00:32:05,000
-- Anh vẫn giữ nó cho em à.
-- Dĩ nhiên rồi.
-
 330
-00:32:15,000 --> 00:32:18,000
-Sao thế anh? Tự nhiên lại cầm điện thoại vậy?
+00:30:43,066 --> 00:30:46,066
+Em có chuyện muốn hỏi.
 
 331
+00:31:05,066 --> 00:31:10,066
+Nghi phạm Haruki Ryosuke đã bị truy nã
+vì tội đưa hối lộ.
+
+332
+00:31:10,066 --> 00:31:12,066
+Có lẽ kèm theo đó,
+
+333
+00:31:12,066 --> 00:31:15,066
+cả vụ cháy và cái chết bất thường của Eri cũng…
+
+334
+00:31:15,066 --> 00:31:18,066
+Người khiến thằng bé thành ra như vậy là mẹ.
+
+335
+00:31:18,066 --> 00:31:20,066
+Chỉ điều đó, con hãy hiểu cho nó.
+
+336
+00:31:25,066 --> 00:31:31,066
+Con đã nghe mẹ kể.
+Về bố ruột của con.
+
+337
+00:31:36,066 --> 00:31:39,066
+Về những chuyện của anh hai từ trước đến nay.
+
+338
+00:31:42,066 --> 00:31:44,066
+Con muốn nói chuyện với anh hai.
+
+339
+00:31:44,066 --> 00:31:47,066
+Hãy liên lạc với con. Nao.
+
+340
+00:31:59,000 --> 00:32:01,000
+Vâng ạ.
+
+341
+00:32:01,000 --> 00:32:05,000
+- Cậu giữ giúp tớ à.
+- Đương nhiên rồi.
+
+342
+00:32:15,000 --> 00:32:18,000
+Sao vậy? Tự nhiên lại cần điện thoại.
+
+343
 00:32:20,000 --> 00:32:22,000
 Ừ…
 
-332
-00:32:25,000 --> 00:32:31,000
-Này, rốt cuộc chuyện của Eri thế nào rồi?
-
-333
-00:32:32,000 --> 00:32:37,000
-Em thấy tin anh trai của bác sĩ Nao đang bị truy nã.
-
-334
-00:32:41,000 --> 00:32:44,000
-Bác sĩ Nao dạo này thế nào rồi?
-
-335
-00:32:45,000 --> 00:32:48,000
-Chuyện của Eri không phải do bác sĩ Nao…
-
-336
-00:32:48,000 --> 00:32:52,000
-Anh cũng không biết.
-
-337
-00:32:54,000 --> 00:32:59,000
-Nhưng anh muốn biết sự thật.
-
-338
-00:33:03,000 --> 00:33:09,000
-Không làm vậy thì chẳng có gì kết thúc được cả.
-
-339
-00:33:13,000 --> 00:33:18,000
-Rika, cảm ơn em
-
-340
-00:33:18,000 --> 00:33:22,000
-vì đã luôn thương Eri,
-
-341
-00:33:22,000 --> 00:33:26,000
-đến giờ vẫn nghĩ cho con bé.
-
-342
-00:33:26,000 --> 00:33:31,000
-Lúc nào anh cũng chỉ nhờ vả em, xin lỗi nhé.
-
-343
-00:33:36,000 --> 00:33:39,000
-Ừ, đúng thế thật.
-
 344
-00:33:39,000 --> 00:33:41,000
-Shuji đồ ngốc…
+00:32:25,000 --> 00:32:31,000
+Này, chuyện của Eri rốt cuộc thế nào rồi?
 
 345
-00:33:47,000 --> 00:33:52,000
-Anh mau giải quyết chuyện của Eri cho con bé đi.
+00:32:32,000 --> 00:32:37,000
+Tớ xem tin thấy anh trai của bác sĩ Nao
+đang bị truy nã.
 
 346
+00:32:41,000 --> 00:32:44,000
+Bác sĩ Nao thế nào rồi?
+
+347
+00:32:45,000 --> 00:32:48,000
+Chuyện của Eri, bác sĩ Nao không…
+
+348
+00:32:48,000 --> 00:32:52,000
+Tớ không biết.
+
+349
+00:32:54,000 --> 00:32:59,000
+Nhưng tớ muốn biết sự thật.
+
+350
+00:33:03,000 --> 00:33:09,000
+Nếu không, chẳng có gì kết thúc được.
+
+351
+00:33:13,000 --> 00:33:18,000
+Rika, cảm ơn cậu.
+
+352
+00:33:18,000 --> 00:33:22,000
+Vì đã yêu thương Eri.
+
+353
+00:33:22,000 --> 00:33:26,000
+Đến giờ vẫn nghĩ đến con bé.
+
+354
+00:33:26,000 --> 00:33:31,000
+Xin lỗi vì lúc nào cũng nhờ vả cậu.
+
+355
+00:33:36,000 --> 00:33:39,000
+Thật đấy.
+
+356
+00:33:39,000 --> 00:33:41,000
+Shuji ngốc…
+
+357
+00:33:47,000 --> 00:33:52,000
+Mau làm gì đó cho con bé đi.
+Chuyện của Eri ấy.
+
+358
 00:33:52,000 --> 00:33:54,000
 Ừ.
 
-347
-00:34:02,000 --> 00:34:05,000
-Vẫn chưa tìm thấy Haruki sao?!
-
-348
-00:34:05,000 --> 00:34:07,000
-Bên cảnh sát tỉnh hình như cũng đang đau đầu ạ.
-
-349
-00:34:07,000 --> 00:34:10,000
-Còn Thượng Hải thì sao? Chẳng phải hắn đã cao chạy xa bay từ lâu rồi à?
-
-350
-00:34:10,000 --> 00:34:13,000
-Nhưng trụ sở chính ở Trung Quốc cứ bảo không biết gì ạ.
-
-351
-00:34:13,000 --> 00:34:16,000
-Kiểu cắt đuôi thằn lằn để thoát thân phải không ạ?
-
-352
-00:34:18,000 --> 00:34:22,000
-Vốn dĩ Haruki Ryosuke chỉ được trụ sở chính ở Trung Quốc thuê như nhân viên làm thêm thôi ạ.
-
-353
-00:34:22,000 --> 00:34:26,000
-Rồi tình cờ dự án khu nghỉ dưỡng Shiomisaki lại thành công,
-
-354
-00:34:26,000 --> 00:34:29,000
-nên hắn được giao phụ trách công ty ở Nhật ạ.
-
-355
-00:34:29,000 --> 00:34:33,000
-Nói trắng ra là vật tế thần à.
-
-356
-00:34:33,000 --> 00:34:35,000
-Tiền bạc lẫn địa vị đều chỉ là vẻ bề ngoài thôi ạ.
-
-357
-00:34:35,000 --> 00:34:40,000
-Vậy mà cứ ra vẻ chủ tịch, vênh váo. Rồi kết quả thành ra thế này.
-
-358
-00:34:42,000 --> 00:34:46,000
-Giờ chỉ còn cô em gái thôi nhỉ.
-
 359
-00:34:47,000 --> 00:34:52,000
-Ghi vào hồ sơ bệnh án lịch hẹn tư vấn dinh dưỡng, với cả siêu âm bụng nữa giúp tôi nhé.
+00:34:02,000 --> 00:34:05,000
+Vẫn chưa tìm thấy Haruki sao!
 
 360
-00:34:52,000 --> 00:34:54,000
-- Dạ, em hiểu rồi ạ.
-- Hội chẩn chiều nay cũng
+00:34:05,000 --> 00:34:07,000
+Bên cảnh sát tỉnh cũng
+đang gặp khó khăn.
 
 361
-00:34:54,000 --> 00:34:56,000
-- mong mọi người giúp đỡ nhé.
-- Dạ, xin nhờ ạ.
+00:34:07,000 --> 00:34:10,000
+- Thượng Hải thì sao?
+- Chẳng phải hắn đã trốn ra nước ngoài rồi sao?
 
 362
-00:35:07,000 --> 00:35:09,000
-A lô?
+00:34:10,000 --> 00:34:13,000
+Trụ sở chính ở Trung Quốc nói không biết gì cả.
 
 363
-00:35:10,000 --> 00:35:13,000
-A lô?
+00:34:13,000 --> 00:34:16,000
+Chẳng phải là cắt đuôi thằn lằn sao?
 
 364
-00:35:13,000 --> 00:35:18,000
-Anh à? Là anh đúng không?
+00:34:16,000 --> 00:34:18,000
+Hả?
 
 365
-00:35:21,000 --> 00:35:24,000
-Anh đang ở đâu vậy?
+00:34:18,000 --> 00:34:22,000
+Haruki Ryosuke vốn được trụ sở chính
+ở Trung Quốc thuê theo dạng làm thêm.
 
 366
-00:36:47,132 --> 00:36:51,132
-Không thể tin nổi. Lúc này mà em còn gọi điện à.
+00:34:22,000 --> 00:34:26,000
+Chỉ tình cờ dự án khu nghỉ dưỡng
+Shiomizaki thành công,
 
 367
-00:36:53,132 --> 00:36:57,132
-Đừng quay lại. Cứ nhìn thẳng phía trước.
+00:34:26,000 --> 00:34:29,000
+nên mới được giao phụ trách pháp nhân Nhật Bản.
 
 368
-00:37:07,132 --> 00:37:10,132
-Thế chuyện em muốn nói là gì?
+00:34:29,000 --> 00:34:33,000
+Vậy là vật tế thần à.
 
 369
+00:34:33,000 --> 00:34:35,000
+Tiền bạc và địa vị đều là vẻ bề ngoài thôi.
+
+370
+00:34:35,000 --> 00:34:40,000
+Vậy mà hắn ra vẻ giám đốc, tự mãn đắc ý.
+Kết quả là thế này đây.
+
+371
+00:34:42,000 --> 00:34:46,000
+Chỉ còn em gái hắn thôi nhỉ.
+
+372
+00:34:47,000 --> 00:34:52,000
+Hãy ghi vào hồ sơ bệnh án lịch hẹn
+hướng dẫn dinh dưỡng, và cả siêu âm bụng nữa.
+
+373
+00:34:52,000 --> 00:34:54,000
+- Tôi hiểu rồi.
+- Hội nghị buổi chiều cũng
+
+374
+00:34:54,000 --> 00:34:56,000
+- nhờ cô nhé.
+- Vâng, nhờ cô ạ.
+
+375
+00:35:07,000 --> 00:35:09,000
+Alo?
+
+376
+00:35:10,000 --> 00:35:13,000
+Alo?
+
+377
+00:35:13,000 --> 00:35:18,000
+Anh hai? Là anh hai đúng không?
+
+378
+00:35:21,000 --> 00:35:24,000
+Anh đang ở đâu?
+
+379
+00:36:47,132 --> 00:36:51,132
+Không thể tin được,
+lúc này mà em lại gọi điện.
+
+380
+00:36:53,132 --> 00:36:57,132
+Đừng quay lại.
+Cứ nhìn thẳng phía trước.
+
+381
+00:37:07,132 --> 00:37:10,132
+Gì vậy? Chuyện em muốn nói ấy.
+
+382
 00:37:13,132 --> 00:37:16,132
 Em nghe mẹ kể rồi.
 
-370
+383
 00:37:21,132 --> 00:37:24,132
-Chuyện về bố ruột của em.
+Về bố ruột của em.
 
-371
+384
 00:37:28,132 --> 00:37:30,132
 Vậy à.
 
-372
-00:37:33,132 --> 00:37:36,132
-Cả chuyện vết thương của bác sĩ Sawabe nữa.
-
-373
-00:37:40,132 --> 00:37:43,132
-Nhưng mẹ bảo rằng
-
-374
-00:37:44,132 --> 00:37:51,132
-anh gây ra chuyện như thế là do lỗi của mẹ.
-
-375
-00:37:54,132 --> 00:37:58,132
-Từ đó cuộc đời anh thay đổi hẳn rồi.
-
-376
-00:38:01,132 --> 00:38:05,132
-Chính mẹ đã làm cuộc đời anh thay đổi.
-
-377
-00:38:09,132 --> 00:38:12,132
-Em gọi anh ra đây chỉ để nói mấy chuyện đó thôi à?
-
-378
-00:38:13,132 --> 00:38:15,132
-Không chỉ có vậy đâu.
-
-379
-00:38:17,132 --> 00:38:20,132
-Còn chuyện của Sonoda Eri.
-
-380
-00:38:25,132 --> 00:38:27,132
-Anh nói cho em biết đi.
-
-381
-00:38:28,132 --> 00:38:30,132
-Vụ hỏa hoạn đó…
-
-382
-00:38:33,132 --> 00:38:35,132
-chuyện của Eri nữa…
-
-383
-00:38:39,132 --> 00:38:41,132
-đều là do anh sao?
-
-384
-00:38:47,132 --> 00:38:49,132
-Nếu đúng vậy thì em…
-
 385
-00:38:52,132 --> 00:38:55,132
-Chúng tôi là Phòng Điều tra số 2, Cảnh sát tỉnh Shizuoka.
+00:37:33,132 --> 00:37:36,132
+Cả vết sẹo của thầy Sawabe nữa.
 
 386
+00:37:40,132 --> 00:37:43,132
+Nhưng mẹ nói,
+
+387
+00:37:44,132 --> 00:37:51,132
+anh hai gây ra vụ việc đó là lỗi của mẹ.
+
+388
+00:37:54,132 --> 00:37:58,132
+Từ đó cuộc đời anh hai đã thay đổi.
+
+389
+00:38:01,132 --> 00:38:05,132
+Người thay đổi nó là mẹ.
+
+390
+00:38:09,132 --> 00:38:12,132
+Em gọi anh ra chỉ để nói vậy sao?
+
+391
+00:38:13,132 --> 00:38:15,132
+Không chỉ vậy.
+
+392
+00:38:17,132 --> 00:38:20,132
+Chuyện của Sonoda Eri.
+
+393
+00:38:25,132 --> 00:38:27,132
+Hãy nói cho em biết.
+
+394
+00:38:28,132 --> 00:38:30,132
+Cả vụ cháy đó…
+
+395
+00:38:33,132 --> 00:38:35,132
+Cả chuyện của Eri…
+
+396
+00:38:39,132 --> 00:38:41,132
+Là anh hai làm sao?
+
+397
+00:38:47,132 --> 00:38:49,132
+Nếu vậy, em…
+
+398
+00:38:52,132 --> 00:38:55,132
+Chúng tôi là Phòng Điều tra số 2,
+Cảnh sát tỉnh Shizuoka.
+
+399
 00:38:55,132 --> 00:38:57,132
 Anh là Haruki Ryosuke, đúng không?
 
-387
+400
 00:38:57,132 --> 00:39:02,132
-Đã có lệnh bắt giữ anh vì bị nghi hối lộ nghị viên tỉnh Tsuchiya.
+Đã có lệnh bắt anh vì tội đưa hối lộ
+nghị viên tỉnh Tsuchiya.
 
-388
+401
 00:39:02,132 --> 00:39:04,132
 5 giờ 13 phút chiều.
 
-389
+402
 00:39:04,132 --> 00:39:06,132
-Chúng tôi bắt giữ anh ngay bây giờ.
+Chúng tôi bắt giữ anh.
 
-390
+403
 00:40:30,132 --> 00:40:32,132
 Nao?
 
-391
+404
 00:40:34,132 --> 00:40:37,132
-Anh ấy bị bắt rồi mẹ ạ.
+Anh hai bị bắt rồi.
 
-392
+405
 00:40:39,132 --> 00:40:41,132
-Vậy à.
+…Vậy à.
 
-393
+406
 00:40:43,132 --> 00:40:46,132
-Là một người mẹ, mẹ nghĩ
+Với tư cách người mẹ,
 
-394
+407
 00:40:46,132 --> 00:40:51,132
-mình phải chịu mọi trách nhiệm.
+mẹ nghĩ mình phải chịu mọi trách nhiệm.
 
-395
+408
 00:40:51,132 --> 00:40:54,132
 Nhưng hơn hết,
 
-396
+409
 00:40:54,132 --> 00:40:59,132
-chính anh con phải tự chuộc lấy tội lỗi của mình.
+chính thằng bé phải chuộc tội lỗi của mình.
 
-397
+410
 00:41:01,132 --> 00:41:05,132
-Con cũng nghĩ như vậy là tốt rồi ạ.
+Mẹ cũng nghĩ như vậy là tốt.
 
-398
+411
 00:41:07,132 --> 00:41:09,132
-Vậy nhỉ.
+Đúng vậy nhỉ.
 
-399
+412
 00:41:11,132 --> 00:41:14,132
-Ừ, đúng vậy nhỉ.
+Đúng vậy nhỉ.
 
-400
+413
 00:41:25,132 --> 00:41:30,132
-Hôm nay lúc 5 giờ 13 phút chiều, tại sảnh Sân bay Quốc tế Tokyo Mới,
+Hôm nay lúc 5 giờ 13 phút chiều,
+tại sảnh Sân bay Quốc tế Mới Tokyo,
 
-401
+414
 00:41:30,132 --> 00:41:33,132
-nghe nói họ đã bắt được Haruki Ryosuke.
+nghe nói đã bắt Haruki Ryosuke.
 
-402
+415
 00:41:33,132 --> 00:41:37,132
-Được rồi! Lần này phải phanh phui toàn bộ vụ phóng hỏa một thể!
+Tốt! Lần này sẽ vạch trần
+toàn bộ vụ phóng hỏa!
 
-403
+416
 00:41:37,132 --> 00:41:39,132
-Cả về cái chết đáng ngờ của Eri nữa ạ.
+Cả vụ Eri chết bất thường nữa.
 
-404
+417
 00:41:39,132 --> 00:41:41,132
-Ừ! Tốt lắm!
+Ừ! Tốt!
 
-405
+418
 00:41:41,132 --> 00:41:43,132
 - Anh Yamamoto!
 - Ồ!
 
-406
+419
 00:41:43,132 --> 00:41:45,132
 Cuối cùng cũng tóm được Haruki Ryosuke rồi!
 
-407
+420
 00:41:45,132 --> 00:41:49,132
-Có điều, cuối cùng cũng tìm được nhân viên phụ trách an ninh ở bệnh viện thành phố, nhưng…
+Nhưng nhân viên bảo vệ của bệnh viện thành phố
+cuối cùng cũng đã được tìm thấy…
 
-408
+421
 00:41:49,132 --> 00:41:51,132
 Sao vậy?
 
-409
+422
 00:41:51,132 --> 00:41:54,132
-Người bảo vệ nói đã nhận chỉ thị từ một người,
+Nhân viên bảo vệ nói đã nhận chỉ thị từ một người,
 
-410
+423
 00:41:54,132 --> 00:41:57,132
-rồi xóa đoạn ghi hình camera an ninh ạ.
+và xóa video camera an ninh.
 
-411
+424
 00:41:57,132 --> 00:41:59,132
-Một người nào đó? Ai?
+Một người? Là ai?
 
-412
+425
 00:42:28,132 --> 00:42:32,132
-Bác sĩ Sakaki ạ.
+Bác sĩ Sakaki.
 
-413
+426
 00:42:32,132 --> 00:42:34,132
-Đã lâu không gặp ạ.
+Lâu rồi không gặp.
 
-414
+427
 00:42:40,132 --> 00:42:44,132
-Người quay đoạn video này là cậu sao?
+Người quay video này là anh sao?
 
-415
+428
 00:42:44,132 --> 00:42:48,132
-Nên em định thử nhờ
+Vậy nên em sẽ thử nhờ.
 
-416
+429
 00:42:48,132 --> 00:42:50,132
-phù thủy xem sao.
+Nhờ pháp sư.
 
-417
+430
 00:42:53,132 --> 00:42:59,132
-Chỉ bác sĩ Nao mới giúp em thanh thản được thôi.
+Người có thể giải thoát cho em
+chỉ có bác sĩ Nao.
 
-418
+431
 00:42:59,132 --> 00:43:01,132
-Bác sĩ ấy sẽ không từ chối được đâu.
+Bác sĩ không thể từ chối đâu.
 
-419
+432
 00:43:01,132 --> 00:43:04,132
-Vì em nắm được điểm yếu của chị ấy mà.
+Vì em đang nắm điểm yếu của bác sĩ mà.
 
-420
+433
 00:43:05,132 --> 00:43:09,132
-Bác sĩ Sakaki, chính là cậu đúng không?
+Bác sĩ Sakaki, là anh đúng không?
