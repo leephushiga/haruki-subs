@@ -222,7 +222,7 @@ anh trai cô đi thang máy từ tầng 7 xuống tầng 5,
 
 45
 00:03:07,000 --> 00:03:11,000
-có vẻ đang đi về phía phòng bệnh của Eri ạ.
+có vẻ đang đi về phía phòng bệnh của Eri.
 絵里さんの病室のほうへ向かっていると 思われます。
 
 46
@@ -237,17 +237,17 @@ Hôm đó cô đã về nhà nên không có ở khu nội trú.
 
 48
 00:03:20,000 --> 00:03:22,000
-Dạ.
+Vâng.
 はい。
 
 49
 00:03:22,000 --> 00:03:27,000
-Tầng 7 là tầng đặc biệt, nơi có phòng viện trưởng, đúng không ạ?
+Tầng 7 là tầng đặc biệt, nơi có phòng viện trưởng, đúng không?
 ７階は 院長室などがある特別フロアですよね。
 
 50
 00:03:30,000 --> 00:03:36,000
-Anh trai cô làm gì ở tầng đó vào giờ này vậy ạ?
+Anh trai cô làm gì ở tầng đó vào giờ này vậy?
 お兄さんは そのフロアで こんな時間に何をしていたんでしょうか？
 
 51
