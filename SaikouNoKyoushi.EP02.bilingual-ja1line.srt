@@ -5,7 +5,7 @@
 
 2
 00:00:08,843 --> 00:00:12,279
-《tôi bắt đầu nghĩ đến việc viết tờ giấy này...》
+《mình bắt đầu nghĩ đến việc viết tờ giấy này...》
 《俺が この紙を書くことを 考え始めたのは…》
 
 3
@@ -21,7 +21,7 @@ tràn ngập nụ cười”》
 
 5
 00:00:19,854 --> 00:00:22,857
-《cuộc sống vợ chồng của chúng tôi đã bắt đầu》
+《cuộc sống vợ chồng của chúng mình đã bắt đầu》
 俺たちの夫婦生活は 始まりを告げた》
 
 6
@@ -81,7 +81,7 @@ Trời, tinh thần cậu kiểu gì vậy.
 
 17
 00:00:58,392 --> 00:01:00,327
-《tôi cũng chỉ nghe được câu trả lời sáo rỗng》
+《mình cũng chỉ nghe được câu trả lời sáo rỗng》
 ありきたりな返答と
 
 18
@@ -101,7 +101,7 @@ Trời, tinh thần cậu kiểu gì vậy.
 
 21
 00:01:10,337 --> 00:01:13,274
-《tôi tự nhủ như vậy, rồi》
+《mình tự nhủ như vậy, rồi》
 自分に言い聞かせた私は
 
 22
@@ -131,7 +131,7 @@ Cách khiến ông chồng cứng đầu kia đổi ý.
 
 27
 00:01:30,858 --> 00:01:34,295
-《Sự tử tế vụng về của Natsuho khiến tôi biết ơn, nhưng》
+《Sự tử tế vụng về của Natsuho khiến mình biết ơn, nhưng》
 《夏穂の不器用な優しさは ありがたかったが
 
 28
@@ -191,12 +191,12 @@ Hơn nữa, các em nghĩ cô chỉ lưu dữ liệu đó trong máy tính thôi
 
 39
 00:02:21,342 --> 00:02:24,778
-《giờ tôi còn có một vấn đề》
+《giờ mình còn có một vấn đề》
 私には 今 何より 立ち向かわなくてはならない
 
 40
 00:02:24,845 --> 00:02:28,282
-《mà hơn bất cứ điều gì, tôi phải đối mặt》
+《mà hơn bất cứ điều gì, mình phải đối mặt》
 問題が存在する》
 
 41
@@ -216,7 +216,7 @@ Người còn lại đi giày da kiểu cách.
 
 44
 00:02:36,357 --> 00:02:38,292
-《Trong đầu tôi,》
+《Trong đầu mình,》
 《私の頭には
 
 45
@@ -231,7 +231,7 @@ Là kẻ không ngần ngại trực tiếp gây hại cho người khác.
 
 47
 00:02:45,866 --> 00:02:50,304
-《Tôi phải thay đổi lớp học đó》
+《Mình phải thay đổi lớp học đó》
 《私は あの教室を 変えなくてはならない》
 
 48
@@ -3340,7 +3340,7 @@ Tuyệt đối không phải anh lên mặt đâu, ừm.
 
 658
 00:45:14,245 --> 00:45:17,682
-《Lâu lắm rồi tôi mới thấy nụ cười của anh ấy.
+《Lâu lắm rồi mình mới thấy nụ cười của anh ấy.
 Kể từ ngày này,
 《久々に彼の笑顔を見た この日を境に
 
@@ -3351,7 +3351,7 @@ so với cuộc đời trước, một chút thôi,
 
 660
 00:45:21,252 --> 00:45:25,256
-cuộc sống vợ chồng dễ thở hơn đã đến với chúng tôi》
+cuộc sống vợ chồng dễ thở hơn đã đến với chúng mình》
 呼吸のしやすい 夫婦生活が訪れるようになった》
 
 661
@@ -3371,5 +3371,5 @@ cuộc sống vợ chồng dễ thở hơn đã đến với chúng tôi》
 
 664
 00:45:37,202 --> 00:45:39,704
-lời đe dọa giết tôi》
+lời đe dọa giết mình》
 私の殺害予告が》
