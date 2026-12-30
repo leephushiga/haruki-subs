@@ -36,7 +36,7 @@ Nếu nhắc nhở vấn đề của học sinh
 
 10
 00:00:36,437 --> 00:00:39,373
-Chúng sẽ mỉm cười rồi làm ầm lên rằng đó là quấy rối quyền lực..
+Chúng sẽ mỉm cười rồi làm ầm lên rằng đó là quấy rối quyền lực...
 
 11
 00:00:39,440 --> 00:00:43,377
@@ -116,7 +116,7 @@ Nào, đã đến lúc rồi!
 
 30
 00:02:28,415 --> 00:02:30,851
-Mình biết cảnh này
+Mình biết điều này
 
 31
 00:02:30,918 --> 00:02:33,921
@@ -196,7 +196,7 @@ là 30 nghi phạm
 
 50
 00:03:36,417 --> 00:03:39,420
-Mong mọi người giúp đỡ ạ.
+Mong các em giúp đỡ ạ.
 
 51
 00:03:40,500 --> 00:03:44,500
@@ -458,7 +458,7 @@ Kiểu “Chữ Hán năm nay” của thầy hiệu phó Gashu ấy ạ?
 
 115
 00:08:01,915 --> 00:08:04,284
-Thôi đi, đừng làm kiểu sến súa đó.
+Thôi đi, đừng làm kiểu quê mùa đó.
 
 116
 00:08:04,351 --> 00:08:09,790
@@ -568,7 +568,7 @@ chỉ làm với ít người thế này thôi sao em?
 
 142
 00:09:41,648 --> 00:09:44,585
-Không ạ, mọi năm vẫn đứng xem ạ, nhưng
+Không ạ, mọi năm đông đến mức phải đứng xem ạ, nhưng
 
 143
 00:09:44,651 --> 00:09:49,656
@@ -580,7 +580,7 @@ Cô sẽ làm bất cứ điều gì đúng không ạ?
 
 145
 00:09:54,661 --> 00:09:56,596
-Hãy sắp xếp lại hồ sơ đánh giá nội bộ (naishin) này cho em.
+Hãy chỉnh lại bản đánh giá nội bộ (naishin) này cho em.
 
 146
 00:09:56,663 --> 00:09:58,598
@@ -764,7 +764,7 @@ và đến trả thù vào ngày lễ tốt nghiệp hôm ấy thì…
 
 191
 00:12:31,618 --> 00:12:34,054
-Nhưng đột ngột 500 nghìn thì em…
+Nhưng đột ngột 500 nghìn thì cô…
 
 192
 00:12:34,121 --> 00:12:36,623
@@ -877,11 +877,11 @@ A lô, có chuyện gì vậy? Sao cậu gọi giờ này?
 
 219
 00:14:35,108 --> 00:14:38,044
-Tớ bị chơi một vố rồi. Hắn chạy mất rồi.
+Mình bị chơi một vố rồi. Hắn chạy mất rồi.
 
 220
 00:14:38,111 --> 00:14:41,548
-Không, tớ bị đá rồi. Thủ phạm là Hideo.
+Không, mình bị đá rồi. Thủ phạm là Hideo.
 
 221
 00:14:41,615 --> 00:14:44,551
@@ -913,7 +913,7 @@ Mùa hè ấy, trên khắp thế giới, người quan trọng nhất
 
 228
 00:15:06,573 --> 00:15:10,577
-em đã gặp…
+đã gặp…
 
 229
 00:15:12,078 --> 00:15:14,514
@@ -963,7 +963,7 @@ Này… nắm đấm của cậu đâu mất rồi?
 240
 00:15:48,114 --> 00:15:50,050
 - Hả?
-- Đừng có “Hả?” với tớ.
+- Đừng có “Hả?” với mình.
 
 241
 00:15:50,116 --> 00:15:52,052
@@ -972,11 +972,11 @@ Này… nắm đấm của cậu đâu mất rồi?
 
 242
 00:15:52,118 --> 00:15:55,055
-Giờ tớ bất khả chiến bại đấy. Tới đây, nào, thử tới xem?
+Giờ mình bất khả chiến bại đấy. Tới đây, nào, thử tới xem?
 
 243
 00:15:55,121 --> 00:15:57,123
-Tớ đi vệ sinh một lát nhé.
+Mình đi vệ sinh một lát nhé.
 
 244
 00:15:58,124 --> 00:16:00,060
@@ -1080,7 +1080,7 @@ Hiểu rồi.
 
 268
 00:17:23,076 --> 00:17:26,579
-Cô ra ngoài được rồi đấy ạ?
+Cô ra ngoài được không ạ?
 
 269
 00:17:28,581 --> 00:17:31,017
@@ -1100,7 +1100,7 @@ tiếng cười của học sinh vang vọng trong đầu mình.
 
 273
 00:18:05,118 --> 00:18:10,623
-Mình không biết từ ngày mai mình nên đến trường với vẻ mặt thế nào,
+Mình nên đến trường với vẻ mặt thế nào từ ngày mai đây,
 
 274
 00:18:12,125 --> 00:18:15,128
@@ -1216,7 +1216,7 @@ Dạ.
 
 302
 00:20:34,634 --> 00:20:38,638
-Đột nhiên bị gọi đến, em đã làm gì sai ạ?
+Đột nhiên bị gọi đến, em đã làm gì ạ?
 
 303
 00:20:41,140 --> 00:20:46,579
@@ -1248,7 +1248,7 @@ Cô hiểu mà.
 
 310
 00:21:05,098 --> 00:21:07,033
-Nói ra những điều khó chịu mình từng phải chịu
+Nói ra những điều khó chịu em từng phải chịu
 
 311
 00:21:07,100 --> 00:21:09,035
@@ -1335,11 +1335,11 @@ Thật sự xin cô hãy mặc kệ em.
 
 331
 00:22:07,593 --> 00:22:11,531
-Em đang tự mình xử lý mọi chuyện.
+Em đang tự mình xử lý.
 
 332
 00:22:11,597 --> 00:22:14,534
-Cho dù em có bỏ học như cô nói đi nữa
+Cho dù em có trở thành học sinh không đến trường như cô nói đi nữa
 
 333
 00:22:14,600 --> 00:22:18,538
@@ -1364,11 +1364,11 @@ Nhưng...
 
 338
 00:22:38,624 --> 00:22:41,060
-Một khi cô đã biết em sẽ còn phải chịu
+Việc em sẽ còn phải chịu
 
 339
 00:22:41,127 --> 00:22:43,563
-những chuyện bất hạnh hơn nữa
+những chuyện bất hạnh hơn nữa, một khi cô đã biết thì
 
 340
 00:22:43,629 --> 00:22:46,632
@@ -1392,7 +1392,7 @@ Em
 
 345
 00:23:01,080 --> 00:23:03,583
-sẽ không bỏ học đâu ạ.
+sẽ không trở thành học sinh không đến trường đâu ạ.
 
 346
 00:23:10,089 --> 00:23:12,024
@@ -1459,7 +1459,7 @@ như thể mình là nạn nhân của bắt nạt,
 
 361
 00:23:59,572 --> 00:24:04,510
-khiến học sinh lớp D chúng ta đứng trước nguy cơ
+khiến học sinh lớp D chúng tôi đứng trước nguy cơ
 bị đuổi học hoặc đình chỉ học,
 
 362
@@ -1511,11 +1511,11 @@ Vậy chúng ta biểu quyết nhanh luôn nhé.
 
 373
 00:24:43,115 --> 00:24:46,552
-Những vị bồi thẩm nào cho rằng
+Những vị bồi thẩm cho rằng bị cáo Ugumori
 
 374
 00:24:46,619 --> 00:24:50,056
-bị cáo Ugumori đã phạm tội
+đã phạm tội
 
 375
 00:24:50,122 --> 00:24:52,558
@@ -1604,7 +1604,7 @@ Xin lỗi các em.
 
 395
 00:27:00,886 --> 00:27:04,323
-Lúc nãy cô đã cho đặt nó trong phòng chuẩn bị hóa học.
+Lúc nãy cô đã đặt nó trong phòng chuẩn bị hóa học.
 
 396
 00:27:04,390 --> 00:27:08,327
@@ -1634,7 +1634,7 @@ cô đừng làm vậy nữa.
 
 402
 00:27:30,349 --> 00:27:32,852
-Đúng đó, không được đâu, nhé.
+Đúng đó, không muốn đâu, nhé.
 
 403
 00:27:43,863 --> 00:27:46,298
@@ -1659,7 +1659,7 @@ cô đã gắn camera.
 
 408
 00:27:58,878 --> 00:28:02,815
-Cô đã quan sát vài buổi học
+Cô đã quan sát vài ngày học
 và cảm thấy có điều bất thường.
 
 409
@@ -1701,8 +1701,8 @@ Nhưng khi đó,
 
 418
 00:28:32,344 --> 00:28:36,849
-cô cũng sẽ lập tức đăng video và âm thanh vừa rồi
-lên mạng cho cả thế giới xem.
+cô cũng sẽ lập tức công khai video và âm thanh vừa rồi
+cho cả thế giới xem.
 
 419
 00:28:44,356 --> 00:28:48,294
@@ -1719,7 +1719,7 @@ Cô không nghĩ như vậy.
 
 422
 00:28:56,368 --> 00:29:01,307
-Bởi vì cô biết các em, dù có bị trừng phạt chính đáng,
+Bởi vì các em, dù có bị trừng phạt chính đáng,
 
 423
 00:29:01,373 --> 00:29:06,312
@@ -1732,7 +1732,7 @@ không hề nhìn lại chuyện đã xảy ra,
 
 425
 00:29:08,881 --> 00:29:13,319
-chỉ đổ lỗi cho người khác mà sống tiếp.
+chỉ đổ lỗi cho người khác mà sống tiếp, cô biết rõ điều đó.
 
 426
 00:29:13,385 --> 00:29:16,822
@@ -1744,7 +1744,7 @@ là đổ lỗi cho người khác rồi trút giận lên họ,
 
 428
 00:29:18,891 --> 00:29:20,826
-các em giỏi trò đó lắm nhỉ?
+các em là loài giỏi trò đó lắm nhỉ?
 
 429
 00:29:20,893 --> 00:29:23,329
@@ -1843,12 +1843,11 @@ không chĩa vào mình,
 
 452
 00:30:55,354 --> 00:30:58,791
-mà các em có thể tham gia vào việc làm tan nát
-và chà đạp trái tim em ấy,
+mà làm tan nát và chà đạp trái tim em ấy đến thế này,
 
 453
 00:30:58,857 --> 00:31:03,796
-khinh miệt em ấy đến mức này,
+và có thể tham gia việc khinh miệt em ấy như vậy thì
 
 454
 00:31:03,862 --> 00:31:07,800
@@ -1877,12 +1876,11 @@ Lúc đó cô cũng đã nói rồi.
 
 460
 00:31:36,328 --> 00:31:38,264
-Tự mình nói ra những điều khó chịu
-mà mình phải chịu
+Nói ra những điều khó chịu em phải chịu
 
 461
 00:31:38,330 --> 00:31:41,333
-là việc vô cùng đau đớn.
+bằng chính miệng mình là việc vô cùng đau đớn.
 
 462
 00:31:43,335 --> 00:31:47,273
@@ -1937,7 +1935,7 @@ Và
 
 474
 00:32:41,327 --> 00:32:44,263
-khi thật sự nghĩ hôm nay mình sẽ bị giết,
+khi thật sự nghĩ hôm nay cô sẽ bị giết,
 
 475
 00:32:44,330 --> 00:32:47,266
@@ -1945,7 +1943,7 @@ lần đầu tiên cô
 
 476
 00:32:47,333 --> 00:32:49,268
-nhận ra hôm nay mình có rất nhiều điều
+nhận ra hôm nay cô có rất nhiều điều
 
 477
 00:32:49,335 --> 00:32:52,771
@@ -1969,7 +1967,7 @@ Như em đã nói,
 
 482
 00:33:06,352 --> 00:33:08,787
-Nếu chỉ cần ở bên học sinh thôi mà→
+Nếu chỉ cần ở bên học sinh thôi mà
 
 483
 00:33:08,854 --> 00:33:12,791
@@ -1977,11 +1975,11 @@ mọi thứ thay đổi được thì đã chẳng vất vả đến thế.
 
 484
 00:33:12,858 --> 00:33:17,796
-Nhưng nếu thật lòng muốn thay đổi thế giới thì→
+Nhưng nếu thật lòng muốn thay đổi thế giới thì
 
 485
 00:33:17,863 --> 00:33:21,300
-điều cần thiết là→
+điều cần thiết là
 
 486
 00:33:21,367 --> 00:33:23,302
@@ -1989,7 +1987,7 @@ sự quyết tâm.
 
 487
 00:33:23,369 --> 00:33:25,804
-Dù có bị đâm→
+Dù có bị đâm
 
 488
 00:33:25,871 --> 00:33:30,809
@@ -2009,11 +2007,11 @@ Cô tuyệt đối sẽ không để em một mình.
 
 492
 00:33:39,385 --> 00:33:41,820
-Và→
+Và
 
 493
 00:33:41,887 --> 00:33:45,824
-cả vũ khí để đáp trả bọn họ một đòn→
+cả vũ khí để đáp trả chúng một đòn
 
 494
 00:33:45,891 --> 00:33:48,894
@@ -2029,7 +2027,7 @@ Em có muốn cùng cô chiến đấu không?
 
 497
 00:33:56,402 --> 00:33:59,338
-Và→
+Và
 
 498
 00:33:59,405 --> 00:34:02,408
@@ -2045,7 +2043,7 @@ Lỗi là tại nó được đà làm tới đấy!
 
 501
 00:34:08,414 --> 00:34:11,350
-Chỉ cần nó có mặt là đã thấy phiền, lúc nào cũng lúng túng→
+Chỉ cần nó có mặt là đã thấy phiền, lúc nào cũng lúng túng
 
 502
 00:34:11,417 --> 00:34:14,420
@@ -2061,15 +2059,15 @@ Lúc đầu...
 
 505
 00:34:51,390 --> 00:34:55,327
-Mọi chuyện bắt đầu khi một sở thích của em→
+Một sở thích của em là cơ duyên,
 
 506
 00:34:55,394 --> 00:35:00,899
-khiến em được chú ý một chút trên SNS.
+mọi chuyện bắt đầu khi em được chú ý một chút trên SNS.
 
 507
 00:35:02,901 --> 00:35:06,338
-Từ đó→
+Từ đó
 
 508
 00:35:06,405 --> 00:35:10,409
@@ -2081,11 +2079,11 @@ Em đã hơi lâng lâng vì vui.
 
 510
 00:35:18,917 --> 00:35:21,353
-Thế rồi→
+Thế rồi
 
 511
 00:35:21,420 --> 00:35:24,857
-chẳng hiểu sao, từ lúc nào→
+chẳng hiểu sao, từ lúc nào
 
 512
 00:35:24,923 --> 00:35:28,861
@@ -2093,23 +2091,23 @@ người ta bắt đầu nói em đang lấy lòng con trai.
 
 513
 00:35:31,864 --> 00:35:35,300
-Những ngày bị mọi người thì thầm là “được đà làm tới”,→
+Mọi người bắt đầu thì thầm gọi em là “được đà làm tới”,
 
 514
 00:35:35,367 --> 00:35:39,805
-“kinh tởm”, “phiền phức”→
+“kinh tởm”, “phiền phức”,
 
 515
 00:35:39,872 --> 00:35:42,875
-đã bắt đầu.
+những ngày như thế đã bắt đầu.
 
 516
 00:35:45,377 --> 00:35:47,813
-Rồi→
+Rồi
 
 517
 00:35:47,880 --> 00:35:51,316
-có lẽ vì em không hề cãi lại→
+có lẽ vì em không hề cãi lại
 
 518
 00:35:51,383 --> 00:35:56,822
@@ -2117,7 +2115,7 @@ dần dần bầu không khí trở thành kiểu có nói thẳng vào mặt em
 
 519
 00:35:56,889 --> 00:36:01,827
-Cứ đến trường là ai cũng như đang chơi đùa→
+Cứ đến trường là ai cũng như đang chơi đùa
 
 520
 00:36:01,894 --> 00:36:05,898
@@ -2129,11 +2127,11 @@ Với nụ cười, trông vui vẻ lắm...
 
 522
 00:36:16,909 --> 00:36:18,844
-Mỗi ngày...→
+Mỗi ngày...
 
 523
 00:36:18,911 --> 00:36:21,847
-Mỗi ngày, mỗi ngày→
+Mỗi ngày, mỗi ngày
 
 524
 00:36:21,914 --> 00:36:25,417
@@ -2141,7 +2139,7 @@ em sợ đến trường đến không chịu nổi.
 
 525
 00:36:26,852 --> 00:36:30,289
-Dù nhìn bất cứ ai, dù họ quay về hướng nào và cười→
+Dù nhìn bất cứ ai, dù họ quay về hướng nào và cười
 
 526
 00:36:30,355 --> 00:36:34,860
@@ -2149,7 +2147,7 @@ em cũng cảm thấy như họ đang nói xấu em.
 
 527
 00:36:38,363 --> 00:36:42,301
-Mẹ dường như cũng nhận ra vẻ khác lạ của em→
+Mẹ dường như cũng nhận ra vẻ khác lạ của em
 
 528
 00:36:42,367 --> 00:36:45,871
@@ -2161,15 +2159,15 @@ Nhưng đó chính là câu em không muốn nghe nhất...
 
 530
 00:36:53,378 --> 00:36:56,315
-Trong lòng thì→
+Trong lòng thì
 
 531
 00:36:56,381 --> 00:37:01,320
-em nghĩ “Mẹ ơi, cứu con”→
+em nghĩ “Mẹ ơi, cứu con”
 
 532
 00:37:01,386 --> 00:37:04,823
-nhưng miệng lại nói: “Con không sao đâu”,→
+nhưng miệng lại nói: “Con không sao đâu”,
 
 533
 00:37:04,890 --> 00:37:08,393
@@ -2177,11 +2175,11 @@ những lời khác hẳn lại thốt ra từ miệng em.
 
 534
 00:37:11,897 --> 00:37:14,833
-Điều em có thể làm→
+Điều em có thể làm
 
 535
 00:37:14,900 --> 00:37:19,338
-để nói với bố mẹ rằng “Con không sao đâu”→
+để nói với bố mẹ rằng “Con không sao đâu”
 
 536
 00:37:19,404 --> 00:37:22,407
@@ -2197,15 +2195,15 @@ Ngày phát sách giáo khoa lớp 12...
 
 539
 00:37:35,354 --> 00:37:39,791
-Họ giật lấy sách giáo khoa của em như thế→
+Họ giật lấy sách giáo khoa của em như thế
 
 540
 00:37:39,858 --> 00:37:43,795
-nói: “Đây là trò chơi trói buộc bằng việc học (kiểu chơi tự đặt giới hạn)”→
+nói: “Đây là trò chơi trói buộc bằng việc học (kiểu chơi tự đặt giới hạn)”
 
 541
 00:37:43,862 --> 00:37:47,299
-bằng bút lông không xóa được→
+bằng bút lông không xóa được
 
 542
 00:37:47,366 --> 00:37:50,369
@@ -2213,7 +2211,7 @@ họ viết đầy những lời cay nghiệt lên khắp trang giấy.
 
 543
 00:37:57,876 --> 00:38:02,314
-Em vừa nói “Dừng lại đi”→
+Em vừa nói “Dừng lại đi”
 
 544
 00:38:02,381 --> 00:38:05,884
@@ -2225,11 +2223,11 @@ Vì nếu không cười, đầu óc em như sắp phát điên mất.
 
 546
 00:38:14,893 --> 00:38:17,829
-Niềm hy vọng duy nhất trong trường mà em→
+Hy vọng duy nhất của em trong trường,
 
 547
 00:38:17,896 --> 00:38:21,333
-có thể tự mình xoay xở bằng sức của mình→
+điều em có thể tự mình xoay xở bằng sức của mình,
 
 548
 00:38:21,400 --> 00:38:25,404
@@ -2237,11 +2235,11 @@ những người này cũng phá hủy như một trò chơi.
 
 549
 00:38:28,840 --> 00:38:32,277
-Nhìn cảnh đó→
+Nhìn cảnh đó
 
 550
 00:38:32,344 --> 00:38:35,781
-những người này→
+những người này
 
 551
 00:38:35,847 --> 00:38:40,786
@@ -2249,15 +2247,15 @@ trông như một thứ gì đó không phải con người.
 
 552
 00:38:40,852 --> 00:38:44,790
-Em không thể mở cuốn sách giáo khoa đó ra.
+Em đã không mở cuốn sách giáo khoa đó ra.
 
 553
 00:38:44,856 --> 00:38:47,793
-Ở lớp cũng không mở được.
+Ở lớp cũng không mở.
 
 554
 00:38:47,859 --> 00:38:50,796
-Ở nhà cũng không mở được.
+Ở nhà cũng không mở.
 
 555
 00:38:50,862 --> 00:38:54,800
@@ -2269,7 +2267,7 @@ Cũng không có bạn bè nào để lắng nghe.
 
 557
 00:38:59,371 --> 00:39:01,807
-Một mình...→
+Một mình...
 
 558
 00:39:01,873 --> 00:39:04,376
@@ -2281,11 +2279,11 @@ Em không biết đó là nước mắt gì.
 
 560
 00:39:12,884 --> 00:39:17,322
-Là tủi nhục hay buồn bã→
+Là tủi nhục hay buồn bã
 
 561
 00:39:17,389 --> 00:39:20,325
-là đau khổ hay sợ hãi→
+là đau khổ hay sợ hãi
 
 562
 00:39:20,392 --> 00:39:22,394
@@ -2293,7 +2291,7 @@ em không biết.
 
 563
 00:39:24,896 --> 00:39:29,768
-Mọi người muốn nhìn thấy em như thế này nên→
+Mọi người muốn nhìn thấy em như thế này nên
 
 564
 00:39:29,835 --> 00:39:33,839
@@ -2301,11 +2299,11 @@ mỗi ngày mới ném những lời khó nghe vào em sao?
 
 565
 00:39:36,341 --> 00:39:39,277
-Nếu vậy, những giọt nước mắt này→
+Nếu vậy, những giọt nước mắt này
 
 566
 00:39:39,344 --> 00:39:42,781
-những giọt nước mắt các cậu mong muốn→
+những giọt nước mắt các cậu mong muốn
 
 567
 00:39:42,848 --> 00:39:45,350
@@ -2329,7 +2327,7 @@ Ugumori.
 
 572
 00:40:22,888 --> 00:40:27,259
-Những chuyện của em từ trước đến nay→
+Những chuyện của em từ trước đến nay
 
 573
 00:40:27,325 --> 00:40:31,830
@@ -2337,7 +2335,7 @@ cô vừa được nghe rồi.
 
 574
 00:40:33,832 --> 00:40:36,768
-Tiếp theo→
+Tiếp theo
 
 575
 00:40:36,835 --> 00:40:41,840
@@ -2353,7 +2351,7 @@ Từ nay về sau ạ?
 
 578
 00:40:48,847 --> 00:40:51,283
-Điều em→
+Điều em
 
 579
 00:40:51,349 --> 00:40:54,352
@@ -2365,7 +2363,7 @@ Em...
 
 581
 00:41:04,362 --> 00:41:08,800
-Em chỉ→
+Em chỉ
 
 582
 00:41:08,867 --> 00:41:13,305
@@ -2377,7 +2375,7 @@ muốn ăn trưa cùng bạn bè.
 
 584
 00:41:17,375 --> 00:41:21,813
-Cùng ai đó→
+Cùng ai đó
 
 585
 00:41:21,880 --> 00:41:25,884
@@ -2393,7 +2391,7 @@ dù bị cấm vẫn thỉnh thoảng ghé đâu đó trên đường về...
 
 588
 00:41:41,833 --> 00:41:45,770
-Ở lễ hội văn hóa, dù ở lại đến khuya→
+Ở lễ hội văn hóa, dù ở lại đến khuya
 
 589
 00:41:45,837 --> 00:41:51,343
@@ -2413,15 +2411,15 @@ Chỉ nói muốn làm những gì mình muốn làm...
 
 593
 00:42:07,359 --> 00:42:10,295
-Với người quan trọng→
+Với người quan trọng
 
 594
 00:42:10,362 --> 00:42:14,299
-tự tin nói rằng “Người rất quan trọng với em”→
+tự tin nói rằng “Người rất quan trọng với em”
 
 595
 00:42:14,366 --> 00:42:17,869
-em đã muốn trở thành một người như thế.
+em đã muốn trở thành người có thể nói lại được như thế.
 
 596
 00:42:20,372 --> 00:42:23,308
@@ -2429,15 +2427,15 @@ Chỉ có vậy thôi mà...
 
 597
 00:42:30,815 --> 00:42:32,751
-Sao em lại nói tất cả những điều đó→
+Sao tất cả những điều đó em lại
 
 598
 00:42:32,817 --> 00:42:34,819
-bằng thì quá khứ vậy?
+nói bằng thì quá khứ vậy?
 
 599
 00:42:41,326 --> 00:42:44,262
-Những điều em vừa nói→
+Những điều em vừa nói
 
 600
 00:42:44,329 --> 00:42:47,265
@@ -2469,11 +2467,11 @@ Những mong muốn hiển nhiên mà Ugumori đã nói.
 
 607
 00:43:19,864 --> 00:43:24,302
-Để ai cũng có thể tự do thực hiện chúng→
+Để ai cũng có thể tự do thực hiện chúng
 
 608
 00:43:24,369 --> 00:43:28,306
-trong một năm này→
+trong một năm này
 
 609
 00:43:28,373 --> 00:43:31,876
@@ -2481,7 +2479,7 @@ cô sẽ thay đổi các em cho mà xem.
 
 610
 00:43:33,378 --> 00:43:35,814
-Để→
+Chính là để
 
 611
 00:43:35,880 --> 00:43:40,885
@@ -2497,11 +2495,11 @@ Không sao đâu.
 
 614
 00:44:04,409 --> 00:44:06,344
-Chắc các em cũng hiểu rồi, nhưng→
+Chắc các em cũng hiểu rồi, nhưng
 
 615
 00:44:06,411 --> 00:44:10,348
-sau chuyện này, nếu các em làm gì Ugumori→
+sau chuyện này, nếu các em làm gì Ugumori
 
 616
 00:44:10,415 --> 00:44:13,418
@@ -2509,7 +2507,7 @@ cô sẽ làm bất cứ điều gì đấy.
 
 617
 00:44:31,870 --> 00:44:34,305
-“Cô ơi, hôm nay sau một thời gian dài→
+“Cô ơi, hôm nay sau một thời gian dài
 
 618
 00:44:34,372 --> 00:44:37,308
@@ -2517,19 +2515,19 @@ trên đường về em đã không khóc.”
 
 619
 00:44:37,375 --> 00:44:40,311
-“Những ngày sắp tới từ ngày mai vẫn đáng sợ, nhưng→
+“Những ngày sắp tới từ ngày mai vẫn đáng sợ, nhưng
 
 620
 00:44:40,378 --> 00:44:43,815
-em vẫn muốn nói điều đó với cô nên mới nhắn.”
+em vẫn muốn nói điều đó với cô.
 
 621
 00:44:43,882 --> 00:44:45,817
-“Đầu tuần sau→
+“Đầu tuần sau
 
 622
 00:44:45,884 --> 00:44:47,819
-nếu em đến trường được→
+nếu em đến trường được
 
 623
 00:44:47,886 --> 00:44:50,822
@@ -2553,24 +2551,24 @@ chúng ta cùng đi nhé?”
 
 628
 00:45:15,914 --> 00:45:17,849
-《Tại sao mình lại xóa ngày này→
+Tại sao mình lại xóa ngày này
 
 629
 00:45:17,916 --> 00:45:21,853
-khỏi đầu mình nhỉ?》
+khỏi đầu mình nhỉ?
 
 630
 00:45:21,920 --> 00:45:24,422
-《Một ngày quan trọng đến thế này...》
+Một ngày quan trọng đến thế này...
 
 631
 00:45:29,360 --> 00:45:31,863
-《Ngày 21 tháng 4》
+Ngày 21 tháng 4
 
 632
 00:45:34,365 --> 00:45:37,302
-《Vào ngày này, mình sẽ→
+Vào ngày này, mình sẽ
 
 633
 00:45:37,368 --> 00:45:39,737
-bị chồng đòi ly hôn.》
+bị chồng đòi ly hôn.

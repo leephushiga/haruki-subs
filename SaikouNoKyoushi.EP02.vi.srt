@@ -30,7 +30,7 @@ nó sẽ đi đến hồi kết》
 
 8
 00:00:29,864 --> 00:00:32,867
-Này, tớ có chuyện quan trọng muốn nói.
+Này, mình có chuyện quan trọng muốn nói.
 
 9
 00:00:32,867 --> 00:00:37,872
@@ -46,7 +46,7 @@ Gì cơ? Cậu ôm chuyện đó trong lòng mà
 
 12
 00:00:42,877 --> 00:00:45,312
-vẫn đi theo tớ tập bowling à?
+vẫn đi theo mình tập bowling à?
 
 13
 00:00:45,379 --> 00:00:47,815
@@ -94,11 +94,11 @@ Rina.
 
 24
 00:01:21,348 --> 00:01:24,285
-Hôm nay là gói chơi thỏa thích, tớ sẽ chơi 15 ván đấy.
+Hôm nay là gói chơi thỏa thích, mình sẽ chơi 15 ván đấy.
 
 25
 00:01:24,351 --> 00:01:27,288
-Trong lúc đó mình nghĩ đi.
+Trong lúc đó chúng mình cùng nghĩ đi.
 
 26
 00:01:27,354 --> 00:01:30,791
@@ -316,7 +316,7 @@ Sau đó cũng như chưa từng có chuyện gì,
 
 79
 00:05:20,320 --> 00:05:22,256
-mọi thứ vẫn bình thường sao?
+mọi thứ vẫn bình thường.
 
 80
 00:05:22,322 --> 00:05:23,757
@@ -431,7 +431,7 @@ Nhưng với khí thế cỡ đó,
 
 107
 00:06:45,339 --> 00:06:49,276
-phải làm gì đó với đoạn video kia chứ, ý tớ là vậy.
+phải làm gì đó với đoạn video kia chứ, ý là vậy đấy.
 
 108
 00:06:49,343 --> 00:06:52,780
@@ -490,7 +490,7 @@ Có một việc hơi rắc rối với phụ huynh.
 121
 00:07:34,321 --> 00:07:36,256
 - Đúng vậy nhỉ.
-- Thầy bị bóc phốt nhanh nhất luôn à?
+- Thầy khai ra nhanh nhất luôn à?
 
 122
 00:07:36,323 --> 00:07:39,760
@@ -554,7 +554,7 @@ Vậy à.
 
 136
 00:08:18,298 --> 00:08:21,735
-À... Chuyện của chúng mình,
+Chuyện của chúng mình,
 
 137
 00:08:21,802 --> 00:08:25,239
@@ -602,7 +602,7 @@ Không, anh cứ xin lỗi như vậy mãi, nhưng...
 
 148
 00:09:00,841 --> 00:09:02,843
-Không, ý em không phải...
+Không, chuyện đó thì...
 
 149
 00:09:04,278 --> 00:09:07,714
@@ -726,7 +726,7 @@ Số này ít hơn tháng trước phải không?
 
 178
 00:10:57,891 --> 00:10:59,826
-À, con xin lỗi.
+Con xin lỗi.
 
 179
 00:10:59,893 --> 00:11:02,329
@@ -911,7 +911,7 @@ Cô đến có việc gì ạ?
 
 223
 00:13:44,591 --> 00:13:49,529
-Dạ, vì đã sang học kỳ mới nên tôi đang
+Dạ, vì đã sang năm học mới nên tôi đang
 đi thăm gia đình học sinh ạ.
 
 224
@@ -920,7 +920,7 @@ Từ năm học này, tôi cũng muốn
 
 225
 00:13:52,599 --> 00:13:56,036
-xây dựng mối quan hệ tốt đẹp với phụ huynh ạ.
+giữ khoảng cách vừa phải với phụ huynh ạ.
 
 226
 00:13:56,102 --> 00:13:58,038
@@ -940,7 +940,7 @@ nếu nó gây phiền phức gì
 
 230
 00:14:06,546 --> 00:14:09,983
-cô cứ nói nhé, tôi sẽ cho nó
+cô cứ nói nhé, tôi sẽ cho cháu
 chuyển trường bất cứ lúc nào.
 
 231
@@ -1323,7 +1323,7 @@ Có ổn không ạ?
 
 321
 00:19:55,461 --> 00:19:59,399
-À... vì chẳng còn khách nào đến nữa,
+Vì chẳng còn khách nào đến nữa,
 
 322
 00:19:59,465 --> 00:20:02,969
@@ -1367,7 +1367,7 @@ bao nhiêu tiền lương làm thêm ạ?
 
 331
 00:20:53,219 --> 00:20:55,655
-Con về rồi à. Này, mấy đứa Ryoji
+Con về rồi à. Này, bọn Ryoji
 
 332
 00:20:55,722 --> 00:20:58,658
@@ -1529,7 +1529,7 @@ Khoan… khoan, khoan đã!
 
 371
 00:23:41,420 --> 00:23:45,358
-Em Uryu, em không sao chứ?
+Uryu, em không sao chứ?
 
 372
 00:23:45,424 --> 00:23:48,861
@@ -1553,7 +1553,7 @@ Dù sao tôi cũng sẽ gọi điện.
 
 377
 00:24:05,378 --> 00:24:10,316
-Cứ gọi đi. Tôi chỉ nói là mình đến thăm gia đình thôi.
+Cứ gọi đi. Tôi chỉ nói là tôi đến thăm gia đình thôi.
 
 378
 00:24:10,383 --> 00:24:12,819
@@ -1561,7 +1561,7 @@ Lấy cớ như vậy mà nghĩ sẽ được bỏ qua à?
 
 379
 00:24:12,885 --> 00:24:15,321
-Tôi không hề nghĩ mình sẽ được bỏ qua.
+Tôi không hề nghĩ tôi sẽ được bỏ qua.
 
 380
 00:24:15,388 --> 00:24:18,825
@@ -1581,7 +1581,7 @@ Biến đi…
 
 384
 00:24:28,901 --> 00:24:31,337
-Việc đó tôi xin lỗi.
+Cô xin lỗi em về việc đó.
 
 385
 00:24:31,404 --> 00:24:35,842
@@ -1697,7 +1697,7 @@ Em Uryu.
 
 413
 00:26:17,944 --> 00:26:20,379
-Với tư cách người đi trước ở cương vị con cái,
+Với tư cách tiền bối trong vai con cái,
 
 414
 00:26:20,446 --> 00:26:23,883
@@ -1741,7 +1741,7 @@ Kosaka…
 
 424
 00:27:25,444 --> 00:27:28,447
-Em biết mình đang làm chuyện vượt quá phận sự.
+Cháu biết mình đang làm chuyện vượt quá phận sự.
 
 425
 00:27:29,949 --> 00:27:33,386
@@ -1957,7 +1957,7 @@ bây giờ cứ để tao giúp mày một lần đi.
 
 478
 00:31:05,898 --> 00:31:08,334
-Xin cô ạ.
+Cháu xin cô ạ.
 
 479
 00:31:08,400 --> 00:31:11,837
@@ -2013,7 +2013,7 @@ Tốt rồi! Tốt rồi.
 
 492
 00:32:16,902 --> 00:32:20,839
-Em Uryu, như vậy được không?
+Uryu, như vậy được không?
 
 493
 00:32:20,906 --> 00:32:23,409

@@ -45,7 +45,7 @@ Nếu nhắc nhở vấn đề của học sinh
 
 10
 00:00:36,437 --> 00:00:39,373
-Chúng sẽ mỉm cười rồi làm ầm lên rằng đó là quấy rối quyền lực..
+Chúng sẽ mỉm cười rồi làm ầm lên rằng đó là quấy rối quyền lực...
 笑みを浮かべて パワハラと騒ぎ立てられ…》
 
 11
@@ -131,7 +131,7 @@ Mình không muốn chết!
 27
 00:02:17,404 --> 00:02:19,340
 Hoshizaki!
-うわ～！ 星崎～！
+星崎～！
 
 28
 00:02:19,406 --> 00:02:21,342
@@ -145,7 +145,7 @@ Nào, đã đến lúc rồi!
 
 30
 00:02:28,415 --> 00:02:30,851
-Mình biết cảnh này
+Mình biết điều này
 《私は知っている》
 
 31
@@ -245,7 +245,7 @@ là 30 nghi phạm
 
 50
 00:03:36,417 --> 00:03:39,420
-Mong mọi người giúp đỡ ạ.
+Mong các em giúp đỡ ạ.
 よろしくお願いします｡
 
 51
@@ -371,7 +371,7 @@ Vì lớp chủ nhiệm của cô ấy...
 75
 00:05:04,371 --> 00:05:07,808
 Lớp D mà nhỉ.
-あぁ… Ｄ組ですもんね｡
+Ｄ組ですもんね｡
 
 76
 00:05:07,875 --> 00:05:10,310
@@ -541,7 +541,7 @@ Chúng em xin nhờ cô ạ.
 109
 00:07:40,894 --> 00:07:45,833
 Năm học mới đã bắt đầu
-え～ 新しい学年になって
+新しい学年になって
 
 110
 00:07:45,899 --> 00:07:48,836
@@ -561,7 +561,7 @@ Cô muốn đưa ra một tuyên bố.
 113
 00:07:57,411 --> 00:07:59,346
 Gì thế ạ?
-え～！ 何？
+何？
 
 114
 00:07:59,413 --> 00:08:01,849
@@ -570,7 +570,7 @@ Kiểu “Chữ Hán năm nay” của thầy hiệu phó Gashu ấy ạ?
 
 115
 00:08:01,915 --> 00:08:04,284
-Thôi đi, đừng làm kiểu sến súa đó.
+Thôi đi, đừng làm kiểu quê mùa đó.
 やめてよ あんなムサいノリ｡
 
 116
@@ -707,7 +707,7 @@ chỉ làm với ít người thế này thôi sao em?
 
 142
 00:09:41,648 --> 00:09:44,585
-Không ạ, mọi năm vẫn đứng xem ạ, nhưng
+Không ạ, mọi năm đông đến mức phải đứng xem ạ, nhưng
 いや 例年 立ち見で やってんすけど
 
 143
@@ -722,7 +722,7 @@ Cô sẽ làm bất cứ điều gì đúng không ạ?
 
 145
 00:09:54,661 --> 00:09:56,596
-Hãy sắp xếp lại hồ sơ đánh giá nội bộ (naishin) này cho em.
+Hãy chỉnh lại bản đánh giá nội bộ (naishin) này cho em.
 この内申 整理してください｡
 
 146
@@ -893,7 +893,7 @@ Nhưng em muốn tốt nghiệp cùng mọi người cho đàng hoàng.
 179
 00:11:50,143 --> 00:11:52,079
 Cô ơi, em xin lỗi!
-ちょ…｡ >> 先生 申し訳ない！
+先生 申し訳ない！
 
 180
 00:11:52,145 --> 00:11:56,083
@@ -913,7 +913,7 @@ Khoan đã, Uryu…
 183
 00:12:01,655 --> 00:12:04,091
 500 nghìn yên.
->> 50万｡
+50万｡
 
 184
 00:12:04,157 --> 00:12:06,526
@@ -952,7 +952,7 @@ và đến trả thù vào ngày lễ tốt nghiệp hôm ấy thì…
 
 191
 00:12:31,618 --> 00:12:34,054
-Nhưng đột ngột 500 nghìn thì em…
+Nhưng đột ngột 500 nghìn thì cô…
 さすがに いきなり50は…｡
 
 192
@@ -968,7 +968,7 @@ Sao vậy em?
 194
 00:12:44,131 --> 00:12:46,566
 Này anh…
-あのさ…｡ ん？
+あのさ…｡
 
 195
 00:12:46,633 --> 00:12:50,070
@@ -989,7 +989,7 @@ Bao nhiêu?
 198
 00:12:54,141 --> 00:12:56,576
 Em thật sự cần số tiền đó.
-あの… どうしても必要なの｡
+どうしても必要なの｡
 
 199
 00:12:56,643 --> 00:13:01,581
@@ -1093,12 +1093,12 @@ A lô, có chuyện gì vậy? Sao cậu gọi giờ này?
 
 219
 00:14:35,108 --> 00:14:38,044
-Tớ bị chơi một vố rồi. Hắn chạy mất rồi.
+Mình bị chơi một vố rồi. Hắn chạy mất rồi.
 やられました 逃げられました｡
 
 220
 00:14:38,111 --> 00:14:41,548
-Không, tớ bị đá rồi. Thủ phạm là Hideo.
+Không, mình bị đá rồi. Thủ phạm là Hideo.
 いや フラれました 犯人は英雄です｡
 
 221
@@ -1129,7 +1129,7 @@ chính là vào khoảng thời gian này.
 226
 00:14:57,130 --> 00:15:02,569
 Chắc là không sao đâu nhỉ?
-いやぁ… 大丈夫じゃないかな？
+大丈夫じゃないかな？
 
 227
 00:15:02,636 --> 00:15:06,506
@@ -1138,7 +1138,7 @@ Mùa hè ấy, trên khắp thế giới, người quan trọng nhất
 
 228
 00:15:06,573 --> 00:15:10,577
-em đã gặp…
+đã gặp…
 大切な人に 会っ…
 
 229
@@ -1164,7 +1164,7 @@ Cậu thay đổi rồi nhỉ, thật đấy.
 233
 00:15:30,096 --> 00:15:32,032
 Cậu của trước đây thì
->> 前のあんただったら
+前のあんただったら
 
 234
 00:15:32,098 --> 00:15:34,034
@@ -1180,7 +1180,7 @@ Không, làm gì có chuyện đó.
 00:15:37,103 --> 00:15:39,039
 - Này cậu…
 - Gì vậy?
->> あんたさぁ…｡ 何よ｡
+あんたさぁ…｡ 何よ｡
 
 237
 00:15:39,105 --> 00:15:41,541
@@ -1200,8 +1200,8 @@ Này… nắm đấm của cậu đâu mất rồi?
 240
 00:15:48,114 --> 00:15:50,050
 - Hả?
-- Đừng có “Hả?” với tớ.
-はぁ？ >> ｢はぁ？｣じゃ ない｡
+- Đừng có “Hả?” với mình.
+はぁ？ ｢はぁ？｣じゃ ない｡
 
 241
 00:15:50,116 --> 00:15:52,052
@@ -1211,12 +1211,12 @@ Này… nắm đấm của cậu đâu mất rồi?
 
 242
 00:15:52,118 --> 00:15:55,055
-Giờ tớ bất khả chiến bại đấy. Tới đây, nào, thử tới xem?
+Giờ mình bất khả chiến bại đấy. Tới đây, nào, thử tới xem?
 今 無敵なんだよ 私 来い ほら 来てみ？
 
 243
 00:15:55,121 --> 00:15:57,123
-Tớ đi vệ sinh một lát nhé.
+Mình đi vệ sinh một lát nhé.
 ちょっとトイレ行ってくるね｡
 
 244
@@ -1244,7 +1244,7 @@ Yosuke!
 248
 00:16:08,068 --> 00:16:10,003
 Của tớ mà!
-あぁ～！ 俺のもん！
+俺のもん！
 
 249
 00:16:10,070 --> 00:16:12,572
@@ -1336,7 +1336,7 @@ Nếu bị lộ thì đúng là không thể cầm tiền bỏ trốn được �
 00:17:05,558 --> 00:17:07,560
 - Hả!?
 - Cứ trả đi.
-えぇ!? >> いいから｡
+えぇ!? いいから｡
 
 267
 00:17:10,063 --> 00:17:12,065
@@ -1345,13 +1345,13 @@ Hiểu rồi.
 
 268
 00:17:23,076 --> 00:17:26,579
-Cô ra ngoài được rồi đấy ạ?
+Cô ra ngoài được không ạ?
 そろそろ 出てってもらってもいいっすか？
 
 269
 00:17:28,581 --> 00:17:31,017
 Vì cô làm vướng mắt đấy.
-クッ… 邪魔なんで｡
+邪魔なんで｡
 
 270
 00:17:39,092 --> 00:17:42,529
@@ -1370,7 +1370,7 @@ tiếng cười của học sinh vang vọng trong đầu mình.
 
 273
 00:18:05,118 --> 00:18:10,623
-Mình không biết từ ngày mai mình nên đến trường với vẻ mặt thế nào,
+Mình nên đến trường với vẻ mặt thế nào từ ngày mai đây,
 《私は 明日から どんな顔で 学校に行けばいいのか…》
 
 274
@@ -1515,7 +1515,7 @@ Dạ.
 
 302
 00:20:34,634 --> 00:20:38,638
-Đột nhiên bị gọi đến, em đã làm gì sai ạ?
+Đột nhiên bị gọi đến, em đã làm gì ạ?
 急に呼び出されて私 何かしましたか？
 
 303
@@ -1555,7 +1555,7 @@ Cô hiểu mà.
 
 310
 00:21:05,098 --> 00:21:07,033
-Nói ra những điều khó chịu mình từng phải chịu
+Nói ra những điều khó chịu em từng phải chịu
 自分がされた嫌なことを
 
 311
@@ -1663,12 +1663,12 @@ Thật sự xin cô hãy mặc kệ em.
 
 331
 00:22:07,593 --> 00:22:11,531
-Em đang tự mình xử lý mọi chuyện.
+Em đang tự mình xử lý.
 私は 私自身でやってます｡
 
 332
 00:22:11,597 --> 00:22:14,534
-Cho dù em có bỏ học như cô nói đi nữa
+Cho dù em có trở thành học sinh không đến trường như cô nói đi nữa
 たとえ 先生が言うみたいに 不登校になったとしても
 
 333
@@ -1699,12 +1699,12 @@ Nhưng...
 
 338
 00:22:38,624 --> 00:22:41,060
-Một khi cô đã biết em sẽ còn phải chịu
+Việc em sẽ còn phải chịu
 あなたがもっと 不幸な目に遭うことが
 
 339
 00:22:41,127 --> 00:22:43,563
-những chuyện bất hạnh hơn nữa
+những chuyện bất hạnh hơn nữa, một khi cô đã biết thì
 分かっている以上
 
 340
@@ -1734,7 +1734,7 @@ Em
 
 345
 00:23:01,080 --> 00:23:03,583
-sẽ không bỏ học đâu ạ.
+sẽ không trở thành học sinh không đến trường đâu ạ.
 不登校になんてなりませんから｡
 
 346
@@ -1787,7 +1787,7 @@ Vì không đến thì sau này sẽ rắc rối chứ sao.
 00:23:40,119 --> 00:23:42,054
 - Khoan... Nakazono.
 - Hả?
-ちょ… 中園さん｡ >> は？
+ちょ… 中園さん｡ は？
 
 356
 00:23:42,121 --> 00:23:46,559
@@ -1817,7 +1817,7 @@ như thể mình là nạn nhân của bắt nạt,
 
 361
 00:23:59,572 --> 00:24:04,510
-khiến học sinh lớp D chúng ta đứng trước nguy cơ
+khiến học sinh lớp D chúng tôi đứng trước nguy cơ
 bị đuổi học hoặc đình chỉ học,
 私たち Ｄ組生徒を 退学 停学の危機に陥れたとして
 
@@ -1845,7 +1845,7 @@ Tớ không nói gì cả, tớ không hề...
 00:24:15,588 --> 00:24:19,025
 - Phản đối!
 - Vâng, mời Nishino.
->> 異議あり～｡ >> はい 西野さん｡
+異議あり～｡ はい 西野さん｡
 
 367
 00:24:19,091 --> 00:24:23,529
@@ -1877,16 +1877,16 @@ từ bên trong vọng ra.
 372
 00:24:38,611 --> 00:24:43,049
 Vậy chúng ta biểu quyết nhanh luôn nhé.
-え～ じゃあ さっさと 決を採りたいと思います｡
+じゃあ さっさと 決を採りたいと思います｡
 
 373
 00:24:43,115 --> 00:24:46,552
-Những vị bồi thẩm nào cho rằng
+Những vị bồi thẩm cho rằng bị cáo Ugumori
 被告 鵜久森さんが
 
 374
 00:24:46,619 --> 00:24:50,056
-bị cáo Ugumori đã phạm tội
+đã phạm tội
 罪を犯したと思う裁判員の方
 
 375
@@ -1996,7 +1996,7 @@ Xin lỗi các em.
 
 395
 00:27:00,886 --> 00:27:04,323
-Lúc nãy cô đã cho đặt nó trong phòng chuẩn bị hóa học.
+Lúc nãy cô đã đặt nó trong phòng chuẩn bị hóa học.
 先ほど化学準備室で 入れさせてもらいました｡
 
 396
@@ -2033,7 +2033,7 @@ cô đừng làm vậy nữa.
 
 402
 00:27:30,349 --> 00:27:32,852
-Đúng đó, không được đâu, nhé.
+Đúng đó, không muốn đâu, nhé.
 そうだよ ヤダよ ねぇ｡
 
 403
@@ -2060,11 +2060,11 @@ cô đã gắn camera.
 00:27:54,373 --> 00:27:56,876
 - Hả!?
 - 8 chiếc.
->> はぁ!? ８台｡
+はぁ!? ８台｡
 
 408
 00:27:58,878 --> 00:28:02,815
-Cô đã quan sát vài buổi học
+Cô đã quan sát vài ngày học
 và cảm thấy có điều bất thường.
 何日か授業をのぞいていて 違和感を覚えました｡
 
@@ -2116,14 +2116,14 @@ Nhưng khi đó,
 
 418
 00:28:32,344 --> 00:28:36,849
-cô cũng sẽ lập tức đăng video và âm thanh vừa rồi
-lên mạng cho cả thế giới xem.
+cô cũng sẽ lập tức công khai video và âm thanh vừa rồi
+cho cả thế giới xem.
 私も先ほどの動画と音声を 直ちに世の中にアップします｡
 
 419
 00:28:44,356 --> 00:28:48,294
 Cái gì vậy? Mày muốn làm gì hả?
-ん？ 何なの お前 何がしたいの？
+何なの お前 何がしたいの？
 
 420
 00:28:48,360 --> 00:28:52,298
@@ -2138,7 +2138,7 @@ Cô không nghĩ như vậy.
 
 422
 00:28:56,368 --> 00:29:01,307
-Bởi vì cô biết các em, dù có bị trừng phạt chính đáng,
+Bởi vì các em, dù có bị trừng phạt chính đáng,
 なぜなら あなたたちは 正当な罰が下されても
 
 423
@@ -2154,7 +2154,7 @@ không hề nhìn lại chuyện đã xảy ra,
 
 425
 00:29:08,881 --> 00:29:13,319
-chỉ đổ lỗi cho người khác mà sống tiếp.
+chỉ đổ lỗi cho người khác mà sống tiếp, cô biết rõ điều đó.
 誰かのせいにして過ごすだけ ということを知っていますから｡
 
 426
@@ -2169,7 +2169,7 @@ là đổ lỗi cho người khác rồi trút giận lên họ,
 
 428
 00:29:18,891 --> 00:29:20,826
-các em giỏi trò đó lắm nhỉ?
+các em là loài giỏi trò đó lắm nhỉ?
 得意な生き物でしょ？ あなたたちは｡
 
 429
@@ -2292,13 +2292,12 @@ không chĩa vào mình,
 
 452
 00:30:55,354 --> 00:30:58,791
-mà các em có thể tham gia vào việc làm tan nát
-và chà đạp trái tim em ấy,
+mà làm tan nát và chà đạp trái tim em ấy đến thế này,
 こんなにも彼女の心を砕き 踏みにじり
 
 453
 00:30:58,857 --> 00:31:03,796
-khinh miệt em ấy đến mức này,
+và có thể tham gia việc khinh miệt em ấy như vậy thì
 さげすむような出来事に 参加できるのだとしたら
 
 454
@@ -2334,13 +2333,12 @@ Lúc đó cô cũng đã nói rồi.
 
 460
 00:31:36,328 --> 00:31:38,264
-Tự mình nói ra những điều khó chịu
-mà mình phải chịu
+Nói ra những điều khó chịu em phải chịu
 自分がされた嫌なことを
 
 461
 00:31:38,330 --> 00:31:41,333
-là việc vô cùng đau đớn.
+bằng chính miệng mình là việc vô cùng đau đớn.
 自分で口にするのは とても苦痛です｡
 
 462
@@ -2408,7 +2406,7 @@ Và
 
 474
 00:32:41,327 --> 00:32:44,263
-khi thật sự nghĩ hôm nay mình sẽ bị giết,
+khi thật sự nghĩ hôm nay cô sẽ bị giết,
 今日 殺されると本気で思った時
 
 475
@@ -2418,7 +2416,7 @@ lần đầu tiên cô
 
 476
 00:32:47,333 --> 00:32:49,268
-nhận ra hôm nay mình có rất nhiều điều
+nhận ra hôm nay cô có rất nhiều điều
 あなたたちに 今日 伝えるべきことが
 
 477
@@ -2448,7 +2446,7 @@ Như em đã nói,
 
 482
 00:33:06,352 --> 00:33:08,787
-Nếu chỉ cần ở bên học sinh thôi mà→
+Nếu chỉ cần ở bên học sinh thôi mà
 ただ生徒に寄り添うだけで
 
 483
@@ -2458,12 +2456,12 @@ mọi thứ thay đổi được thì đã chẳng vất vả đến thế.
 
 484
 00:33:12,858 --> 00:33:17,796
-Nhưng nếu thật lòng muốn thay đổi thế giới thì→
+Nhưng nếu thật lòng muốn thay đổi thế giới thì
 でも 世界を変えようと 本気で思うなら
 
 485
 00:33:17,863 --> 00:33:21,300
-điều cần thiết là→
+điều cần thiết là
 必要なのは
 
 486
@@ -2473,7 +2471,7 @@ sự quyết tâm.
 
 487
 00:33:23,369 --> 00:33:25,804
-Dù có bị đâm→
+Dù có bị đâm
 たとえ刺されても
 
 488
@@ -2498,12 +2496,12 @@ Cô tuyệt đối sẽ không để em một mình.
 
 492
 00:33:39,385 --> 00:33:41,820
-Và→
+Và
 そして
 
 493
 00:33:41,887 --> 00:33:45,824
-cả vũ khí để đáp trả bọn họ một đòn→
+cả vũ khí để đáp trả chúng một đòn
 彼らに一矢報いるための武器も
 
 494
@@ -2523,7 +2521,7 @@ Em có muốn cùng cô chiến đấu không?
 
 497
 00:33:56,402 --> 00:33:59,338
-Và→
+Và
 そして
 
 498
@@ -2543,7 +2541,7 @@ Lỗi là tại nó được đà làm tới đấy!
 
 501
 00:34:08,414 --> 00:34:11,350
-Chỉ cần nó có mặt là đã thấy phiền, lúc nào cũng lúng túng→
+Chỉ cần nó có mặt là đã thấy phiền, lúc nào cũng lúng túng
 いるだけでウザいし ずっとアワアワして
 
 502
@@ -2563,17 +2561,17 @@ Lúc đầu...
 
 505
 00:34:51,390 --> 00:34:55,327
-Mọi chuyện bắt đầu khi một sở thích của em→
+Một sở thích của em là cơ duyên,
 私のある趣味がきっかけで
 
 506
 00:34:55,394 --> 00:35:00,899
-khiến em được chú ý một chút trên SNS.
+mọi chuyện bắt đầu khi em được chú ý một chút trên SNS.
 ＳＮＳが少しだけ 話題になったことが始まりでした｡
 
 507
 00:35:02,901 --> 00:35:06,338
-Từ đó→
+Từ đó
 そこから
 
 508
@@ -2588,12 +2586,12 @@ Em đã hơi lâng lâng vì vui.
 
 510
 00:35:18,917 --> 00:35:21,353
-Thế rồi→
+Thế rồi
 そしたら
 
 511
 00:35:21,420 --> 00:35:24,857
-chẳng hiểu sao, từ lúc nào→
+chẳng hiểu sao, từ lúc nào
 なぜか いつの間にか
 
 512
@@ -2603,27 +2601,27 @@ người ta bắt đầu nói em đang lấy lòng con trai.
 
 513
 00:35:31,864 --> 00:35:35,300
-Những ngày bị mọi người thì thầm là “được đà làm tới”,→
+Mọi người bắt đầu thì thầm gọi em là “được đà làm tới”,
 みんなから｢調子に乗ってる｣
 
 514
 00:35:35,367 --> 00:35:39,805
-“kinh tởm”, “phiền phức”→
+“kinh tởm”, “phiền phức”,
 ｢キモい｣ ｢ウザい｣と
 
 515
 00:35:39,872 --> 00:35:42,875
-đã bắt đầu.
+những ngày như thế đã bắt đầu.
 ささやかれる日々が始まりました｡
 
 516
 00:35:45,377 --> 00:35:47,813
-Rồi→
+Rồi
 それが
 
 517
 00:35:47,880 --> 00:35:51,316
-có lẽ vì em không hề cãi lại→
+có lẽ vì em không hề cãi lại
 私が何も言い返さないからか
 
 518
@@ -2633,7 +2631,7 @@ dần dần bầu không khí trở thành kiểu có nói thẳng vào mặt em
 
 519
 00:35:56,889 --> 00:36:01,827
-Cứ đến trường là ai cũng như đang chơi đùa→
+Cứ đến trường là ai cũng như đang chơi đùa
 学校に行けば 誰もが遊びのように
 
 520
@@ -2648,12 +2646,12 @@ Với nụ cười, trông vui vẻ lắm...
 
 522
 00:36:16,909 --> 00:36:18,844
-Mỗi ngày...→
+Mỗi ngày...
 毎日…
 
 523
 00:36:18,911 --> 00:36:21,847
-Mỗi ngày, mỗi ngày→
+Mỗi ngày, mỗi ngày
 毎日 毎日
 
 524
@@ -2663,7 +2661,7 @@ em sợ đến trường đến không chịu nổi.
 
 525
 00:36:26,852 --> 00:36:30,289
-Dù nhìn bất cứ ai, dù họ quay về hướng nào và cười→
+Dù nhìn bất cứ ai, dù họ quay về hướng nào và cười
 どの人が どこを向いて 笑ってる顔を見ても
 
 526
@@ -2673,7 +2671,7 @@ em cũng cảm thấy như họ đang nói xấu em.
 
 527
 00:36:38,363 --> 00:36:42,301
-Mẹ dường như cũng nhận ra vẻ khác lạ của em→
+Mẹ dường như cũng nhận ra vẻ khác lạ của em
 お母さんはさすがに 私の様子に気付いたみたいで
 
 528
@@ -2688,17 +2686,17 @@ Nhưng đó chính là câu em không muốn nghe nhất...
 
 530
 00:36:53,378 --> 00:36:56,315
-Trong lòng thì→
+Trong lòng thì
 心の中では
 
 531
 00:36:56,381 --> 00:37:01,320
-em nghĩ “Mẹ ơi, cứu con”→
+em nghĩ “Mẹ ơi, cứu con”
 ｢お母さん 助けて｣って 思いながら
 
 532
 00:37:01,386 --> 00:37:04,823
-nhưng miệng lại nói: “Con không sao đâu”,→
+nhưng miệng lại nói: “Con không sao đâu”,
 ｢大丈夫だよ｣と
 
 533
@@ -2708,12 +2706,12 @@ những lời khác hẳn lại thốt ra từ miệng em.
 
 534
 00:37:11,897 --> 00:37:14,833
-Điều em có thể làm→
+Điều em có thể làm
 私ができることは
 
 535
 00:37:14,900 --> 00:37:19,338
-để nói với bố mẹ rằng “Con không sao đâu”→
+để nói với bố mẹ rằng “Con không sao đâu”
 お母さんたちに ｢大丈夫だよ｣って言うために
 
 536
@@ -2733,17 +2731,17 @@ Ngày phát sách giáo khoa lớp 12...
 
 539
 00:37:35,354 --> 00:37:39,791
-Họ giật lấy sách giáo khoa của em như thế→
+Họ giật lấy sách giáo khoa của em như thế
 そんな私の教科書を取り上げて
 
 540
 00:37:39,858 --> 00:37:43,795
-nói: “Đây là trò chơi trói buộc bằng việc học (kiểu chơi tự đặt giới hạn)”→
+nói: “Đây là trò chơi trói buộc bằng việc học (kiểu chơi tự đặt giới hạn)”
 ｢勉強の縛りプレイだ｣って
 
 541
 00:37:43,862 --> 00:37:47,299
-bằng bút lông không xóa được→
+bằng bút lông không xóa được
 消えないマジックで
 
 542
@@ -2753,7 +2751,7 @@ họ viết đầy những lời cay nghiệt lên khắp trang giấy.
 
 543
 00:37:57,876 --> 00:38:02,314
-Em vừa nói “Dừng lại đi”→
+Em vừa nói “Dừng lại đi”
 私は ｢やめてよ｣と言いながら
 
 544
@@ -2768,12 +2766,12 @@ Vì nếu không cười, đầu óc em như sắp phát điên mất.
 
 546
 00:38:14,893 --> 00:38:17,829
-Niềm hy vọng duy nhất trong trường mà em→
+Hy vọng duy nhất của em trong trường,
 私が唯一 学校の中で
 
 547
 00:38:17,896 --> 00:38:21,333
-có thể tự mình xoay xở bằng sức của mình→
+điều em có thể tự mình xoay xở bằng sức của mình,
 自分の力で どうにかできる希望も
 
 548
@@ -2783,12 +2781,12 @@ những người này cũng phá hủy như một trò chơi.
 
 549
 00:38:28,840 --> 00:38:32,277
-Nhìn cảnh đó→
+Nhìn cảnh đó
 その姿を見てたら
 
 550
 00:38:32,344 --> 00:38:35,781
-những người này→
+những người này
 この人たちが
 
 551
@@ -2798,17 +2796,17 @@ trông như một thứ gì đó không phải con người.
 
 552
 00:38:40,852 --> 00:38:44,790
-Em không thể mở cuốn sách giáo khoa đó ra.
+Em đã không mở cuốn sách giáo khoa đó ra.
 私は その教科書を 開けませんでした｡
 
 553
 00:38:44,856 --> 00:38:47,793
-Ở lớp cũng không mở được.
+Ở lớp cũng không mở.
 教室でも開けません｡
 
 554
 00:38:47,859 --> 00:38:50,796
-Ở nhà cũng không mở được.
+Ở nhà cũng không mở.
 家でも開けません｡
 
 555
@@ -2823,7 +2821,7 @@ Cũng không có bạn bè nào để lắng nghe.
 
 557
 00:38:59,371 --> 00:39:01,807
-Một mình...→
+Một mình...
 独りで…
 
 558
@@ -2838,12 +2836,12 @@ Em không biết đó là nước mắt gì.
 
 560
 00:39:12,884 --> 00:39:17,322
-Là tủi nhục hay buồn bã→
+Là tủi nhục hay buồn bã
 悔しいのか 悲しいのか
 
 561
 00:39:17,389 --> 00:39:20,325
-là đau khổ hay sợ hãi→
+là đau khổ hay sợ hãi
 つらいのか 怖いのか
 
 562
@@ -2853,7 +2851,7 @@ em không biết.
 
 563
 00:39:24,896 --> 00:39:29,768
-Mọi người muốn nhìn thấy em như thế này nên→
+Mọi người muốn nhìn thấy em như thế này nên
 みんなは 私のこの姿が見たくて
 
 564
@@ -2863,12 +2861,12 @@ mỗi ngày mới ném những lời khó nghe vào em sao?
 
 565
 00:39:36,341 --> 00:39:39,277
-Nếu vậy, những giọt nước mắt này→
+Nếu vậy, những giọt nước mắt này
 なら この涙は
 
 566
 00:39:39,344 --> 00:39:42,781
-những giọt nước mắt các cậu mong muốn→
+những giọt nước mắt các cậu mong muốn
 あなたたちが求めた涙は
 
 567
@@ -2898,7 +2896,7 @@ Ugumori.
 
 572
 00:40:22,888 --> 00:40:27,259
-Những chuyện của em từ trước đến nay→
+Những chuyện của em từ trước đến nay
 あなたの今までのことは
 
 573
@@ -2908,7 +2906,7 @@ cô vừa được nghe rồi.
 
 574
 00:40:33,832 --> 00:40:36,768
-Tiếp theo→
+Tiếp theo
 次は
 
 575
@@ -2928,7 +2926,7 @@ Từ nay về sau ạ?
 
 578
 00:40:48,847 --> 00:40:51,283
-Điều em→
+Điều em
 あなたが
 
 579
@@ -2943,7 +2941,7 @@ Em...
 
 581
 00:41:04,362 --> 00:41:08,800
-Em chỉ→
+Em chỉ
 私は ただ
 
 582
@@ -2958,7 +2956,7 @@ muốn ăn trưa cùng bạn bè.
 
 584
 00:41:17,375 --> 00:41:21,813
-Cùng ai đó→
+Cùng ai đó
 誰かと一緒に
 
 585
@@ -2978,7 +2976,7 @@ dù bị cấm vẫn thỉnh thoảng ghé đâu đó trên đường về...
 
 588
 00:41:41,833 --> 00:41:45,770
-Ở lễ hội văn hóa, dù ở lại đến khuya→
+Ở lễ hội văn hóa, dù ở lại đến khuya
 文化祭で 夜遅くまで残ってるくせに
 
 589
@@ -3003,17 +3001,17 @@ Chỉ nói muốn làm những gì mình muốn làm...
 
 593
 00:42:07,359 --> 00:42:10,295
-Với người quan trọng→
+Với người quan trọng
 大切な人に
 
 594
 00:42:10,362 --> 00:42:14,299
-tự tin nói rằng “Người rất quan trọng với em”→
+tự tin nói rằng “Người rất quan trọng với em”
 自信を持って｢大切だよ｣って
 
 595
 00:42:14,366 --> 00:42:17,869
-em đã muốn trở thành một người như thế.
+em đã muốn trở thành người có thể nói lại được như thế.
 言い返せる自分になりたかった｡
 
 596
@@ -3023,17 +3021,17 @@ Chỉ có vậy thôi mà...
 
 597
 00:42:30,815 --> 00:42:32,751
-Sao em lại nói tất cả những điều đó→
+Sao tất cả những điều đó em lại
 どうして それを全て
 
 598
 00:42:32,817 --> 00:42:34,819
-bằng thì quá khứ vậy?
+nói bằng thì quá khứ vậy?
 過去形で話すの？
 
 599
 00:42:41,326 --> 00:42:44,262
-Những điều em vừa nói→
+Những điều em vừa nói
 今 言ったこと
 
 600
@@ -3073,12 +3071,12 @@ Những mong muốn hiển nhiên mà Ugumori đã nói.
 
 607
 00:43:19,864 --> 00:43:24,302
-Để ai cũng có thể tự do thực hiện chúng→
+Để ai cũng có thể tự do thực hiện chúng
 誰でも自由に叶えられるように
 
 608
 00:43:24,369 --> 00:43:28,306
-trong một năm này→
+trong một năm này
 この１年間で
 
 609
@@ -3088,7 +3086,7 @@ cô sẽ thay đổi các em cho mà xem.
 
 610
 00:43:33,378 --> 00:43:35,814
-Để→
+Chính là để
 それこそ
 
 611
@@ -3108,12 +3106,12 @@ Không sao đâu.
 
 614
 00:44:04,409 --> 00:44:06,344
-Chắc các em cũng hiểu rồi, nhưng→
+Chắc các em cũng hiểu rồi, nhưng
 分かってると思いますが
 
 615
 00:44:06,411 --> 00:44:10,348
-sau chuyện này, nếu các em làm gì Ugumori→
+sau chuyện này, nếu các em làm gì Ugumori
 この後 鵜久森さんに何かしたら
 
 616
@@ -3123,7 +3121,7 @@ cô sẽ làm bất cứ điều gì đấy.
 
 617
 00:44:31,870 --> 00:44:34,305
-“Cô ơi, hôm nay sau một thời gian dài→
+“Cô ơi, hôm nay sau một thời gian dài
 ｢先生 今日 久しぶりに
 
 618
@@ -3133,22 +3131,22 @@ trên đường về em đã không khóc.”
 
 619
 00:44:37,375 --> 00:44:40,311
-“Những ngày sắp tới từ ngày mai vẫn đáng sợ, nhưng→
+“Những ngày sắp tới từ ngày mai vẫn đáng sợ, nhưng
 ｢明日からの日々は まだ怖いですが
 
 620
 00:44:40,378 --> 00:44:43,815
-em vẫn muốn nói điều đó với cô nên mới nhắn.”
+em vẫn muốn nói điều đó với cô.
 それだけでも伝えたかったので｣｡
 
 621
 00:44:43,882 --> 00:44:45,817
-“Đầu tuần sau→
+“Đầu tuần sau
 ｢週明け
 
 622
 00:44:45,884 --> 00:44:47,819
-nếu em đến trường được→
+nếu em đến trường được
 もし学校に来てくれるのなら
 
 623
@@ -3178,30 +3176,30 @@ chúng ta cùng đi nhé?”
 
 628
 00:45:15,914 --> 00:45:17,849
-《Tại sao mình lại xóa ngày này→
+Tại sao mình lại xóa ngày này
 《なぜ 私はこの日を
 
 629
 00:45:17,916 --> 00:45:21,853
-khỏi đầu mình nhỉ?》
+khỏi đầu mình nhỉ?
 頭の中から 取り除いていたのだろう》
 
 630
 00:45:21,920 --> 00:45:24,422
-《Một ngày quan trọng đến thế này...》
+Một ngày quan trọng đến thế này...
 《こんな大事な日を…》
 
 631
 00:45:29,360 --> 00:45:31,863
-《Ngày 21 tháng 4》
+Ngày 21 tháng 4
 《４月21日》
 
 632
 00:45:34,365 --> 00:45:37,302
-《Vào ngày này, mình sẽ→
+Vào ngày này, mình sẽ
 《この日 私は
 
 633
 00:45:37,368 --> 00:45:39,737
-bị chồng đòi ly hôn.》
+bị chồng đòi ly hôn.
 夫から離婚を突き付けられる》
