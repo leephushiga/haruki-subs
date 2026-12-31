@@ -1,6 +1,6 @@
 1
 00:00:01,736 --> 00:00:05,607
-Việc nhà Chōsokabe chinh phục Shikoku
+Việc nhà Chousokabe chinh phục Shikoku
 長宗我部の四国切り取り
 
 2
@@ -15,12 +15,12 @@ Hãy thuyết phục cho khéo.
 
 4
 00:00:13,816 --> 00:00:19,954
-Năm Tenshō thứ 9, Nobunaga nghe theo thỉnh cầu của gia tộc Miyoshi ở Awa,
+Năm Tenshou thứ 9, Nobunaga nghe theo thỉnh cầu của gia tộc Miyoshi ở Awa,
 天正９年 信長は阿波の三好一族の願いを聞き入れ
 
 5
 00:00:19,954 --> 00:00:25,323
-coi lời hứa với nhà Chōsokabe như không có.
+coi lời hứa với nhà Chousokabe như không có.
 長宗我部との約束をなきものにしました。
 
 6
@@ -46,7 +46,7 @@ chúng thần thà thần phục điện hạ.
 
 10
 00:00:43,349 --> 00:00:46,549
-Nhà Chōsokabe nói sao?
+Nhà Chousokabe nói sao?
 長宗我部は 何と申しておる？
 
 11
@@ -113,7 +113,7 @@ Nobutaka.
 
 23
 00:01:41,845 --> 00:01:45,482
-Sōkyū. Hãy chuẩn bị đủ súng hỏa mai để đánh nhà Chōsokabe.
+Soukyuu. Hãy chuẩn bị đủ súng hỏa mai để đánh nhà Chousokabe.
 宗久。長宗我部を討つに十分な鉄砲を用意せよ。
 
 24
@@ -218,7 +218,7 @@ Cách dùng tachi của bọn này chắc chắn là samurai ạ.
 
 44
 00:03:46,939 --> 00:03:50,476
-Lẽ nào là chó của Tosa!? Hay là nhà Mōri... cũng có thể là Takeda...
+Lẽ nào là chó của Tosa!? Hay là nhà Mouri... cũng có thể là Takeda...
 もしや 土佐の犬か！？あるいは毛利… 武田ということも…。
 
 45
@@ -324,7 +324,7 @@ Vì thế anh thần muốn ở bên cạnh bảo vệ điện hạ ạ.
 
 65
 00:08:01,240 --> 00:08:06,108
-Nếu có thời gian lo cho ta, thì tiếp theo là Bitchū đấy!
+Nếu có thời gian lo cho ta, thì tiếp theo là Bitchuu đấy!
 わしを案ずる暇があるなら次は備中じゃ！
 
 66
@@ -480,7 +480,7 @@ Trả lời đi, Nobuzumi.
 
 96
 00:10:50,829 --> 00:10:55,700
-Ngươi thông đồng với Chōsokabe là thật sao?
+Ngươi thông đồng với Chousokabe là thật sao?
 長宗我部と通じておったのは 真か？
 
 97
@@ -490,7 +490,7 @@ Thần tuyệt đối không hề phản lại điện hạ ạ.
 
 98
 00:10:59,639 --> 00:11:04,475
-Để ngài Chōsokabe từ bỏ việc chiếm Shikoku,
+Để ngài Chousokabe từ bỏ việc chiếm Shikoku,
 長宗我部殿に四国切り取りを諦めてもらうよう
 
 99
@@ -501,7 +501,7 @@ thần đã đàm phán với ngài ấy ạ.
 100
 00:11:07,912 --> 00:11:14,286
 - Đàm phán sao?
-- Thần đã dò xem liệu điện hạ và ngài Chōsokabe có thể…
+- Thần đã dò xem liệu điện hạ và ngài Chousokabe có thể…
 談判じゃと？ いま一度 上様と長宗我部殿で
 
 101
@@ -516,7 +516,7 @@ Thần không thông đồng vì mưu phản ạ.
 
 103
 00:11:21,161 --> 00:11:28,467
-Nếu nay biến Chōsokabe thành kẻ địch, ngài ấy có thể bắt tay với Mōri ạ.
+Nếu nay biến Chousokabe thành kẻ địch, ngài ấy có thể bắt tay với Mouri ạ.
 今 長宗我部を敵に回せば毛利と手を結ぶやもしれませぬ。
 
 104
@@ -531,7 +531,7 @@ giấc mộng thiên hạ nhất thống điện hạ hướng tới cũng xa v�
 
 106
 00:11:43,318 --> 00:11:50,655
-Mối liên kết giữa nhà Oda và Chōsokabe mà ngài Akechi đã nối kết đến nay
+Mối liên kết giữa nhà Oda và Chousokabe mà ngài Akechi đã nối kết đến nay
 これまで 明智殿がつないできた織田と長宗我部の絆を
 
 107
@@ -552,7 +552,7 @@ Thưa cha vợ!
 
 110
 00:12:01,435 --> 00:12:07,243
-Ngươi thông đồng với Chōsokabe, dẫn đường cho bọn giặc ấy.
+Ngươi thông đồng với Chousokabe, dẫn đường cho bọn giặc ấy.
 長宗我部と通じてお前が あの賊どもを手引きしたのじゃ。
 
 111
@@ -625,7 +625,7 @@ Giờ này dù có trả mối hận xưa, ngài Nobuzumi cũng chẳng được
 
 124
 00:13:20,285 --> 00:13:26,459
-Việc ngài Nobuzumi bí mật qua lại với ngài Chōsokabe là sự thật.
+Việc ngài Nobuzumi bí mật qua lại với ngài Chousokabe là sự thật.
 信澄様が 内々に 長宗我部殿とやり取りをしていたは事実じゃ。
 
 125
@@ -701,7 +701,7 @@ Mitsuhide. Hãy giúp ta một tay.
 
 139
 00:14:55,652 --> 00:14:59,489
-Thần muốn cho Hidekatsu lấy trận đánh Bitchū sắp tới làm trận đầu…
+Thần muốn cho Hidekatsu lấy trận đánh Bitchuu sắp tới làm trận đầu…
 次の備中攻めを初陣とさせたく
 
 140
@@ -936,7 +936,7 @@ Dạ. Con xin cảm ơn ạ.
 
 185
 00:18:14,256 --> 00:18:16,893
-Chỉ còn một bước nữa là thảo phạt nhà Mōri.
+Chỉ còn một bước nữa là thảo phạt nhà Mouri.
 毛利討伐まで あと一息じゃ。
 
 186
@@ -1846,7 +1846,7 @@ Hắn đã trở thành một samurai giỏi rồi.
 
 363
 00:39:00,738 --> 00:39:04,410
-Mau đánh bại nhà Mōri rồi trở về.
+Mau đánh bại nhà Mouri rồi trở về.
 さっさと毛利を倒してまいれ。
 
 364
@@ -1882,7 +1882,7 @@ Anh dậy đi nào.
 
 370
 00:39:57,463 --> 00:40:00,366
-Ta đi đánh Bitchū đây!
+Ta đi đánh Bitchuu đây!
 備中攻めに参るぞ！
 
 371
@@ -1997,7 +1997,7 @@ Cha vợ mới là người nên cẩn thận ạ.
 
 392
 00:42:02,265 --> 00:42:07,771
-Nếu bức mật thư của ngài Kubō kia mà bị điện hạ phát hiện thì
+Nếu bức mật thư của ngài Kubou kia mà bị điện hạ phát hiện thì
 あの公方様からの御内書上様に見つかりでもしたら
 
 393
@@ -2028,7 +2028,7 @@ chính con đây ạ.
 
 398
 00:42:40,803 --> 00:42:43,307
-Ngươi có gặp được ngài Kubō không!?
+Ngươi có gặp được ngài Kubou không!?
 公方様には お会いできたか！？
 
 399
@@ -2064,7 +2064,7 @@ nghe nói đã mài giũa võ nghệ giữa nghịch cảnh và dần được m
 
 405
 00:43:28,787 --> 00:43:34,660
-Trong nhật ký của một nhà sư chùa Kōfukuji có ghi: “Một nhân tài xuất chúng bậc nhất”,
+Trong nhật ký của một nhà sư chùa Koufukuji có ghi: “Một nhân tài xuất chúng bậc nhất”,
 興福寺の僧侶の日記には「一段の逸物なり」と記され
 
 406
@@ -2079,7 +2079,7 @@ Bốn tòa thành được xây bao quanh hồ Biwa.
 
 408
 00:43:47,305 --> 00:43:53,813
-Nobuzumi trở thành chủ thành Ōmizo, một trong bốn góc ấy.
+Nobuzumi trở thành chủ thành Oumizo, một trong bốn góc ấy.
 信澄は その一角を担う大溝城の城主となります。
 
 409
@@ -2109,7 +2109,7 @@ là một thủy thành (thành trên mặt nước) kiên cố.
 
 414
 00:44:14,100 --> 00:44:19,606
-Nobuzumi trở thành chủ thành Ōmizo và cưới con gái của Mitsuhide làm vợ.
+Nobuzumi trở thành chủ thành Oumizo và cưới con gái của Mitsuhide làm vợ.
 大溝城主となり光秀の娘を妻に迎えた信澄。
 
 415

@@ -19,7 +19,7 @@ Con nói gì vậy?
 
 5
 00:00:25,309 --> 00:00:29,812
-Trước đây, khi được xem mật thư của ngài Kubō,
+Trước đây, khi được xem mật thư của ngài Kubou,
 以前　公方様の御内書を拝見した折
 
 6
@@ -144,7 +144,7 @@ Vậy vì sao cha không báo chuyện mật thư ấy cho điện hạ?
 
 30
 00:02:41,296 --> 00:02:45,934
-Cha vẫn căm hận Nobunaga, kẻ đã hạ bệ ngài Kubō.
+Cha vẫn căm hận Nobunaga, kẻ đã hạ bệ ngài Kubou.
 公方様をおとしめた信長をあなたは今も憎んでいる。
 
 31
@@ -235,7 +235,7 @@ Con nhất định sẽ rửa mối hận cho cha con.
 
 48
 00:05:40,284 --> 00:05:46,454
-Tháng 3 năm Tenshō thứ 10. Nhà Takeda xứ Kai, được coi là mạnh nhất thời Chiến Quốc,
+Tháng 3 năm Tenshou thứ 10. Nhà Takeda xứ Kai, được coi là mạnh nhất thời Chiến Quốc,
 天正１０年３月。戦国最強といわれた甲斐の武田家は
 
 49
@@ -255,7 +255,7 @@ Chỉ còn chờ Gonroku đánh bại nhà Uesugi.
 
 52
 00:06:03,842 --> 00:06:08,578
-Mitsuhide. Nhà Chōsokabe có đề nghị nghị hòa không?
+Mitsuhide. Nhà Chousokabe có đề nghị nghị hòa không?
 光秀。　長宗我部より和睦の申し入れはあったか？
 
 53
@@ -292,7 +292,7 @@ Lúc ấy, Hideyoshi và Koichiro
 
 59
 00:06:39,110 --> 00:06:44,617
-đang tấn công thành Takamatsu ở Bitchū, nơi giáp ranh với phía Mōri.
+đang tấn công thành Takamatsu ở Bitchuu, nơi giáp ranh với phía Mouri.
 毛利方との境界にあった備中　高松城を攻めておりました。
 
 60
@@ -307,7 +307,7 @@ họ đắp đê dẫn nước sông vào, thực hiện đòn thủy công chư
 
 62
 00:06:56,297 --> 00:06:59,864
-Thế này thì nhà Mōri không thể tấn công cũng không thể cứu viện được nữa.
+Thế này thì nhà Mouri không thể tấn công cũng không thể cứu viện được nữa.
 これで　毛利は攻めることも助けることもできまい。
 
 63
@@ -322,12 +322,12 @@ Koichiro. Mau về Azuchi đón điện hạ tới đây.
 
 65
 00:07:07,341 --> 00:07:12,179
-Ta đã hứa để điện hạ đích thân làm khâu hoàn tất việc đánh Mōri.
+Ta đã hứa để điện hạ đích thân làm khâu hoàn tất việc đánh Mouri.
 毛利攻めの総仕上げは　上様にやっていただくとお約束したのじゃ。
 
 66
 00:07:12,179 --> 00:07:17,419
-Nếu điện hạ đích thân xuất trận, nhà Mōri cũng sẽ bỏ cuộc thôi.
+Nếu điện hạ đích thân xuất trận, nhà Mouri cũng sẽ bỏ cuộc thôi.
 上様自らご出陣となれば毛利も諦めるであろう。
 
 67
@@ -337,7 +337,7 @@ Em rời khỏi đây cũng không sao chứ?
 
 68
 00:07:20,322 --> 00:07:24,891
-Sớm muộn nhà Mōri cũng sẽ đề nghị nghị hòa thôi ạ.
+Sớm muộn nhà Mouri cũng sẽ đề nghị nghị hòa thôi ạ.
 いずれ　毛利は和睦を持ちかけてまいりましょう。
 
 69
@@ -382,7 +382,7 @@ Vừa rồi ngươi nói gì?
 
 77
 00:07:58,861 --> 00:08:01,765
-Ta không nhớ đã nói sẽ đi Bitchū.
+Ta không nhớ đã nói sẽ đi Bitchuu.
 備中に行くなどと言うた覚えはない。
 
 78
@@ -392,12 +392,12 @@ Dạ, nhưng mà… Ủa?
 
 79
 00:08:04,401 --> 00:08:09,870
-Đúng là ta đã nói ta sẽ làm khâu hoàn tất với nhà Mōri, nhưng…
+Đúng là ta đã nói ta sẽ làm khâu hoàn tất với nhà Mouri, nhưng…
 確かに　毛利との総仕上げはわしがやると申したが
 
 80
 00:08:09,870 --> 00:08:15,677
-Kẻ phải đến đây là phía Mōri. Truyền lại cho con khỉ như vậy.
+Kẻ phải đến đây là phía Mouri. Truyền lại cho con khỉ như vậy.
 出向いてくるのは　毛利の方じゃ。サルに　そう伝えよ。
 
 81
@@ -462,7 +462,7 @@ Thành chủ Takamatsu, ngài Shimizu Muneharu mổ bụng tự sát, và…
 
 93
 00:08:54,186 --> 00:09:00,724
-nhường lại Bitchū, Bingo, Mimasaka, Hōki và Izumo.
+nhường lại Bitchuu, Bingo, Mimasaka, Houki và Izumo.
 備中　備後　美作　伯耆　出雲の割譲
 
 94
@@ -477,7 +477,7 @@ Tôi không thể chấp nhận điều đó được.
 
 96
 00:09:07,732 --> 00:09:11,570
-Ngài Mōri chỉ cho phép nhường tối đa ba xứ mà thôi…
+Ngài Mouri chỉ cho phép nhường tối đa ba xứ mà thôi…
 毛利様からは３か国の割譲までと仰せつかっており…。
 
 97
@@ -1031,12 +1031,12 @@ Giờ ta sẽ trở về thành Sakamoto để chuẩn bị.
 
 205
 00:19:58,313 --> 00:20:01,617
-Hẹn gặp lại ở Bitchū nhé.
+Hẹn gặp lại ở Bitchuu nhé.
 また 備中で会おう。
 
 206
 00:20:01,617 --> 00:20:05,788
-Dạ. Cùng nhau đánh dẹp nhà Mōri nhé ạ.
+Dạ. Cùng nhau đánh dẹp nhà Mouri nhé ạ.
 はい。 共に毛利を討ちましょう。
 
 207
@@ -1396,7 +1396,7 @@ Nhân tiện chuyến ấy,
 
 278
 00:28:10,739 --> 00:28:18,616
-ta ghé tới Bitchū thúc giục con khỉ một phen vậy.
+ta ghé tới Bitchuu thúc giục con khỉ một phen vậy.
 備中まで行ってサルの尻をたたいてやるとするか。
 
 279
@@ -1406,7 +1406,7 @@ Thật vậy sao ạ!?
 
 280
 00:28:24,585 --> 00:28:30,893
-Ngày 4 tháng 6, ta sẽ xuất phát từ chùa Honnōji ở Kyoto.
+Ngày 4 tháng 6, ta sẽ xuất phát từ chùa Honnouji ở Kyoto.
 ６月の４日　京の本能寺より出立する。
 
 281
@@ -1456,12 +1456,12 @@ Thế rồi, Nobunaga chỉ mang theo một ít tùy tùng,
 
 290
 00:29:11,237 --> 00:29:14,237
-đã vào chùa Honnōji.
+đã vào chùa Honnouji.
 本能寺へと入りました。
 
 291
 00:29:21,880 --> 00:29:26,418
-Cha vẫn còn oán hận Nobunaga, kẻ đã hạ bệ ngài Kubō.
+Cha vẫn còn oán hận Nobunaga, kẻ đã hạ bệ ngài Kubou.
 公方様をおとしめた信長をあなたは今も憎んでいる。
 
 292
@@ -1481,7 +1481,7 @@ Tôi vừa trở về ạ.
 
 295
 00:29:53,381 --> 00:29:55,917
-Thế nào rồi!? Ngươi có gặp được ngài Kubō không?
+Thế nào rồi!? Ngươi có gặp được ngài Kubou không?
 どうであった！？公方様にはお会いできたか？
 
 296
@@ -1551,7 +1551,7 @@ Kẻ địch
 
 309
 00:32:40,689 --> 00:32:44,127
-đang ở chùa Honnōji!
+đang ở chùa Honnouji!
 本能寺にあり！
 
 310
@@ -1756,12 +1756,12 @@ và tiếp tục chiếu sáng mãi.
 
 350
 00:43:01,716 --> 00:43:08,923
-Biến cố Honnōji xảy ra vào rạng sáng ngày 2 tháng 6 năm Tenshō thứ 10.
+Biến cố Honnouji xảy ra vào rạng sáng ngày 2 tháng 6 năm Tenshou thứ 10.
 天正１０年６月２日 明け方に起きた本能寺の変。
 
 351
 00:43:08,923 --> 00:43:13,129
-Chùa Honnōji xưa kia là một ngôi chùa-pháo đài quy mô lớn,
+Chùa Honnouji xưa kia là một ngôi chùa-pháo đài quy mô lớn,
 かつての本能寺は 大規模な城郭寺院で
 
 352
@@ -1781,7 +1781,7 @@ Qua khai quật khảo cổ, người ta cũng biết chùa từng được bao 
 
 355
 00:43:26,507 --> 00:43:29,945
-Tại chùa Honnōji được dời địa điểm và xây dựng lại,
+Tại chùa Honnouji được dời địa điểm và xây dựng lại,
 場所を移し 再建された本能寺には
 
 356
@@ -1816,12 +1816,12 @@ tương truyền đã bí mật mang di hài của ông ra ngoài và an táng.
 
 362
 00:43:58,509 --> 00:44:05,284
-Các gia thần tử trận trong biến cố Honnōji cũng được an táng tại đây.
+Các gia thần tử trận trong biến cố Honnouji cũng được an táng tại đây.
 本能寺の変で討ち死にした家臣たちも埋葬されています。
 
 363
 00:44:05,284 --> 00:44:10,156
-Gần đây, người ta phát hiện khi tấn công, Mitsuhide không ở chùa Honnōji
+Gần đây, người ta phát hiện khi tấn công, Mitsuhide không ở chùa Honnouji
 近年 光秀は襲撃時 本能寺ではなく
 
 364

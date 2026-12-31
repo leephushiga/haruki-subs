@@ -5,7 +5,7 @@ Kẻ địch
 
 2
 00:00:04,619 --> 00:00:07,656
-ở chùa Honnōji!
+ở chùa Honnouji!
 本能寺にあり！
 
 3
@@ -264,7 +264,7 @@ Dạ.
 
 53
 00:07:47,115 --> 00:07:51,415
-tại chùa Honnōji, điện hạ đã…”
+tại chùa Honnouji, điện hạ đã…”
 本能寺にて　上様が」。
 
 54
@@ -558,7 +558,7 @@ Chúa công ra sao rồi?
 
 111
 00:12:29,646 --> 00:12:33,517
-Chẳng bao lâu nữa, tin cũng sẽ tới Bitchū thôi ạ…
+Chẳng bao lâu nữa, tin cũng sẽ tới Bitchuu thôi ạ…
 間もなく備中へも知らせが届く頃かと…。
 
 112
@@ -887,7 +887,7 @@ Như vậy có ổn không ạ? Thế thì lại càng…
 
 176
 00:18:07,399 --> 00:18:10,435
-Lập tức kết hòa nghị với nhà Mōri!
+Lập tức kết hòa nghị với nhà Mouri!
 すぐに毛利との和議を結ぶのじゃ！
 
 177
@@ -902,17 +902,17 @@ Dạ! Dạ! Dạ!
 
 179
 00:18:51,845 --> 00:18:55,449
-Hai ngày sau biến cố Honnōji,
+Hai ngày sau biến cố Honnouji,
 本能寺の変の２日後
 
 180
 00:18:55,449 --> 00:19:01,218
-cuộc đàm phán giảng hòa lần thứ hai giữa Hideyoshi và nhà Mōri đã diễn ra.
+cuộc đàm phán giảng hòa lần thứ hai giữa Hideyoshi và nhà Mouri đã diễn ra.
 秀吉と毛利の２度目の和睦交渉が行われました。
 
 181
 00:19:01,218 --> 00:19:06,091
-Bitchū, Mimasaka, Hōki.
+Bitchuu, Mimasaka, Houki.
 備中　美作　伯耆
 
 182
@@ -1088,12 +1088,12 @@ Tôi đã rõ.
 
 216
 00:22:24,110 --> 00:22:29,283
-Như vậy, Shimizu Muneharu, chủ thành Takamatsu ở Bitchū, đã mổ bụng tự sát,
+Như vậy, Shimizu Muneharu, chủ thành Takamatsu ở Bitchuu, đã mổ bụng tự sát,
 こうして備中高松城主清水宗治は切腹し
 
 217
 00:22:29,283 --> 00:22:32,187
-cuối cùng giữa nhà Oda và nhà Mōri
+cuối cùng giữa nhà Oda và nhà Mouri
 ついに　織田と毛利との間に
 
 218
@@ -1311,7 +1311,7 @@ Ngài Hosokawa, ngài Tsutsui, ngài Nakagawa, ngài Takayama, và
 
 260
 00:27:17,084 --> 00:27:21,890
-cả ngài Chōsokabe, thần đều đã gửi sứ giả, nhưng vẫn chưa có hồi đáp ạ.
+cả ngài Chousokabe, thần đều đã gửi sứ giả, nhưng vẫn chưa có hồi đáp ạ.
 長宗我部殿にも使者を送っておりますがいまだ 返答はありませぬ。
 
 261
@@ -1591,7 +1591,7 @@ Thực tế, chẳng một gia thần nào của nhà Oda có thể kịp chạy
 
 315
 00:32:25,775 --> 00:32:30,611
-Ngay cả anh ngươi cũng còn chặng đường xa từ Bitchū.
+Ngay cả anh ngươi cũng còn chặng đường xa từ Bitchuu.
 お主の兄とてまだ備中からの遠き道のりであろう。
 
 316
@@ -1662,7 +1662,7 @@ Quả nhiên đã đến rồi.
 
 329
 00:33:27,138 --> 00:33:32,979
-Không thể nào... Từ Bitchū đến Himeji chỉ trong hai ngày...
+Không thể nào... Từ Bitchuu đến Himeji chỉ trong hai ngày...
 ありえん…備中から姫路まで　たったの２日で…。
 
 330
@@ -1794,7 +1794,7 @@ Em sẽ cùng anh đánh dẹp Akechi.
 
 355
 00:35:46,449 --> 00:35:49,787
-Dạ! Trong quân còn có cả cờ hiệu nhà Mōri, nên…
+Dạ! Trong quân còn có cả cờ hiệu nhà Mouri, nên…
 はっ。中には 毛利の旗印もござりますれば
 
 356
@@ -1804,7 +1804,7 @@ Thấy vậy, binh lính cứ lần lượt kéo đến gia nhập phe địch �
 
 357
 00:35:53,124 --> 00:35:57,296
-Vô lý… Nhà Mōri sao có thể tiếp viện cho Oda được!
+Vô lý… Nhà Mouri sao có thể tiếp viện cho Oda được!
 バカな…。毛利が織田に加勢するなどありえん！
 
 358
@@ -1905,7 +1905,7 @@ thay nhà Oda trấn giữ vùng Kinai.
 
 377
 00:37:38,766 --> 00:37:44,466
-Từ đây, ta sẽ đón đánh bọn quân giặc tại thành Shōryūji!
+Từ đây, ta sẽ đón đánh bọn quân giặc tại thành Shouryuuji!
 これより 勝龍寺城にて賊軍どもを迎え撃つ！
 
 378
@@ -2156,7 +2156,7 @@ Không ai có thể thay thế Oda Nobunaga.
 
 426
 00:43:03,785 --> 00:43:10,927
-Thành Takamatsu ở Bitchū là tòa thành khó công bất lạc, tận dụng vùng đầm lầy xung quanh.
+Thành Takamatsu ở Bitchuu là tòa thành khó công bất lạc, tận dụng vùng đầm lầy xung quanh.
 備中高松城は周囲の沼地を利用した難攻不落の城です。
 
 427
@@ -2196,7 +2196,7 @@ giữ điểm trọng yếu thông ra phía đông.
 
 434
 00:43:46,495 --> 00:43:51,668
-Nhận tin khẩn về biến cố Honnōji, Hideyoshi vội thu xếp nghị hòa,
+Nhận tin khẩn về biến cố Honnouji, Hideyoshi vội thu xếp nghị hòa,
 本能寺の変の急報を受けた秀吉たちは急ぎ和睦を取り付け
 
 435
@@ -2206,7 +2206,7 @@ chứng kiến thành chủ Shimizu Muneharu mổ bụng tự sát rồi rút to
 
 436
 00:43:57,342 --> 00:44:02,615
-Đó là cuộc Chūgoku ōgaeshi (rút quân thần tốc từ Chūgoku) về sau.
+Đó là cuộc Chuugoku ougaeshi (rút quân thần tốc từ Chuugoku) về sau.
 後にいう中国大返しです。
 
 437

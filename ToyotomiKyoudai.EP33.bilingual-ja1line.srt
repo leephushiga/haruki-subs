@@ -1,6 +1,6 @@
 1
 00:00:07,856 --> 00:00:10,175
-Tháng 4 năm Tenshō thứ 11.
+Tháng 4 năm Tenshou thứ 11.
 天正１１年４月。
 
 2
@@ -15,7 +15,7 @@ Trước quân Hashiba áp đảo về binh lực, quân Shibata không còn cá
 
 4
 00:00:23,525 --> 00:00:28,225
-Katsuie đã tháo chạy về thành Kitanoshō.
+Katsuie đã tháo chạy về thành Kitanoshou.
 勝家は　北庄城へと敗走しました。
 
 5
@@ -39,7 +39,7 @@ Katsuie vẫn còn sống.
 
 9
 00:01:00,155 --> 00:01:04,179
-Hãy đuổi theo ngay, đánh chiếm thành Kitanoshō.
+Hãy đuổi theo ngay, đánh chiếm thành Kitanoshou.
 すぐに追いかけ北庄城を攻め落とすのじゃ。
 
 10
@@ -65,7 +65,7 @@ Hắn không đời nào chịu quy hàng chúng ta!
 
 14
 00:01:17,675 --> 00:01:21,514
-- Nhưng trong thành Kitanoshō còn…!
+- Nhưng trong thành Kitanoshou còn…!
 - Mataza.
 じゃが　北庄城には…！又左。
 
@@ -383,7 +383,7 @@ Con vẫn không muốn! Con không muốn xa mẫu thân!
 
 77
 00:08:47,138 --> 00:08:49,824
-Gō cũng không muốn ạ!
+Gou cũng không muốn ạ!
 江も嫌でござります！
 
 78
@@ -836,7 +836,7 @@ Con là Hatsu ạ.
 
 167
 00:25:51,900 --> 00:25:54,836
-Con là Gō ạ.
+Con là Gou ạ.
 江と申します。
 
 168
@@ -932,7 +932,7 @@ Làm vỡ một món đồ ghê gớm đến thế này, tôi không sao cười
 
 186
 00:28:30,177 --> 00:28:36,877
-Sao ngài Sōeki lại cười được ạ?
+Sao ngài Soueki lại cười được ạ?
 宗易殿は　なぜ笑っておられるのです。
 
 187
@@ -1600,7 +1600,7 @@ Shibata Katsuie, người được Nobunaga giao cai quản Echizen,
 
 318
 00:43:09,469 --> 00:43:14,560
-đã xây thành tại Kitanoshō này.
+đã xây thành tại Kitanoshou này.
 ここ北庄に城を築きました。
 
 319
@@ -1645,7 +1645,7 @@ Thế nhưng sau khi thua trong trận Shizugatake,
 
 327
 00:43:55,785 --> 00:44:02,138
-ông cùng Ichi đón nhận cái chết ở thành Kitanoshō.
+ông cùng Ichi đón nhận cái chết ở thành Kitanoshou.
 市と共に 北の庄城で最期を迎えます。
 
 328

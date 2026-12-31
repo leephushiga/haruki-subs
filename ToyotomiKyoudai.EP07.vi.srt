@@ -581,7 +581,7 @@ Vì điện hạ, ta chỉ cho điều này thôi.
 
 141
 00:14:02,929 --> 00:14:06,399
-Kẻ địch không phải nhà Saitō.
+Kẻ địch không phải nhà Saitou.
 
 142
 00:14:06,399 --> 00:14:09,736
@@ -731,8 +731,8 @@ Không, nhưng để làm được thì...
 
 178
 00:16:16,095 --> 00:16:19,837
-- Phải thu phục được Kawanagi-shū đã.
-- Kawanagi-shū ạ?
+- Phải thu phục được Kawanagi-shuu đã.
+- Kawanagi-shuu ạ?
 
 179
 00:16:19,837 --> 00:16:25,644
@@ -758,7 +758,7 @@ Xin lỗi nhé, khỏi canh vậy. Bọn anh đi thương lượng ngay bây gi�
 
 184
 00:16:41,092 --> 00:16:44,963
-một người tên là ngài Maeno Nagayasu, từng thuộc Kawanagi-shū.
+một người tên là ngài Maeno Nagayasu, từng thuộc Kawanagi-shuu.
 
 185
 00:16:44,963 --> 00:16:48,267
@@ -908,11 +908,11 @@ Ngược lại, có khi tôi còn làm vướng chân ngài nữa.
 
 220
 00:20:16,282 --> 00:20:21,582
-Lâu rồi không gặp, Shōemon!
+Lâu rồi không gặp, Shouemon!
 
 221
 00:20:24,459 --> 00:20:31,798
-Ngài là Hachisuka Masakatsu, thủ lĩnh Kawanagi-shū, phải không? Tôi là...
+Ngài là Hachisuka Masakatsu, thủ lĩnh Kawanagi-shuu, phải không? Tôi là...
 
 222
 00:20:31,798 --> 00:20:34,298
@@ -1082,7 +1082,7 @@ Quả nhiên không thể tin nhà Oda được.
 
 262
 00:24:36,889 --> 00:24:40,759
-Tên Shōemon kia đã bị dụ dỗ ngon ngọt mà sa xuống làm gia thần, nhưng
+Tên Shouemon kia đã bị dụ dỗ ngon ngọt mà sa xuống làm gia thần, nhưng
 
 263
 00:24:40,759 --> 00:24:46,266
@@ -1152,11 +1152,11 @@ Xin được bẩm báo.
 
 279
 00:26:23,335 --> 00:26:27,073
-Có tin báo rằng người nhà Oda đã đến gặp Kawanagi-shū.
+Có tin báo rằng người nhà Oda đã đến gặp Kawanagi-shuu.
 
 280
 00:26:27,073 --> 00:26:30,576
-Kawanagi-shū ư? Sao lại đến nơi như vậy…
+Kawanagi-shuu ư? Sao lại đến nơi như vậy…
 
 281
 00:26:30,576 --> 00:26:32,512
@@ -1251,7 +1251,7 @@ Phụ nữ chúng tôi lúc nào cũng vậy.
 
 303
 00:28:37,076 --> 00:28:40,112
-Đây là dinh thự tôi từng ở khi còn trong Kawanagi-shū.
+Đây là dinh thự tôi từng ở khi còn trong Kawanagi-shuu.
 
 304
 00:28:40,112 --> 00:28:43,580
@@ -1279,7 +1279,7 @@ Tôi nghe nói ngài Maeno và ngài Hachisuka
 
 310
 00:29:05,703 --> 00:29:10,541
-từng là hai bánh xe cùng dẫn dắt Kawanagi-shū.
+từng là hai bánh xe cùng dẫn dắt Kawanagi-shuu.
 
 311
 00:29:10,541 --> 00:29:14,741
@@ -1532,7 +1532,7 @@ Có chuyện gì?
 
 373
 00:38:47,789 --> 00:38:50,258
-Quân Saitō đang áp sát!
+Quân Saitou đang áp sát!
 
 374
 00:38:50,258 --> 00:38:53,596
@@ -1545,7 +1545,7 @@ Có lẽ mục tiêu là chúng ta, người nhà Oda.
 
 376
 00:38:57,268 --> 00:39:02,707
-Quân Saitō đang bao vây dinh thự của ngài Nagayasu.
+Quân Saitou đang bao vây dinh thự của ngài Nagayasu.
 
 377
 00:39:02,707 --> 00:39:07,576
@@ -1649,7 +1649,7 @@ Việc dựng pháo đài ở Sunomata kia, một mình ta kham không nổi.
 
 402
 00:41:46,310 --> 00:41:52,920
-Lại cùng nhau làm chứ, Shōemon?
+Lại cùng nhau làm chứ, Shouemon?
 
 403
 00:41:52,920 --> 00:41:55,622
@@ -1669,7 +1669,7 @@ Nghĩa là…
 
 407
 00:42:11,070 --> 00:42:15,408
-Hachisuka Masakatsu này cùng Kawanagi-shū
+Hachisuka Masakatsu này cùng Kawanagi-shuu
 
 408
 00:42:15,408 --> 00:42:18,880
@@ -1709,7 +1709,7 @@ Bên cạnh di tích thành Hachisuka là Rengeji, chùa hương hỏa của Mas
 
 417
 00:43:22,778 --> 00:43:27,451
-Masakatsu ban đầu được cho là phụng sự nhà Saitō ở Mino,
+Masakatsu ban đầu được cho là phụng sự nhà Saitou ở Mino,
 
 418
 00:43:27,451 --> 00:43:34,651
@@ -1717,7 +1717,7 @@ và được cho là đã trở thành thuộc hạ của Hideyoshi vào thời 
 
 419
 00:43:38,464 --> 00:43:41,133
-Chùa Hōzōji ở thành phố Ama.
+Chùa Houzouji ở thành phố Ama.
 
 420
 00:43:41,133 --> 00:43:50,308

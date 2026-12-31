@@ -15,7 +15,7 @@ vì vòng thành nhỏ, hào lại hẹp,
 
 4
 00:00:16,000 --> 00:00:20,000
-nếu nhà Mōri động binh, không thể chống đỡ nổi ạ.
+nếu nhà Mouri động binh, không thể chống đỡ nổi ạ.
 毛利が動けばあらがえませぬ。
 
 5
@@ -222,7 +222,7 @@ Tòa thành số một Nhật Bản đã có rồi!
 
 45
 00:03:22,000 --> 00:03:29,000
-Năm Tenshō thứ tám, tòa thành được xây dựng suốt thời gian dài ấy
+Năm Tenshou thứ tám, tòa thành được xây dựng suốt thời gian dài ấy
 天正８年 長きにわたり普請を重ねてきたその城が
 
 46
@@ -442,7 +442,7 @@ Thần lần đầu được diện kiến điện hạ.
 
 88
 00:10:25,000 --> 00:10:31,000
-Thần là Chōsokabe Motochika, quốc chủ xứ Tosa.
+Thần là Chousokabe Motochika, quốc chủ xứ Tosa.
 土佐国主 長宗我部元親でござりまする。
 
 89
@@ -462,7 +462,7 @@ Dạ!
 
 92
 00:10:46,000 --> 00:10:53,000
-Ngài Chōsokabe đến thật là tốt. Shikoku thế nào rồi?
+Ngài Chousokabe đến thật là tốt. Shikoku thế nào rồi?
 よう参られた 長宗我部殿。四国はどうじゃ？
 
 93
@@ -563,7 +563,7 @@ Thần sao ạ?
 
 112
 00:12:17,000 --> 00:12:25,000
-Hãy phô diễn sức mạnh của ngươi, người phụng sự nhà Oda lâu nhất, cho ngài Chōsokabe xem.
+Hãy phô diễn sức mạnh của ngươi, người phụng sự nhà Oda lâu nhất, cho ngài Chousokabe xem.
 織田家に 最も長く仕えるそなたの力長宗我部殿に披露せよ。
 
 113
@@ -795,7 +795,7 @@ Tiếp theo là...
 
 157
 00:17:22,000 --> 00:17:25,000
-Andō.
+Andou.
 安藤。
 
 158
@@ -853,7 +853,7 @@ Ngài Koichiro. Tấm lòng của ngài ta rất cảm kích, nhưng đừng coi
 
 168
 00:18:19,000 --> 00:18:27,000
-Andō Iga no kami này xưa từng được gọi là kẻ giết gấu xứ Mino đấy!
+Andou Iga no kami này xưa từng được gọi là kẻ giết gấu xứ Mino đấy!
 この安藤伊賀守かつては　美濃の熊殺しと呼ばれた男よ！
 
 169
@@ -964,7 +964,7 @@ Ta đã sắp nhường gia đốc cho con trai Sadaharu...
 
 190
 00:19:46,000 --> 00:19:49,000
-Danh nhà Andō cũng đến đây là hết.
+Danh nhà Andou cũng đến đây là hết.
 安藤の名も　これまでじゃ。
 
 191
@@ -1010,7 +1010,7 @@ Tôi đã điều tra theo lệnh điện hạ. Ngài Sakuma thì với Honganji
 
 199
 00:20:25,000 --> 00:20:30,000
-Còn ngài Hayashi và ngài Andō bị nghi thông đồng với nhà Takeda.
+Còn ngài Hayashi và ngài Andou bị nghi thông đồng với nhà Takeda.
 そして　林殿と安藤殿は武田と通じている疑いがありました。
 
 200
@@ -1061,7 +1061,7 @@ Cha vợ có gây thù chuốc oán với ai không ạ?
 
 209
 00:21:09,000 --> 00:21:15,000
-Từ khi phản bội nhà Saitō, số kẻ hận ta nhiều không đếm xuể.
+Từ khi phản bội nhà Saitou, số kẻ hận ta nhiều không đếm xuể.
 斎藤を裏切った時からわしを恨む人間など数知れぬわ。
 
 210
@@ -1076,7 +1076,7 @@ Khi cha vợ bị lưu đày, có ai được lợi không ạ?
 
 212
 00:21:37,000 --> 00:21:45,000
-Lần này, toàn bộ lãnh địa nhà Andō đều thành của tên đó...
+Lần này, toàn bộ lãnh địa nhà Andou đều thành của tên đó...
 こたびのことで　安藤家の所領は全てあの男のものに…。
 
 213
@@ -1137,7 +1137,7 @@ rồi khéo léo chiếm lấy thành và lãnh địa của ta, phải không?
 
 224
 00:22:38,000 --> 00:22:44,000
-Giờ ngươi chỉ là một rōnin quèn thôi.
+Giờ ngươi chỉ là một rounin quèn thôi.
 もはや　お前は　ただの牢人ではないか。
 
 225
@@ -1287,7 +1287,7 @@ Lần tới gặp, ta sẽ kể.
 
 254
 00:26:29,000 --> 00:26:33,000
-Sakuma Nobumori vào núi Kōya,
+Sakuma Nobumori vào núi Kouya,
 佐久間信盛は　高野山へと入り
 
 255
@@ -1398,7 +1398,7 @@ Không thể tạo nên một đời như thế được!
 
 276
 00:29:15,000 --> 00:29:20,000
-Sakuma, Hayashi, Andō.
+Sakuma, Hayashi, Andou.
 佐久間 林 安藤。
 
 277
@@ -1514,7 +1514,7 @@ Không thích đâu nhỉ! Ôi, khóc mất rồi.
 
 299
 00:31:34,000 --> 00:31:38,000
-Tên nhà Andō sẽ mất, nhưng huyết mạch thì giữ lại được.
+Tên nhà Andou sẽ mất, nhưng huyết mạch thì giữ lại được.
 安藤の名は消えるが血は残すことができた。
 
 300
@@ -1802,7 +1802,7 @@ Cảm ơn chàng.
 
 356
 00:38:24,000 --> 00:38:26,000
-Tháng 2 năm Tenshō thứ 9.
+Tháng 2 năm Tenshou thứ 9.
 天正９年２月。
 
 357
@@ -1827,7 +1827,7 @@ Cậu là…?
 
 361
 00:38:46,000 --> 00:38:50,000
-- Ngài Chōsokabe!?
+- Ngài Chousokabe!?
 - Ừ.
 長宗我部殿！？うむ。
 
@@ -1919,7 +1919,7 @@ Ta sẽ đãi cậu thật nhiều cá ngon.
 
 379
 00:40:23,000 --> 00:40:28,000
-Dạ. Chúc ngài Chōsokabe cũng võ vận hanh thông ạ.
+Dạ. Chúc ngài Chousokabe cũng võ vận hanh thông ạ.
 はい。　長宗我部殿も　ご武運を。
 
 380
@@ -1949,7 +1949,7 @@ ta muốn ngươi làm.
 
 385
 00:40:53,000 --> 00:40:58,000
-Việc nhà Chōsokabe chinh phục Shikoku
+Việc nhà Chousokabe chinh phục Shikoku
 長宗我部の四国切り取り
 
 386
@@ -2009,7 +2009,7 @@ Hãy tiêu diệt Nobunaga.
 
 397
 00:42:44,000 --> 00:42:47,000
-Không được cắt đứt mối liên kết giữa nhà Oda và nhà Chōsokabe đâu ạ!
+Không được cắt đứt mối liên kết giữa nhà Oda và nhà Chousokabe đâu ạ!
 織田と長宗我部の絆を断ち切ってはなりませぬ！
 
 398
@@ -2024,7 +2024,7 @@ Không được cắt đứt mối liên kết giữa nhà Oda và nhà Chōsoka
 
 400
 00:43:03,870 --> 00:43:05,730
-Thành phố Ōmihachiman, tỉnh Shiga.
+Thành phố Oumihachiman, tỉnh Shiga.
 滋賀県近江八幡市。
 
 401

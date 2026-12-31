@@ -1,6 +1,6 @@
 1
 00:00:03,187 --> 00:00:06,441
-Tháng 3 năm Tenshō thứ 12.
+Tháng 3 năm Tenshou thứ 12.
 天正１２年３月。
 
 2
@@ -620,7 +620,7 @@ Không sao đâu.
 
 123
 00:12:00,018 --> 00:12:02,814
-Ngày 6 tháng 4 năm Tenshō thứ 12.
+Ngày 6 tháng 4 năm Tenshou thứ 12.
 天正１２年４月６日。
 
 124
@@ -1099,7 +1099,7 @@ Nói rằng không thể gửi viện binh.
 
 217
 00:19:40,648 --> 00:19:43,115
-Nhà Hōjō dường như không thể động binh.
+Nhà Houjou dường như không thể động binh.
 北条は動けぬようです。
 
 218
@@ -1726,7 +1726,7 @@ Cơ hội thắng thì…
 
 341
 00:31:33,348 --> 00:31:38,548
-Em đã chuẩn bị sẵn kishōmon rồi ạ.
+Em đã chuẩn bị sẵn kishoumon rồi ạ.
 起請文を ご用意いたしました。
 
 342
@@ -2319,7 +2319,7 @@ Thời điểm ra tay kết liễu chính là lúc đó.
 
 457
 00:43:02,279 --> 00:43:07,637
-Năm Tenshō thứ 12. Hidenaga, giữa trận Komaki–Nagakute,
+Năm Tenshou thứ 12. Hidenaga, giữa trận Komaki–Nagakute,
 天正１２年。秀長は小牧・長久手の戦いのさなか
 
 458

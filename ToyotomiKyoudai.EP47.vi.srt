@@ -4,7 +4,7 @@ Xin thứ lỗi.
 
 2
 00:00:06,007 --> 00:00:09,257
-Đối với nhà Hōjō, kẻ đã làm trái Sōbuji,
+Đối với nhà Houjou, kẻ đã làm trái Soubuji,
 
 3
 00:00:09,257 --> 00:00:14,814
@@ -56,7 +56,7 @@ Nhưng để tập hợp đại quân như vậy cũng sẽ tốn thời gian �
 
 15
 00:01:03,464 --> 00:01:08,818
-Cứ thế đi. Có lẽ nhà Hōjō sẽ cố thủ trong thành.
+Cứ thế đi. Có lẽ nhà Houjou sẽ cố thủ trong thành.
 
 16
 00:01:08,818 --> 00:01:13,653
@@ -76,7 +76,7 @@ Dạ!
 
 20
 00:04:11,712 --> 00:04:14,623
-Tháng 1 năm Tenshō thứ 18.
+Tháng 1 năm Tenshou thứ 18.
 
 21
 00:04:14,623 --> 00:04:21,123
@@ -94,7 +94,7 @@ Thưa, đã tập hợp được khoảng tám phần ở Ejiri và Shimizu, x�
 24
 00:04:30,451 --> 00:04:32,808
 - Vẫn chưa đủ.
-- Ngay cả nhà Hōjō lừng lẫy cũng...
+- Ngay cả nhà Houjou lừng lẫy cũng...
 
 25
 00:04:32,808 --> 00:04:35,277
@@ -120,7 +120,7 @@ Càng tập hợp được nhiều càng tốt.
 
 30
 00:04:47,689 --> 00:04:51,526
-Nhờ ngài Tokugawa giúp đỡ, chúng thần đã mở rộng chiều rộng đường Tōkaidō và Tōsandō,
+Nhờ ngài Tokugawa giúp đỡ, chúng thần đã mở rộng chiều rộng đường Toukaidou và Tousandou,
 
 31
 00:04:51,526 --> 00:04:55,360
@@ -147,7 +147,7 @@ Và sau khi chiến tranh kết thúc, hãy dùng chính những con đường �
 
 36
 00:05:07,956 --> 00:05:11,459
-Nhà Chōsokabe và các nhà khác sẽ dùng khoảng 1.000 thuyền chiến phong tỏa biển Odawara,
+Nhà Chousokabe và các nhà khác sẽ dùng khoảng 1.000 thuyền chiến phong tỏa biển Odawara,
 
 37
 00:05:11,459 --> 00:05:15,631
@@ -165,7 +165,7 @@ Không chút sơ hở ạ.
 
 40
 00:05:20,800 --> 00:05:25,626
-Nghe nói nhà Date ở Ōu cũng sẽ đến Odawara để bày tỏ thần phục với điện hạ ạ.
+Nghe nói nhà Date ở Ouu cũng sẽ đến Odawara để bày tỏ thần phục với điện hạ ạ.
 
 41
 00:05:25,626 --> 00:05:28,981
@@ -396,7 +396,7 @@ chỉ là gánh nặng vướng chân thôi.
 
 96
 00:10:12,795 --> 00:10:20,795
-Dù không có em, bọn anh cũng sẽ dẹp yên lũ Hōjō cỏn con đó.
+Dù không có em, bọn anh cũng sẽ dẹp yên lũ Houjou cỏn con đó.
 
 97
 00:10:25,990 --> 00:10:29,828
@@ -424,7 +424,7 @@ Phần lớn thiên hạ đã nằm trong tay ta.
 
 103
 00:11:16,473 --> 00:11:22,814
-Thế nhưng nhà Hōjō hỗn xược vẫn âm ỉ nuôi dã tâm ở Kantō.
+Thế nhưng nhà Houjou hỗn xược vẫn âm ỉ nuôi dã tâm ở Kantou.
 
 104
 00:11:22,814 --> 00:11:28,485
@@ -457,7 +457,7 @@ Nhờ mọi người, mọi sự chuẩn bị đã hoàn tất, việc chiêu d�
 
 111
 00:12:17,267 --> 00:12:23,076
-Nhà Hōjō giờ không còn một phần cơ hội thắng nào nữa!
+Nhà Houjou giờ không còn một phần cơ hội thắng nào nữa!
 
 112
 00:12:34,455 --> 00:12:37,255
@@ -465,7 +465,7 @@ Kuroda Kageyu!
 
 113
 00:12:40,659 --> 00:12:44,293
-Asano Danjō no Shōhitsu!
+Asano Danjou no Shouhitsu!
 
 114
 00:12:44,293 --> 00:12:47,530
@@ -485,11 +485,11 @@ Katagiri Ichi no kami!
 
 118
 00:12:55,007 --> 00:12:57,042
-Ishida Jibu no Shō!
+Ishida Jibu no Shou!
 
 119
 00:12:57,042 --> 00:12:59,511
-Tōdō Sado no kami!
+Toudou Sado no kami!
 
 120
 00:12:59,511 --> 00:13:01,947
@@ -501,7 +501,7 @@ Và còn…
 
 122
 00:13:06,603 --> 00:13:09,803
-Hidetsugu, Chūnagon xứ Ōmi!
+Hidetsugu, Chuunagon xứ Oumi!
 
 123
 00:13:11,459 --> 00:13:15,260
@@ -546,11 +546,11 @@ Hãy khắc ghi lời của ngài Yamato Dainagon vào lòng!
 
 133
 00:14:24,795 --> 00:14:27,631
-Tháng 3 năm Tenshō thứ 18.
+Tháng 3 năm Tenshou thứ 18.
 
 134
 00:14:27,631 --> 00:14:33,455
-Bản quân của Hideyoshi xuất trận từ Jurakudai ở Kyoto, tiến theo đường Tōkaidō,
+Bản quân của Hideyoshi xuất trận từ Jurakudai ở Kyoto, tiến theo đường Toukaidou,
 
 135
 00:14:33,455 --> 00:14:38,328
@@ -558,11 +558,11 @@ hợp quân với quân Tokugawa đi trước.
 
 136
 00:14:38,328 --> 00:14:44,828
-Từ Hokkoku, quân của Maeda, Uesugi và các tướng tiến đánh về Kantō.
+Từ Hokkoku, quân của Maeda, Uesugi và các tướng tiến đánh về Kantou.
 
 137
 00:14:46,651 --> 00:14:52,157
-Từ phía biển, thủy quân của Chōsokabe và các tướng tới vịnh Sagami,
+Từ phía biển, thủy quân của Chousokabe và các tướng tới vịnh Sagami,
 
 138
 00:14:52,157 --> 00:14:58,657
@@ -640,7 +640,7 @@ chỉ còn đường đầu hàng thôi ạ.
 
 156
 00:16:12,833 --> 00:16:16,103
-Chúng ta là Hōjō, bá chủ miền Đông.
+Chúng ta là Houjou, bá chủ miền Đông.
 
 157
 00:16:16,103 --> 00:16:18,994
@@ -838,7 +838,7 @@ Mục đích là khiến địch nghĩ như vậy, phải không ạ.
 
 204
 00:21:24,667 --> 00:21:28,367
-Ta còn gọi cả Rikyū tới nữa.
+Ta còn gọi cả Rikyuu tới nữa.
 
 205
 00:21:30,140 --> 00:21:32,492
@@ -1084,7 +1084,7 @@ Ujimasa vẫn chưa chịu đầu hàng.
 
 264
 00:26:14,455 --> 00:26:19,945
-Ngài Rikyū nghĩ sao ạ?
+Ngài Rikyuu nghĩ sao ạ?
 
 265
 00:26:19,945 --> 00:26:21,880
@@ -1092,7 +1092,7 @@ Tôi ư?
 
 266
 00:26:21,880 --> 00:26:24,801
-Nghe đồn ngài cũng có giao tình với nhà Hōjō.
+Nghe đồn ngài cũng có giao tình với nhà Houjou.
 
 267
 00:26:24,801 --> 00:26:28,231
@@ -1121,7 +1121,7 @@ Thôi thì, nếu chỉ là điều tôi tự nghĩ, nói ra cũng được ch�
 
 273
 00:27:01,420 --> 00:27:04,905
-Ngài Hōjō thì...
+Ngài Houjou thì...
 
 274
 00:27:04,905 --> 00:27:10,427
@@ -1141,7 +1141,7 @@ Thần xin bẩm báo. Sứ giả của ngài Maeda mang thứ này tới.
 
 278
 00:27:32,116 --> 00:27:36,972
-Khi công hạ thành Kanayama, bắt được ninja của nhà Hōjō thì...
+Khi công hạ thành Kanayama, bắt được ninja của nhà Houjou thì...
 
 279
 00:27:36,972 --> 00:27:39,775
@@ -1153,7 +1153,7 @@ nghe nói hắn đang cầm một bức thư như thế này.
 
 281
 00:27:42,709 --> 00:27:47,264
-Đây là thư chiêu dụ nhà Hōjō gửi cho nhà Date.
+Đây là thư chiêu dụ nhà Houjou gửi cho nhà Date.
 
 282
 00:27:47,264 --> 00:27:51,453
@@ -1161,11 +1161,11 @@ Còn nhà Date thì sao? Đã quá kỳ hạn hẹn từ lâu rồi, vậy mà..
 
 283
 00:27:51,453 --> 00:27:57,142
-vẫn chưa xuất hiện. Lẽ nào đã ngả về phía nhà Hōjō...?
+vẫn chưa xuất hiện. Lẽ nào đã ngả về phía nhà Houjou...?
 
 284
 00:27:57,142 --> 00:28:01,598
-Nhà Hōjō không chịu khuất phục, chẳng lẽ có mưu đồ gì với nhà Date sao?
+Nhà Houjou không chịu khuất phục, chẳng lẽ có mưu đồ gì với nhà Date sao?
 
 285
 00:28:01,598 --> 00:28:06,750
@@ -1190,7 +1190,7 @@ Vừa có tin báo từ thành Nirayama gửi tới ạ.
 290
 00:28:26,957 --> 00:28:31,110
 - Rồi, tin gì?
-- Quân Tōdō và quân Fukushima
+- Quân Toudou và quân Fukushima
 
 291
 00:28:31,110 --> 00:28:33,796
@@ -1273,7 +1273,7 @@ Không chỉ có chúng thần đâu ạ.
 
 310
 00:30:23,518 --> 00:30:27,155
-Đây là của Shin'emon ở Tsutsui-gō gửi ạ.
+Đây là của Shin'emon ở Tsutsui-gou gửi ạ.
 
 311
 00:30:27,155 --> 00:30:30,814
@@ -1424,7 +1424,7 @@ Vì thế tôi mới mặc trang phục này ạ.
 347
 00:33:31,643 --> 00:33:34,143
 - Vậy thì quả nhiên…
-- Ngài Chūnagon xứ Ōmi.
+- Ngài Chuunagon xứ Oumi.
 
 348
 00:33:34,143 --> 00:33:37,643
@@ -1488,12 +1488,12 @@ Tôi không hiểu nổi lý do ngài Ujimasa còn cố bám trụ ạ.
 
 363
 00:34:47,637 --> 00:34:51,133
-Thật ra chẳng phải ngươi đã mắc mưu chiêu dụ của nhà Hōjō sao?
+Thật ra chẳng phải ngươi đã mắc mưu chiêu dụ của nhà Houjou sao?
 
 364
 00:34:51,133 --> 00:34:54,478
-- Nhà Hōjō ạ? Tuyệt đối không ạ!
-- Ngươi đã bắt tay với nhà Hōjō,
+- Nhà Houjou ạ? Tuyệt đối không ạ!
+- Ngươi đã bắt tay với nhà Houjou,
 
 365
 00:34:54,478 --> 00:34:57,398
@@ -1509,7 +1509,7 @@ Quả thật, ở quê nhà,
 
 368
 00:35:03,219 --> 00:35:08,075
-nhà Hōjō nhiều lần gửi thư mời bắt tay, nhưng
+nhà Houjou nhiều lần gửi thư mời bắt tay, nhưng
 
 369
 00:35:08,075 --> 00:35:11,075
@@ -1517,7 +1517,7 @@ tôi đã xé bỏ tất cả ạ.
 
 370
 00:35:12,756 --> 00:35:16,627
-Dù nhà Hōjō có nói là có đường thắng đi nữa,
+Dù nhà Houjou có nói là có đường thắng đi nữa,
 
 371
 00:35:16,627 --> 00:35:19,434
@@ -1525,7 +1525,7 @@ tôi cũng tuyệt đối không thể tin được ạ.
 
 372
 00:35:19,434 --> 00:35:23,640
-Nhà Hōjō rốt cuộc có đường thắng nào chứ?
+Nhà Houjou rốt cuộc có đường thắng nào chứ?
 
 373
 00:35:23,640 --> 00:35:29,109
@@ -1567,7 +1567,7 @@ Dạ!
 
 382
 00:36:29,453 --> 00:36:32,490
-Bẫy sao? Có lẽ nhà Hōjō
+Bẫy sao? Có lẽ nhà Houjou
 
 383
 00:36:32,490 --> 00:36:37,212
@@ -1595,7 +1595,7 @@ Có chuyện gì vậy ạ?
 
 389
 00:37:03,223 --> 00:37:08,076
-Mục tiêu của nhà Hōjō là…
+Mục tiêu của nhà Houjou là…
 
 390
 00:37:08,076 --> 00:37:10,929
@@ -1688,7 +1688,7 @@ Ujinori đã khai rồi ạ.
 
 412
 00:40:42,842 --> 00:40:46,712
-Giờ này, lũ rōnin nhà Hōjō thuê đang tụ tập trong kinh đô.
+Giờ này, lũ rounin nhà Houjou thuê đang tụ tập trong kinh đô.
 
 413
 00:40:46,712 --> 00:40:52,516
@@ -1701,7 +1701,7 @@ Chúng định bắt cóc ngài Tsurumatsu và phóng hỏa Jurakudai.
 
 415
 00:40:57,690 --> 00:41:04,244
-Có lẽ nhà Hōjō sẽ đòi chúng ta rút quân để đổi lấy mạng ngài Tsurumatsu.
+Có lẽ nhà Houjou sẽ đòi chúng ta rút quân để đổi lấy mạng ngài Tsurumatsu.
 
 416
 00:41:04,244 --> 00:41:10,068
@@ -1757,7 +1757,7 @@ Là vì có tin lương thực định vận chuyển đã bị kẻ nào đó c
 
 429
 00:42:02,639 --> 00:42:06,824
-Nghe đâu lũ rōnin đang tụ tập lại.
+Nghe đâu lũ rounin đang tụ tập lại.
 
 430
 00:42:06,824 --> 00:42:09,811
@@ -1841,7 +1841,7 @@ Rồi một điện thờ tráng lệ cũng được dựng lên.
 
 450
 00:44:09,678 --> 00:44:16,520
-Ông được ban danh hiệu Toyokuni Daimyōjin và được thờ như một vị thần.
+Ông được ban danh hiệu Toyokuni Daimyoujin và được thờ như một vị thần.
 
 451
 00:44:16,520 --> 00:44:21,159

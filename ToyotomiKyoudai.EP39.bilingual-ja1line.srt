@@ -1,6 +1,6 @@
 1
 00:00:03,018 --> 00:00:05,908
-Tháng 7 năm Tenshō thứ 13.
+Tháng 7 năm Tenshou thứ 13.
 天正１３年７月。
 
 2
@@ -184,7 +184,7 @@ Xem ra ta quả thật có số không được hưởng phúc con cái.
 
 36
 00:05:09,975 --> 00:05:14,164
-Xin bẩm báo. Ngài Ishikawa Hōki no kami đã tới ạ.
+Xin bẩm báo. Ngài Ishikawa Houki no kami đã tới ạ.
 申し上げます。石川伯耆守殿　お越しにございます。
 
 37
@@ -216,7 +216,7 @@ Dạ, là việc gì vậy ạ?
 
 42
 00:05:37,502 --> 00:05:43,388
-Sau trận Komaki–Nagakute, nhà Tokugawa vì minh ước với nhà Hōjō
+Sau trận Komaki–Nagakute, nhà Tokugawa vì minh ước với nhà Houjou
 小牧・長久手の戦いの後徳川は　北条との盟約により
 
 43
@@ -256,12 +256,12 @@ Giờ mà rút lui thì thể diện nhà Tokugawa không còn nữa.
 
 50
 00:06:08,999 --> 00:06:14,642
-Đó chẳng phải là “thể diện với nhà Hōjō” sao?
+Đó chẳng phải là “thể diện với nhà Houjou” sao?
 それは「北条への面目が」ではないのか？
 
 51
 00:06:14,642 --> 00:06:19,949
-Vì có lời hứa chia lãnh địa nhà Sanada với nhà Hōjō nên
+Vì có lời hứa chia lãnh địa nhà Sanada với nhà Houjou nên
 真田の領地を北条と分け合う約束があるゆえ
 
 52
@@ -376,7 +376,7 @@ Ta định xây cái này ở kinh đô.
 
 73
 00:08:09,257 --> 00:08:12,957
-Hãy dùng làm phần bổ sung để khiến nhà Hōjō phải im lặng.
+Hãy dùng làm phần bổ sung để khiến nhà Houjou phải im lặng.
 北条を黙らせる時の足しにされよ。
 
 74
@@ -555,7 +555,7 @@ Cái này gửi ngài Hidekatsu ạ.
 
 108
 00:11:26,200 --> 00:11:30,054
-- Thế việc điều hành xứ Ōmi thế nào?
+- Thế việc điều hành xứ Oumi thế nào?
 - Dạ!
 して 近江の差配はどうじゃ？ はっ。
 
@@ -684,7 +684,7 @@ Không muốn gả đi đâu là sao hả?
 
 133
 00:13:12,521 --> 00:13:16,337
-Hatsu và Gō đều đã định nơi gả, còn mỗi con thôi.
+Hatsu và Gou đều đã định nơi gả, còn mỗi con thôi.
 初も江も嫁ぎ先は決まってあとはそなただけじゃ。
 
 134
@@ -944,7 +944,7 @@ Hả? Đừng nói bậy, chuyện đó làm sao có được.
 
 183
 00:16:39,164 --> 00:16:44,671
-Sōbuji gì chứ. Giờ này còn giảng hòa với nhà Sanada sao được!
+Soubuji gì chứ. Giờ này còn giảng hòa với nhà Sanada sao được!
 何が惣無事だ。今更　真田と和睦などできぬわ！
 
 184
@@ -959,7 +959,7 @@ Nếu ngừng đánh nhà Sanada,
 
 186
 00:16:50,942 --> 00:16:53,828
-minh ước với nhà Hōjō cũng có thể rạn nứt ạ.
+minh ước với nhà Houjou cũng có thể rạn nứt ạ.
 北条との盟約にもヒビが入るやもしれませぬ。
 
 187
@@ -1030,7 +1030,7 @@ Dù chúng ta có chết trước đi nữa,
 
 200
 00:17:49,481 --> 00:17:53,986
-chúa công có những người con tốt, đứng đầu là ngài Chōmaru, nên
+chúa công có những người con tốt, đứng đầu là ngài Choumaru, nên
 殿には　長丸様をはじめよきお子たちがおりますれば
 
 201
@@ -1055,7 +1055,7 @@ Giá chúng chết ngay bây giờ nhỉ.
 
 205
 00:18:20,981 --> 00:18:26,138
-Hãy kết đồng minh thêm nhà Date bên cạnh nhà Hōjō ạ. Rồi cả Honganji nữa.
+Hãy kết đồng minh thêm nhà Date bên cạnh nhà Houjou ạ. Rồi cả Honganji nữa.
 北条に加え　伊達も味方につけましょう。それから　本願寺も。
 
 206
@@ -1314,7 +1314,7 @@ Một ngày nào đó, nếu con kế thừa điện hạ,
 
 256
 00:21:40,730 --> 00:21:44,518
-thì mẫu thân sẽ là phu nhân Ōmandokoro (mẫu thân của kanpaku) đấy ạ.
+thì mẫu thân sẽ là phu nhân Oumandokoro (mẫu thân của kanpaku) đấy ạ.
 母上は大政所様ですぞ。
 
 257
@@ -1445,7 +1445,7 @@ Chúa công.
 
 282
 00:24:01,114 --> 00:24:07,013
-Nếu mời từ nhà Mōri, hoặc nhà Uesugi, mối gắn kết cũng sâu thêm, chẳng phải một công đôi việc sao ạ?
+Nếu mời từ nhà Mouri, hoặc nhà Uesugi, mối gắn kết cũng sâu thêm, chẳng phải một công đôi việc sao ạ?
 毛利かあるいは上杉から招けば絆も深まり一挙両得では？
 
 283
@@ -2189,7 +2189,7 @@ Hãy để ta ở riêng với Nene.
 
 429
 00:41:56,897 --> 00:42:04,097
-Xin bẩm báo. Ngài Ishikawa Hōki no kami đã đến ạ.
+Xin bẩm báo. Ngài Ishikawa Houki no kami đã đến ạ.
 申し上げまする。石川伯耆守殿が参られました。
 
 430
@@ -2239,7 +2239,7 @@ Chacha sinh ra là con gái của Asai Nagamasa và Ichi.
 
 439
 00:43:08,451 --> 00:43:11,441
-Sau khi chia lìa mẹ ở thành Kitanoshō,
+Sau khi chia lìa mẹ ở thành Kitanoshou,
 北庄城で母と生き別れた後
 
 440
@@ -2254,7 +2254,7 @@ Yodo, quận Fushimi, thành phố Kyoto.
 
 442
 00:43:22,465 --> 00:43:26,252
-Năm Tenshō thứ 17, để Chacha sinh nở,
+Năm Tenshou thứ 17, để Chacha sinh nở,
 天正１７年　茶々の出産のために
 
 443
@@ -2284,7 +2284,7 @@ sau khi Hideyoshi qua đời, gánh vác vận mệnh nhà Toyotomi.
 
 448
 00:43:49,298 --> 00:43:51,678
-Rồi năm Keichō thứ 20,
+Rồi năm Keichou thứ 20,
 そして　慶長２０年
 
 449
@@ -2294,7 +2294,7 @@ cô khép lại cuộc đời 46 năm đầy sóng gió ở Osaka.
 
 450
 00:43:58,433 --> 00:44:04,739
-Yōgenin, nơi Chacha từng xây dựng để cầu siêu cho cha là Nagamasa.
+Yougenin, nơi Chacha từng xây dựng để cầu siêu cho cha là Nagamasa.
 かつて茶々が　父　長政の供養のために創建した養源院。
 
 451
@@ -2304,7 +2304,7 @@ Một năm sau ngày cô mất, một pháp sự đã được cử hành.
 
 452
 00:44:09,613 --> 00:44:16,413
-Người chủ trì được cho là Gō, em gái cô, người đã gả vào nhà Tokugawa.
+Người chủ trì được cho là Gou, em gái cô, người đã gả vào nhà Tokugawa.
 執り行ったのは　徳川家に嫁いだ妹　江だったといいます。
 
 453

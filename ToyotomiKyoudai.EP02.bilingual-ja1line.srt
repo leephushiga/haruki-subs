@@ -478,7 +478,7 @@ Ta không chấp nhận đầu hàng.
 
 90
 00:10:12,920 --> 00:10:15,823
-Gorōza, chém ngay tên sứ giả đó đi.
+Gorouza, chém ngay tên sứ giả đó đi.
 五郎左　その使者は即刻斬り捨てよ。
 
 91

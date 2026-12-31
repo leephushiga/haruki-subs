@@ -89,7 +89,7 @@ Nào, nào, nào…
 
 18
 00:03:48,208 --> 00:03:51,528
-Năm Tenshō thứ 11, Hideyoshi…
+Năm Tenshou thứ 11, Hideyoshi…
 天正１１年 秀吉は
 
 19
@@ -172,7 +172,7 @@ Chúa công của thần xin dâng vật này làm quà chúc mừng ạ.
 
 34
 00:05:42,334 --> 00:05:46,857
-Vốn do điện hạ sở hữu, nhưng từ biến cố Honnōji đã không rõ tung tích,
+Vốn do điện hạ sở hữu, nhưng từ biến cố Honnouji đã không rõ tung tích,
 上様がご所蔵でございましたが本能寺から行方が分からなくなり
 
 35
@@ -202,7 +202,7 @@ Ta cũng muốn gặp ngài Tokugawa lắm.
 
 40
 00:06:04,792 --> 00:06:11,983
-Hiện chúa công đang thực hiện chính sách Sōbuji (yên định toàn vùng) ở Kantō theo lệnh của chính ngài Hashiba ạ.
+Hiện chúa công đang thực hiện chính sách Soubuji (yên định toàn vùng) ở Kantou theo lệnh của chính ngài Hashiba ạ.
 今は ほかならぬ羽柴殿に仰せつかった関東の惣無事を進めておりますれば。
 
 41
@@ -212,7 +212,7 @@ Vậy sao. Sau khi điện hạ qua đời, ngài ấy nhanh chóng kiểm soát
 
 42
 00:06:18,287 --> 00:06:22,675
-lại kết minh ước với nhà Hōjō, tài thao lược thật đáng khâm phục.
+lại kết minh ước với nhà Houjou, tài thao lược thật đáng khâm phục.
 北条とも盟約を交わされたご手腕お見事でござった。
 
 43
@@ -286,7 +286,7 @@ Tất cả những thứ này đều là quà tặng từ các xứ ạ.
 
 57
 00:07:32,157 --> 00:07:35,165
-Đây là từ ngài Mōri ạ.
+Đây là từ ngài Mouri ạ.
 こちらは　毛利殿からじゃ。
 
 58
@@ -317,7 +317,7 @@ Chúa công đã nói là không sao ạ.
 
 63
 00:08:31,921 --> 00:08:35,493
-Sōbuji Kantō, ngài nói sao?
+Soubuji Kantou, ngài nói sao?
 関東惣無事じゃと？
 
 64
@@ -327,7 +327,7 @@ Ngài Hashiba đã chỉ thị lại rằng phải giải quyết tranh chấp �
 
 65
 00:08:40,181 --> 00:08:45,181
-- Vậy nên, mong ngài Hōjō cũng càng sớm càng...
+- Vậy nên, mong ngài Houjou cũng càng sớm càng...
 - Khoan đã, khoan đã.
 ついては　北条殿にも一刻も早く…。 待たれよ　待たれよ。
 
@@ -364,7 +364,7 @@ thì danh tiếng của ngài Tokugawa cũng bị tổn hại đấy.
 
 72
 00:09:16,117 --> 00:09:21,474
-Quả thật đúng như ngài Hōjō nói.
+Quả thật đúng như ngài Houjou nói.
 真に北条殿の申されるとおり。
 
 73
@@ -414,7 +414,7 @@ Nếu Tokugawa đứng lên, bất cứ lúc nào ta cũng sẽ làm đồng min
 
 82
 00:10:23,864 --> 00:10:28,536
-Thần cũng cùng ý với ngài Hōjō ạ.
+Thần cũng cùng ý với ngài Houjou ạ.
 わしも　北条殿と同じ思いでござる。
 
 83
@@ -445,7 +445,7 @@ trở thành người không thể thiếu để trấn giữ miền Đông.
 
 88
 00:10:50,845 --> 00:10:54,563
-Chính vì vậy ta mới giao việc Sōbuji cho ngài ấy.
+Chính vì vậy ta mới giao việc Soubuji cho ngài ấy.
 だからこそ惣無事をお任せしたのだ。
 
 89
@@ -497,7 +497,7 @@ Có quyền lực, có lẽ là như vậy đấy.
 
 98
 00:11:32,704 --> 00:11:36,890
-Tokugawa và Hōjō đã kết minh ước với nhau, nên
+Tokugawa và Houjou đã kết minh ước với nhau, nên
 徳川と北条は盟約を結んでおりますれば
 
 99
@@ -677,7 +677,7 @@ Hắn cư xử cứ như thể mình là Thiên hạ nhân vậy.
 
 133
 00:14:37,001 --> 00:14:43,343
-Chỗ tôi cũng nhận được thư ra lệnh lo liệu Sōbuji Kantō.
+Chỗ tôi cũng nhận được thư ra lệnh lo liệu Soubuji Kantou.
 私のもとにも関東惣無事を命ずる書状が送られてまいりました。
 
 134
@@ -939,7 +939,7 @@ vì chí hướng của ta và ngươi đấy.
 
 184
 00:19:35,154 --> 00:19:37,654
-Ryūōmaru, đứng dậy!
+Ryuuoumaru, đứng dậy!
 竜王丸立て！
 
 185
@@ -981,7 +981,7 @@ Ta là người đã nhờ vả đấy. Ta nghĩ làm vậy sẽ sớm mạnh l�
 
 192
 00:20:22,015 --> 00:20:26,015
-Ngài Ryūōmaru, xin cảm ơn ngài ạ.
+Ngài Ryuuoumaru, xin cảm ơn ngài ạ.
 竜王丸様 ありがとうございまする。
 
 193
@@ -1345,7 +1345,7 @@ Trà ngon lắm ạ.
 
 264
 00:31:05,691 --> 00:31:12,829
-Sen Sōeki này muốn nói “Thật cảm kích lời khen”… nhưng mà,
+Sen Soueki này muốn nói “Thật cảm kích lời khen”… nhưng mà,
 千宗易ありがたきお言葉…と言いたいところやけど
 
 265
@@ -1410,7 +1410,7 @@ Việc trấn giữ miền Đông, xin cứ giao cho Ieyasu này.
 
 277
 00:32:18,066 --> 00:32:21,853
-Ta sẽ tiếp tục kêu gọi ngài Hōjō cùng hợp lực.
+Ta sẽ tiếp tục kêu gọi ngài Houjou cùng hợp lực.
 北条殿にも合力するよう引き続き呼びかけまする。
 
 278
@@ -1445,7 +1445,7 @@ Không phải con tin. Là con nuôi.
 
 284
 00:32:55,050 --> 00:32:59,237
-Trước nay, ta đã đón Gōhime từ nhà Maeda,
+Trước nay, ta đã đón Gouhime từ nhà Maeda,
 これまでも　前田殿からは豪姫を
 
 285
@@ -1625,7 +1625,7 @@ Thật đội ơn ngài ạ.
 
 320
 00:37:16,160 --> 00:37:19,811
-Chōmaru.
+Choumaru.
 長丸。
 
 321

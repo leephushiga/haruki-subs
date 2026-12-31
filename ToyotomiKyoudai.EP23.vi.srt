@@ -8,7 +8,7 @@ Settsu là yết hầu của Kinai. Giờ chính là lúc một hơi thượng k
 
 3
 00:00:11,914 --> 00:00:15,451
-thần nghĩ đây là lúc đưa thiên hạ vào tay ngài Mōri.
+thần nghĩ đây là lúc đưa thiên hạ vào tay ngài Mouri.
 
 4
 00:00:15,451 --> 00:00:18,118
@@ -286,7 +286,7 @@ Nếu ngài nghĩ vậy, xin hãy dừng mưu phản lại.
 
 70
 00:07:29,572 --> 00:07:32,877
-Nếu ta đã bị nhà Mōri gài bẫy thì đành chịu vậy thôi.
+Nếu ta đã bị nhà Mouri gài bẫy thì đành chịu vậy thôi.
 
 71
 00:07:32,877 --> 00:07:36,080
@@ -388,11 +388,11 @@ Thư của điện hạ đến rồi!
 
 95
 00:10:09,105 --> 00:10:14,805
-Ngài ra lệnh xử tử Shōjumaru, con trai Kanbei đang làm con tin!
+Ngài ra lệnh xử tử Shoujumaru, con trai Kanbei đang làm con tin!
 
 96
 00:10:29,621 --> 00:10:35,432
-Shōjumaru đang được gửi gắm tại thành Nagahama.
+Shoujumaru đang được gửi gắm tại thành Nagahama.
 
 97
 00:10:35,432 --> 00:10:40,116
@@ -401,7 +401,7 @@ Shōjumaru đang được gửi gắm tại thành Nagahama.
 
 98
 00:10:40,116 --> 00:10:42,919
-Hoa long đởm (rindō) đã nở ạ.
+Hoa long đởm (rindou) đã nở ạ.
 
 99
 00:10:42,919 --> 00:10:48,126
@@ -474,7 +474,7 @@ Thôi được rồi, muốn làm gì thì làm!
 
 116
 00:12:10,412 --> 00:12:15,112
-Tôi sẽ cứu Shōjumaru.
+Tôi sẽ cứu Shoujumaru.
 
 117
 00:12:16,751 --> 00:12:18,686
@@ -486,7 +486,7 @@ Tìm một đứa trẻ trạc tuổi đã chết vì bệnh...
 
 119
 00:12:21,890 --> 00:12:26,094
-...rồi dâng thủ cấp đó lên điện hạ, nói là của Shōjumaru.
+...rồi dâng thủ cấp đó lên điện hạ, nói là của Shoujumaru.
 
 120
 00:12:26,094 --> 00:12:28,431
@@ -522,7 +522,7 @@ Hanbei.
 
 128
 00:12:57,926 --> 00:13:02,231
-Ta giao Shōjumaru cho ngươi.
+Ta giao Shoujumaru cho ngươi.
 
 129
 00:13:02,231 --> 00:13:04,531
@@ -534,7 +534,7 @@ Có thật là ngài Hanbei đã đi Nagahama không ạ?
 
 131
 00:13:13,878 --> 00:13:17,248
-Vì chuyện Shōjumaru ạ. Sức khỏe ngài ấy không sao chứ ạ?
+Vì chuyện Shoujumaru ạ. Sức khỏe ngài ấy không sao chứ ạ?
 
 132
 00:13:17,248 --> 00:13:21,419
@@ -570,11 +570,11 @@ có người nói đã thấy ngài ấy đang chắp tay trước tượng Đ�
 
 140
 00:13:50,447 --> 00:13:56,789
-Có lẽ Hanbei định giết Shōjumaru.
+Có lẽ Hanbei định giết Shoujumaru.
 
 141
 00:13:56,789 --> 00:14:00,226
-Nếu lừa điện hạ mà cứu Shōjumaru,
+Nếu lừa điện hạ mà cứu Shoujumaru,
 
 142
 00:14:00,226 --> 00:14:04,731
@@ -586,7 +586,7 @@ Tội lỗi Hanbei định gánh vì chúng ta,
 
 144
 00:14:08,399 --> 00:14:14,199
-chẳng phải là lừa điện hạ, mà là tự tay giết Shōjumaru, phải không!?
+chẳng phải là lừa điện hạ, mà là tự tay giết Shoujumaru, phải không!?
 
 145
 00:14:19,111 --> 00:14:21,111
@@ -635,7 +635,7 @@ Hanbei ư?
 
 156
 00:15:13,065 --> 00:15:17,404
-Shōjumaru sẽ được đưa tới ngay ạ.
+Shoujumaru sẽ được đưa tới ngay ạ.
 
 157
 00:15:17,404 --> 00:15:21,743
@@ -677,7 +677,7 @@ Giờ xin hãy đưa cậu ấy tới đây ạ.
 
 166
 00:15:59,850 --> 00:16:03,055
-Cậu Shōjumaru biến mất rồi ạ!
+Cậu Shoujumaru biến mất rồi ạ!
 
 167
 00:16:03,055 --> 00:16:05,958
@@ -710,7 +710,7 @@ Hửm?
 
 174
 00:16:23,742 --> 00:16:25,744
-Ngài Andō. Sao ngài lại ở đây ạ?
+Ngài Andou. Sao ngài lại ở đây ạ?
 
 175
 00:16:25,744 --> 00:16:30,417
@@ -739,7 +739,7 @@ Tôi cũng phải hoàn thành nhiệm vụ của mình.
 
 181
 00:16:55,910 --> 00:17:00,212
-- Tôi sẽ đi tìm Shōjumaru.
+- Tôi sẽ đi tìm Shoujumaru.
 - Xin hãy đợi đã!
 
 182
@@ -766,7 +766,7 @@ Hơn nữa, đây cũng là mệnh lệnh của điện hạ.
 
 187
 00:17:19,164 --> 00:17:22,735
-Tìm cũng vô ích thôi. Shōjumaru đã rời thành từ lâu rồi.
+Tìm cũng vô ích thôi. Shoujumaru đã rời thành từ lâu rồi.
 
 188
 00:17:22,735 --> 00:17:27,074
@@ -779,7 +779,7 @@ Thuộc hạ của tôi đã theo dõi thành này từ mấy hôm trước.
 
 190
 00:17:33,414 --> 00:17:37,586
-Shōjumaru vẫn còn ở trong thành.
+Shoujumaru vẫn còn ở trong thành.
 
 191
 00:17:37,586 --> 00:17:42,256
@@ -791,7 +791,7 @@ Tôi đã mong không phải đến nước này. Thật đáng tiếc.
 
 193
 00:17:46,426 --> 00:17:51,595
-Shōjumaru là đứa trẻ tôi đã nhận trông cẩn thận từ chúa công, như con của tôi vậy.
+Shoujumaru là đứa trẻ tôi đã nhận trông cẩn thận từ chúa công, như con của tôi vậy.
 
 194
 00:17:51,595 --> 00:17:53,795
@@ -953,7 +953,7 @@ tôi cũng không đổ hết trách nhiệm lên mình ngài đâu.
 
 232
 00:22:32,329 --> 00:22:36,767
-Vậy nên, xin hãy cùng tôi cứu cậu Shōjumaru!
+Vậy nên, xin hãy cùng tôi cứu cậu Shoujumaru!
 
 233
 00:22:36,767 --> 00:22:40,638
@@ -991,7 +991,7 @@ Kia mười phần thì tám chín là mồi nhử.
 
 241
 00:23:07,564 --> 00:23:13,564
-Cậu Shōjumaru thật vẫn còn ở trong này.
+Cậu Shoujumaru thật vẫn còn ở trong này.
 
 242
 00:23:19,178 --> 00:23:21,113
@@ -1261,7 +1261,7 @@ Tôi thua rồi.
 
 308
 00:31:49,790 --> 00:31:56,990
-Tôi sẽ bí mật giấu cậu Shōjumaru ở thành Bodaiyama.
+Tôi sẽ bí mật giấu cậu Shoujumaru ở thành Bodaiyama.
 
 309
 00:31:59,865 --> 00:32:05,405
@@ -1290,7 +1290,7 @@ Cảm ơn ngài.
 
 315
 00:33:01,397 --> 00:33:09,073
-Đây là thủ cấp của Shōjumaru, con trai Kodera Kanbei.
+Đây là thủ cấp của Shoujumaru, con trai Kodera Kanbei.
 
 316
 00:33:18,414 --> 00:33:23,253
@@ -1374,7 +1374,7 @@ Không thể nào như vậy được…
 
 336
 00:35:25,882 --> 00:35:30,720
-Đối đầu với quân địch được nhà Mōri hỗ trợ,
+Đối đầu với quân địch được nhà Mouri hỗ trợ,
 
 337
 00:35:30,720 --> 00:35:36,220
@@ -1493,7 +1493,7 @@ Chúng ta sẽ theo Oda! Như vậy có vẻ thú vị hơn.
 
 365
 00:38:15,392 --> 00:38:20,064
-Dạ! Nhưng minh ước với nhà Mōri thì…
+Dạ! Nhưng minh ước với nhà Mouri thì…
 
 366
 00:38:20,064 --> 00:38:22,397
@@ -1645,7 +1645,7 @@ Trên một vùng đất cao là thành Miki, chủ thành của nhà Bessho.
 
 403
 00:43:10,268 --> 00:43:15,774
-Năm Tenshō thứ 6, Bessho Nagaharu rời bỏ phe Oda.
+Năm Tenshou thứ 6, Bessho Nagaharu rời bỏ phe Oda.
 
 404
 00:43:15,774 --> 00:43:20,574

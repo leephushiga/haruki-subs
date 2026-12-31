@@ -803,7 +803,7 @@ Tôi xin phép cáo lui ạ.
 
 198
 00:21:01,480 --> 00:21:05,367
-Ngài Takigawa vướng tranh chấp kéo dài với nhà Hōjō nên nghe nói không thể rời đi.
+Ngài Takigawa vướng tranh chấp kéo dài với nhà Houjou nên nghe nói không thể rời đi.
 
 199
 00:21:05,367 --> 00:21:10,169
@@ -1757,11 +1757,11 @@ Các ngươi không có cửa thắng đâu.
 
 431
 00:43:02,096 --> 00:43:08,858
-Hội nghị Kiyosu, được mở ra sau biến cố Honnōji để quyết định tương lai nhà Oda.
+Hội nghị Kiyosu, được mở ra sau biến cố Honnouji để quyết định tương lai nhà Oda.
 
 432
 00:43:08,858 --> 00:43:10,806
-Trong "Ehon Taikōki",
+Trong "Ehon Taikouki",
 
 433
 00:43:10,806 --> 00:43:14,660
@@ -1793,7 +1793,7 @@ Người ta nói ngài đã xuống tóc tại một ngôi chùa ở khu thành 
 
 440
 00:43:47,734 --> 00:43:52,565
-Theo truyền thuyết, sau khi Hidenobu lên núi Kōya,
+Theo truyền thuyết, sau khi Hidenobu lên núi Kouya,
 
 441
 00:43:52,565 --> 00:43:56,908

@@ -157,7 +157,7 @@ Anh tôi vẫn luôn để tâm đến ngài Masakatsu đấy ạ.
 
 32
 00:04:14,109 --> 00:04:17,013
-Anh ấy bảo dùng cái này khao thưởng anh em Kawanagi-shū.
+Anh ấy bảo dùng cái này khao thưởng anh em Kawanagi-shuu.
 これで　川並衆の者たちを労うてやれと。
 
 33
@@ -316,7 +316,7 @@ Tôi là gia thần nhà Oda, Kinoshita Tokichiro Hideyoshi. Người này là T
 
 63
 00:06:33,787 --> 00:06:37,626
-Tại hạ là Akechi Jūbei no jō Mitsuhide.
+Tại hạ là Akechi Juubei no jou Mitsuhide.
 明智十兵衛尉光秀と申す。
 
 64
@@ -626,7 +626,7 @@ Nhà Asakura chỉ giỏi nói miệng, chẳng hề động binh,
 
 124
 00:12:10,276 --> 00:12:15,116
-nhà Uesugi, Takeda, Hōjō cũng đều thăm dò động tĩnh của các xứ khác,
+nhà Uesugi, Takeda, Houjou cũng đều thăm dò động tĩnh của các xứ khác,
 上杉も武田も北条も皆他国の出方をうかがい
 
 125
@@ -1622,7 +1622,7 @@ Chưa đầy một tháng sau,
 
 320
 00:30:58,448 --> 00:31:06,190
-đã áp sát Miyoshi Sanninshū (ba hào kiệt nhà Miyoshi) gồm Miyoshi Nagayasu, Miyoshi Sōi và Iwanari Tomomichi.
+đã áp sát Miyoshi Sanninshuu (ba hào kiệt nhà Miyoshi) gồm Miyoshi Nagayasu, Miyoshi Soui và Iwanari Tomomichi.
 三好長逸 三好宗渭 石成友通という三好三人衆に迫りました。
 
 321
@@ -1673,7 +1673,7 @@ Cứ chờ thời cơ ấy.
 
 330
 00:31:51,804 --> 00:31:58,142
-Miyoshi Sanninshū, kẻ chủ mưu sát hại tướng quân đời trước Ashikaga Yoshiteru,
+Miyoshi Sanninshuu, kẻ chủ mưu sát hại tướng quân đời trước Ashikaga Yoshiteru,
 先の将軍 足利義輝殺害の首謀者であった三好三人衆も
 
 331
@@ -1809,7 +1809,7 @@ Trọng trách lớn lao như vậy, là vượt quá thân phận của thần 
 
 357
 00:34:55,928 --> 00:35:01,736
-Như trước nay, thần là Oda Danjō no Chū Nobunaga,
+Như trước nay, thần là Oda Danjou no Chuu Nobunaga,
 これまでどおり織田弾正忠信長として
 
 358
@@ -2057,7 +2057,7 @@ ta đã tâu trình hết sức nghiêm cẩn, nên
 
 406
 00:39:12,595 --> 00:39:18,795
-cuối cùng ngài Kubō (tướng quân) đã vào kinh, chúng ta đã hộ tống ngài」。
+cuối cùng ngài Kubou (tướng quân) đã vào kinh, chúng ta đã hộ tống ngài」。
 いよいよ公方様ご入洛 我ら供奉致し」。
 
 407
@@ -2107,7 +2107,7 @@ Thiên thu vạn tuế…
 
 416
 00:40:29,142 --> 00:40:37,831
-「Chi tiết, Sakuma Uemon no Jō sẽ trình bày.
+「Chi tiết, Sakuma Uemon no Jou sẽ trình bày.
 「委曲佐久間右衛門尉申し述ぶべく候。
 
 417
@@ -2117,7 +2117,7 @@ Kính cẩn bái thư」。
 
 418
 00:40:46,074 --> 00:40:53,479
-「Ngày 5 tháng 10, Oda Danjō no Chū Nobunaga」。
+「Ngày 5 tháng 10, Oda Danjou no Chuu Nobunaga」。
 「十月五日 織田弾正忠信長」。
 
 419
@@ -2182,7 +2182,7 @@ Vì sao nhà Miyoshi lại…? Vậy là vùng Kinai lại về tay chúng ta.
 
 431
 00:42:44,797 --> 00:42:46,730
-Ngài Kubō sẽ bị giết mất.
+Ngài Kubou sẽ bị giết mất.
 公方様は 討たれまする。
 
 432
@@ -2222,7 +2222,7 @@ Trên đỉnh núi còn lại tường đá được cho là do Nobunaga cho xâ
 
 439
 00:43:22,902 --> 00:43:29,102
-dấu tích cổng thành kế thừa từ thời nhà Saitō.
+dấu tích cổng thành kế thừa từ thời nhà Saitou.
 斎藤家の時代のものを踏襲した門の跡などが残されています。
 
 440

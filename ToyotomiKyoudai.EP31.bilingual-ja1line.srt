@@ -1033,7 +1033,7 @@ Mọi người như đã hẹn trước, đều gửi thư từ chối đến �
 
 206
 00:19:28,000 --> 00:19:33,000
-Nghe nói công chúa Oichi làm tang chủ, đã lặng lẽ cử hành xong ở chùa Myōshinji.
+Nghe nói công chúa Oichi làm tang chủ, đã lặng lẽ cử hành xong ở chùa Myoushinji.
 お市様が喪主となり妙心寺にて　ひっそりと済ませたらしい。
 
 207
@@ -1135,7 +1135,7 @@ Ta muốn long trọng cầu siêu cho điện hạ.
 
 226
 00:21:22,000 --> 00:21:24,000
-Tháng 10 năm Tenshō thứ 10.
+Tháng 10 năm Tenshou thứ 10.
 天正１０年１０月。
 
 227
@@ -1175,7 +1175,7 @@ Có một người giao thiệp rộng đã nói giúp cho chúng tôi đấy �
 
 234
 00:22:13,000 --> 00:22:16,000
-Người đó tên là Sen Sōeki…
+Người đó tên là Sen Soueki…
 千宗易っちゅう…。
 
 235
@@ -1493,7 +1493,7 @@ Chúa công. Sứ giả của công chúa Oichi đã đến ạ.
 
 297
 00:30:15,000 --> 00:30:20,000
-Dai dẳng thật. Nếu đưa ngài Samboshi đến thành Kitanoshō hay đâu đó,
+Dai dẳng thật. Nếu đưa ngài Samboshi đến thành Kitanoshou hay đâu đó,
 しつこいのう。 三法師様を北庄城などに連れていかれたら
 
 298
@@ -2000,7 +2000,7 @@ Không phải vậy.
 
 398
 00:39:53,000 --> 00:40:01,000
-Đây là tên các tướng nhà Oda đã thề theo phe Hashiba và ký kishōmon.
+Đây là tên các tướng nhà Oda đã thề theo phe Hashiba và ký kishoumon.
 羽柴につくことを誓い　起請文を交わした織田家諸将の名じゃ。
 
 399
@@ -2165,7 +2165,7 @@ Daitokuji nằm ở phía bắc thành phố Kyoto.
 
 430
 00:43:14,000 --> 00:43:16,000
-Mùa thu năm Tenshō thứ 10.
+Mùa thu năm Tenshou thứ 10.
 天正１０年　秋。
 
 431
@@ -2190,7 +2190,7 @@ Người ta nói khoảng 30.000 binh lính đã củng cố việc phòng thủ
 
 435
 00:43:36,000 --> 00:43:41,000
-Sōkenin, một trong nhiều tatchū (chùa phụ) ở Daitokuji.
+Soukenin, một trong nhiều tatchuu (chùa phụ) ở Daitokuji.
 大徳寺に数ある塔頭の一つ　総見院。
 
 436
@@ -2205,7 +2205,7 @@ Khi làm lễ tang, Hideyoshi cho làm hai tượng gỗ Nobunaga,
 
 438
 00:43:54,000 --> 00:43:57,000
-một tượng được an trí tại Sōkenin.
+một tượng được an trí tại Soukenin.
 一体は　総見院に安置。
 
 439

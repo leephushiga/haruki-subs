@@ -65,7 +65,7 @@ Kẻ bị làm mất mặt là kanpaku Hideyoshi này!
 
 17
 00:01:03,148 --> 00:01:05,817
-Sōbuji là để làm gì chứ?
+Soubuji là để làm gì chứ?
 
 18
 00:01:05,817 --> 00:01:11,291
@@ -150,7 +150,7 @@ Không còn chiến tranh thì cũng chẳng còn nơi lập công.
 
 38
 00:05:17,785 --> 00:05:22,474
-Quốc chúng, samurai địa phương, hay đám rōnin vô danh...
+Quốc chúng, samurai địa phương, hay đám rounin vô danh...
 
 39
 00:05:22,474 --> 00:05:29,228
@@ -158,7 +158,7 @@ kẻ không được ban thưởng thì từ nay phải sống thế nào?
 
 40
 00:05:29,228 --> 00:05:33,471
-Sōbuji chỉ là lời nói đẹp đẽ suông mà thôi.
+Soubuji chỉ là lời nói đẹp đẽ suông mà thôi.
 
 41
 00:05:33,471 --> 00:05:41,271
@@ -264,7 +264,7 @@ ta với ngươi đã giao kiếm như thế này rồi nhỉ.
 
 66
 00:09:54,832 --> 00:09:57,831
-Ngài Sassa Narimasa, Higo Jijū (thị tòng)
+Ngài Sassa Narimasa, Higo Jijuu (thị tòng)
 
 67
 00:09:57,831 --> 00:10:01,485
@@ -470,11 +470,11 @@ Chính tay chúng ta sẽ kết thúc loạn thế này.
 
 117
 00:13:58,322 --> 00:14:01,208
-Tháng 7 năm Tenshō thứ 16.
+Tháng 7 năm Tenshou thứ 16.
 
 118
 00:14:01,208 --> 00:14:05,796
-Văn thư shuinjō đóng dấu son của Hideyoshi ra lệnh tịch thu đao kiếm đã được ban xuống.
+Văn thư shuinjou đóng dấu son của Hideyoshi ra lệnh tịch thu đao kiếm đã được ban xuống.
 
 119
 00:14:05,796 --> 00:14:10,636
@@ -498,7 +498,7 @@ không nộp tô thuế, mưu đồ nổi dậy ikki,
 
 124
 00:14:36,811 --> 00:14:46,171
-và có hành động bất chính đối với kyūnin (võ sĩ được cấp đất) thì đương nhiên sẽ bị trừng trị」。
+và có hành động bất chính đối với kyuunin (võ sĩ được cấp đất) thì đương nhiên sẽ bị trừng trị」。
 
 125
 00:14:46,171 --> 00:14:51,020
@@ -518,7 +518,7 @@ và con cháu đời đời cũng được sống yên ổn」。
 
 129
 00:15:10,443 --> 00:15:15,332
-Hōjō Mino no kami, ngươi đã vất vả đi đường xa rồi.
+Houjou Mino no kami, ngươi đã vất vả đi đường xa rồi.
 
 130
 00:15:15,332 --> 00:15:19,487
@@ -678,7 +678,7 @@ Gì vậy, đã vội vàng thế rồi sao.
 
 169
 00:19:05,631 --> 00:19:12,449
-Đây là trà của Sen no Rikyū đấy nhé? Hãy thong thả thưởng thức mà uống chứ.
+Đây là trà của Sen no Rikyuu đấy nhé? Hãy thong thả thưởng thức mà uống chứ.
 
 170
 00:19:12,449 --> 00:19:16,303
@@ -750,7 +750,7 @@ Kiểm địa.
 
 187
 00:20:24,827 --> 00:20:27,877
-Sōbuji.
+Soubuji.
 
 188
 00:20:27,877 --> 00:20:33,534
@@ -902,7 +902,7 @@ Hôm nay tôi mời các ngài tụ họp không vì chuyện gì khác.
 
 224
 00:23:51,899 --> 00:23:57,184
-Là vì tôi đã nghe chuyện từ ngài Rikyū.
+Là vì tôi đã nghe chuyện từ ngài Rikyuu.
 
 225
 00:23:57,184 --> 00:24:02,961
@@ -922,7 +922,7 @@ Tôi cũng vậy.
 
 229
 00:24:16,975 --> 00:24:20,461
-Tôi vừa mới làm lễ cưới với Gōhime,
+Tôi vừa mới làm lễ cưới với Gouhime,
 
 230
 00:24:20,461 --> 00:24:24,667
@@ -1058,7 +1058,7 @@ Không phải. Tôi không nói dối trá gì cả.
 
 263
 00:27:20,941 --> 00:27:23,861
-kishōmon sao?
+kishoumon sao?
 
 264
 00:27:23,861 --> 00:27:27,249
@@ -1159,7 +1159,7 @@ Hắn ta?
 
 288
 00:29:21,629 --> 00:29:25,484
-Ngài Hidetsugu, Chūnagon xứ Ōmi.
+Ngài Hidetsugu, Chuunagon xứ Oumi.
 
 289
 00:29:25,484 --> 00:29:28,101
@@ -1236,7 +1236,7 @@ Nên tôi đã diễn một màn kịch!
 
 307
 00:31:00,980 --> 00:31:03,813
-Nhưng ngươi còn đưa cả kishōmon…
+Nhưng ngươi còn đưa cả kishoumon…
 
 308
 00:31:10,688 --> 00:31:13,972
@@ -1370,7 +1370,7 @@ mấy người thị dân đã cầm vũ khí giấu sẵn,
 
 339
 00:33:39,520 --> 00:33:42,541
-Saizō…
+Saizou…
 
 340
 00:33:42,541 --> 00:33:45,341
@@ -1463,7 +1463,7 @@ Hết chiến tranh thì cũng hết nơi để lập công.
 
 362
 00:35:39,009 --> 00:35:43,280
-Quốc chúng, địa samurai, cả đám rōnin vô danh…
+Quốc chúng, địa samurai, cả đám rounin vô danh…
 
 363
 00:35:43,280 --> 00:35:49,831
@@ -1511,7 +1511,7 @@ Hai ngài đã giúp đỡ, tôi vô cùng cảm kích.
 
 374
 00:37:21,441 --> 00:37:27,312
-Đây là ōban (đồng vàng lớn) sao? Vậy ta không khách sáo.
+Đây là ouban (đồng vàng lớn) sao? Vậy ta không khách sáo.
 
 375
 00:37:27,312 --> 00:37:29,631
@@ -1593,7 +1593,7 @@ Lần này là chuyện gì?
 
 394
 00:39:01,226 --> 00:39:04,764
-Việc tịch thu đao kiếm ở Ōmi thế nào?
+Việc tịch thu đao kiếm ở Oumi thế nào?
 
 395
 00:39:04,764 --> 00:39:06,696
@@ -1720,7 +1720,7 @@ Ta cũng đồng tội. Ta thì...
 
 425
 00:43:02,050 --> 00:43:08,268
-Chùa Kōfukuji, chùa thị tộc của họ Fujiwara, tự hào với lịch sử hơn một nghìn năm.
+Chùa Koufukuji, chùa thị tộc của họ Fujiwara, tự hào với lịch sử hơn một nghìn năm.
 
 426
 00:43:08,268 --> 00:43:15,642
@@ -1728,7 +1728,7 @@ Nơi đây từng cai trị xứ Yamato và sở hữu thế lực hùng mạnh.
 
 427
 00:43:15,642 --> 00:43:22,421
-“Tamonin Nikki” (Nhật ký Tamonin) do các tăng lữ ở Tamonin thuộc chùa Kōfukuji ghi chép.
+“Tamonin Nikki” (Nhật ký Tamonin) do các tăng lữ ở Tamonin thuộc chùa Koufukuji ghi chép.
 
 428
 00:43:22,421 --> 00:43:25,358
@@ -1756,11 +1756,11 @@ qua đó có thể thấy ngài đã xây dựng một trật tự mới.
 
 434
 00:43:48,178 --> 00:43:51,164
-Qua cuộc chinh phạt xứ Chūgoku, quan hệ thêm sâu đậm,
+Qua cuộc chinh phạt xứ Chuugoku, quan hệ thêm sâu đậm,
 
 435
 00:43:51,164 --> 00:43:55,303
-khi Mōri Terumoto và những người khác đến thăm Nara,
+khi Mouri Terumoto và những người khác đến thăm Nara,
 
 436
 00:43:55,303 --> 00:43:59,187

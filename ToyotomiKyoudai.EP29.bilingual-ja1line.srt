@@ -1,6 +1,6 @@
 1
 00:00:02,117 --> 00:00:07,623
-Tháng 6 năm Tenshō thứ 10, biến cố Honnōji bùng nổ.
+Tháng 6 năm Tenshou thứ 10, biến cố Honnouji bùng nổ.
 天正１０年６月 本能寺の変が勃発。
 
 2
@@ -40,7 +40,7 @@ Báo thù cho điện hạ! Hây a!
 
 9
 00:00:34,818 --> 00:00:37,300
-Từ nay, tại thành Shōryūji,
+Từ nay, tại thành Shouryuuji,
 これより 勝龍寺城にて
 
 10
@@ -61,7 +61,7 @@ Trận quyết chiến sắp bắt đầu.
 
 13
 00:03:14,232 --> 00:03:20,906
-Tháng 6 năm Tenshō thứ 10. Akechi Mitsuhide, kẻ đã giết cha con Oda Nobunaga và Nobutada,
+Tháng 6 năm Tenshou thứ 10. Akechi Mitsuhide, kẻ đã giết cha con Oda Nobunaga và Nobutada,
 天正１０年６月。 織田信長 信忠父子を討ち果たした明智光秀は
 
 14
@@ -81,7 +81,7 @@ Cả Nakagawa Kiyohide và Takayama Ukon cũng theo phe Oda sao…
 
 17
 00:03:38,991 --> 00:03:43,459
-Hay là gửi thư cho ngài Chōsokabe ở Tosa, bảo ngài ấy uy hiếp sau lưng quân Oda,
+Hay là gửi thư cho ngài Chousokabe ở Tosa, bảo ngài ấy uy hiếp sau lưng quân Oda,
 土佐の長宗我部殿に織田の背後を脅かすよう
 
 18
@@ -350,7 +350,7 @@ Cả hai đều không tin được. Các ngươi vừa mới đây
 
 70
 00:07:28,730 --> 00:07:30,665
-còn thông đồng với nhà Mōri chẳng phải sao.
+còn thông đồng với nhà Mouri chẳng phải sao.
 毛利と通じておったではないか。
 
 71
@@ -553,7 +553,7 @@ Ta có việc nhờ mọi người.
 
 110
 00:10:43,467 --> 00:10:46,805
-Ngài Hashiba đã từ Bitchū trở về rồi.
+Ngài Hashiba đã từ Bitchuu trở về rồi.
 既に羽柴殿が備中より戻っておる。
 
 111
@@ -600,7 +600,7 @@ Bẩm báo! Quân của ngài Hashiba…
 
 119
 00:11:18,606 --> 00:11:22,778
-nghe tin đã quay về từ Bitchū với tốc độ kinh hoàng ạ!
+nghe tin đã quay về từ Bitchuu với tốc độ kinh hoàng ạ!
 すさまじい速さで備中から駆け戻ったとの知らせにござりまする！
 
 120
@@ -611,7 +611,7 @@ nghe tin đã quay về từ Bitchū với tốc độ kinh hoàng ạ!
 
 121
 00:11:36,123 --> 00:11:39,026
-Ngày 13 tháng 6 năm Tenshō thứ 10.
+Ngày 13 tháng 6 năm Tenshou thứ 10.
 天正１０年６月１３日。
 
 122
@@ -1152,7 +1152,7 @@ Ta đã hứa với điện hạ rồi.
 
 228
 00:22:13,635 --> 00:22:19,141
-Rằng khi đánh bại nhà Mōri, sẽ mở tiệc trà.
+Rằng khi đánh bại nhà Mouri, sẽ mở tiệc trà.
 毛利を倒した暁には茶会をやろうと。
 
 229
@@ -1282,7 +1282,7 @@ thế giới của ngài Ashikaga Yoshiaki.
 
 254
 00:25:20,329 --> 00:25:29,136
-Người ta thật lòng muốn phụng sự, suốt đời chỉ có một mình ngài Kubō mà thôi.
+Người ta thật lòng muốn phụng sự, suốt đời chỉ có một mình ngài Kubou mà thôi.
 わしが真にお仕えしたかったのは生涯ただ一人　公方様だけじゃ。
 
 255
@@ -2112,7 +2112,7 @@ Phe Oda áp đảo với 40.000 quân đối đầu.
 
 418
 00:43:54,182 --> 00:43:59,882
-Nghe nói Hidenaga cũng đóng trại dưới chân núi Tennō.
+Nghe nói Hidenaga cũng đóng trại dưới chân núi Tennou.
 秀長も　天王山の山裾に陣を構えたといいます。
 
 419
@@ -2122,7 +2122,7 @@ Mitsuhide, khi thế bại đã rõ,
 
 420
 00:44:04,295 --> 00:44:07,933
-Trốn vào thành Shōryūji, cứ điểm phòng vệ của mình, rồi
+Trốn vào thành Shouryuuji, cứ điểm phòng vệ của mình, rồi
 防衛の拠点としていた勝龍寺城に逃げ込むと
 
 421

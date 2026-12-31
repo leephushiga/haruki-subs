@@ -118,7 +118,7 @@ Nhưng mà... liệu mọi người có chịu nghe theo không nhỉ.
 
 29
 00:02:07,847 --> 00:02:11,088
-Tháng 8 nhuận năm Tenshō thứ 13.
+Tháng 8 nhuận năm Tenshou thứ 13.
 
 30
 00:02:11,088 --> 00:02:15,259
@@ -130,7 +130,7 @@ Sau khi hoàn tất bình định Shikoku và miền Bắc, Hideyoshi
 
 32
 00:02:19,041 --> 00:02:23,896
-“Takayama Ukon no jō: thay cho Takatsuki ở Settsu,
+“Takayama Ukon no jou: thay cho Takatsuki ở Settsu,
 
 33
 00:02:23,896 --> 00:02:26,896
@@ -142,7 +142,7 @@ Thần xin cảm tạ tiếp nhận ạ.
 
 35
 00:02:33,224 --> 00:02:40,224
-“Tsutsui Shirō Sadatsugu: thay cho Yamato, ta ban cho một xứ Iga”.
+“Tsutsui Shirou Sadatsugu: thay cho Yamato, ta ban cho một xứ Iga”.
 
 36
 00:02:43,771 --> 00:02:45,790
@@ -162,7 +162,7 @@ củng cố chỗ đứng bằng thân tộc và gia thần nhà Hashiba.
 
 40
 00:02:59,296 --> 00:03:02,318
-“Hachisuka Hikoemon no jō Masakatsu.
+“Hachisuka Hikoemon no jou Masakatsu.
 
 41
 00:03:02,318 --> 00:03:05,654
@@ -243,7 +243,7 @@ Tiếp theo!
 
 60
 00:04:38,194 --> 00:04:40,246
-“Hashiba Magoshichirō Hidetsugu”.
+“Hashiba Magoshichirou Hidetsugu”.
 
 61
 00:04:40,246 --> 00:04:44,548
@@ -252,7 +252,7 @@ Tiếp theo!
 
 62
 00:04:44,548 --> 00:04:49,524
-ta ban cho 430.000 koku trong xứ Ōmi”.
+ta ban cho 430.000 koku trong xứ Oumi”.
 
 63
 00:04:49,524 --> 00:04:51,440
@@ -261,7 +261,7 @@ ta ban cho 430.000 koku trong xứ Ōmi”.
 
 64
 00:04:51,440 --> 00:04:57,468
-Ở Ōmi từng có thành Azuchi, nơi ngài Nobunaga quá cố từng hướng tầm mắt tới thiên hạ.
+Ở Oumi từng có thành Azuchi, nơi ngài Nobunaga quá cố từng hướng tầm mắt tới thiên hạ.
 
 65
 00:04:57,468 --> 00:05:00,388
@@ -381,7 +381,7 @@ Ngài Masakatsu. Ngài không cần ra trận nữa cũng được, nên là…
 
 94
 00:07:21,644 --> 00:07:25,849
-Ngài Nagayasu cũng sẽ theo Hidetsugu đến Ōmi mất rồi.
+Ngài Nagayasu cũng sẽ theo Hidetsugu đến Oumi mất rồi.
 
 95
 00:07:25,849 --> 00:07:29,941
@@ -437,7 +437,7 @@ Chính vì vậy, trước khi mục nát đi…
 
 108
 00:08:44,720 --> 00:08:48,212
-Một kẻ chỉ thuộc Kawanagi-shū như ta,
+Một kẻ chỉ thuộc Kawanagi-shuu như ta,
 
 109
 00:08:48,212 --> 00:08:54,002
@@ -553,11 +553,11 @@ gặp mặt nhau.
 
 137
 00:15:00,522 --> 00:15:03,805
-Tháng 9 năm Tenshō thứ 13.
+Tháng 9 năm Tenshou thứ 13.
 
 138
 00:15:03,805 --> 00:15:07,223
-Hidenaga vào thành Kōriyama ở Yamato.
+Hidenaga vào thành Kouriyama ở Yamato.
 
 139
 00:15:07,223 --> 00:15:10,223
@@ -609,11 +609,11 @@ Họ dùng luật riêng cai trị cả một xứ theo ý mình, thu lợi kh�
 
 151
 00:16:07,887 --> 00:16:10,806
-Ngay cả Matsunaga Danjō cũng phải chật vật với họ.
+Ngay cả Matsunaga Danjou cũng phải chật vật với họ.
 
 152
 00:16:10,806 --> 00:16:15,390
-Tsutsui, quốc chủ đời trước, vốn là shuto (tăng binh) của Kōfukuji mà.
+Tsutsui, quốc chủ đời trước, vốn là shuto (tăng binh) của Koufukuji mà.
 
 153
 00:16:15,390 --> 00:16:20,349
@@ -633,7 +633,7 @@ Koichiro, trông cậy vào em đấy.
 
 157
 00:16:33,928 --> 00:16:37,348
-Kōfukuji sở hữu lãnh địa rộng lớn,
+Koufukuji sở hữu lãnh địa rộng lớn,
 
 158
 00:16:37,348 --> 00:16:41,063
@@ -698,7 +698,7 @@ không thể chống lại được mà.
 
 172
 00:17:23,997 --> 00:17:29,432
-Bỏ qua chuyện thần Phật phù hộ, Kōfukuji được nhiều shuto bảo vệ.
+Bỏ qua chuyện thần Phật phù hộ, Koufukuji được nhiều shuto bảo vệ.
 
 173
 00:17:29,432 --> 00:17:35,023
@@ -886,7 +886,7 @@ Phải không?
 
 216
 00:20:42,774 --> 00:20:49,769
-Tôi là Bankaku, bōkan (quan lo việc chùa) của Ichijōin thuộc chùa Kōfukuji.
+Tôi là Bankaku, boukan (quan lo việc chùa) của Ichijouin thuộc chùa Koufukuji.
 
 217
 00:20:49,769 --> 00:20:54,905
@@ -898,7 +898,7 @@ tôi thật lòng xin chúc mừng ngài.
 
 219
 00:20:58,127 --> 00:21:03,042
-Ta tưởng sẽ được gặp ngài Kenshin, gon-bettō (phó biệt đương của chùa) chứ.
+Ta tưởng sẽ được gặp ngài Kenshin, gon-bettou (phó biệt đương của chùa) chứ.
 
 220
 00:21:03,042 --> 00:21:07,742
@@ -926,7 +926,7 @@ Theo ta thấy,
 
 226
 00:21:58,975 --> 00:22:03,857
-chùa Kōfukuji dường như có lãnh địa nhiều đến quá sức quản lý.
+chùa Koufukuji dường như có lãnh địa nhiều đến quá sức quản lý.
 
 227
 00:22:03,857 --> 00:22:10,697
@@ -938,7 +938,7 @@ Từ nay, nhà Hashiba này sẽ cai trị toàn bộ xứ Yamato,
 
 229
 00:22:14,726 --> 00:22:19,671
-và dự định giao cho chùa Kōfukuji phần tô thuế thích đáng.
+và dự định giao cho chùa Koufukuji phần tô thuế thích đáng.
 
 230
 00:22:19,671 --> 00:22:23,193
@@ -950,7 +950,7 @@ Cả chính sự lẫn buôn bán, từ nay phía ta sẽ nắm toàn bộ,
 
 232
 00:22:29,866 --> 00:22:36,709
-mong chư vị ở chùa Kōfukuji và các chùa khác yên tâm chuyên tâm vào Phật đạo.
+mong chư vị ở chùa Koufukuji và các chùa khác yên tâm chuyên tâm vào Phật đạo.
 
 233
 00:22:36,709 --> 00:22:42,209
@@ -998,7 +998,7 @@ Mang đi!
 
 244
 00:24:03,645 --> 00:24:07,512
-Hãy chuẩn bị kiểm địa (đo đạc ruộng đất) đối với lãnh địa của chùa Kōfukuji.
+Hãy chuẩn bị kiểm địa (đo đạc ruộng đất) đối với lãnh địa của chùa Koufukuji.
 
 245
 00:24:07,512 --> 00:24:10,031
@@ -1209,7 +1209,7 @@ Vậy mà gạo vẫn không đủ sao.
 
 295
 00:28:11,704 --> 00:28:15,591
-Không, nơi này cũng là lãnh địa của chùa Kōfukuji mà.
+Không, nơi này cũng là lãnh địa của chùa Koufukuji mà.
 
 296
 00:28:15,591 --> 00:28:21,485
@@ -1549,7 +1549,7 @@ ta luôn cho người hộ vệ đi theo Masatsugu.
 
 377
 00:35:24,661 --> 00:35:29,402
-- Nếu Phật phạt là thật, thì dù là ngài Tōdō cũng…
+- Nếu Phật phạt là thật, thì dù là ngài Toudou cũng…
 - Ừ, thế thì không xong rồi nhỉ.
 
 378
@@ -1881,7 +1881,7 @@ Là lá bùa.
 
 457
 00:42:49,688 --> 00:42:52,922
-Viết tuyệt lắm. Trong một tháng, ta sẽ biến Kōriyama
+Viết tuyệt lắm. Trong một tháng, ta sẽ biến Kouriyama
 
 458
 00:42:52,922 --> 00:42:55,622
@@ -1889,7 +1889,7 @@ thành một thị trấn phồn thịnh, người người tụ hội cho xem.
 
 459
 00:43:07,353 --> 00:43:11,875
-Hidenaga đã chọn thành Kōriyama, vốn là thành của nhà Tsutsui,
+Hidenaga đã chọn thành Kouriyama, vốn là thành của nhà Tsutsui,
 
 460
 00:43:11,875 --> 00:43:18,866
@@ -1905,7 +1905,7 @@ làm cư thành để cai trị xứ Yamato và tiến hành cải tu.
 
 463
 00:43:31,641 --> 00:43:35,011
-Từ Kōriyama này, Hidenaga
+Từ Kouriyama này, Hidenaga
 
 464
 00:43:35,011 --> 00:43:40,811
@@ -1917,7 +1917,7 @@ cai trị toàn bộ xứ Yamato, nơi còn lưu lại nhiều đền chùa từ
 
 466
 00:43:48,191 --> 00:43:54,535
-Hidenaga đã dời linh thần về Kōriyama làm thần hộ mệnh của thành.
+Hidenaga đã dời linh thần về Kouriyama làm thần hộ mệnh của thành.
 
 467
 00:43:54,535 --> 00:44:02,975

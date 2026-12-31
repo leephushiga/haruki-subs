@@ -5,12 +5,12 @@ Ta ở cùng các ngươi! Hãy chiến đấu!
 
 2
 00:00:10,125 --> 00:00:16,633
-Do thất bại trong biến cố Honkokuji, Miyoshi Sanninshū rút khỏi kinh đô,
+Do thất bại trong biến cố Honkokuji, Miyoshi Sanninshuu rút khỏi kinh đô,
 本圀寺の変の敗北により三好三人衆は 京を退き
 
 3
 00:00:16,633 --> 00:00:21,940
-Egōshū ở Sakai phải thần phục Nobunaga.
+Egoushuu ở Sakai phải thần phục Nobunaga.
 堺の会合衆は信長に服従することとなりました。
 
 4
@@ -35,7 +35,7 @@ Chuẩn bị ngay... Không,
 
 8
 00:00:37,626 --> 00:00:41,326
-nhờ ngài Sōkyū vậy.
+nhờ ngài Soukyuu vậy.
 宗久殿にお願いするわ。
 
 9
@@ -113,7 +113,7 @@ Vài vị tướng quân đã sở hữu nó, nên còn gọi là đá Thiên h�
 
 23
 00:04:01,737 --> 00:04:06,242
-Đang chuyển nó tới ngự sở của ngài Kubō.
+Đang chuyển nó tới ngự sở của ngài Kubou.
 それを公方様の御所までお運びするのです。
 
 24
@@ -123,7 +123,7 @@ Vài vị tướng quân đã sở hữu nó, nên còn gọi là đá Thiên h�
 
 25
 00:04:08,746 --> 00:04:14,618
-Đây là lúc thể hiện lòng trung với ngài Kubō! Kéo!
+Đây là lúc thể hiện lòng trung với ngài Kubou! Kéo!
 公方様への忠義の示しどころじゃ！引け〜！
 
 26
@@ -139,7 +139,7 @@ Sau biến cố Honkokuji, Nobunaga để bảo vệ tướng quân Yoshiaki,
 
 28
 00:04:28,765 --> 00:04:34,465
-đã xây ngự sở Nijō này chỉ trong ba tháng.
+đã xây ngự sở Nijou này chỉ trong ba tháng.
 この二条御所を僅か３か月で造り上げました。
 
 29
@@ -164,7 +164,7 @@ truyền thuyết quanh hòn đá này thật hay giả chẳng quan trọng.
 
 33
 00:04:59,065 --> 00:05:05,235
-nhiều võ tướng từ các xứ tập hợp, khoảng 3.000 người vì ngài Kubō
+nhiều võ tướng từ các xứ tập hợp, khoảng 3.000 người vì ngài Kubou
 諸国より多くの武将が集まりおよそ３，０００人が公方様のため
 
 34
@@ -179,12 +179,12 @@ Và hơn 10.000 phu dịch làm việc ngày đêm không nghỉ,
 
 36
 00:05:12,411 --> 00:05:18,752
-hoàn thành ngự sở Nijō này chỉ trong ba tháng.
+hoàn thành ngự sở Nijou này chỉ trong ba tháng.
 僅か三月でこの二条御所を完成させたということ。
 
 37
 00:05:18,752 --> 00:05:24,952
-Qua đó, uy quang của ngài Kubō đã vang khắp thiên hạ ạ.
+Qua đó, uy quang của ngài Kubou đã vang khắp thiên hạ ạ.
 公方様のご威光を世に知らしめたことでございます。
 
 38
@@ -299,7 +299,7 @@ Thần tuân lệnh.
 
 60
 00:07:17,008 --> 00:07:20,945
-Kyoto bugyō!? Đúng vậy! Bugyō đấy, bugyō!
+Kyoto bugyou!? Đúng vậy! Bugyou đấy, bugyou!
 京都奉行！？そうじゃ！ 奉行じゃ 奉行！
 
 61
@@ -314,7 +314,7 @@ Ngài Nobunaga đã giao việc này cho tôi đấy!
 
 63
 00:07:30,249 --> 00:07:34,592
-Thế? Kyoto bugyō là làm gì vậy?
+Thế? Kyoto bugyou là làm gì vậy?
 で？ その京都奉行っちゅうのは何するんじゃ。
 
 64
@@ -446,12 +446,12 @@ Xin ngài chờ đã!
 
 89
 00:09:35,418 --> 00:09:41,893
-Về việc này, tôi sẽ đích thân tâu lên ngài Kubō.
+Về việc này, tôi sẽ đích thân tâu lên ngài Kubou.
 この件については 私がじきじきに公方様にお伝え申し上げます。
 
 90
 00:09:41,893 --> 00:09:46,431
-Ồ, tâu lên ngài Kubō cơ à. Quả là ngài Akechi.
+Ồ, tâu lên ngài Kubou cơ à. Quả là ngài Akechi.
 おおっ 公方様に。さすがは明智様じゃ。
 
 91
@@ -481,7 +481,7 @@ lả tả trong gió, phấp phới giữa trời”.
 
 96
 00:10:26,471 --> 00:10:31,811
-Bài thơ của ngài Akechi Jūbei Mitsuhide.
+Bài thơ của ngài Akechi Juubei Mitsuhide.
 明智十兵衛光秀様のお作。
 
 97
@@ -638,12 +638,12 @@ Không, chính tôi mới lỡ lời.
 
 127
 00:13:17,896 --> 00:13:25,096
-Đối với ngài Kinoshita, ngài Oda cũng như ngài Kubō đối với tôi vậy nhỉ.
+Đối với ngài Kinoshita, ngài Oda cũng như ngài Kubou đối với tôi vậy nhỉ.
 木下殿にとって織田殿はわしにとって公方様なのじゃな。
 
 128
 00:13:26,640 --> 00:13:32,911
-Tôi từng bị nhà Saitō cướp mất làng Akechi, nơi tôi sinh ra và lớn lên,
+Tôi từng bị nhà Saitou cướp mất làng Akechi, nơi tôi sinh ra và lớn lên,
 私は　かつて生まれ育った明智の里を斎藤家に奪われ
 
 129
@@ -773,12 +773,12 @@ tôi đã nghĩ như vậy.
 
 154
 00:15:34,440 --> 00:15:39,276
-Tôi đã được ngài Kubō cứu vớt.
+Tôi đã được ngài Kubou cứu vớt.
 公方様に救われたのじゃ。
 
 155
 00:15:39,276 --> 00:15:41,914
-Phụng sự ngài Kubō,
+Phụng sự ngài Kubou,
 公方様をお支えし
 
 156
@@ -808,7 +808,7 @@ Ngài Akechi lại có chuyện như vậy...
 
 161
 00:16:11,077 --> 00:16:16,416
-Mọi nguồn sức mạnh của ngài ấy đều vì ngài Kubō sao...
+Mọi nguồn sức mạnh của ngài ấy đều vì ngài Kubou sao...
 全ての力の源が公方様のためであったとは…。
 
 162
@@ -930,7 +930,7 @@ Với con thì còn sớm quá đấy.
 
 185
 00:17:51,115 --> 00:17:53,451
-Kyoto bugyō sao!?
+Kyoto bugyou sao!?
 京都奉行！？
 
 186
@@ -960,7 +960,7 @@ thư gửi về nói anh ấy buồn vì mãi không gặp được nhau.
 
 191
 00:18:07,398 --> 00:18:13,572
-Ngài Toshiie vẫn thuộc umamawari-shū nên thường ở Gifu, thật đáng ghen tị.
+Ngài Toshiie vẫn thuộc umamawari-shuu nên thường ở Gifu, thật đáng ghen tị.
 利家殿は　いまだに馬廻衆だから岐阜にいることが多くて　羨ましいこと。
 
 192
@@ -1160,7 +1160,7 @@ Chỉ là anh muốn vui chơi thôi chứ gì.
 
 230
 00:20:55,477 --> 00:21:03,584
-Vài tháng sau đó, Tokichiro và Koichiro bận rộn với công việc Kyoto bugyō.
+Vài tháng sau đó, Tokichiro và Koichiro bận rộn với công việc Kyoto bugyou.
 それから数か月　藤吉郎と小一郎は京都奉行の仕事に追われました。
 
 231
@@ -1180,7 +1180,7 @@ những ngày tháng cuồn cuộn trôi qua, đến thở cũng chẳng có lú
 
 234
 00:21:36,285 --> 00:21:40,457
-Ai đấy...? Ta là Kyoto bugyō...
+Ai đấy...? Ta là Kyoto bugyou...
 誰じゃ…。　わしは京都奉行の…。
 
 235
@@ -1640,7 +1640,7 @@ Nhưng các ngươi thay đổi rồi nhỉ.
 
 324
 00:28:41,763 --> 00:28:45,433
-Mới không gặp một thời gian đã thành Kyoto bugyō. Oai phong thật đấy.
+Mới không gặp một thời gian đã thành Kyoto bugyou. Oai phong thật đấy.
 ちょっと見ぬうちに京都奉行とは。偉くなったものじゃ。
 
 325
@@ -1807,7 +1807,7 @@ Xin thứ lỗi cho sự vô lễ.
 
 357
 00:30:58,486 --> 00:31:02,686
-Ta là Oda Danjō no Chū Nobunaga.
+Ta là Oda Danjou no Chuu Nobunaga.
 織田弾正忠信長でござる。
 
 358
@@ -1822,7 +1822,7 @@ Tôi là Asakura Kageakira.
 
 360
 00:31:15,902 --> 00:31:21,610
-Ngài Kubō đang dài cổ mong ngóng ngài Asakura Yoshikage
+Ngài Kubou đang dài cổ mong ngóng ngài Asakura Yoshikage
 公方様は朝倉義景殿が上洛するのを
 
 361
@@ -1969,7 +1969,7 @@ Anh ơi, mừng anh trở về ạ! Mẹ ơi!
 
 388
 00:33:19,766 --> 00:33:24,905
-Kyoto bugyō Kinoshita Tokichiro Hideyoshi vừa trở về đây!
+Kyoto bugyou Kinoshita Tokichiro Hideyoshi vừa trở về đây!
 京都奉行　木下藤吉郎秀吉ただいま帰りましたぞ！
 
 389
@@ -2410,7 +2410,7 @@ Koichiro. Ngươi hãy lấy vợ đi.
 
 474
 00:42:13,635 --> 00:42:16,636
-- Andō Morinari.
+- Andou Morinari.
 - Dạ!
 安藤守就。　はっ。
 
@@ -2426,7 +2426,7 @@ Vào đi.
 
 477
 00:43:01,679 --> 00:43:08,890
-Phủ Nijō được cho là từng nằm ở phía tây vườn ngự uyển Kyoto.
+Phủ Nijou được cho là từng nằm ở phía tây vườn ngự uyển Kyoto.
 かつて　京都御苑の西側にあったとされる二条御所。
 
 478
@@ -2461,7 +2461,7 @@ Tại khu vườn chùa Daigoji, nơi Hideyoshi về cuối đời từng tham g
 
 484
 00:43:41,627 --> 00:43:47,800
-vẫn còn tảng đá Fujito được cho là từng đặt ở phủ Nijō.
+vẫn còn tảng đá Fujito được cho là từng đặt ở phủ Nijou.
 二条御所に置かれていたという藤戸石が残されています。
 
 485
@@ -2491,7 +2491,7 @@ Tảng đá Fujito khi ấy ở dinh thự nhà Hosokawa,
 
 490
 00:44:12,093 --> 00:44:17,265
-Việc xây phủ Nijō vừa phô trương uy quyền của nhà tướng quân,
+Việc xây phủ Nijou vừa phô trương uy quyền của nhà tướng quân,
 二条御所築城は将軍家の権威を誇示するとともに
 
 491

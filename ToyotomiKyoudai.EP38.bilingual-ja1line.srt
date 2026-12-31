@@ -34,7 +34,7 @@ Cứ thế này, chỉ khoảng nửa năm nữa, sinh hoạt của gia tộc n�
 
 7
 00:00:29,846 --> 00:00:32,724
-Hay là chúng ta ngừng tiền cúng dường cho chùa Kōfukuji ạ?
+Hay là chúng ta ngừng tiền cúng dường cho chùa Koufukuji ạ?
 興福寺への寄進をやめてはいかがで？
 
 8
@@ -76,7 +76,7 @@ Là buôn bán.
 
 15
 00:01:01,500 --> 00:01:05,786
-Mở rộng thị trấn Kōriyama này, làm cho buôn bán phồn thịnh.
+Mở rộng thị trấn Kouriyama này, làm cho buôn bán phồn thịnh.
 この郡山の町を大きくし商いを盛んにする。
 
 16
@@ -140,7 +140,7 @@ Con không muốn ở nơi này thêm nữa ạ.
 
 28
 00:04:13,916 --> 00:04:17,136
-Hửm? Con không thích điều gì ở Kōriyama này?
+Hửm? Con không thích điều gì ở Kouriyama này?
 この郡山の何が気に入らんのじゃ。
 
 29
@@ -271,17 +271,17 @@ Các hội phường za, tổ chức độc quyền bán hàng của các đại
 
 54
 00:06:05,925 --> 00:06:11,506
-Không thể được! Bảo chúng ta bỏ hội phường ở Nara để bắt đầu buôn bán mới ở Kōriyama sao?
+Không thể được! Bảo chúng ta bỏ hội phường ở Nara để bắt đầu buôn bán mới ở Kouriyama sao?
 ありえぬわ！ 奈良での座をやめて郡山で新たに商いを始めよなどと。
 
 55
 00:06:11,506 --> 00:06:15,811
-Nhưng nghe nói chùa Kōfukuji đã ngả theo rồi mà. Phải làm sao đây?
+Nhưng nghe nói chùa Koufukuji đã ngả theo rồi mà. Phải làm sao đây?
 しかし 興福寺はなびいたというじゃないか。 いかがする。
 
 56
 00:06:15,811 --> 00:06:21,504
-Chẳng làm gì cả. Kōfukuji là Kōfukuji, chúng ta là chúng ta.
+Chẳng làm gì cả. Koufukuji là Koufukuji, chúng ta là chúng ta.
 別にどうもせぬ。興福寺は興福寺 我らは我らじゃ。
 
 57
@@ -387,7 +387,7 @@ Cứ giữ họ Fujiwara như hiện tại không được sao anh?
 
 77
 00:07:55,979 --> 00:08:00,009
-Để trở thành kanpaku, ta thành con nuôi danh nghĩa yūshi của ngài Konoe Ryūzan,
+Để trở thành kanpaku, ta thành con nuôi danh nghĩa yuushi của ngài Konoe Ryuuzan,
 関白になるために近衛龍山殿の猶子となり
 
 78
@@ -444,7 +444,7 @@ Thật đáng tin cậy.
 88
 00:08:50,365 --> 00:08:53,636
 - Con xin phép vào ạ.
-- Ồ, Gō. Con đến rồi đấy à.
+- Ồ, Gou. Con đến rồi đấy à.
 失礼いたしまする。おう　江。　よう参った。
 
 89
@@ -632,7 +632,7 @@ Tôi từng làm thuê ở tiệm bút tại Nara, nhưng do tính tình nên kh
 
 124
 00:11:52,200 --> 00:11:57,987
-Nghe nói đến Kōriyama thì ai cũng tự do buôn bán được, nên tôi bỏ Nara đến đây ạ.
+Nghe nói đến Kouriyama thì ai cũng tự do buôn bán được, nên tôi bỏ Nara đến đây ạ.
 郡山に来れば　誰でも自在に商いができると聞いて　飛び出してきた次第。
 
 125
@@ -759,7 +759,7 @@ Hội phường Nara trói buộc chặt đến thế sao?
 
 149
 00:14:10,530 --> 00:14:18,663
-Đúng lúc ấy, chúa công cho phép buôn bán ở Kōriyama.
+Đúng lúc ấy, chúa công cho phép buôn bán ở Kouriyama.
 そんな時にお殿様が郡山での商いを認めてくださいました。
 
 150
@@ -861,12 +861,12 @@ Nhưng chúng tôi, thương nhân Nara...
 
 169
 00:16:05,092 --> 00:16:10,338
-Nay đột nhiên bảo giải tán hội phường, chuyển tới Kōriyama thì...
+Nay đột nhiên bảo giải tán hội phường, chuyển tới Kouriyama thì...
 それをいきなり座を廃し郡山へ移れと言われましても…。
 
 170
 00:16:10,338 --> 00:16:16,581
-Nghe nói các ngươi còn rêu rao với thương nhân khác rằng đừng tới Kōriyama.
+Nghe nói các ngươi còn rêu rao với thương nhân khác rằng đừng tới Kouriyama.
 ほかの商人たちにも郡山へは行くなと触れ回っておるそうじゃな。
 
 171
@@ -936,7 +936,7 @@ Vậy ngài định thế nào?
 
 184
 00:17:25,469 --> 00:17:32,457
-Dù có nói thế nào, tới vùng đất chẳng có gì như Kōriyama...
+Dù có nói thế nào, tới vùng đất chẳng có gì như Kouriyama...
 いくら話したところで郡山などという何もない地に
 
 185
@@ -946,7 +946,7 @@ chúng tôi tuyệt đối không thể tới được.
 
 186
 00:17:39,690 --> 00:17:45,425
-Vậy thì, Kōriyama thích hợp cho buôn bán đến mức nào...
+Vậy thì, Kouriyama thích hợp cho buôn bán đến mức nào...
 ならば郡山がどれほど商いに向いているか
 
 187
@@ -956,12 +956,12 @@ chỉ cần chứng minh điều đó là được chứ gì?
 
 188
 00:17:50,655 --> 00:17:56,323
-Trong một tháng, ta sẽ biến Kōriyama thành thị trấn phồn thịnh, người người tụ hội.
+Trong một tháng, ta sẽ biến Kouriyama thành thị trấn phồn thịnh, người người tụ hội.
 ひとつきで　郡山を人が集まる栄えた町にしてみせよう。
 
 189
 00:17:56,323 --> 00:18:00,330
-Rồi các ngươi hãy tận mắt nhìn xem, Nara và Kōriyama
+Rồi các ngươi hãy tận mắt nhìn xem, Nara và Kouriyama
 そして　その目で　奈良と郡山
 
 190
@@ -1017,7 +1017,7 @@ Cái... cái gì cơ?
 
 200
 00:18:42,036 --> 00:18:45,002
-Vốn dĩ ở Kōriyama hầu như không có thương nhân ạ.
+Vốn dĩ ở Kouriyama hầu như không có thương nhân ạ.
 そもそも郡山にはあきんどが　ほとんどおりませぬ。
 
 201
@@ -1078,7 +1078,7 @@ Tất nhiên ta không chỉ trông cậy vào các ngươi.
 
 212
 00:19:31,841 --> 00:19:35,086
-Để biến Kōriyama thành thị trấn thích hợp cho buôn bán,
+Để biến Kouriyama thành thị trấn thích hợp cho buôn bán,
 郡山を商いに適した町にするため
 
 213
@@ -1119,7 +1119,7 @@ Như vậy thị trấn sẽ giàu có, dân chúng và chúng ta đều đượ
 
 220
 00:20:07,722 --> 00:20:11,192
-Chính vì vậy, Saizō.
+Chính vì vậy, Saizou.
 そのためにも　才蔵。
 
 221
@@ -1159,7 +1159,7 @@ và để tìm bút tốt, từ Kyoto hay Osaka,
 
 228
 00:20:39,965 --> 00:20:44,165
-số người đến Kōriyama này chắc chắn cũng sẽ tăng lên.
+số người đến Kouriyama này chắc chắn cũng sẽ tăng lên.
 この郡山に足を運ぶ者も増えるに違いない。
 
 229
@@ -1205,7 +1205,7 @@ Dạ!
 
 237
 00:21:33,205 --> 00:21:38,725
-Masachika sẽ cùng ta tìm những mặt hàng và thương nhân cần tập hợp về Kōriyama, ngoài bút ra.
+Masachika sẽ cùng ta tìm những mặt hàng và thương nhân cần tập hợp về Kouriyama, ngoài bút ra.
 正親は　わしと共に　筆のほかに郡山で集めるべき品物や商人探しじゃ。
 
 238
@@ -1383,7 +1383,7 @@ Xin nhờ đấy. Mua cây bút này giúp nhé.
 
 272
 00:24:32,967 --> 00:24:35,787
-Ngài muốn tôi chuyển đến sống ở Kōriyama sao?
+Ngài muốn tôi chuyển đến sống ở Kouriyama sao?
 郡山に移り住んでほしい？
 
 273
@@ -1398,7 +1398,7 @@ chẳng lẽ không có ai muốn mở rộng việc buôn bán ở vùng đất
 
 275
 00:24:43,768 --> 00:24:47,238
-Tôi muốn những người ấy đến Kōriyama.
+Tôi muốn những người ấy đến Kouriyama.
 その者たちに郡山に来てほしいのじゃ。
 
 276
@@ -1478,7 +1478,7 @@ Xin ngài thứ lỗi cho.
 
 291
 00:26:10,494 --> 00:26:16,231
-Nếu được, xin ngài nhận cái này làm quà Kōriyama.
+Nếu được, xin ngài nhận cái này làm quà Kouriyama.
 よかったら これを郡山土産とされよ。
 
 292
@@ -1493,7 +1493,7 @@ Vì ngài đã cất công đến tận đây.
 
 294
 00:26:26,416 --> 00:26:30,512
-Tác phẩm của người thợ mà Kōriyama tự hào đấy.
+Tác phẩm của người thợ mà Kouriyama tự hào đấy.
 郡山が誇る職人の作じゃ。
 
 295
@@ -1548,7 +1548,7 @@ Tìm được mối tốt rồi!
 
 305
 00:27:16,212 --> 00:27:19,973
-Ngài Sen Sōeki đã chỉ cho ta người có thể mua bút đấy.
+Ngài Sen Soueki đã chỉ cho ta người có thể mua bút đấy.
 千 宗易殿が 筆を買ってくれそうな者を教えてくれたのじゃ。
 
 306
@@ -1558,7 +1558,7 @@ Ngài Sen Sōeki đã chỉ cho ta người có thể mua bút đấy.
 
 307
 00:27:21,925 --> 00:27:25,559
-Còn ai nữa, Kanō Eitoku chứ ai!
+Còn ai nữa, Kanou Eitoku chứ ai!
 誰あろう 狩野永徳じゃ！
 
 308
@@ -1709,7 +1709,7 @@ Còn rất nhiều nữa. Dĩ nhiên cả các con nữa.
 
 336
 00:30:20,189 --> 00:30:23,800
-Hatsu, Gō.
+Hatsu, Gou.
 初　江。
 
 337
@@ -1761,7 +1761,7 @@ Xong chưa?
 
 346
 00:31:38,863 --> 00:31:41,163
-Saizō.
+Saizou.
 才蔵。
 
 347
@@ -1924,7 +1924,7 @@ quyết định thị trấn dưới thành có nhộn nhịp hay không mà, đ
 
 377
 00:34:26,942 --> 00:34:29,503
-Saizō.
+Saizou.
 才蔵。
 
 378
@@ -1964,7 +1964,7 @@ Là con sao?
 
 385
 00:34:51,742 --> 00:34:56,742
-Đây là thứ viết bằng bút của Saizō ạ.
+Đây là thứ viết bằng bút của Saizou ạ.
 これは　才蔵の筆で書いたものです。
 
 386
@@ -1979,12 +1979,12 @@ Bút của ngươi rất đẹp.
 
 388
 00:35:11,852 --> 00:35:16,434
-Tôi cũng rất thích bút của Saizō vì viết rất dễ.
+Tôi cũng rất thích bút của Saizou vì viết rất dễ.
 私も　才蔵の筆は書きやすくて大好き。
 
 389
 00:35:16,434 --> 00:35:20,353
-Từ nay hãy tiếp tục buôn bán ở Kōriyama nhé.
+Từ nay hãy tiếp tục buôn bán ở Kouriyama nhé.
 これからも　郡山で商いを続けておくれ。
 
 390
@@ -2112,7 +2112,7 @@ Giỏi lắm! Ngươi làm tốt lắm~!
 
 414
 00:37:49,385 --> 00:37:54,458
-Saizō~! Saizō! Làm tốt lắm~!
+Saizou~! Saizou! Làm tốt lắm~!
 才蔵〜！　才蔵！　よくやってくれた〜！
 
 415
@@ -2195,12 +2195,12 @@ Cảm ơn ngài. Chúa công!
 
 430
 00:40:25,820 --> 00:40:31,700
-Thời của Kōriyama đã đến rồi!
+Thời của Kouriyama đã đến rồi!
 いや〜郡山の時代がやってまいりましたな！
 
 431
 00:40:31,700 --> 00:40:35,496
-Tôi cũng nghĩ Kōriyama hay đấy. Ông chủ.
+Tôi cũng nghĩ Kouriyama hay đấy. Ông chủ.
 私もね　郡山いいと思ってたんですよ。旦那。
 
 432
@@ -2220,7 +2220,7 @@ Thôi, chẳng phải tốt sao.
 
 435
 00:40:44,643 --> 00:40:49,564
-Nghĩa là Kōriyama này trông là một thị trấn tốt đến thế.
+Nghĩa là Kouriyama này trông là một thị trấn tốt đến thế.
 それほどこの郡山がよき町に見えたということじゃ。
 
 436
@@ -2320,7 +2320,7 @@ Hideyoshi và Hidenaga, sao không chết ngay đi nhỉ.
 
 455
 00:43:07,616 --> 00:43:11,990
-Hidenaga định quy hoạch các khu phố dưới thành Kōriyama,
+Hidenaga định quy hoạch các khu phố dưới thành Kouriyama,
 秀長は郡山城の城下の町割りを定め
 
 456
@@ -2365,12 +2365,12 @@ không được kinh doanh nghề nhuộm chàm”
 
 464
 00:43:50,664 --> 00:43:57,853
-Ngoài ra, ông còn chuyển thương nhân từ Sakai và các vùng khác tới Kōriyama.
+Ngoài ra, ông còn chuyển thương nhân từ Sakai và các vùng khác tới Kouriyama.
 また堺などのほかの地域の商人たちも郡山に移動させました。
 
 465
 00:43:57,853 --> 00:44:02,674
-Những khu phố này, sau được gọi là Hakomoto Jūsanchō (mười ba khu phố Hakomoto).
+Những khu phố này, sau được gọi là Hakomoto Juusanchou (mười ba khu phố Hakomoto).
 後に箱本十三町と呼ばれたこれらの町。
 
 466
@@ -2390,7 +2390,7 @@ cơ chế tự trị được tạo nên,
 
 469
 00:44:08,911 --> 00:44:14,411
-rồi được kế thừa tới phiên Kōriyama thời Edo.
+rồi được kế thừa tới phiên Kouriyama thời Edo.
 やがて江戸時代の郡山藩にも受け継がれていきました。
 
 470
@@ -2400,5 +2400,5 @@ Tâm nguyện Hidenaga gửi gắm vào thị trấn dưới thành,
 
 471
 00:44:20,129 --> 00:44:26,429
-nay vẫn tồn tại trong thị trấn Yamato-Kōriyama.
+nay vẫn tồn tại trong thị trấn Yamato-Kouriyama.
 今も大和郡山の町の中に存在し続けています。

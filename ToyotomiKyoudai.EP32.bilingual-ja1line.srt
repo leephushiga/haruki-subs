@@ -25,7 +25,7 @@ Nay ta xuất trận hướng tới Gifu.
 
 6
 00:00:25,625 --> 00:00:31,399
-Tháng 12 năm Tenshō thứ 10. Hideyoshi, phò tá Oda Nobukatsu,
+Tháng 12 năm Tenshou thứ 10. Hideyoshi, phò tá Oda Nobukatsu,
 天正１０年１２月。織田信雄を擁した秀吉は
 
 7
@@ -366,7 +366,7 @@ Nếu làm vậy…
 
 74
 00:09:21,285 --> 00:09:24,985
-sẽ bị Nene và Gō mắng đấy.
+sẽ bị Nene và Gou mắng đấy.
 寧々にも お豪にも 叱られるでよ。
 
 75
@@ -411,7 +411,7 @@ Không sao đâu con.
 
 83
 00:10:15,881 --> 00:10:21,881
-Bọn ta mang ơn lớn vì các ngươi đã cho bọn ta Gō.
+Bọn ta mang ơn lớn vì các ngươi đã cho bọn ta Gou.
 そなたらにはお豪を授けてもらった大恩がある。
 
 84
@@ -561,7 +561,7 @@ Ta muốn tạo nên một thế giới mà chỉ ta mới tạo được, cho m
 
 113
 00:13:49,715 --> 00:13:54,136
-Maeda Matazaemon no jō Toshiie.
+Maeda Matazaemon no jou Toshiie.
 前田又左衛門尉利家。
 
 114
@@ -1154,7 +1154,7 @@ Chúc ngài võ vận hanh thông.
 
 229
 00:25:08,340 --> 00:25:10,909
-Tháng 3 năm Tenshō thứ 11.
+Tháng 3 năm Tenshou thứ 11.
 天正１１年３月。
 
 230
@@ -1164,12 +1164,12 @@ Katsuie cuối cùng cũng dẫn 20.000 quân
 
 231
 00:25:13,713 --> 00:25:15,765
-xuất trận từ thành Kitanoshō.
+xuất trận từ thành Kitanoshou.
 北庄城を出陣。
 
 232
 00:25:15,765 --> 00:25:19,175
-đóng trại ở Yanagase, Bắc Ōmi.
+đóng trại ở Yanagase, Bắc Oumi.
 北近江の柳ヶ瀬に陣を構えました。
 
 233
@@ -1179,7 +1179,7 @@ Hideyoshi cũng điều quân tới,
 
 234
 00:25:21,678 --> 00:25:25,256
-hai quân đối đầu nhau ở Bắc Ōmi.
+hai quân đối đầu nhau ở Bắc Oumi.
 両軍は　北近江にて対じしました。
 
 235
@@ -1240,7 +1240,7 @@ Pháo đài Iwasakiyama ở tuyến đầu và
 
 246
 00:26:08,034 --> 00:26:12,870
-pháo đài Ōiwayama có ngài Takayama và ngài Nakagawa trấn giữ.
+pháo đài Ouiwayama có ngài Takayama và ngài Nakagawa trấn giữ.
 大岩山砦には　高山殿と中川殿が。
 
 247
@@ -1425,7 +1425,7 @@ Xin bẩm báo ạ!
 282
 00:28:40,970 --> 00:28:44,922
 - Có chuyện gì?
-- Pháo đài Ōiwayama đã rơi vào tay địch rồi ạ!
+- Pháo đài Ouiwayama đã rơi vào tay địch rồi ạ!
 いかがした。 大岩山砦が 敵の手に落ちました！
 
 283
@@ -1507,7 +1507,7 @@ Chẳng phải gay rồi sao. Giờ tính sao đây.
 
 298
 00:29:54,928 --> 00:30:01,081
-Chúng ta đã từ Bitchū trở về nhanh hơn bất kỳ ai. Có thời gian động miệng thì hãy động chân đi!
+Chúng ta đã từ Bitchuu trở về nhanh hơn bất kỳ ai. Có thời gian động miệng thì hãy động chân đi!
 我らは備中から誰よりも早く戻ったのだ。口を動かす暇があったら 足を動かせ！
 
 299
@@ -1993,7 +1993,7 @@ Tốt hơn trước nhiều rồi.
 
 393
 00:43:08,003 --> 00:43:15,278
-Năm Tenshō thứ 11. Tại nơi này, quân Shibata và quân Hashiba đã giao tranh dữ dội.
+Năm Tenshou thứ 11. Tại nơi này, quân Shibata và quân Hashiba đã giao tranh dữ dội.
 天正１１年。この地で　柴田軍と羽柴軍が激突。
 
 394

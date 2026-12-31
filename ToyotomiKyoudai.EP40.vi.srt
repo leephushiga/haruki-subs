@@ -114,7 +114,7 @@ Giờ chẳng thể quay đầu nữa.
 
 29
 00:05:41,506 --> 00:05:47,842
-Ngài Hōjō hẳn cũng không phản đối việc giao chiến với nhà Toyotomi.
+Ngài Houjou hẳn cũng không phản đối việc giao chiến với nhà Toyotomi.
 
 30
 00:05:47,842 --> 00:05:51,531
@@ -331,11 +331,11 @@ Nếu chúng thần ngả theo Toyotomi,
 
 82
 00:10:41,753 --> 00:10:46,207
-thì với nhà Hōjō cũng là việc hệ trọng mà.
+thì với nhà Houjou cũng là việc hệ trọng mà.
 
 83
 00:10:46,207 --> 00:10:51,894
-Nhưng xin ngài đừng lo. Chúng thần đứng về phía nhà Hōjō.
+Nhưng xin ngài đừng lo. Chúng thần đứng về phía nhà Houjou.
 
 84
 00:10:51,894 --> 00:10:55,736
@@ -413,7 +413,7 @@ Nhân cơ hội này, ta sẽ trừng phạt thật nặng tên Tokugawa vô l�
 
 102
 00:12:26,993 --> 00:12:30,848
-Hãy gom về thành Ōgaki thật nhiều lương thực và vũ khí.
+Hãy gom về thành Ougaki thật nhiều lương thực và vũ khí.
 
 103
 00:12:30,848 --> 00:12:35,721
@@ -474,11 +474,11 @@ Có ai không~! Có ai không~!
 
 117
 00:14:05,793 --> 00:14:10,264
-Ngày 29 tháng 11 năm Tenshō thứ 13.
+Ngày 29 tháng 11 năm Tenshou thứ 13.
 
 118
 00:14:10,264 --> 00:14:15,838
-Một trận động đất khổng lồ đã xảy ra, chủ yếu ở vùng Chūbu và Kinki.
+Một trận động đất khổng lồ đã xảy ra, chủ yếu ở vùng Chuubu và Kinki.
 
 119
 00:14:15,838 --> 00:14:19,692
@@ -515,11 +515,11 @@ Nào nào, xếp hàng, xếp hàng! Còn nhiều lắm đấy.
 
 127
 00:14:48,550 --> 00:14:52,702
-Thật xin lỗi ạ. Đến cả Ōmandokoro cũng phải làm việc này.
+Thật xin lỗi ạ. Đến cả Oumandokoro cũng phải làm việc này.
 
 128
 00:14:52,702 --> 00:14:58,328
-Lúc thế này còn Ōmandokoro với chẳng Ōmandokoro gì chứ. Giúp đỡ lẫn nhau là lẽ đương nhiên mà.
+Lúc thế này còn Oumandokoro với chẳng Oumandokoro gì chứ. Giúp đỡ lẫn nhau là lẽ đương nhiên mà.
 
 129
 00:14:58,328 --> 00:15:00,613
@@ -616,7 +616,7 @@ Tin báo từ khắp nơi gửi về…
 
 152
 00:16:40,298 --> 00:16:46,499
-Thành Ōgaki ở Mino, thành Nagahama ở Ōmi,
+Thành Ougaki ở Mino, thành Nagahama ở Oumi,
 
 153
 00:16:46,499 --> 00:16:49,799
@@ -992,7 +992,7 @@ Vậy thì đành chịu.
 
 245
 00:25:59,700 --> 00:26:04,560
-Soeda Jinbei no jō Yoshinari.
+Soeda Jinbei no jou Yoshinari.
 
 246
 00:26:04,560 --> 00:26:12,632
@@ -1320,7 +1320,7 @@ Thật cảm tạ vì đã chiếu cố bấy lâu!
 
 326
 00:35:27,136 --> 00:35:33,828
-Soeda Jinbei no jō Yoshinari.
+Soeda Jinbei no jou Yoshinari.
 
 327
 00:35:33,828 --> 00:35:36,497
@@ -1490,7 +1490,7 @@ Mẹ và mọi người lúc nào cũng đứng về phía con nhé.
 
 368
 00:41:25,813 --> 00:41:30,334
-Tháng 5 năm Tenshō thứ 14.
+Tháng 5 năm Tenshou thứ 14.
 
 369
 00:41:30,334 --> 00:41:36,834
@@ -1542,7 +1542,7 @@ Thiếp đã chuẩn bị tinh thần rồi.
 
 381
 00:43:04,161 --> 00:43:08,033
-Nanmyōin, tatchū của chùa Tōfukuji.
+Nanmyouin, tatchuu của chùa Toufukuji.
 
 382
 00:43:08,033 --> 00:43:15,207
@@ -1550,7 +1550,7 @@ Nơi đây có mộ của Asahi, em gái của Hideyoshi và Hidenaga.
 
 383
 00:43:15,207 --> 00:43:17,858
-Tháng 5 năm Tenshō thứ 14.
+Tháng 5 năm Tenshou thứ 14.
 
 384
 00:43:17,858 --> 00:43:23,331
@@ -1578,15 +1578,15 @@ Asahi cũng theo Ieyasu chuyển đến sống ở Sunpu,
 
 390
 00:43:52,104 --> 00:43:55,558
-Chùa Zuiryūji ở thành phố Shizuoka.
+Chùa Zuiryuuji ở thành phố Shizuoka.
 
 391
 00:43:55,558 --> 00:44:03,989
-Trong khuôn viên chùa có một ngôi mộ khác của Asahi, được dựng với một phần hài cốt chia từ Nanmyōin.
+Trong khuôn viên chùa có một ngôi mộ khác của Asahi, được dựng với một phần hài cốt chia từ Nanmyouin.
 
 392
 00:44:03,989 --> 00:44:08,203
-Văn thư đóng dấu son (shuinjō) của Hideyoshi còn lưu tại chùa.
+Văn thư đóng dấu son (shuinjou) của Hideyoshi còn lưu tại chùa.
 
 393
 00:44:08,203 --> 00:44:11,164

@@ -12,7 +12,7 @@
 
 3
 00:00:10,926 --> 00:00:12,999
-Nếu là ái nữ của ngài Andō thì
+Nếu là ái nữ của ngài Andou thì
 安藤殿のご息女となれば
 
 4
@@ -303,7 +303,7 @@ Chuyện đó thì...
 
 60
 00:06:45,911 --> 00:06:50,784
-Là ái nữ của ngài Andō thì hẳn cũng có đủ mối giao thiệp.
+Là ái nữ của ngài Andou thì hẳn cũng có đủ mối giao thiệp.
 安藤殿のご息女ともなればさまざまなつきあいもあろう。
 
 61
@@ -593,7 +593,7 @@ Vậy thiếp xin phép ạ.
 
 117
 00:11:40,464 --> 00:11:46,138
-Nghe nói chồng trước của cô ta là trọng thần phụng sự nhà Saitō.
+Nghe nói chồng trước của cô ta là trọng thần phụng sự nhà Saitou.
 あのおなごの前の夫は斎藤家に仕える重臣であったそうじゃ。
 
 118
@@ -618,7 +618,7 @@ Hơn nữa, nguyên nhân thất bại ấy…
 
 122
 00:12:02,954 --> 00:12:08,594
-chẳng gì khác ngoài việc ngài Andō, cha cô ta, cùng mọi người đã trở cờ theo nhà Oda.
+chẳng gì khác ngoài việc ngài Andou, cha cô ta, cùng mọi người đã trở cờ theo nhà Oda.
 父である安藤殿らが織田に寝返ったことにほかならぬ。
 
 123
@@ -684,7 +684,7 @@ Chồng trước của cô ta đã bị nhà Oda giết trong chiến tranh!
 
 135
 00:13:08,822 --> 00:13:11,759
-Hận mày vì đã khiến ngài Andō trở cờ!
+Hận mày vì đã khiến ngài Andou trở cờ!
 安藤殿を寝返らせたお前のことを憎んでおる！
 
 136
@@ -852,7 +852,7 @@ Chàng đã biết rồi sao?
 
 167
 00:15:42,284 --> 00:15:46,919
-Ngài Andō đã tâm sự cho ta biết.
+Ngài Andou đã tâm sự cho ta biết.
 安藤殿が打ち明けてくださったのじゃ。
 
 168
@@ -1007,7 +1007,7 @@ Dù là một trận thua...
 
 198
 00:19:07,729 --> 00:19:10,399
-Ngài Kubō có khỏe không?
+Ngài Kubou có khỏe không?
 公方様はご息災であるか？
 
 199
@@ -1033,7 +1033,7 @@ Ta có nghe qua một chuyện...
 
 203
 00:19:26,581 --> 00:19:32,890
-Ngài Kubō đã tấu trình triều đình xin đổi niên hiệu, có thật không?
+Ngài Kubou đã tấu trình triều đình xin đổi niên hiệu, có thật không?
 公方様が元号を改めるよう朝廷に奏上したというのは真か。
 
 204
@@ -1088,7 +1088,7 @@ Không... Tuyệt đối không phải ý đó ạ.
 
 214
 00:20:22,675 --> 00:20:26,545
-Nhưng niên hiệu Genki mà ngài Kubō đã chọn
+Nhưng niên hiệu Genki mà ngài Kubou đã chọn
 しかし公方様のお選びになられた元亀は
 
 215
@@ -1099,7 +1099,7 @@ Nhưng niên hiệu Genki mà ngài Kubō đã chọn
 
 216
 00:20:33,350 --> 00:20:36,220
-Hãy truyền lại với ngài Kubō như vậy.
+Hãy truyền lại với ngài Kubou như vậy.
 公方様にそう伝えよ。
 
 217
@@ -1124,7 +1124,7 @@ Chi tiết đã ghi ở đây.
 
 221
 00:20:58,148 --> 00:21:04,648
-Tất cả là để bảo vệ ngài Kubō.
+Tất cả là để bảo vệ ngài Kubou.
 全ては公方様をお守りするためである。
 
 222
@@ -1179,7 +1179,7 @@ không biết lúc nào kẻ địch lại đánh vào nữa.
 
 232
 00:21:51,671 --> 00:21:54,307
-Khi đó bọn ta sẽ bảo vệ ngài Kubō.
+Khi đó bọn ta sẽ bảo vệ ngài Kubou.
 その時は我らが公方様をお守りするのだ。
 
 233
@@ -1342,12 +1342,12 @@ Ta không ngờ lại có thể vật sumo với em trai thế này lần nữa.
 
 264
 00:25:41,777 --> 00:25:48,451
-Sắp tới, theo lệnh ngài Kubō, chúng ta sẽ xuất quân đến Wakasa.
+Sắp tới, theo lệnh ngài Kubou, chúng ta sẽ xuất quân đến Wakasa.
 我らはこれから公方様の命により若狭に出陣する。
 
 265
 00:25:48,451 --> 00:25:53,924
-Ngài Kubō hạ lệnh phải tiêu diệt Muto Tomomasu ở thành Ishiyama.
+Ngài Kubou hạ lệnh phải tiêu diệt Muto Tomomasu ở thành Ishiyama.
 石山城の武藤友益を討てと公方様よりのお下知じゃ。
 
 266
@@ -1437,7 +1437,7 @@ Ta hiểu rồi.
 
 283
 00:27:22,249 --> 00:27:29,757
-Vậy thì trong trận này, nhà Asai đừng rời khỏi Ōmi, hãy lo bảo vệ phía sau cho chúng ta.
+Vậy thì trong trận này, nhà Asai đừng rời khỏi Oumi, hãy lo bảo vệ phía sau cho chúng ta.
 では こたびの戦 浅井は近江を動かず我らの後方の守りに努めよ。
 
 284
@@ -1732,7 +1732,7 @@ Tháng 4 năm Eiroku thứ 13.
 
 339
 00:31:54,645 --> 00:32:00,886
-Nobunaga lại vào ngự sở Nijō ở Kyoto.
+Nobunaga lại vào ngự sở Nijou ở Kyoto.
 信長は再び 京都 二条御所に入りました。
 
 340
@@ -1773,7 +1773,7 @@ Thật là vinh hạnh ạ.
 
 347
 00:32:28,779 --> 00:32:34,919
-Vậy lần tới thần sẽ tiếp đãi ngài Kubō.
+Vậy lần tới thần sẽ tiếp đãi ngài Kubou.
 であれば 次は私が公方様をおもてなしいたしまする。
 
 348
@@ -2028,7 +2028,7 @@ Chuyến đi Wakasa lần này
 
 397
 00:36:34,436 --> 00:36:40,777
-chỉ là bất đắc dĩ xuất quân với tư cách quân Mạc phủ theo lệnh ngài Kubō.
+chỉ là bất đắc dĩ xuất quân với tư cách quân Mạc phủ theo lệnh ngài Kubou.
 公方様の命により 幕府の軍勢として出陣せざるをえなかっただけじゃ。
 
 398
@@ -2103,7 +2103,7 @@ Nực cười!
 
 412
 00:37:54,488 --> 00:38:00,260
-Kẻ đã che chở cho ngài Kubō không nơi nương tựa suốt bấy lâu chính là nhà Asakura chúng tôi.
+Kẻ đã che chở cho ngài Kubou không nơi nương tựa suốt bấy lâu chính là nhà Asakura chúng tôi.
 行く当てもなかった公方様をずっと かくまっていたのは我ら朝倉じゃ。
 
 413

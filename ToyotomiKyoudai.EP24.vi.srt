@@ -1,6 +1,6 @@
 1
 00:00:02,437 --> 00:00:05,106
-Tháng 10 năm Tenshō thứ 6.
+Tháng 10 năm Tenshou thứ 6.
 
 2
 00:00:05,106 --> 00:00:08,978
@@ -149,7 +149,7 @@ Nghe rõ chưa, các ngươi!
 
 37
 00:05:24,886 --> 00:05:33,594
-Chẳng bao lâu nhà Mōri sẽ đến. Đến lúc đó, chớ làm hổ danh nhà Bessho, hãy giữ vững quyết tâm!
+Chẳng bao lâu nhà Mouri sẽ đến. Đến lúc đó, chớ làm hổ danh nhà Bessho, hãy giữ vững quyết tâm!
 
 38
 00:05:33,594 --> 00:05:35,794
@@ -392,7 +392,7 @@ Chẳng phải giờ chỉ còn cách đến cúi đầu trước điện hạ t
 
 96
 00:12:12,246 --> 00:12:17,085
-Rốt cuộc ta sẽ bị xiên cọc cùng với bánh manjū thôi.
+Rốt cuộc ta sẽ bị xiên cọc cùng với bánh manjuu thôi.
 
 97
 00:12:17,085 --> 00:12:19,421
@@ -545,7 +545,7 @@ Tôi chỉ có một điều muốn nhờ ngài.
 
 134
 00:16:13,230 --> 00:16:20,405
-Xin ngài nhắn với ngài Kanbei rằng Shōjumaru vẫn còn sống.
+Xin ngài nhắn với ngài Kanbei rằng Shoujumaru vẫn còn sống.
 
 135
 00:16:34,953 --> 00:16:37,253
@@ -561,7 +561,7 @@ Không có ở đây sao!? Ngươi đã tìm kỹ chưa?
 
 138
 00:17:22,736 --> 00:17:26,573
-Ngài ấy để lại thư rằng sẽ đến nhà Mōri dẫn viện binh về…
+Ngài ấy để lại thư rằng sẽ đến nhà Mouri dẫn viện binh về…
 
 139
 00:17:26,573 --> 00:17:29,477
@@ -617,7 +617,7 @@ gia tộc của Murashige, đứng đầu là Dashi,
 
 152
 00:19:16,219 --> 00:19:21,919
-bị xử chém đầu theo lệnh ở bãi sông Rokujō tại Kyoto.
+bị xử chém đầu theo lệnh ở bãi sông Rokujou tại Kyoto.
 
 153
 00:19:58,263 --> 00:20:00,765
@@ -922,7 +922,7 @@ Tôi muốn ngài trở thành đồng minh của chúng tôi.
 
 228
 00:30:03,907 --> 00:30:09,450
-Khi nghe phu nhân Dashi kể về Shōjumaru…
+Khi nghe phu nhân Dashi kể về Shoujumaru…
 
 229
 00:30:09,450 --> 00:30:13,318
@@ -1164,7 +1164,7 @@ Thật không cam lòng.
 
 287
 00:37:33,079 --> 00:37:36,750
-Tháng 1 năm Tenshō thứ 8.
+Tháng 1 năm Tenshou thứ 8.
 
 288
 00:37:36,750 --> 00:37:44,950
@@ -1217,7 +1217,7 @@ Thật là.
 
 300
 00:38:37,749 --> 00:38:40,549
-Cháu là Shōjumaru à.
+Cháu là Shoujumaru à.
 
 301
 00:38:43,085 --> 00:38:45,020
@@ -1225,7 +1225,7 @@ Cháu là Shōjumaru à.
 
 302
 00:38:47,424 --> 00:38:51,124
-- Shōju!
+- Shouju!
 - Cha ơi!
 
 303
@@ -1254,7 +1254,7 @@ Dạ.
 
 309
 00:40:05,372 --> 00:40:10,912
-Được rồi, tối nay mở tiệc! Lại đây, Kanbei, Shōjumaru!
+Được rồi, tối nay mở tiệc! Lại đây, Kanbei, Shoujumaru!
 
 310
 00:40:10,912 --> 00:40:14,283
@@ -1341,7 +1341,7 @@ Lần này, ta muốn thong thả nghỉ ngơi một thời gian.
 
 330
 00:43:03,771 --> 00:43:07,640
-Kuroda Kanbei no jō Yoshitaka sinh ra ở vùng đất này
+Kuroda Kanbei no jou Yoshitaka sinh ra ở vùng đất này
 
 331
 00:43:07,640 --> 00:43:11,778

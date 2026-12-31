@@ -90,7 +90,7 @@ Nhờ đó, nhà Hashiba sẽ phải thảo phạt những kẻ theo gương ch�
 
 19
 00:01:40,775 --> 00:01:44,006
-Kishū, Etchū, Shikoku.
+Kishuu, Etchuu, Shikoku.
 紀州 越中 四国。
 
 20
@@ -170,7 +170,7 @@ chúng ta phải có thêm sức mạnh.
 
 35
 00:05:49,244 --> 00:05:54,308
-Khi ấy ở Shikoku, Chōsokabe Motochika
+Khi ấy ở Shikoku, Chousokabe Motochika
 そのころ 四国では 長宗我部元親が
 
 36
@@ -205,7 +205,7 @@ Nhà Hashiba, với những kẻ đã theo phe Oda trong trận chiến trước
 
 42
 00:06:28,459 --> 00:06:32,680
-là Saika và Negoro ở Kishū, đã thảo phạt họ ạ.
+là Saika và Negoro ở Kishuu, đã thảo phạt họ ạ.
 紀州の雑賀と根来を討伐しておりまする。
 
 43
@@ -245,7 +245,7 @@ Thật toàn những con chim lớn cả.
 
 50
 00:07:39,965 --> 00:07:46,765
-Mọi người! Trận đánh Kishū, các ngươi đã vất vả rồi.
+Mọi người! Trận đánh Kishuu, các ngươi đã vất vả rồi.
 皆の者！ 紀州攻め 大儀であった。
 
 51
@@ -261,7 +261,7 @@ Ta muốn cho các ngươi nghỉ ngơi thong thả, nhưng không thể thong t
 
 53
 00:07:56,863 --> 00:07:59,866
-Hồi đáp từ phía Chōsokabe thế nào ạ?
+Hồi đáp từ phía Chousokabe thế nào ạ?
 長宗我部からの返答は 何と？
 
 54
@@ -286,7 +286,7 @@ Em thấy sao, Koichiro?
 
 58
 00:08:18,845 --> 00:08:24,989
-Với ngài Chōsokabe, thống nhất Shikoku là giấc mơ không gì thay thế được.
+Với ngài Chousokabe, thống nhất Shikoku là giấc mơ không gì thay thế được.
 長宗我部殿にとって 四国一統は何にも代え難き夢であった。
 
 59
@@ -321,27 +321,27 @@ Vì sao vậy ạ?
 
 65
 00:08:48,035 --> 00:08:50,387
-Vì nhà Mōri.
+Vì nhà Mouri.
 毛利じゃ。
 
 66
 00:08:50,387 --> 00:08:55,805
-Khi đã chế ngự Shikoku, Iyo sẽ do nhà Mōri cai trị.
+Khi đã chế ngự Shikoku, Iyo sẽ do nhà Mouri cai trị.
 四国を制した暁には伊予は毛利が治める。
 
 67
 00:08:55,805 --> 00:08:59,156
-Đó là thỏa thuận để nhà Mōri đứng về phía chúng ta.
+Đó là thỏa thuận để nhà Mouri đứng về phía chúng ta.
 それが 毛利が我らに味方をするための取り決めじゃ。
 
 68
 00:08:59,156 --> 00:09:04,456
-Với nhà Mōri, chúng ta còn món nợ ân tình từ cuộc đại hồi quân từ Bitchū nữa.
+Với nhà Mouri, chúng ta còn món nợ ân tình từ cuộc đại hồi quân từ Bitchuu nữa.
 毛利には 備中からの大返しの時の借りもあるしのう。
 
 69
 00:09:05,766 --> 00:09:13,457
-Với Chōsokabe, không còn đường nào khác ngoài giao chiến một trận.
+Với Chousokabe, không còn đường nào khác ngoài giao chiến một trận.
 長宗我部とは一戦を交えるよりほかに道はない。
 
 70
@@ -518,7 +518,7 @@ chặt gỗ, gom thợ đóng thuyền về mà đóng thuyền.
 
 103
 00:11:36,833 --> 00:11:39,834
-Ngài đã tính trước nên mới đánh Kishū trước sao?
+Ngài đã tính trước nên mới đánh Kishuu trước sao?
 それを見越して先に紀州を攻めたのか。
 
 104
@@ -667,7 +667,7 @@ Biết vậy mà anh tôi vẫn định làm đấy!
 
 132
 00:14:07,084 --> 00:14:11,107
-Không, không, không, ý là…! Con nuôi danh nghĩa yūshi…
+Không, không, không, ý là…! Con nuôi danh nghĩa yuushi…
 いや いや いや ですから！猶子…
 
 133
@@ -748,7 +748,7 @@ tôi hiểu rõ lắm ạ.
 
 148
 00:15:33,082 --> 00:15:41,792
-Với tôi bây giờ, tôi có thể giành lại ngôi kanpaku từ nhà Nijō.
+Với tôi bây giờ, tôi có thể giành lại ngôi kanpaku từ nhà Nijou.
 今のわしなら 二条家から関白の座を取り戻すことができまする。
 
 149
@@ -975,7 +975,7 @@ Không thể nào… Nếu vậy, con thuyền kia, làm sao mà…
 
 193
 00:20:43,860 --> 00:20:47,197
-Rút về thành Hakuchijō cố thủ thôi.
+Rút về thành Hakuchijou cố thủ thôi.
 ここは 白地城に引き 籠城する。
 
 194
@@ -992,7 +992,7 @@ Rút về thành Hakuchijō cố thủ thôi.
 
 196
 00:20:59,062 --> 00:21:05,488
-Tháng 6 năm Tenshō thứ 13. Cuộc tấn công Shikoku cuối cùng đã bùng nổ.
+Tháng 6 năm Tenshou thứ 13. Cuộc tấn công Shikoku cuối cùng đã bùng nổ.
 天正１３年６月。ついに四国攻めの火蓋が切られました。
 
 197
@@ -1043,7 +1043,7 @@ Bẩm báo! Mặt trận Sanuki đã tan vỡ hoàn toàn rồi ạ!
 
 206
 00:22:17,840 --> 00:22:22,140
-Quân Mōri đang tấn công các thành ở Iyo ạ.
+Quân Mouri đang tấn công các thành ở Iyo ạ.
 伊予の諸城には毛利が攻め寄せております。
 
 207
@@ -1063,7 +1063,7 @@ Trước đợt tấn công dữ dội của quân Hashiba, tuyến phòng thủ
 
 210
 00:23:10,455 --> 00:23:17,134
-Chắc ngài là ngài Tani Chūbei no jō, người giữ thành Ichinomiya.
+Chắc ngài là ngài Tani Chuubei no jou, người giữ thành Ichinomiya.
 一宮城代 谷 忠兵衛尉殿とお見受けいたす。
 
 211
@@ -1083,7 +1083,7 @@ Ta xin từ chối.
 
 214
 00:23:32,791 --> 00:23:39,591
-Ta muốn nhờ ngươi làm trung gian với ngài Chōsokabe.
+Ta muốn nhờ ngươi làm trung gian với ngài Chousokabe.
 そなたには長宗我部殿との仲立ちをお願いしたい。
 
 215
@@ -1215,7 +1215,7 @@ Không...
 
 240
 00:26:03,429 --> 00:26:08,735
-Hẳn ngài Chōsokabe cũng đang phân vân.
+Hẳn ngài Chousokabe cũng đang phân vân.
 長宗我部殿とて 迷うておるのであろう。
 
 241
@@ -1265,7 +1265,7 @@ phải chết một cách vô ích.
 
 250
 00:26:48,887 --> 00:26:54,317
-Ngài Chōsokabe là một người mạnh mẽ.
+Ngài Chousokabe là một người mạnh mẽ.
 長宗我部殿は お強いお方じゃ。
 
 251
@@ -1275,7 +1275,7 @@ Nhưng hơn thế nữa, ngài ấy là người rất nhân hậu.
 
 252
 00:27:02,902 --> 00:27:06,256
-Ta muốn thuyết phục ngài Chōsokabe.
+Ta muốn thuyết phục ngài Chousokabe.
 わしは 長宗我部殿を説き伏せたい。
 
 253
@@ -1515,7 +1515,7 @@ Không còn ai khác nữa sao?
 
 300
 00:33:39,812 --> 00:33:44,512
-Người có thể lay động lòng ngài Chōsokabe ấy.
+Người có thể lay động lòng ngài Chousokabe ấy.
 長宗我部殿のお心を動かせる者は。
 
 301
@@ -1571,7 +1571,7 @@ Người có thể thuyết phục được chúa công chỉ có chúa công c�
 
 311
 00:35:49,294 --> 00:35:55,837
-Đó mới là Chōsokabe Motochika đích thực.
+Đó mới là Chousokabe Motochika đích thực.
 あれが 真の長宗我部元親ながじゃと。
 
 312
@@ -1631,7 +1631,7 @@ là một người như thế ạ.
 
 323
 00:38:26,976 --> 00:38:32,282
-Lâu rồi không gặp, thưa ngài Chōsokabe.
+Lâu rồi không gặp, thưa ngài Chousokabe.
 お久しぶりでござりまする長宗我部殿。
 
 324
@@ -1771,7 +1771,7 @@ xin được góp sức cho giấc mơ thiên hạ nhất thống.
 
 351
 00:42:14,998 --> 00:42:18,919
-Ngày 11 tháng 7 năm Tenshō thứ 13,
+Ngày 11 tháng 7 năm Tenshou thứ 13,
 天正１３年７月１１日
 
 352
@@ -1831,7 +1831,7 @@ Tường đá nozura-zumi (xếp đá tự nhiên) thời Toyotomi.
 
 363
 00:43:26,172 --> 00:43:30,077
-Loại đá được gọi là đá xanh xứ Kishū đã được sử dụng,
+Loại đá được gọi là đá xanh xứ Kishuu đã được sử dụng,
 紀州の青石と呼ばれる岩が使用され
 
 364
@@ -1851,7 +1851,7 @@ Thành Ichinomiya, xứ Awa.
 
 367
 00:43:51,935 --> 00:43:59,224
-Giữa cuộc chinh phạt, Hidenaga tìm kiếm con đường hòa nghị với Chōsokabe Motochika.
+Giữa cuộc chinh phạt, Hidenaga tìm kiếm con đường hòa nghị với Chousokabe Motochika.
 攻略のさなか 秀長は長宗我部元親との和睦の道を模索。
 
 368
@@ -1866,7 +1866,7 @@ với điều kiện bảo đảm giữ nguyên lãnh địa một xứ Tosa, ô
 
 370
 00:44:08,971 --> 00:44:11,740
-Chōsokabe Motochika sau đó
+Chousokabe Motochika sau đó
 長宗我部元親は その後
 
 371

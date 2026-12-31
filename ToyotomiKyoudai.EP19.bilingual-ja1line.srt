@@ -87,7 +87,7 @@ Ta sẽ chuyển đến Azuchi.
 
 18
 00:04:11,088 --> 00:04:13,592
-Tháng 1 năm Tenshō thứ 4.
+Tháng 1 năm Tenshou thứ 4.
 天正４年１月。
 
 19
@@ -240,7 +240,7 @@ theo lời khuyên của Nobunaga, đã nhận con gái thứ tư của Toshiie 
 
 48
 00:06:05,710 --> 00:06:09,615
-Gōhime, làm con nuôi.
+Gouhime, làm con nuôi.
 豪姫を養女として迎えました。
 
 49
@@ -276,7 +276,7 @@ Thôi nào.
 
 55
 00:06:37,142 --> 00:06:40,612
-Sau này nếu Gō có được chàng rể tốt,
+Sau này nếu Gou có được chàng rể tốt,
 いずれ　お豪に　よき婿が来てくれれば
 
 56
@@ -346,7 +346,7 @@ Bản dịch do Harukitv Fansub thực hiện.
 
 69
 00:07:31,598 --> 00:07:34,636
-Năm Tenshō thứ 5, quân Oda
+Năm Tenshou thứ 5, quân Oda
 天正５年 織田軍は
 
 70
@@ -657,7 +657,7 @@ Xin ngài hãy cứu phu nhân Chika!
 
 130
 00:13:19,498 --> 00:13:24,103
-Nơi Koichiro và mọi người hướng đến là biên giới Ōmi và Mino,
+Nơi Koichiro và mọi người hướng đến là biên giới Oumi và Mino,
 小一郎たちが向かったのは近江と美濃の国境
 
 131
@@ -709,7 +709,7 @@ Ta là Hashiba Koichiro.
 
 140
 00:14:02,609 --> 00:14:07,082
-Hashiba... ở Ōmi sao?
+Hashiba... ở Oumi sao?
 羽柴…　近江の？
 
 141
@@ -770,7 +770,7 @@ Giờ thằng bé ở đâu!?
 
 152
 00:14:47,389 --> 00:14:52,624
-Cha mẹ của ngài Yorihiro đang nuôi dạy cậu ấy ở làng Hōkyūji ạ.
+Cha mẹ của ngài Yorihiro đang nuôi dạy cậu ấy ở làng Houkyuuji ạ.
 頼広様のお父上とお母上が宝久寺村でお育てになっております。
 
 153
@@ -790,7 +790,7 @@ Cha của ngài Yorihiro, ngài Yorimasa,
 
 156
 00:15:04,072 --> 00:15:11,579
-nhất quyết không tha thứ cho phu nhân Chika, con gái của Andō Morinari, người đã trở cờ theo nhà Oda,
+nhất quyết không tha thứ cho phu nhân Chika, con gái của Andou Morinari, người đã trở cờ theo nhà Oda,
 織田に寝返った安藤守就の娘であるお慶様を　決して許そうとはなさらず
 
 157
@@ -847,7 +847,7 @@ Ta đã bảo kéo cung bằng bụng cơ mà.
 
 167
 00:16:17,081 --> 00:16:20,418
-Cha mày từng là trọng thần của nhà Saitō đấy!
+Cha mày từng là trọng thần của nhà Saitou đấy!
 お前の父は　斎藤家の重臣だったのじゃぞ。
 
 168
@@ -2162,12 +2162,12 @@ Ta biết rồi!
 
 427
 00:43:01,683 --> 00:43:07,089
-Thị trấn Kōra, tỉnh Shiga, nằm ở phía đông hồ Biwa.
+Thị trấn Koura, tỉnh Shiga, nằm ở phía đông hồ Biwa.
 琵琶湖の東に位置する滋賀県甲良町。
 
 428
 00:43:07,089 --> 00:43:13,262
-Tương truyền Tōdō Takatora sinh ra tại vùng đất này.
+Tương truyền Toudou Takatora sinh ra tại vùng đất này.
 この地で藤堂高虎は生まれたと伝わります。
 
 429
@@ -2187,7 +2187,7 @@ có thể hình vạm vỡ.
 
 432
 00:43:25,039 --> 00:43:30,839
-tương truyền do Kagemori, người được coi là tổ tiên họ Tōdō, sáng lập.
+tương truyền do Kagemori, người được coi là tổ tiên họ Toudou, sáng lập.
 藤堂氏の祖といわれる景盛が創建したと伝わっています。
 
 433
@@ -2217,12 +2217,12 @@ Thời Edo, Takatora trở thành lãnh chúa phiên.
 
 438
 00:44:00,812 --> 00:44:06,085
-Ông sửa chữa tường đá thành, dời đường Ise Kaidō vào khu thị trấn quanh thành,
+Ông sửa chữa tường đá thành, dời đường Ise Kaidou vào khu thị trấn quanh thành,
 城の石垣の改修や伊勢街道を城下へ移し
 
 439
 00:44:06,085 --> 00:44:09,121
-thu hút khách hành hương đến đền Ise Jingū,
+thu hút khách hành hương đến đền Ise Jinguu,
 伊勢神宮に向かう参拝者を取り込むなど
 
 440

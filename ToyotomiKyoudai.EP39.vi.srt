@@ -1,6 +1,6 @@
 1
 00:00:03,018 --> 00:00:05,908
-Tháng 7 năm Tenshō thứ 13.
+Tháng 7 năm Tenshou thứ 13.
 
 2
 00:00:05,908 --> 00:00:08,160
@@ -150,7 +150,7 @@ Xem ra ta quả thật có số không được hưởng phúc con cái.
 
 36
 00:05:09,975 --> 00:05:14,164
-Xin bẩm báo. Ngài Ishikawa Hōki no kami đã tới ạ.
+Xin bẩm báo. Ngài Ishikawa Houki no kami đã tới ạ.
 
 37
 00:05:14,164 --> 00:05:17,464
@@ -176,7 +176,7 @@ Dạ, là việc gì vậy ạ?
 
 42
 00:05:37,502 --> 00:05:43,388
-Sau trận Komaki–Nagakute, nhà Tokugawa vì minh ước với nhà Hōjō
+Sau trận Komaki–Nagakute, nhà Tokugawa vì minh ước với nhà Houjou
 
 43
 00:05:43,388 --> 00:05:48,659
@@ -208,11 +208,11 @@ Giờ mà rút lui thì thể diện nhà Tokugawa không còn nữa.
 
 50
 00:06:08,999 --> 00:06:14,642
-Đó chẳng phải là “thể diện với nhà Hōjō” sao?
+Đó chẳng phải là “thể diện với nhà Houjou” sao?
 
 51
 00:06:14,642 --> 00:06:19,949
-Vì có lời hứa chia lãnh địa nhà Sanada với nhà Hōjō nên
+Vì có lời hứa chia lãnh địa nhà Sanada với nhà Houjou nên
 
 52
 00:06:19,949 --> 00:06:23,803
@@ -305,7 +305,7 @@ Ta định xây cái này ở kinh đô.
 
 73
 00:08:09,257 --> 00:08:12,957
-Hãy dùng làm phần bổ sung để khiến nhà Hōjō phải im lặng.
+Hãy dùng làm phần bổ sung để khiến nhà Houjou phải im lặng.
 
 74
 00:08:14,627 --> 00:08:20,468
@@ -449,7 +449,7 @@ Cái này gửi ngài Hidekatsu ạ.
 
 108
 00:11:26,200 --> 00:11:30,054
-- Thế việc điều hành xứ Ōmi thế nào?
+- Thế việc điều hành xứ Oumi thế nào?
 - Dạ!
 
 109
@@ -553,7 +553,7 @@ Không muốn gả đi đâu là sao hả?
 
 133
 00:13:12,521 --> 00:13:16,337
-Hatsu và Gō đều đã định nơi gả, còn mỗi con thôi.
+Hatsu và Gou đều đã định nơi gả, còn mỗi con thôi.
 
 134
 00:13:16,337 --> 00:13:21,165
@@ -763,7 +763,7 @@ Hả? Đừng nói bậy, chuyện đó làm sao có được.
 
 183
 00:16:39,164 --> 00:16:44,671
-Sōbuji gì chứ. Giờ này còn giảng hòa với nhà Sanada sao được!
+Soubuji gì chứ. Giờ này còn giảng hòa với nhà Sanada sao được!
 
 184
 00:16:44,671 --> 00:16:48,977
@@ -775,7 +775,7 @@ Nếu ngừng đánh nhà Sanada,
 
 186
 00:16:50,942 --> 00:16:53,828
-minh ước với nhà Hōjō cũng có thể rạn nứt ạ.
+minh ước với nhà Houjou cũng có thể rạn nứt ạ.
 
 187
 00:16:53,828 --> 00:16:57,500
@@ -832,7 +832,7 @@ Dù chúng ta có chết trước đi nữa,
 
 200
 00:17:49,481 --> 00:17:53,986
-chúa công có những người con tốt, đứng đầu là ngài Chōmaru, nên
+chúa công có những người con tốt, đứng đầu là ngài Choumaru, nên
 
 201
 00:17:53,986 --> 00:17:58,861
@@ -852,7 +852,7 @@ Giá chúng chết ngay bây giờ nhỉ.
 
 205
 00:18:20,981 --> 00:18:26,138
-Hãy kết đồng minh thêm nhà Date bên cạnh nhà Hōjō ạ. Rồi cả Honganji nữa.
+Hãy kết đồng minh thêm nhà Date bên cạnh nhà Houjou ạ. Rồi cả Honganji nữa.
 
 206
 00:18:26,138 --> 00:18:30,142
@@ -1060,7 +1060,7 @@ Một ngày nào đó, nếu con kế thừa điện hạ,
 
 256
 00:21:40,730 --> 00:21:44,518
-thì mẫu thân sẽ là phu nhân Ōmandokoro (mẫu thân của kanpaku) đấy ạ.
+thì mẫu thân sẽ là phu nhân Oumandokoro (mẫu thân của kanpaku) đấy ạ.
 
 257
 00:21:44,518 --> 00:21:49,318
@@ -1165,7 +1165,7 @@ Chúa công.
 
 282
 00:24:01,114 --> 00:24:07,013
-Nếu mời từ nhà Mōri, hoặc nhà Uesugi, mối gắn kết cũng sâu thêm, chẳng phải một công đôi việc sao ạ?
+Nếu mời từ nhà Mouri, hoặc nhà Uesugi, mối gắn kết cũng sâu thêm, chẳng phải một công đôi việc sao ạ?
 
 283
 00:24:07,013 --> 00:24:10,166
@@ -1762,7 +1762,7 @@ Hãy để ta ở riêng với Nene.
 
 429
 00:41:56,897 --> 00:42:04,097
-Xin bẩm báo. Ngài Ishikawa Hōki no kami đã đến ạ.
+Xin bẩm báo. Ngài Ishikawa Houki no kami đã đến ạ.
 
 430
 00:42:11,110 --> 00:42:14,013
@@ -1802,7 +1802,7 @@ Chacha sinh ra là con gái của Asai Nagamasa và Ichi.
 
 439
 00:43:08,451 --> 00:43:11,441
-Sau khi chia lìa mẹ ở thành Kitanoshō,
+Sau khi chia lìa mẹ ở thành Kitanoshou,
 
 440
 00:43:11,441 --> 00:43:16,441
@@ -1814,7 +1814,7 @@ Yodo, quận Fushimi, thành phố Kyoto.
 
 442
 00:43:22,465 --> 00:43:26,252
-Năm Tenshō thứ 17, để Chacha sinh nở,
+Năm Tenshou thứ 17, để Chacha sinh nở,
 
 443
 00:43:26,252 --> 00:43:30,139
@@ -1838,7 +1838,7 @@ sau khi Hideyoshi qua đời, gánh vác vận mệnh nhà Toyotomi.
 
 448
 00:43:49,298 --> 00:43:51,678
-Rồi năm Keichō thứ 20,
+Rồi năm Keichou thứ 20,
 
 449
 00:43:51,678 --> 00:43:56,878
@@ -1846,7 +1846,7 @@ cô khép lại cuộc đời 46 năm đầy sóng gió ở Osaka.
 
 450
 00:43:58,433 --> 00:44:04,739
-Yōgenin, nơi Chacha từng xây dựng để cầu siêu cho cha là Nagamasa.
+Yougenin, nơi Chacha từng xây dựng để cầu siêu cho cha là Nagamasa.
 
 451
 00:44:04,739 --> 00:44:09,613
@@ -1854,7 +1854,7 @@ Một năm sau ngày cô mất, một pháp sự đã được cử hành.
 
 452
 00:44:09,613 --> 00:44:16,413
-Người chủ trì được cho là Gō, em gái cô, người đã gả vào nhà Tokugawa.
+Người chủ trì được cho là Gou, em gái cô, người đã gả vào nhà Tokugawa.
 
 453
 00:44:18,085 --> 00:44:20,957

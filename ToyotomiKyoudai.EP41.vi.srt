@@ -115,7 +115,7 @@ Nhưng không thể cứ nói vậy mãi được.
 
 29
 00:02:24,880 --> 00:02:30,461
-Nhà Shimazu ở Kyushu không tuân theo Sōbuji, vẫn tiếp tục hành động tùy tiện.
+Nhà Shimazu ở Kyushu không tuân theo Soubuji, vẫn tiếp tục hành động tùy tiện.
 
 30
 00:02:30,461 --> 00:02:33,304
@@ -159,7 +159,7 @@ Còn đưa ai nữa chứ?
 
 40
 00:03:08,630 --> 00:03:12,277
-Là bà Ōmandokoro ạ.
+Là bà Oumandokoro ạ.
 
 41
 00:03:12,277 --> 00:03:14,829
@@ -175,7 +175,7 @@ Làm sao có thể đưa bà ngoại ra được!
 
 44
 00:03:21,201 --> 00:03:25,071
-- Ngoài bà Ōmandokoro ra, không còn ai khác.
+- Ngoài bà Oumandokoro ra, không còn ai khác.
 - Im đi!
 
 45
@@ -201,7 +201,7 @@ Thế này được rồi.
 
 50
 00:04:20,108 --> 00:04:23,064
-Ngài Rikyū cũng từng nói mà.
+Ngài Rikyuu cũng từng nói mà.
 
 51
 00:04:23,064 --> 00:04:29,564
@@ -368,7 +368,7 @@ Có thư từ Osaka gửi đến.
 
 90
 00:08:38,244 --> 00:08:45,444
-Đến cả Ōmandokoro mà cũng đưa đi, các anh nàng không có chút tình người nào sao?
+Đến cả Oumandokoro mà cũng đưa đi, các anh nàng không có chút tình người nào sao?
 
 91
 00:08:50,454 --> 00:08:54,366
@@ -448,7 +448,7 @@ Cuối cùng Tokugawa cũng thượng kinh rồi!
 
 110
 00:11:04,662 --> 00:11:07,525
-Nhờ công của Ōmandokoro và phu nhân Asahi ạ!
+Nhờ công của Oumandokoro và phu nhân Asahi ạ!
 
 111
 00:11:07,525 --> 00:11:09,525
@@ -497,7 +497,7 @@ Em đã rõ ạ.
 
 122
 00:12:08,949 --> 00:12:12,483
-Ngày 18 tháng 10 năm Tenshō thứ 14.
+Ngày 18 tháng 10 năm Tenshou thứ 14.
 
 123
 00:12:12,483 --> 00:12:16,121
@@ -541,7 +541,7 @@ Thứ quan trọng đối với nhà Toyotomi.
 
 133
 00:12:59,637 --> 00:13:02,966
-Ý chúa công là Ōmandokoro ạ?
+Ý chúa công là Oumandokoro ạ?
 
 134
 00:13:02,966 --> 00:13:05,861
@@ -592,7 +592,7 @@ Nhân tiện, ngài Tokugawa, cánh tay ấy là sao vậy ạ?
 145
 00:14:08,822 --> 00:14:14,036
 - ...chắc là vậy.
-- Là nhà Hōjō ạ?
+- Là nhà Houjou ạ?
 
 146
 00:14:14,036 --> 00:14:15,975
@@ -645,7 +645,7 @@ tôi thật sự biết ơn.
 
 158
 00:15:23,805 --> 00:15:26,069
-Chuyện của Ōmandokoro và Asahi...
+Chuyện của Oumandokoro và Asahi...
 
 159
 00:15:26,069 --> 00:15:28,655
@@ -721,7 +721,7 @@ Người tiếp đãi ta sẽ là Hidenaga.
 
 177
 00:16:55,993 --> 00:17:00,381
-Sẽ làm giả như hắn bị thích khách nhà Hōjō nhắm vào ta giết chết.
+Sẽ làm giả như hắn bị thích khách nhà Houjou nhắm vào ta giết chết.
 
 178
 00:17:00,381 --> 00:17:04,270
@@ -730,7 +730,7 @@ Sẽ làm giả như hắn bị thích khách nhà Hōjō nhắm vào ta giết 
 
 179
 00:17:04,270 --> 00:17:08,420
-Sau đó, vài người trong số đó giả danh thích khách nhà Hōjō
+Sau đó, vài người trong số đó giả danh thích khách nhà Houjou
 
 180
 00:17:08,420 --> 00:17:11,220
@@ -1094,7 +1094,7 @@ mưu kế của ta.
 
 268
 00:26:15,269 --> 00:26:18,600
-Giả vờ như việc làm của nhà Hōjō...
+Giả vờ như việc làm của nhà Houjou...
 
 269
 00:26:18,600 --> 00:26:22,298
@@ -1119,7 +1119,7 @@ Khi chúng tôi trở về Okazaki
 
 274
 00:26:42,668 --> 00:26:45,571
-chúng tôi sẽ trả lại Ōmandokoro và Asahi.
+chúng tôi sẽ trả lại Oumandokoro và Asahi.
 
 275
 00:26:45,571 --> 00:26:49,270
@@ -1318,7 +1318,7 @@ dường như cũng không tệ.
 
 323
 00:32:25,792 --> 00:32:32,334
-Ngài Tokugawa Sanmi Chūjō đã tới!
+Ngài Tokugawa Sanmi Chuujou đã tới!
 
 324
 00:32:58,173 --> 00:33:02,480
@@ -1346,7 +1346,7 @@ Từ hôm nay, Ieyasu này nguyện liều thân mệnh phụng sự điện h�
 
 330
 00:34:07,795 --> 00:34:15,506
-Mọi người, hãy nhìn xem! Anh kiệt số một Nhật Bản, ngài Tokugawa Chūjō,
+Mọi người, hãy nhìn xem! Anh kiệt số một Nhật Bản, ngài Tokugawa Chuujou,
 
 331
 00:34:15,506 --> 00:34:21,293

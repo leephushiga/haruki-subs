@@ -229,7 +229,7 @@ Tiến triển thế nào?
 
 56
 00:06:35,248 --> 00:06:38,586
-Kawanagi-shū đang làm việc rất tốt ạ.
+Kawanagi-shuu đang làm việc rất tốt ạ.
 
 57
 00:06:38,586 --> 00:06:44,389
@@ -249,7 +249,7 @@ Ngài Masakatsu! Ngài Masakatsu.
 
 61
 00:06:53,433 --> 00:06:55,633
-Quân nhà Saitō đến!
+Quân nhà Saitou đến!
 
 62
 00:07:00,041 --> 00:07:03,912
@@ -438,15 +438,15 @@ Nhưng thực tế, nơi đó cách thành chính Inabayama của địch khá x
 
 107
 00:10:29,792 --> 00:10:34,632
-trên đường lại có Ujiie ở thành Ōgaki, Inaba ở thành Sone,
+trên đường lại có Ujiie ở thành Ougaki, Inaba ở thành Sone,
 
 108
 00:10:34,632 --> 00:10:37,280
-và Andō ở thành Kitagata chặn đường tiến quân.
+và Andou ở thành Kitagata chặn đường tiến quân.
 
 109
 00:10:37,280 --> 00:10:39,615
-Mino Sanninshū (ba hào kiệt xứ Mino) à.
+Mino Sanninshuu (ba hào kiệt xứ Mino) à.
 
 110
 00:10:39,615 --> 00:10:43,454
@@ -554,7 +554,7 @@ Có sao đâu. Cứ cho chúng nếm mùi đau đớn lần nữa đi.
 
 136
 00:13:12,736 --> 00:13:17,880
-Lần này dường như chúng đã liên kết với Kawanagi-shū,
+Lần này dường như chúng đã liên kết với Kawanagi-shuu,
 
 137
 00:13:17,880 --> 00:13:21,180
@@ -918,7 +918,7 @@ Lì lợm thật.
 
 224
 00:22:06,736 --> 00:22:11,605
-Đành chờ ngài Andō đến tham chiến rồi mới tổng tấn công thôi.
+Đành chờ ngài Andou đến tham chiến rồi mới tổng tấn công thôi.
 
 225
 00:22:11,605 --> 00:22:15,075
@@ -1192,7 +1192,7 @@ Cảm ơn cha.
 
 291
 00:29:22,383 --> 00:29:29,583
-Một đội quân khá lớn của nhà Saitō đã tấn công pháo đài Sunomata vừa hoàn thành.
+Một đội quân khá lớn của nhà Saitou đã tấn công pháo đài Sunomata vừa hoàn thành.
 
 292
 00:29:31,097 --> 00:29:35,297
@@ -1301,7 +1301,7 @@ Koichiro!
 
 318
 00:34:06,264 --> 00:34:11,871
-Hẳn ngài là thành chủ thành Kitagata, ngài Andō Iga no kami ạ.
+Hẳn ngài là thành chủ thành Kitagata, ngài Andou Iga no kami ạ.
 
 319
 00:34:11,871 --> 00:34:17,575
@@ -1310,7 +1310,7 @@ Hẳn ngài là thành chủ thành Kitagata, ngài Andō Iga no kami ạ.
 
 320
 00:34:17,575 --> 00:34:21,078
-Quả không hổ là một trong ba vị được ca tụng là Mino Sanninshū ạ.
+Quả không hổ là một trong ba vị được ca tụng là Mino Sanninshuu ạ.
 
 321
 00:34:21,078 --> 00:34:25,750
@@ -1376,7 +1376,7 @@ Rằng ngài Nobunaga nhất định sẽ tạo nên một thời đại mới �
 
 336
 00:35:25,448 --> 00:35:30,248
-Liệu ngài Saitō Tatsuoki có làm được điều đó không ạ?
+Liệu ngài Saitou Tatsuoki có làm được điều đó không ạ?
 
 337
 00:35:32,753 --> 00:35:36,625
@@ -1438,7 +1438,7 @@ May quá…
 351
 00:38:49,426 --> 00:38:52,329
 - Koroku!
-- Ồ, Shōemon đấy à?
+- Ồ, Shouemon đấy à?
 
 352
 00:38:52,329 --> 00:38:54,898
@@ -1618,7 +1618,7 @@ Nao!
 
 395
 00:43:02,092 --> 00:43:06,792
-Thành phố Ōgaki, tỉnh Gifu, được mệnh danh là Đô thị Nước.
+Thành phố Ougaki, tỉnh Gifu, được mệnh danh là Đô thị Nước.
 
 396
 00:43:08,433 --> 00:43:11,269
@@ -1650,15 +1650,15 @@ Sự kiện này, nhờ cuốn yomihon (truyện đọc) viết thời Edo
 
 403
 00:43:43,801 --> 00:43:49,675
-mang tên “Ehon Taikōki”, đã thu hút sự chú ý.
+mang tên “Ehon Taikouki”, đã thu hút sự chú ý.
 
 404
 00:43:49,675 --> 00:43:53,813
-“Ehon Taikōki” thịnh hành chủ yếu ở vùng Kamigata,
+“Ehon Taikouki” thịnh hành chủ yếu ở vùng Kamigata,
 
 405
 00:43:53,813 --> 00:44:00,113
-ăn theo sức hút ấy, cả kịch rối jōruri và kabuki cũng ra đời.
+ăn theo sức hút ấy, cả kịch rối joururi và kabuki cũng ra đời.
 
 406
 00:44:01,619 --> 00:44:06,758

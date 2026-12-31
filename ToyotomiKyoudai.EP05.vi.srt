@@ -117,7 +117,7 @@ Ngài ấy đến rồi kìa.
 
 30
 00:04:23,436 --> 00:04:29,110
-Điện hạ! Kinoshita Tokichiro Hideyoshi thuộc đội umamawari-shū (cận vệ cưỡi ngựa) xin ra mắt ạ.
+Điện hạ! Kinoshita Tokichiro Hideyoshi thuộc đội umamawari-shuu (cận vệ cưỡi ngựa) xin ra mắt ạ.
 
 31
 00:04:29,110 --> 00:04:33,981
@@ -590,7 +590,7 @@ Trận đầu tiên là
 
 145
 00:13:11,892 --> 00:13:14,595
-Umamawari-shū Maeda Matazaemon.
+Umamawari-shuu Maeda Matazaemon.
 
 146
 00:13:14,595 --> 00:13:16,530
@@ -630,11 +630,11 @@ Thế này thì không ổn rồi.
 
 155
 00:14:25,768 --> 00:14:30,271
-Tiếp theo, trận thứ hai: umamawari-shū Kinoshita Tokichiro,
+Tiếp theo, trận thứ hai: umamawari-shuu Kinoshita Tokichiro,
 
 156
 00:14:30,271 --> 00:14:35,144
-cũng thuộc umamawari-shū Kawashima Kihachiro.
+cũng thuộc umamawari-shuu Kawashima Kihachiro.
 
 157
 00:14:35,144 --> 00:14:38,981
@@ -1049,7 +1049,7 @@ Như vậy sẽ dễ dàng hạ được thành.
 
 257
 00:24:39,052 --> 00:24:43,625
-Thành chủ Unuma, Osawa Jirozaemon, từ một rōnin quèn (samurai không chủ)
+Thành chủ Unuma, Osawa Jirozaemon, từ một rounin quèn (samurai không chủ)
 
 258
 00:24:43,625 --> 00:24:49,131

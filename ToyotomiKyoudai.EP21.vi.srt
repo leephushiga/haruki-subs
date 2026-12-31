@@ -33,7 +33,7 @@ Nobunaga đã ra lệnh cho Hideyoshi
 
 9
 00:00:34,567 --> 00:00:39,118
-xuất binh đến Harima làm bàn đạp tấn công nhà Mōri.
+xuất binh đến Harima làm bàn đạp tấn công nhà Mouri.
 
 10
 00:00:39,118 --> 00:00:44,924
@@ -41,7 +41,7 @@ Nhưng ở Harima, từ hai năm trước, Araki Murashige đã tiến hành chi
 
 11
 00:00:44,924 --> 00:00:51,131
-lôi kéo các quốc chúng (thế lực địa phương) về phe mình, củng cố bàn đạp đánh nhà Mōri.
+lôi kéo các quốc chúng (thế lực địa phương) về phe mình, củng cố bàn đạp đánh nhà Mouri.
 
 12
 00:00:51,131 --> 00:00:55,003
@@ -112,7 +112,7 @@ Này, buông ra. Ta đã bảo tự mình làm là được rồi mà.
 
 28
 00:04:14,074 --> 00:04:18,413
-Bị kẹp giữa nhà Oda của chúng ta và đại quốc phía tây là nhà Mōri,
+Bị kẹp giữa nhà Oda của chúng ta và đại quốc phía tây là nhà Mouri,
 
 29
 00:04:18,413 --> 00:04:22,752
@@ -124,7 +124,7 @@ Lúc ấy, ở Harima có các quốc chúng lớn nhỏ như Akamatsu, Bessho,
 
 31
 00:04:29,259 --> 00:04:34,132
-chia thành phe Oda và phe Mōri đối đầu nhau.
+chia thành phe Oda và phe Mouri đối đầu nhau.
 
 32
 00:04:34,132 --> 00:04:36,766
@@ -132,7 +132,7 @@ Ra tay với Harima nghĩa là
 
 33
 00:04:36,766 --> 00:04:41,270
-phải gườm nhau với nhà Mōri ở phía sau đó.
+phải gườm nhau với nhà Mouri ở phía sau đó.
 
 34
 00:04:41,270 --> 00:04:44,607
@@ -241,7 +241,7 @@ Không, người phải cảm ơn là ta mới đúng.
 
 59
 00:06:22,243 --> 00:06:27,750
-Nghe nói kishōmon cho anh trai ta hôm trước là nhờ nàng.
+Nghe nói kishoumon cho anh trai ta hôm trước là nhờ nàng.
 
 60
 00:06:27,750 --> 00:06:30,252
@@ -450,7 +450,7 @@ Cho ta thêm nữa.
 
 111
 00:11:28,766 --> 00:11:33,539
-Tháng 10 năm Tenshō thứ 5, Hideyoshi và mọi người
+Tháng 10 năm Tenshou thứ 5, Hideyoshi và mọi người
 
 112
 00:11:33,539 --> 00:11:38,108
@@ -466,7 +466,7 @@ Tôi đã chờ ngài ạ.
 
 115
 00:11:46,918 --> 00:11:50,288
-Tôi là Kodera Kanbei no jō Yoshitaka.
+Tôi là Kodera Kanbei no jou Yoshitaka.
 
 116
 00:11:50,288 --> 00:11:55,128
@@ -621,7 +621,7 @@ Ch... chuyện đó thật sao?
 
 152
 00:14:36,461 --> 00:14:39,765
-...rằng ngài Bessho đang bí mật thông đồng với nhà Mōri...
+...rằng ngài Bessho đang bí mật thông đồng với nhà Mouri...
 
 153
 00:14:39,765 --> 00:14:44,433
@@ -727,7 +727,7 @@ Sao hả, Kanbei? Ngươi làm được không?
 
 178
 00:16:56,974 --> 00:17:04,550
-Trước hết, tôi xin dâng con trưởng của tôi là Shōjumaru.
+Trước hết, tôi xin dâng con trưởng của tôi là Shoujumaru.
 
 179
 00:17:04,550 --> 00:17:10,423
@@ -879,7 +879,7 @@ mà đương chủ lóc cóc đi thì làm mất mặt nhà Bessho.
 
 215
 00:19:47,753 --> 00:19:52,893
-Ngài Yoshichika vẫn âm ỉ ý định theo nhà Mōri.
+Ngài Yoshichika vẫn âm ỉ ý định theo nhà Mouri.
 
 216
 00:19:52,893 --> 00:19:56,263
@@ -1029,7 +1029,7 @@ Tôi e như vậy là hơi vội ạ.
 
 252
 00:22:52,456 --> 00:22:57,296
-Tôi không nghĩ nhà Mōri sẽ cứ im lặng thế này đâu ạ.
+Tôi không nghĩ nhà Mouri sẽ cứ im lặng thế này đâu ạ.
 
 253
 00:22:57,296 --> 00:23:03,068
@@ -1061,23 +1061,23 @@ Cứ thế tiến về phía tây.
 
 260
 00:23:35,637 --> 00:23:41,771
-Trước hết nên chiếm thành Kōzuki ạ.
+Trước hết nên chiếm thành Kouzuki ạ.
 
 261
 00:23:41,771 --> 00:23:48,115
-Thành Kōzuki nằm ở biên giới Harima, Bizen và Mimasaka,
+Thành Kouzuki nằm ở biên giới Harima, Bizen và Mimasaka,
 
 262
 00:23:48,115 --> 00:23:53,789
-Akamatsu Masanori, người phía Mōri–Ukita, đang là thành chủ ạ.
+Akamatsu Masanori, người phía Mouri–Ukita, đang là thành chủ ạ.
 
 263
 00:23:53,789 --> 00:23:58,628
-Đó là thành ở tuyến đầu của phía Mōri ạ.
+Đó là thành ở tuyến đầu của phía Mouri ạ.
 
 264
 00:23:58,628 --> 00:24:01,398
-Đúng là nếu chiếm giữ được nơi này, nhà Mōri cũng không dễ gì
+Đúng là nếu chiếm giữ được nơi này, nhà Mouri cũng không dễ gì
 
 265
 00:24:01,398 --> 00:24:04,868
@@ -1089,7 +1089,7 @@ Có lẽ được đấy.
 
 267
 00:24:06,935 --> 00:24:11,573
-Nhà Mōri chắc cũng không ngờ chúng ta lại lập tức hướng về phía tây.
+Nhà Mouri chắc cũng không ngờ chúng ta lại lập tức hướng về phía tây.
 
 268
 00:24:11,573 --> 00:24:16,746
@@ -1110,7 +1110,7 @@ Còn một thứ nữa tôi muốn có được ạ.
 
 272
 00:24:30,595 --> 00:24:38,101
-Tháng 11 năm Tenshō thứ 5, Hideyoshi cùng đoàn quân tiến quân về phía tây Harima, nhắm tới thành Kōzuki.
+Tháng 11 năm Tenshou thứ 5, Hideyoshi cùng đoàn quân tiến quân về phía tây Harima, nhắm tới thành Kouzuki.
 
 273
 00:24:38,101 --> 00:24:42,272
@@ -1151,7 +1151,7 @@ Mai phục ở đó, giết hay bắt chúng thì
 
 282
 00:25:16,409 --> 00:25:22,409
-trước trận Kōzuki, quân mình sẽ không phải chết vô ích ạ.
+trước trận Kouzuki, quân mình sẽ không phải chết vô ích ạ.
 
 283
 00:25:25,750 --> 00:25:31,550
@@ -1829,7 +1829,7 @@ Ngài Maeno, mỏ bạc Ikuno thế nào rồi?
 
 447
 00:41:15,589 --> 00:41:20,762
-Ngoài ra, tôi có nghe một chuyện hơi đáng lo về thành Kōzuki.
+Ngoài ra, tôi có nghe một chuyện hơi đáng lo về thành Kouzuki.
 
 448
 00:41:20,762 --> 00:41:24,266
@@ -1846,7 +1846,7 @@ Không, họ đã đại thắng,
 
 451
 00:41:31,773 --> 00:41:36,277
-và nghe nói ngài Amago Katsuhisa cùng ngài Yamanaka Yukimori đã vào thành Kōzuki.
+và nghe nói ngài Amago Katsuhisa cùng ngài Yamanaka Yukimori đã vào thành Kouzuki.
 
 452
 00:41:36,277 --> 00:41:39,914
@@ -1858,7 +1858,7 @@ Vậy điều gì khiến ngài bận tâm?
 
 454
 00:41:43,286 --> 00:41:46,122
-Người trong thành Kōzuki đều bị chém đầu,
+Người trong thành Kouzuki đều bị chém đầu,
 
 455
 00:41:46,122 --> 00:41:50,461
@@ -1882,7 +1882,7 @@ Ngài Nagaharu chẳng phải đã hứa sẽ theo nhà Oda sao!
 
 460
 00:42:42,780 --> 00:42:45,616
-Đây là ngài Ankokuji Ekei, sứ giả của nhà Mōri.
+Đây là ngài Ankokuji Ekei, sứ giả của nhà Mouri.
 
 461
 00:42:45,616 --> 00:42:47,551
@@ -1890,7 +1890,7 @@ Tuyệt đối không có chuyện phản bội điện hạ...!
 
 462
 00:42:47,551 --> 00:42:50,921
-Viện binh không đến, tức là bảo bỏ mặc thành Kōzuki sao!
+Viện binh không đến, tức là bảo bỏ mặc thành Kouzuki sao!
 
 463
 00:42:50,921 --> 00:42:52,991
@@ -1902,11 +1902,11 @@ Ngài sao vậy! Ngài Takenaka!
 
 465
 00:43:01,701 --> 00:43:05,572
-Xứ Tajima, nay là phía bắc tỉnh Hyōgo,
+Xứ Tajima, nay là phía bắc tỉnh Hyougo,
 
 466
 00:43:05,572 --> 00:43:10,272
-là vùng đất nơi thế lực Oda và Mōri va chạm nhau.
+là vùng đất nơi thế lực Oda và Mouri va chạm nhau.
 
 467
 00:43:11,911 --> 00:43:17,617
@@ -1926,7 +1926,7 @@ mỏ phồn thịnh với tư cách mỏ bạc trực thuộc.
 
 471
 00:43:32,468 --> 00:43:36,937
-Trong đường hầm được sử dụng đến khi đóng mỏ năm Shōwa 48,
+Trong đường hầm được sử dụng đến khi đóng mỏ năm Shouwa 48,
 
 472
 00:43:36,937 --> 00:43:42,237
@@ -1950,7 +1950,7 @@ Người đánh chiếm thành này trong cuộc chinh phạt Tajima là Hidenag
 
 477
 00:44:04,265 --> 00:44:09,105
-Trong "Shinchō Kōki", Hidenaga đến vùng đất này làm thành đại
+Trong "Shinchou Kouki", Hidenaga đến vùng đất này làm thành đại
 
 478
 00:44:09,105 --> 00:44:13,405

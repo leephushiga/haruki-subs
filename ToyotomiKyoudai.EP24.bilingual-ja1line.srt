@@ -1,6 +1,6 @@
 1
 00:00:02,437 --> 00:00:05,106
-Tháng 10 năm Tenshō thứ 6.
+Tháng 10 năm Tenshou thứ 6.
 天正６年１０月。
 
 2
@@ -184,7 +184,7 @@ Nghe rõ chưa, các ngươi!
 
 37
 00:05:24,886 --> 00:05:33,594
-Chẳng bao lâu nhà Mōri sẽ đến. Đến lúc đó, chớ làm hổ danh nhà Bessho, hãy giữ vững quyết tâm!
+Chẳng bao lâu nhà Mouri sẽ đến. Đến lúc đó, chớ làm hổ danh nhà Bessho, hãy giữ vững quyết tâm!
 じきに毛利が来る。　それまで別所の名に恥じず　志を貫くのじゃ！
 
 38
@@ -486,7 +486,7 @@ Chẳng phải giờ chỉ còn cách đến cúi đầu trước điện hạ t
 
 96
 00:12:12,246 --> 00:12:17,085
-Rốt cuộc ta sẽ bị xiên cọc cùng với bánh manjū thôi.
+Rốt cuộc ta sẽ bị xiên cọc cùng với bánh manjuu thôi.
 まんじゅうごと串刺しにされるのがオチじゃ。
 
 97
@@ -677,7 +677,7 @@ Tôi chỉ có một điều muốn nhờ ngài.
 
 134
 00:16:13,230 --> 00:16:20,405
-Xin ngài nhắn với ngài Kanbei rằng Shōjumaru vẫn còn sống.
+Xin ngài nhắn với ngài Kanbei rằng Shoujumaru vẫn còn sống.
 官兵衛殿に伝えてくだされ。松寿丸は 生きておると。
 
 135
@@ -697,7 +697,7 @@ Không có ở đây sao!? Ngươi đã tìm kỹ chưa?
 
 138
 00:17:22,736 --> 00:17:26,573
-Ngài ấy để lại thư rằng sẽ đến nhà Mōri dẫn viện binh về…
+Ngài ấy để lại thư rằng sẽ đến nhà Mouri dẫn viện binh về…
 毛利のもとへ行って援軍を連れてまいると　書き置きが…。
 
 139
@@ -767,7 +767,7 @@ gia tộc của Murashige, đứng đầu là Dashi,
 
 152
 00:19:16,219 --> 00:19:21,919
-bị xử chém đầu theo lệnh ở bãi sông Rokujō tại Kyoto.
+bị xử chém đầu theo lệnh ở bãi sông Rokujou tại Kyoto.
 京の六条河原で斬首を命じられたのでございます。
 
 153
@@ -1148,7 +1148,7 @@ Tôi muốn ngài trở thành đồng minh của chúng tôi.
 
 228
 00:30:03,907 --> 00:30:09,450
-Khi nghe phu nhân Dashi kể về Shōjumaru…
+Khi nghe phu nhân Dashi kể về Shoujumaru…
 だし殿から松寿丸のことを聞かされた時…
 
 229
@@ -1449,7 +1449,7 @@ Thật không cam lòng.
 
 287
 00:37:33,079 --> 00:37:36,750
-Tháng 1 năm Tenshō thứ 8.
+Tháng 1 năm Tenshou thứ 8.
 天正８年１月。
 
 288
@@ -1515,7 +1515,7 @@ Thật là.
 
 300
 00:38:37,749 --> 00:38:40,549
-Cháu là Shōjumaru à.
+Cháu là Shoujumaru à.
 お主が松寿丸。
 
 301
@@ -1525,7 +1525,7 @@ Cháu là Shōjumaru à.
 
 302
 00:38:47,424 --> 00:38:51,124
-- Shōju!
+- Shouju!
 - Cha ơi!
 松寿！ 父上！
 
@@ -1561,7 +1561,7 @@ Dạ.
 
 309
 00:40:05,372 --> 00:40:10,912
-Được rồi, tối nay mở tiệc! Lại đây, Kanbei, Shōjumaru!
+Được rồi, tối nay mở tiệc! Lại đây, Kanbei, Shoujumaru!
 よ〜し　こよいは宴じゃ！　来い　官兵衛　松寿丸！
 
 310
@@ -1669,7 +1669,7 @@ Lần này, ta muốn thong thả nghỉ ngơi một thời gian.
 
 330
 00:43:03,771 --> 00:43:07,640
-Kuroda Kanbei no jō Yoshitaka sinh ra ở vùng đất này
+Kuroda Kanbei no jou Yoshitaka sinh ra ở vùng đất này
 黒田官兵衛尉孝高はこの地で生まれ
 
 331

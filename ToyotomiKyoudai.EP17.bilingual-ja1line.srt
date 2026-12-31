@@ -54,7 +54,7 @@ Bản dịch do Harukitv Fansub thực hiện.
 
 12
 00:00:43,827 --> 00:00:49,166
-Không ngờ ngài Kubō lại phái một vị như ngài Mitsubuchi đến,
+Không ngờ ngài Kubou lại phái một vị như ngài Mitsubuchi đến,
 公方様も　まさか三淵殿ほどの御仁をお遣わせになるとは
 
 13
@@ -64,7 +64,7 @@ ta thật lấy làm áy náy.
 
 14
 00:00:51,833 --> 00:00:56,705
-Điều đó cho thấy lòng ngài Kubō quyết liệt đến thế nào ạ.
+Điều đó cho thấy lòng ngài Kubou quyết liệt đến thế nào ạ.
 それほど　公方様のお気持ちはお強いのでござりまする。
 
 15
@@ -215,7 +215,7 @@ Năm Genki thứ 3, Takeda Shingen dẫn đại quân tổng cộng 25.000 ngư�
 
 44
 00:03:50,320 --> 00:03:53,357
-bắt đầu xâm lược Tōtōmi.
+bắt đầu xâm lược Toutoumi.
 遠江への侵略を開始。
 
 45
@@ -370,7 +370,7 @@ Chính vì chúng ta đã động binh đấy.
 
 75
 00:06:21,445 --> 00:06:23,778
-Từ ngài Kubō,
+Từ ngài Kubou,
 公方様から
 
 76
@@ -380,7 +380,7 @@ khi nhận được mật thư thúc giục thảo phạt nhà Oda, ta còn khô
 
 77
 00:06:28,651 --> 00:06:37,329
-Như vậy, nhà Asai chúng ta cũng sẽ được ngài Kubō trọng vọng.
+Như vậy, nhà Asai chúng ta cũng sẽ được ngài Kubou trọng vọng.
 これで　我ら浅井も公方様の覚えも　めでたきこととなろう。
 
 78
@@ -546,7 +546,7 @@ Xin lỗi. Ngài Oyakata vẫn phải sống tiếp.
 
 110
 00:09:45,790 --> 00:09:52,299
-Thưa ngài Kubō. Có tin báo quân Takeda đã bắt đầu động binh từ Mikawa ạ.
+Thưa ngài Kubou. Có tin báo quân Takeda đã bắt đầu động binh từ Mikawa ạ.
 公方様。　三河から武田が動き始めたと知らせが参りました。
 
 111
@@ -618,7 +618,7 @@ Mau báo cho Asakura và Asai chặn quân Oda lại.
 
 124
 00:10:46,854 --> 00:10:50,157
-Không kịp nữa ạ. Quân Oda đã hạ ngự sở Nijō,
+Không kịp nữa ạ. Quân Oda đã hạ ngự sở Nijou,
 間に合いませぬ。既に織田は二条御所を落とし
 
 125
@@ -703,7 +703,7 @@ Thần đã sắp đặt như vậy.
 
 141
 00:12:56,828 --> 00:13:00,631
-Jūbei giờ đã...
+Juubei giờ đã...
 十兵衛は　もう…
 
 142
@@ -713,7 +713,7 @@ là người của thần rồi ạ.
 
 143
 00:13:33,498 --> 00:13:37,135
-Ngự sở Nijō của ngài Kubō,
+Ngự sở Nijou của ngài Kubou,
 公方様の二条御所を
 
 144
@@ -748,7 +748,7 @@ Ua~!
 
 150
 00:14:32,123 --> 00:14:35,994
-Sắp đến Biwa-shō rồi ạ.
+Sắp đến Biwa-shou rồi ạ.
 間もなく枇杷庄でござります。
 
 151
@@ -773,7 +773,7 @@ Bắt đầu từ ngươi, kết thúc cũng ở ngươi sao...
 
 155
 00:14:55,150 --> 00:14:58,818
-Ngài Kubō...
+Ngài Kubou...
 公方様…。
 
 156
@@ -883,7 +883,7 @@ cũng mong ngài đặt mình vào vị trí của thần bị xoay như chong c
 
 177
 00:16:34,785 --> 00:16:38,456
-Đừng nói vậy, anh chỉ trông cậy vào em thôi. Phải không, ngài Kubō!
+Đừng nói vậy, anh chỉ trông cậy vào em thôi. Phải không, ngài Kubou!
 そう言うなお前だけが頼りなのじゃ。のう？公方様！
 
 178
@@ -1033,12 +1033,12 @@ Lúc này nên phối hợp với Asai, liều một phen tổng tấn công…
 
 207
 00:19:13,286 --> 00:19:17,751
-Bẩm báo! Pháo đài Ōzuku đã rơi vào tay địch!
+Bẩm báo! Pháo đài Ouzuku đã rơi vào tay địch!
 申し上げます！大嶽砦が敵の手に落ちました！
 
 208
 00:19:17,751 --> 00:19:20,086
-Từ pháo đài Yōno cũng bốc lửa!
+Từ pháo đài Youno cũng bốc lửa!
 丁野砦からも火の手が！
 
 209
@@ -2010,12 +2010,12 @@ Sau khi chia tay Ichi và các con, Nagamasa
 
 401
 00:43:39,143 --> 00:43:46,143
-Lịch sử của nhà Asai, những người từng cai trị Bắc Ōmi, đã khép lại tại đây.
+Lịch sử của nhà Asai, những người từng cai trị Bắc Oumi, đã khép lại tại đây.
 ここに　北近江を治めた浅井氏の歴史は幕を閉じたのです。
 
 402
 00:43:48,317 --> 00:43:52,956
-Tokushōji, chùa thờ tự của nhà Asai.
+Tokushouji, chùa thờ tự của nhà Asai.
 浅井氏の菩提寺　徳勝寺。
 
 403

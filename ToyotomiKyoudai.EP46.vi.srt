@@ -12,7 +12,7 @@ Này, Tsurumatsu.
 
 4
 00:00:10,207 --> 00:00:13,944
-Tháng 5 năm Tenshō thứ 17, Chacha
+Tháng 5 năm Tenshou thứ 17, Chacha
 
 5
 00:00:13,944 --> 00:00:18,347
@@ -110,7 +110,7 @@ Dạ!
 
 28
 00:02:19,824 --> 00:02:26,546
-Thưa điện hạ. Các tướng bất mãn vì phần ân thưởng ít ỏi sau cuộc bình định Kyūshū vừa rồi
+Thưa điện hạ. Các tướng bất mãn vì phần ân thưởng ít ỏi sau cuộc bình định Kyuushuu vừa rồi
 
 29
 00:02:26,546 --> 00:02:31,094
@@ -183,7 +183,7 @@ Sẽ trở về Sunpu. Vì có chút chuyện bận tâm.
 
 46
 00:03:45,688 --> 00:03:48,362
-- Là nhà Hōjō phải không ạ?
+- Là nhà Houjou phải không ạ?
 - Gần đây lại…
 
 47
@@ -192,16 +192,16 @@ Numata lại dậy mùi thuốc súng rồi.
 
 48
 00:03:53,064 --> 00:03:57,352
-- Biên giới giữa nhà Hōjō và nhà Sanada sao ạ?
+- Biên giới giữa nhà Houjou và nhà Sanada sao ạ?
 - Đúng vậy.
 
 49
 00:03:57,352 --> 00:04:02,453
-Nếu nhà Hōjō dùng vũ lực cướp thành của nhà Sanada,
+Nếu nhà Houjou dùng vũ lực cướp thành của nhà Sanada,
 
 50
 00:04:02,453 --> 00:04:07,844
-chiến tranh sẽ không tránh khỏi. Sẽ dò xét động tĩnh của Hōjō Ujimasa.
+chiến tranh sẽ không tránh khỏi. Sẽ dò xét động tĩnh của Houjou Ujimasa.
 
 51
 00:04:07,844 --> 00:04:10,748
@@ -309,7 +309,7 @@ Lần tới, ngài nên tự mình lên kinh mà nếm thử thì hơn.
 
 77
 00:07:13,830 --> 00:07:20,605
-Ta rất muốn làm vậy, nhưng ở Kantō này vẫn còn việc phải làm.
+Ta rất muốn làm vậy, nhưng ở Kantou này vẫn còn việc phải làm.
 
 78
 00:07:20,605 --> 00:07:27,405
@@ -317,7 +317,7 @@ Xin ngài dù thế nào cũng đừng nghĩ đến chuyện tấn công nhà Sa
 
 79
 00:07:30,012 --> 00:07:34,712
-Tôi nói vậy chính vì nghĩ cho nhà Hōjō.
+Tôi nói vậy chính vì nghĩ cho nhà Houjou.
 
 80
 00:07:36,784 --> 00:07:40,521
@@ -349,11 +349,11 @@ Tôi đã chờ ngài.
 
 87
 00:08:50,180 --> 00:08:56,548
-Tôi có một thỉnh cầu tha thiết muốn nhờ ngài Chūnagon xứ Ōmi.
+Tôi có một thỉnh cầu tha thiết muốn nhờ ngài Chuunagon xứ Oumi.
 
 88
 00:08:56,548 --> 00:09:02,548
-Tôi muốn đưa vị cựu chúa công nhà Hōjō thượng kinh.
+Tôi muốn đưa vị cựu chúa công nhà Houjou thượng kinh.
 
 89
 00:09:04,059 --> 00:09:06,639
@@ -373,7 +373,7 @@ Nhưng ngài không chịu nghe theo.
 
 93
 00:09:15,636 --> 00:09:21,512
-Ngài cố chấp từ chối vì thể diện của nhà Hōjō.
+Ngài cố chấp từ chối vì thể diện của nhà Houjou.
 
 94
 00:09:21,512 --> 00:09:25,829
@@ -429,7 +429,7 @@ chúng tôi muốn có một danh nghĩa như vậy.
 
 107
 00:10:11,023 --> 00:10:16,366
-Được vậy, thể diện nhà Hōjō sẽ được giữ, và vị cựu chúa công cũng sẽ đồng ý thượng kinh.
+Được vậy, thể diện nhà Houjou sẽ được giữ, và vị cựu chúa công cũng sẽ đồng ý thượng kinh.
 
 108
 00:10:16,366 --> 00:10:22,149
@@ -469,11 +469,11 @@ tất cả đều nhờ công của ngài.
 
 117
 00:10:57,917 --> 00:11:05,232
-Rằng người đưa vị cựu chúa công thượng kinh chính là ngài Chūnagon xứ Ōmi.
+Rằng người đưa vị cựu chúa công thượng kinh chính là ngài Chuunagon xứ Oumi.
 
 118
 00:11:18,342 --> 00:11:22,694
-(Hồi tưởng) Chính là công của ngài Chūnagon xứ Ōmi.
+(Hồi tưởng) Chính là công của ngài Chuunagon xứ Oumi.
 
 119
 00:11:56,580 --> 00:12:00,184
@@ -535,11 +535,11 @@ Xin anh chờ đã. Em nghĩ nên xem tình hình thêm một thời gian nữa.
 
 133
 00:13:14,025 --> 00:13:18,226
-Nhà Hōjō hẳn cũng không muốn cứ giữ nguyên như hiện nay.
+Nhà Houjou hẳn cũng không muốn cứ giữ nguyên như hiện nay.
 
 134
 00:13:18,226 --> 00:13:24,520
-Vậy thì, vừa giữ thể diện cho Hōjō Ujimasa, vừa cho ông ta một cái cớ tốt,
+Vậy thì, vừa giữ thể diện cho Houjou Ujimasa, vừa cho ông ta một cái cớ tốt,
 
 135
 00:13:24,520 --> 00:13:28,722
@@ -559,7 +559,7 @@ Sứ giả của ngài Tokugawa mang cái này tới.
 
 139
 00:13:45,200 --> 00:13:48,038
-Nhà Hōjō đã…
+Nhà Houjou đã…
 
 140
 00:13:48,038 --> 00:13:51,559
@@ -571,7 +571,7 @@ Nghe nói chúng đã cướp thành Nagurumi của nhà Sanada.
 
 142
 00:13:57,366 --> 00:14:01,270
-Nhưng ngài Tokugawa hẳn đang giám sát động tĩnh của nhà Hōjō.
+Nhưng ngài Tokugawa hẳn đang giám sát động tĩnh của nhà Houjou.
 
 143
 00:14:01,270 --> 00:14:04,039
@@ -596,7 +596,7 @@ Chưa rõ chi tiết, nhưng rồi sẽ rõ thôi.
 
 148
 00:14:26,196 --> 00:14:29,700
-Hōjō! Chuyện này khác hẳn lời ngươi nói!
+Houjou! Chuyện này khác hẳn lời ngươi nói!
 
 149
 00:14:29,700 --> 00:14:34,500
@@ -632,7 +632,7 @@ Xin hãy trừ khử điện hạ kanpaku.
 
 157
 00:15:31,265 --> 00:15:34,952
-Đó là gekokujō.
+Đó là gekokujou.
 
 158
 00:15:34,952 --> 00:15:40,704
@@ -1395,7 +1395,7 @@ Ta sẽ bắt đầu đánh Odawara.
 
 347
 00:42:47,098 --> 00:42:50,368
-Thần cũng là em rể của điện hạ. Mục đích của nhà Hōjō là...
+Thần cũng là em rể của điện hạ. Mục đích của nhà Houjou là...
 
 348
 00:42:50,368 --> 00:42:53,052
@@ -1407,7 +1407,7 @@ Nhất định phải chiến thắng! Koichiro.
 
 350
 00:43:02,640 --> 00:43:09,318
-Được xây dựng vào thời Nara để cầu nguyện cho sự bảo hộ của kinh Heijō và sự phồn vinh của người dân...
+Được xây dựng vào thời Nara để cầu nguyện cho sự bảo hộ của kinh Heijou và sự phồn vinh của người dân...
 
 351
 00:43:09,318 --> 00:43:13,188
@@ -1447,7 +1447,7 @@ cũng có đèn đá do gia thần dâng cúng.
 
 360
 00:43:53,592 --> 00:44:00,250
-Năm Tenshō thứ 17, Asahi, em gái của Hidenaga đang nằm bệnh, cũng...
+Năm Tenshou thứ 17, Asahi, em gái của Hidenaga đang nằm bệnh, cũng...
 
 361
 00:44:00,250 --> 00:44:03,489

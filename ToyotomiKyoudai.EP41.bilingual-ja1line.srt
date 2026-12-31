@@ -142,7 +142,7 @@ Nhưng không thể cứ nói vậy mãi được.
 
 29
 00:02:24,880 --> 00:02:30,461
-Nhà Shimazu ở Kyushu không tuân theo Sōbuji, vẫn tiếp tục hành động tùy tiện.
+Nhà Shimazu ở Kyushu không tuân theo Soubuji, vẫn tiếp tục hành động tùy tiện.
 九州の島津が惣無事に従わず勝手な振る舞いを続けております。
 
 30
@@ -197,7 +197,7 @@ Còn đưa ai nữa chứ?
 
 40
 00:03:08,630 --> 00:03:12,277
-Là bà Ōmandokoro ạ.
+Là bà Oumandokoro ạ.
 大政所様でござりまする。
 
 41
@@ -217,7 +217,7 @@ Làm sao có thể đưa bà ngoại ra được!
 
 44
 00:03:21,201 --> 00:03:25,071
-- Ngoài bà Ōmandokoro ra, không còn ai khác.
+- Ngoài bà Oumandokoro ra, không còn ai khác.
 - Im đi!
 大政所様をおいてほかにはおられませぬ。黙れ！
 
@@ -249,7 +249,7 @@ Thế này được rồi.
 
 50
 00:04:20,108 --> 00:04:23,064
-Ngài Rikyū cũng từng nói mà.
+Ngài Rikyuu cũng từng nói mà.
 利休殿も言うておったではないか。
 
 51
@@ -456,7 +456,7 @@ Có thư từ Osaka gửi đến.
 
 90
 00:08:38,244 --> 00:08:45,444
-Đến cả Ōmandokoro mà cũng đưa đi, các anh nàng không có chút tình người nào sao?
+Đến cả Oumandokoro mà cũng đưa đi, các anh nàng không có chút tình người nào sao?
 大政所様まで差し出すとはそなたの兄たちは 血も涙もないのか。
 
 91
@@ -556,7 +556,7 @@ Cuối cùng Tokugawa cũng thượng kinh rồi!
 
 110
 00:11:04,662 --> 00:11:07,525
-Nhờ công của Ōmandokoro và phu nhân Asahi ạ!
+Nhờ công của Oumandokoro và phu nhân Asahi ạ!
 大政所様とあさひ様のおかげでござりまするな！
 
 111
@@ -617,7 +617,7 @@ Em đã rõ ạ.
 
 122
 00:12:08,949 --> 00:12:12,483
-Ngày 18 tháng 10 năm Tenshō thứ 14.
+Ngày 18 tháng 10 năm Tenshou thứ 14.
 天正１４年１０月１８日。
 
 123
@@ -672,7 +672,7 @@ Thứ quan trọng đối với nhà Toyotomi.
 
 133
 00:12:59,637 --> 00:13:02,966
-Ý chúa công là Ōmandokoro ạ?
+Ý chúa công là Oumandokoro ạ?
 大政所様をということでございますか？
 
 134
@@ -735,7 +735,7 @@ Nhân tiện, ngài Tokugawa, cánh tay ấy là sao vậy ạ?
 145
 00:14:08,822 --> 00:14:14,036
 - ...chắc là vậy.
-- Là nhà Hōjō ạ?
+- Là nhà Houjou ạ?
 快く思わぬ者であろう。北条にござりまするか。
 
 146
@@ -801,7 +801,7 @@ tôi thật sự biết ơn.
 
 158
 00:15:23,805 --> 00:15:26,069
-Chuyện của Ōmandokoro và Asahi...
+Chuyện của Oumandokoro và Asahi...
 大政所様と あさひのこと
 
 159
@@ -896,7 +896,7 @@ Người tiếp đãi ta sẽ là Hidenaga.
 
 177
 00:16:55,993 --> 00:17:00,381
-Sẽ làm giả như hắn bị thích khách nhà Hōjō nhắm vào ta giết chết.
+Sẽ làm giả như hắn bị thích khách nhà Houjou nhắm vào ta giết chết.
 わしを狙った北条の刺客に殺されたと見せかけるのじゃ。
 
 178
@@ -907,7 +907,7 @@ Sẽ làm giả như hắn bị thích khách nhà Hōjō nhắm vào ta giết 
 
 179
 00:17:04,270 --> 00:17:08,420
-Sau đó, vài người trong số đó giả danh thích khách nhà Hōjō
+Sau đó, vài người trong số đó giả danh thích khách nhà Houjou
 あとは その中の何人かが北条の刺客に成り済まし
 
 180
@@ -1360,7 +1360,7 @@ mưu kế của ta.
 
 268
 00:26:15,269 --> 00:26:18,600
-Giả vờ như việc làm của nhà Hōjō...
+Giả vờ như việc làm của nhà Houjou...
 北条の仕業に見せかけて…
 
 269
@@ -1391,7 +1391,7 @@ Khi chúng tôi trở về Okazaki
 
 274
 00:26:42,668 --> 00:26:45,571
-chúng tôi sẽ trả lại Ōmandokoro và Asahi.
+chúng tôi sẽ trả lại Oumandokoro và Asahi.
 大政所様と あさひはお返しいたしまする。
 
 275
@@ -1639,7 +1639,7 @@ dường như cũng không tệ.
 
 323
 00:32:25,792 --> 00:32:32,334
-Ngài Tokugawa Sanmi Chūjō đã tới!
+Ngài Tokugawa Sanmi Chuujou đã tới!
 徳川三位中将様　お渡りでござります！
 
 324
@@ -1674,7 +1674,7 @@ Từ hôm nay, Ieyasu này nguyện liều thân mệnh phụng sự điện h�
 
 330
 00:34:07,795 --> 00:34:15,506
-Mọi người, hãy nhìn xem! Anh kiệt số một Nhật Bản, ngài Tokugawa Chūjō,
+Mọi người, hãy nhìn xem! Anh kiệt số một Nhật Bản, ngài Tokugawa Chuujou,
 皆の者　見よ！日の本随一の英傑　徳川中将殿が
 
 331

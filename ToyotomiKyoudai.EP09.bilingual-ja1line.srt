@@ -5,7 +5,7 @@ Kế sách lần này là do ai nghĩ ra vậy ạ?
 
 2
 00:00:12,014 --> 00:00:16,152
-Từ bất hòa với chủ quân Saitō Tatsuoki mà sinh rạn nứt,
+Từ bất hòa với chủ quân Saitou Tatsuoki mà sinh rạn nứt,
 主君　斎藤龍興との不仲から亀裂が生じ
 
 3
@@ -741,7 +741,7 @@ sắp đến giờ vị khách tiếp theo tới rồi.
 146
 00:13:27,924 --> 00:13:33,464
 - Khách ư!?
-- Là ngài Andō cùng các gia thần.
+- Là ngài Andou cùng các gia thần.
 客人！？安藤殿と ご家来衆でございます。
 
 147
@@ -878,7 +878,7 @@ Thôi, được rồi.
 
 173
 00:15:55,478 --> 00:15:58,516
-- Mà này, Andō.
+- Mà này, Andou.
 - Dạ!
 それよりも安藤。はっ。
 
@@ -1224,7 +1224,7 @@ Mino hiện nay có phải là xứ đáng để bọn ta bảo vệ không…
 
 241
 00:22:46,342 --> 00:22:54,642
-Có phải là một xứ mạnh mẽ, mới mẻ như ngài Dōsan và ngài Yoshitatsu từng hướng tới không.
+Có phải là một xứ mạnh mẽ, mới mẻ như ngài Dousan và ngài Yoshitatsu từng hướng tới không.
 道三様や　義龍様が目指した強く新しき国であろうかと。
 
 242
@@ -1244,7 +1244,7 @@ thì nhất định sẽ tạo nên một thời đại mới thú vị.”
 
 245
 00:23:06,265 --> 00:23:11,137
-“Ngài Saitō Tatsuoki có làm được điều đó không?”
+“Ngài Saitou Tatsuoki có làm được điều đó không?”
 斎藤龍興様には　それができまするか。
 
 246
@@ -1294,7 +1294,7 @@ Thật mừng là ngài đã quyết định như vậy.
 
 255
 00:24:14,769 --> 00:24:19,642
-Nếu ngài Andō về phe chúng ta, thì dù là ngài Takenaka cũng sẽ theo về thôi.
+Nếu ngài Andou về phe chúng ta, thì dù là ngài Takenaka cũng sẽ theo về thôi.
 安藤殿が　我らにつけば　さすがの竹中殿も味方についてくれましょう。
 
 256
@@ -1401,12 +1401,12 @@ Nhưng mà giống thật đấy.
 
 276
 00:26:09,888 --> 00:26:18,428
-Cuối cùng, Nobunaga đã bao vây thành Inabayama, căn cứ của nhà Saitō.
+Cuối cùng, Nobunaga đã bao vây thành Inabayama, căn cứ của nhà Saitou.
 ついに　信長は斎藤氏の本拠　稲葉山城を取り囲みました。
 
 277
 00:26:18,428 --> 00:26:22,100
-Bọn Andō, Inaba, Ujiie khốn kiếp!
+Bọn Andou, Inaba, Ujiie khốn kiếp!
 おのれ　安藤　稲葉　氏家！
 
 278
@@ -1416,7 +1416,7 @@ Bọn Andō, Inaba, Ujiie khốn kiếp!
 
 279
 00:26:26,605 --> 00:26:30,276
-Phóng hỏa núi Iguchi và núi Zuiryūji,
+Phóng hỏa núi Iguchi và núi Zuiryuuji,
 井口山　瑞龍寺山に火を放ち
 
 280
@@ -1686,7 +1686,7 @@ Ngài Oyakata, xin hãy đầu hàng đi.
 
 332
 00:30:48,823 --> 00:30:53,496
-- Ngươi là Saitō Tatsuoki à.
+- Ngươi là Saitou Tatsuoki à.
 - Đừng lại gần!
 お前が　斎藤龍興か。 来るでない！
 
@@ -1712,7 +1712,7 @@ Sao lại biết lối đi bí mật này?
 
 337
 00:31:06,779 --> 00:31:10,282
-Ngài Andō đã chỉ cho đấy.
+Ngài Andou đã chỉ cho đấy.
 安藤殿が教えてくれたのじゃ。
 
 338
@@ -2269,12 +2269,12 @@ Như vậy sẽ rõ ai sẽ là kẻ địch của Nobunaga này.
 
 447
 00:43:02,091 --> 00:43:07,898
-Thị trấn Ōno, tỉnh Gifu, nằm ở phía tây bắc đồng bằng Nōbi.
+Thị trấn Ouno, tỉnh Gifu, nằm ở phía tây bắc đồng bằng Noubi.
 濃尾平野の西北に位置する 岐阜県大野町。
 
 448
 00:43:07,898 --> 00:43:12,604
-Thành Ōmidō là nơi
+Thành Oumidou là nơi
 大御堂城は 竹中半兵衛尉重治の
 
 449
@@ -2284,7 +2284,7 @@ Thành Ōmidō là nơi
 
 450
 00:43:16,475 --> 00:43:24,475
-Hanbei sinh ra là con trưởng của nhà Takenaka, vốn phụng sự nhà Saitō ở Mino.
+Hanbei sinh ra là con trưởng của nhà Takenaka, vốn phụng sự nhà Saitou ở Mino.
 半兵衛は 美濃の斎藤家に仕えていた竹中家の長子として誕生しました。
 
 451
@@ -2304,7 +2304,7 @@ Khảo sát những năm gần đây đã xác nhận dấu tích dinh thự ở
 
 454
 00:43:48,806 --> 00:43:55,006
-được truyền lại là do cha của Hanbei dời đến từ thành Ōmidō.
+được truyền lại là do cha của Hanbei dời đến từ thành Oumidou.
 半兵衛の父によって大御堂城より移されたものと伝わります。
 
 455

@@ -60,7 +60,7 @@ Từ hôm nay, Ieyasu thần nguyện dốc cả tính mạng phụng sự đi�
 
 13
 00:03:19,887 --> 00:03:27,223
-Tháng 9 năm Tenshō thứ 15. Đã khoảng một năm kể từ khi Tokugawa Ieyasu thần phục.
+Tháng 9 năm Tenshou thứ 15. Đã khoảng một năm kể từ khi Tokugawa Ieyasu thần phục.
 天正１５年９月徳川家康の臣従から　およそ１年。
 
 14
@@ -506,7 +506,7 @@ Dù nói là đã bình định, Kyushu vẫn chưa yên ổn.
 
 102
 00:11:48,117 --> 00:11:52,614
-Nhà Hōjō ở miền Đông cũng chưa tỏ rõ ý định.
+Nhà Houjou ở miền Đông cũng chưa tỏ rõ ý định.
 東国の北条も意を明らかにはしてはおらぬ。
 
 103
@@ -566,7 +566,7 @@ Thật chứ sao không. Không phân biệt thân phận, ai cũng có thể s�
 
 114
 00:12:31,215 --> 00:12:34,159
-Hãy bảo Rikyū tập hợp tất cả các bậc thầy trà đạo ở Kinai.
+Hãy bảo Rikyuu tập hợp tất cả các bậc thầy trà đạo ở Kinai.
 利休に言うて　畿内の茶人を全て集めよ。
 
 115
@@ -586,7 +586,7 @@ Dạ!
 
 118
 00:12:48,895 --> 00:12:54,610
-Ngày 1 tháng 10 năm Tenshō thứ 15, tại Kitano ở kinh đô,
+Ngày 1 tháng 10 năm Tenshou thứ 15, tại Kitano ở kinh đô,
 天正１５年１０月１日　京の北野に
 
 119
@@ -712,7 +712,7 @@ Ngươi ngẩn người ra làm gì? Mau gọi thêm khách vào!
 
 143
 00:15:14,234 --> 00:15:17,019
-Không được thua trà thất của Rikyū!
+Không được thua trà thất của Rikyuu!
 利休の茶室に負けるでない！
 
 144
@@ -966,12 +966,12 @@ Ngươi cũng chẳng biết từ lúc nào mà
 
 193
 00:19:37,179 --> 00:19:40,999
-Là nhờ ngài Rikyū chỉ dạy ạ.
+Là nhờ ngài Rikyuu chỉ dạy ạ.
 利休殿の指南でございます。
 
 194
 00:19:40,999 --> 00:19:45,891
-- Lại Rikyū à.
+- Lại Rikyuu à.
 - Chẳng phải tốt sao ạ?
 また利休か。よいではござりませぬか。
 
@@ -1692,12 +1692,12 @@ Phải làm thế nào ạ?
 
 335
 00:32:59,180 --> 00:33:04,887
-Giờ có phái quân Kinai đi cũng chẳng kịp nữa. Hãy cử nhà Mōri và nhà Kobayakawa đi.
+Giờ có phái quân Kinai đi cũng chẳng kịp nữa. Hãy cử nhà Mouri và nhà Kobayakawa đi.
 今から畿内の軍勢を差し向けたとて到底間に合わぬ。　毛利　小早川をやれ。
 
 336
 00:33:04,887 --> 00:33:10,643
-Cả Ōtomo, Tachibana và Kanbei nữa. Mau chóng dập yên việc này.
+Cả Outomo, Tachibana và Kanbei nữa. Mau chóng dập yên việc này.
 大友　立花　それに官兵衛もじゃ。速やかに事を鎮めよ。
 
 337
@@ -1727,7 +1727,7 @@ Sau đó, quân Toyotomi...
 
 342
 00:33:28,034 --> 00:33:30,887
-Rồi đến tháng 2 năm Tenshō thứ 16.
+Rồi đến tháng 2 năm Tenshou thứ 16.
 そして 天正１６年２月。
 
 343
@@ -1908,12 +1908,12 @@ Hửm?
 
 378
 00:36:53,099 --> 00:36:55,599
-Ngài Kubō!?
+Ngài Kubou!?
 公方様！？
 
 379
 00:36:57,348 --> 00:37:03,674
-Ta không còn là Kubō nữa. Giờ chỉ là kẻ ẩn cư thôi.
+Ta không còn là Kubou nữa. Giờ chỉ là kẻ ẩn cư thôi.
 もう公方ではない。今は隠居の身じゃ。
 
 380
@@ -1963,7 +1963,7 @@ Nhưng ta yên tâm rồi. Ngươi chẳng thay đổi chút nào.
 
 389
 00:37:45,550 --> 00:37:49,322
-- Ngài Kubō cũng vậy ạ.
+- Ngài Kubou cũng vậy ạ.
 - Ta cũng vậy sao?
 - Dạ.
 公方様こそ。わしも？はい。
@@ -2095,7 +2095,7 @@ Bài thuyết pháp của nhà sư phàm tục này đến đây là hết.
 
 415
 00:40:53,156 --> 00:40:56,456
-Lời của ngài Kubō…
+Lời của ngài Kubou…
 公方様のお言葉…。
 
 416
@@ -2105,7 +2105,7 @@ thần sẽ khắc ghi trong lòng.
 
 417
 00:41:03,064 --> 00:41:08,887
-Ta đã nói ta không còn là Kubō nữa mà. Chỉ là kẻ ẩn dật thôi.
+Ta đã nói ta không còn là Kubou nữa mà. Chỉ là kẻ ẩn dật thôi.
 もう公方ではないと言っておろう。ただの世捨て人じゃと。
 
 418
@@ -2180,7 +2180,7 @@ Lỡ làm mất rồi.
 
 432
 00:43:02,151 --> 00:43:09,488
-Kitano Tenmangū, đền tổng của các đền Tenmangū và Tenjinsha thờ Sugawara no Michizane.
+Kitano Tenmanguu, đền tổng của các đền Tenmanguu và Tenjinsha thờ Sugawara no Michizane.
 菅原道真を祭る天満宮・天神社の総本社　北野天満宮。
 
 433
@@ -2195,7 +2195,7 @@ Toyotomi Hideyoshi đã mở một tiệc trà quy mô lớn.
 
 435
 00:43:18,523 --> 00:43:20,559
-Kitano Ōchayu (đại tiệc trà Kitano) thì
+Kitano Ouchayu (đại tiệc trà Kitano) thì
 北野大茶湯は
 
 436
@@ -2220,12 +2220,12 @@ Trong khuôn viên đền, nơi từng được gọi là Kitano Matsubara,
 
 440
 00:43:37,192 --> 00:43:41,079
-Giếng Taikō cũng là một trong số đó.
+Giếng Taikou cũng là một trong số đó.
 太閤井戸も　その一つです。
 
 441
 00:43:41,079 --> 00:43:47,341
-Bức tranh Kitano Ōchayu-zu truyền lại khung cảnh rực rỡ thời bấy giờ đến ngày nay.
+Bức tranh Kitano Ouchayu-zu truyền lại khung cảnh rực rỡ thời bấy giờ đến ngày nay.
 当時の華やかな光景を今に伝える北野大茶湯図。
 
 442
@@ -2235,12 +2235,12 @@ Trong số các chiếu trà được nói là 800, thậm chí gấp đôi con 
 
 443
 00:43:53,785 --> 00:43:56,605
-cùng với Sen no Rikyū
+cùng với Sen no Rikyuu
 そして　千　利休をはじめ
 
 444
 00:43:56,605 --> 00:44:00,539
-tên của các bậc thầy trà đạo như Imai Sōkyū, Tsuda Sōgyū
+tên của các bậc thầy trà đạo như Imai Soukyuu, Tsuda Sougyuu
 今井宗久　津田宗及ら茶人たちの名前も
 
 445
@@ -2260,7 +2260,7 @@ Trà thất lắp ghép này
 
 448
 00:44:11,505 --> 00:44:19,859
-được cho là từ trần, tường cho đến khung shōji đều được dát vàng.
+được cho là từ trần, tường cho đến khung shouji đều được dát vàng.
 天井から壁　障子の桟に至るまで金箔が施されていたといいます。
 
 449

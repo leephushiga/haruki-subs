@@ -283,7 +283,7 @@ Tiến triển thế nào?
 
 56
 00:06:35,248 --> 00:06:38,586
-Kawanagi-shū đang làm việc rất tốt ạ.
+Kawanagi-shuu đang làm việc rất tốt ạ.
 川並衆が　よう働いてくれております。
 
 57
@@ -308,7 +308,7 @@ Ngài Masakatsu! Ngài Masakatsu.
 
 61
 00:06:53,433 --> 00:06:55,633
-Quân nhà Saitō đến!
+Quân nhà Saitou đến!
 斎藤方じゃ！
 
 62
@@ -543,17 +543,17 @@ Nhưng thực tế, nơi đó cách thành chính Inabayama của địch khá x
 
 107
 00:10:29,792 --> 00:10:34,632
-trên đường lại có Ujiie ở thành Ōgaki, Inaba ở thành Sone,
+trên đường lại có Ujiie ở thành Ougaki, Inaba ở thành Sone,
 その途中には大垣城の氏家　曽根城の稲葉
 
 108
 00:10:34,632 --> 00:10:37,280
-và Andō ở thành Kitagata chặn đường tiến quân.
+và Andou ở thành Kitagata chặn đường tiến quân.
 北方城の安藤が行く手を阻んでおる。
 
 109
 00:10:37,280 --> 00:10:39,615
-Mino Sanninshū (ba hào kiệt xứ Mino) à.
+Mino Sanninshuu (ba hào kiệt xứ Mino) à.
 美濃の三人衆か。
 
 110
@@ -688,7 +688,7 @@ Có sao đâu. Cứ cho chúng nếm mùi đau đớn lần nữa đi.
 
 136
 00:13:12,736 --> 00:13:17,880
-Lần này dường như chúng đã liên kết với Kawanagi-shū,
+Lần này dường như chúng đã liên kết với Kawanagi-shuu,
 こたびは　川並衆と手を結んだ様子もござりますれば
 
 137
@@ -1140,7 +1140,7 @@ Lì lợm thật.
 
 224
 00:22:06,736 --> 00:22:11,605
-Đành chờ ngài Andō đến tham chiến rồi mới tổng tấn công thôi.
+Đành chờ ngài Andou đến tham chiến rồi mới tổng tấn công thôi.
 安藤殿の参陣を待って総攻めするしかあるまい。
 
 225
@@ -1481,7 +1481,7 @@ Cảm ơn cha.
 
 291
 00:29:22,383 --> 00:29:29,583
-Một đội quân khá lớn của nhà Saitō đã tấn công pháo đài Sunomata vừa hoàn thành.
+Một đội quân khá lớn của nhà Saitou đã tấn công pháo đài Sunomata vừa hoàn thành.
 完成した墨俣砦には斎藤氏のかなりの軍勢が攻めてきました。
 
 292
@@ -1617,7 +1617,7 @@ Koichiro!
 
 318
 00:34:06,264 --> 00:34:11,871
-Hẳn ngài là thành chủ thành Kitagata, ngài Andō Iga no kami ạ.
+Hẳn ngài là thành chủ thành Kitagata, ngài Andou Iga no kami ạ.
 北方城主　安藤伊賀守殿とお見受けいたしました。
 
 319
@@ -1628,7 +1628,7 @@ Hẳn ngài là thành chủ thành Kitagata, ngài Andō Iga no kami ạ.
 
 320
 00:34:17,575 --> 00:34:21,078
-Quả không hổ là một trong ba vị được ca tụng là Mino Sanninshū ạ.
+Quả không hổ là một trong ba vị được ca tụng là Mino Sanninshuu ạ.
 さすがは　美濃に三人衆ありとうたわれたお一人にござります。
 
 321
@@ -1710,7 +1710,7 @@ Rằng ngài Nobunaga nhất định sẽ tạo nên một thời đại mới �
 
 336
 00:35:25,448 --> 00:35:30,248
-Liệu ngài Saitō Tatsuoki có làm được điều đó không ạ?
+Liệu ngài Saitou Tatsuoki có làm được điều đó không ạ?
 斎藤龍興様には　それができまするか。
 
 337
@@ -1787,7 +1787,7 @@ May quá…
 351
 00:38:49,426 --> 00:38:52,329
 - Koroku!
-- Ồ, Shōemon đấy à?
+- Ồ, Shouemon đấy à?
 小六！ お〜　将右衛門か。
 
 352
@@ -2011,7 +2011,7 @@ Nao!
 
 395
 00:43:02,092 --> 00:43:06,792
-Thành phố Ōgaki, tỉnh Gifu, được mệnh danh là Đô thị Nước.
+Thành phố Ougaki, tỉnh Gifu, được mệnh danh là Đô thị Nước.
 水の都と呼ばれる岐阜県大垣市。
 
 396
@@ -2051,17 +2051,17 @@ Sự kiện này, nhờ cuốn yomihon (truyện đọc) viết thời Edo
 
 403
 00:43:43,801 --> 00:43:49,675
-mang tên “Ehon Taikōki”, đã thu hút sự chú ý.
+mang tên “Ehon Taikouki”, đã thu hút sự chú ý.
 「繪本太閤記」によって注目を浴びることとなります。
 
 404
 00:43:49,675 --> 00:43:53,813
-“Ehon Taikōki” thịnh hành chủ yếu ở vùng Kamigata,
+“Ehon Taikouki” thịnh hành chủ yếu ở vùng Kamigata,
 「繪本太閤記」は上方を中心に流行し
 
 405
 00:43:53,813 --> 00:44:00,113
-ăn theo sức hút ấy, cả kịch rối jōruri và kabuki cũng ra đời.
+ăn theo sức hút ấy, cả kịch rối joururi và kabuki cũng ra đời.
 その人気にあやかった人形浄瑠璃や歌舞伎も作られました。
 
 406

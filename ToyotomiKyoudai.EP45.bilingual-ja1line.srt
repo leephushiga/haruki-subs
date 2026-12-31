@@ -232,7 +232,7 @@ Thần sẽ phò tá điện hạ để thời Toyotomi kéo dài mãi mãi về
 
 47
 00:07:06,225 --> 00:07:09,425
-Ngài Asano Danjō no Shōhitsu.
+Ngài Asano Danjou no Shouhitsu.
 浅野弾正少弼殿。
 
 48
@@ -242,12 +242,12 @@ Ngài Maeno Tajima no kami.
 
 49
 00:07:16,675 --> 00:07:20,375
-Miyabe Nakatsukasa-kyō Hōin.
+Miyabe Nakatsukasa-kyou Houin.
 宮部中務卿法印。
 
 50
 00:07:25,829 --> 00:07:28,632
-Ngài Ishida Jibu no Shō.
+Ngài Ishida Jibu no Shou.
 石田治部少輔殿。
 
 51
@@ -262,7 +262,7 @@ Xin chờ một chút!
 
 53
 00:07:40,639 --> 00:07:47,296
-Vì sao tên Jibu no Shō lại được gọi trước cả ngài Fukushima và Kiyomasa này ạ?
+Vì sao tên Jibu no Shou lại được gọi trước cả ngài Fukushima và Kiyomasa này ạ?
 なぜ 福島殿や この清正よりも治部少輔めが先に呼ばれるのでしょうか。
 
 54
@@ -302,7 +302,7 @@ Thứ tự điều hành chính vụ của điện hạ trong nghi lễ đầu n
 
 61
 00:08:22,232 --> 00:08:25,485
-đã do ngài Chūnagon xứ Ōmi quyết định.
+đã do ngài Chuunagon xứ Oumi quyết định.
 近江中納言様がお決めあそばされたのじゃ。
 
 62
@@ -357,7 +357,7 @@ Nào, tiếp tục nghi thức nâng chén.
 
 72
 00:09:13,488 --> 00:09:17,788
-- Ngài Ishida Jibu no Shō.
+- Ngài Ishida Jibu no Shou.
 - Dạ!
 石田治部少輔殿。 はっ！
 
@@ -813,7 +813,7 @@ Xin phép ạ.
 
 161
 00:18:21,481 --> 00:18:27,121
-Chúa công. Sứ giả của ngài Rikyū vừa đưa cái này tới ạ.
+Chúa công. Sứ giả của ngài Rikyuu vừa đưa cái này tới ạ.
 殿。今し方利休殿のお使者がこれを。
 
 162
@@ -1054,7 +1054,7 @@ có khi sẽ lỡ nhìn thấy được đấy.
 
 208
 00:23:22,653 --> 00:23:26,821
-Mà này, sứ giả nhà Hōjō có việc gì với tôi?
+Mà này, sứ giả nhà Houjou có việc gì với tôi?
 それより　北条の使いがわしに何の用じゃ。
 
 209
@@ -1079,7 +1079,7 @@ Nào nào, xin mời vào ạ.
 
 213
 00:23:58,422 --> 00:24:02,194
-Đây là ngài Hōjō Sagami no kami ạ.
+Đây là ngài Houjou Sagami no kami ạ.
 北条相模守様でございます。
 
 214
@@ -1094,7 +1094,7 @@ Thưa ngài Yamato Dainagon.
 
 216
 00:24:14,954 --> 00:24:20,845
-Chính tôi mới không ngờ được gặp vị cựu chúa công nhà Hōjō,
+Chính tôi mới không ngờ được gặp vị cựu chúa công nhà Houjou,
 私の方こそ　まさか北条家のご隠居様にお目にかかれるとは
 
 217
@@ -1109,12 +1109,12 @@ Nhân có dịp giao dịch với người Nanban,
 
 219
 00:24:27,500 --> 00:24:31,416
-nên ta đã phiền ngài Rikyū chấp nhận giúp cho.
+nên ta đã phiền ngài Rikyuu chấp nhận giúp cho.
 利休殿に無理を聞いていただいたのじゃ。
 
 220
 00:24:31,416 --> 00:24:38,646
-Vậy thưa ngài Hōjō, ngài muốn nói chuyện gì với tôi ạ?
+Vậy thưa ngài Houjou, ngài muốn nói chuyện gì với tôi ạ?
 して　北条殿。　私に話とはどういうことにござりまするか？
 
 221
@@ -1164,7 +1164,7 @@ Này, hay là trước khi bị bỏ rơi, ngài bỏ rơi điện hạ trước
 
 230
 00:25:37,002 --> 00:25:43,202
-Nếu ngài đứng lên khởi binh, nhà Hōjō sẽ vui lòng cho ngài mượn sức.
+Nếu ngài đứng lên khởi binh, nhà Houjou sẽ vui lòng cho ngài mượn sức.
 貴殿が立つとなれば北条は喜んでお力をお貸しいたす。
 
 231
@@ -1174,7 +1174,7 @@ Vì sao lại là tôi?
 
 232
 00:25:48,394 --> 00:25:55,002
-Rồi khi thành công, miền Đông sẽ do nhà Hōjō này cai trị.
+Rồi khi thành công, miền Đông sẽ do nhà Houjou này cai trị.
 それから　その暁には東国は　この北条が治めまする。
 
 233
@@ -1234,7 +1234,7 @@ Như vậy có được không?
 
 244
 00:26:54,028 --> 00:26:58,868
-Nếu ngài có ý đó, như Tokugawa, Mōri,
+Nếu ngài có ý đó, như Tokugawa, Mouri,
 貴殿が　その気になれば徳川や毛利をはじめ
 
 245
@@ -1249,12 +1249,12 @@ Chính ngài mới xứng đáng là thiên hạ nhân.
 
 247
 00:27:11,713 --> 00:27:17,510
-Ngài bảo tôi làm gekokujō (dưới lật đổ trên) sao?
+Ngài bảo tôi làm gekokujou (dưới lật đổ trên) sao?
 このわしに　下克上をせよと？
 
 248
 00:27:26,774 --> 00:27:30,881
-Đúng là ngài Hōjō có khác.
+Đúng là ngài Houjou có khác.
 さすが　北条様やなあ。
 
 249
@@ -1284,12 +1284,12 @@ Thật là người đàn ông nhỏ nhen.
 
 254
 00:27:58,478 --> 00:28:02,333
-Đúng như ngài Hōjō nói.
+Đúng như ngài Houjou nói.
 北条様の言うとおり。
 
 255
 00:28:02,333 --> 00:28:09,938
-Điện hạ bây giờ là thiên hạ nhân giả mạo. Như thế thì bị gekokujō cũng chẳng trách được.
+Điện hạ bây giờ là thiên hạ nhân giả mạo. Như thế thì bị gekokujou cũng chẳng trách được.
 今の殿下は　まがいものの天下人や。あれでは　下克上されてもしゃあないわ。
 
 256
@@ -1436,7 +1436,7 @@ Lại là lũ gia thần gây ra sao…
 
 284
 00:31:05,833 --> 00:31:08,986
-Tất cả đều xuất thân rōnin ạ.
+Tất cả đều xuất thân rounin ạ.
 皆 牢人上がりでござりまする。
 
 285
@@ -1948,7 +1948,7 @@ tạo cơ chế để thuyền buôn ghé vào thị trấn.
 
 383
 00:43:43,672 --> 00:43:50,450
-tạo nền tảng cho sự hưng thịnh của thương nhân Ōmi về sau.
+tạo nền tảng cho sự hưng thịnh của thương nhân Oumi về sau.
 後の近江商人の隆盛へとつながる土壌を生み出したのです。
 
 384
@@ -1963,7 +1963,7 @@ và được kể lại như một nhân vật tàn bạo.
 
 386
 00:44:02,863 --> 00:44:05,892
-Zenshōji là ngôi chùa do mẹ Tomo
+Zenshouji là ngôi chùa do mẹ Tomo
 善正寺は 母 ともが
 
 387

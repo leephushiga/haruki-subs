@@ -1,6 +1,6 @@
 1
 00:00:02,120 --> 00:00:04,790
-Tháng 10 năm Tenshō thứ 5.
+Tháng 10 năm Tenshou thứ 5.
 天正５年１０月。
 
 2
@@ -20,7 +20,7 @@ Ngài Yoshichika vẫn
 
 5
 00:00:20,004 --> 00:00:22,907
-âm ỉ ý định theo nhà Mōri.
+âm ỉ ý định theo nhà Mouri.
 毛利につく考えをくすぶらせておりまする。
 
 6
@@ -40,12 +40,12 @@ Tháng 12, Hideyoshi
 
 9
 00:00:32,686 --> 00:00:37,927
-cùng Katsuhisa, người mưu khôi phục nhà Amago danh môn từng bị nhà Mōri tiêu diệt,
+cùng Katsuhisa, người mưu khôi phục nhà Amago danh môn từng bị nhà Mouri tiêu diệt,
 かつて毛利に滅ぼされた名門尼子家の再興をねらう勝久と共に
 
 10
 00:00:37,927 --> 00:00:41,798
-đã đánh chiếm thành Kōzuki, cứ điểm trọng yếu của phía Mōri.
+đã đánh chiếm thành Kouzuki, cứ điểm trọng yếu của phía Mouri.
 毛利方の要衝上月城を攻略。
 
 11
@@ -56,7 +56,7 @@ Nhưng…
 12
 00:00:43,733 --> 00:00:47,471
 - Điều gì khiến ngài bận tâm vậy?
-- Người ở thành Kōzuki đều bị chém đầu,
+- Người ở thành Kouzuki đều bị chém đầu,
 何が気になるのじゃ？ 上月城の者は皆斬首され
 
 13
@@ -183,7 +183,7 @@ xác phụ nữ thì nhét vào nhà kho rồi châm lửa đốt.
 
 37
 00:05:00,396 --> 00:05:06,203
-Trẻ em thì xiên cọc, phơi ở biên giới với phía Mōri.
+Trẻ em thì xiên cọc, phơi ở biên giới với phía Mouri.
 子は串刺しにし毛利方との国境にさらしましょう。
 
 38
@@ -254,7 +254,7 @@ Kẻ địch hợp thành một mối thì càng dễ xác định mục tiêu.
 51
 00:06:39,603 --> 00:06:42,908
 - Này.
-- Không được coi thường nhà Mōri.
+- Không được coi thường nhà Mouri.
 おい。 毛利を侮ってはなりませぬ。
 
 52
@@ -285,7 +285,7 @@ Bình tĩnh nào.
 
 57
 00:06:56,289 --> 00:06:59,324
-Dù hiểu rõ nhà Mōri đến vậy,
+Dù hiểu rõ nhà Mouri đến vậy,
 そこまで毛利のことを分かっていながら
 
 58
@@ -305,7 +305,7 @@ Thật đáng yên tâm, nhưng...
 
 61
 00:07:14,575 --> 00:07:21,875
-Vì sao ngài lại chọn chúng tôi chứ không phải nhà Mōri?
+Vì sao ngài lại chọn chúng tôi chứ không phải nhà Mouri?
 なぜ 毛利ではなく我らを選ばれたのじゃ？
 
 62
@@ -356,7 +356,7 @@ thế nhưng phần lớn đã chọn chúng ta vì nghĩ dù sao cũng phải t
 
 71
 00:07:57,486 --> 00:08:05,561
-Trước khi những kẻ ấy đổi ý, phải đánh bại nhà Mōri càng sớm càng tốt.
+Trước khi những kẻ ấy đổi ý, phải đánh bại nhà Mouri càng sớm càng tốt.
 その者たちの気が変わらぬうちに一刻も早く毛利を倒さねばなりませぬ。
 
 72
@@ -426,7 +426,7 @@ Liệu có suôn sẻ đến thế không?
 
 85
 00:09:07,259 --> 00:09:11,563
-Chúng ta còn có nhà Mōri đứng về phía mình.
+Chúng ta còn có nhà Mouri đứng về phía mình.
 我らには 毛利もついておりまする。
 
 86
@@ -502,12 +502,12 @@ Thưa chúa công! Có việc hệ trọng ạ.
 100
 00:10:02,113 --> 00:10:04,783
 - Lần này lại chuyện gì?!
-- Quân của Mōri và Ukita
+- Quân của Mouri và Ukita
 今度は何じゃ！ 毛利 宇喜多の軍勢が
 
 101
 00:10:04,783 --> 00:10:07,787
-đã tiến về thành Kōzuki, có tin báo như vậy ạ.
+đã tiến về thành Kouzuki, có tin báo như vậy ạ.
 上月城に向かったと知らせが入りました。
 
 102
@@ -517,17 +517,17 @@ Gì cơ!?
 
 103
 00:10:10,123 --> 00:10:14,627
-Hideyoshi đã giao thành Kōzuki cho quân Amago,
+Hideyoshi đã giao thành Kouzuki cho quân Amago,
 秀吉は毛利によって所領を奪われた尼子勢に
 
 104
 00:10:14,627 --> 00:10:17,665
-những người bị nhà Mōri cướp mất lãnh địa.
+những người bị nhà Mouri cướp mất lãnh địa.
 上月城を託していました。
 
 105
 00:10:17,665 --> 00:10:21,402
-Quân Mōri chẳng có gì đáng sợ.
+Quân Mouri chẳng có gì đáng sợ.
 毛利勢など 恐るるに足らず。
 
 106
@@ -557,7 +557,7 @@ Không thể bỏ mặc ngài Amago và mọi người được!
 
 111
 00:10:43,704 --> 00:10:46,307
-Ta sẽ đến thành Kōzuki.
+Ta sẽ đến thành Kouzuki.
 わしは 上月城へ向かう。
 
 112
@@ -599,7 +599,7 @@ xin điện hạ mau chóng phái viện binh.
 
 119
 00:11:19,772 --> 00:11:27,116
-Thế là Hideyoshi và mọi người đóng quân ở núi Takakura để cứu thành Kōzuki, nhưng...
+Thế là Hideyoshi và mọi người đóng quân ở núi Takakura để cứu thành Kouzuki, nhưng...
 そうして 秀吉たちは上月城を助けるため高倉山に陣を置きましたが…。
 
 120
@@ -639,7 +639,7 @@ e rằng còn bị nhà Bessho đâm vào sườn.
 
 127
 00:11:56,313 --> 00:12:00,084
-- Bảo ta bỏ mặc thành Kōzuki sao!
+- Bảo ta bỏ mặc thành Kouzuki sao!
 - Nếu chậm trễ thì
 上月城を見捨てよと申すのか！後れを取れば
 
@@ -738,7 +738,7 @@ Khi bọn họ đến nương nhờ ta, trông tả tơi lắm.
 
 146
 00:14:06,882 --> 00:14:10,418
-Bị nhà Mōri đánh mất xứ sở,
+Bị nhà Mouri đánh mất xứ sở,
 毛利に国を滅ぼされ
 
 147
@@ -818,7 +818,7 @@ lòng nhiệt huyết tưởng đã buông bỏ cũng sống lại.
 
 162
 00:16:09,279 --> 00:16:12,779
-Rằng cùng nhau đánh nhà Mōri…
+Rằng cùng nhau đánh nhà Mouri…
 共に毛利を討とうと…。
 
 163
@@ -875,7 +875,7 @@ Hiện tại là vậy.
 
 173
 00:17:49,046 --> 00:17:54,854
-Nếu ta là ngươi, ta sẽ không chọn Oda cũng chẳng Mōri,
+Nếu ta là ngươi, ta sẽ không chọn Oda cũng chẳng Mouri,
 わしがそなたなら織田でも毛利でもなく
 
 174
@@ -905,7 +905,7 @@ Nếu tôi là ngài,
 
 179
 00:18:15,871 --> 00:18:19,746
-cứ thế giúp nhà Oda làm nhà Mōri suy yếu,
+cứ thế giúp nhà Oda làm nhà Mouri suy yếu,
 そのまま織田に加勢して毛利を弱らせ
 
 180
@@ -1030,17 +1030,17 @@ còn Yamanaka Yukimori, trên đường được hộ tống tới xứ Aki, đ�
 
 204
 00:21:45,297 --> 00:21:49,636
-Quân của Hideyoshi rút khỏi thành Kōzuki,
+Quân của Hideyoshi rút khỏi thành Kouzuki,
 上月城から退却した秀吉の軍は
 
 205
 00:21:49,636 --> 00:21:52,672
-để chặn đứng cuộc xâm lấn của nhà Mōri và nhà Ukita,
+để chặn đứng cuộc xâm lấn của nhà Mouri và nhà Ukita,
 毛利と宇喜多の侵攻を食い止めるため
 
 206
 00:21:52,672 --> 00:21:57,308
-đã lập trận tại chùa Engyōji trên núi Shosha.
+đã lập trận tại chùa Engyouji trên núi Shosha.
 書写山にある円教寺に陣を構えました。
 
 207
@@ -1125,7 +1125,7 @@ Chúa công ở bên trong.
 
 223
 00:23:47,158 --> 00:23:50,928
-Em nghe chuyện thành Kōzuki rồi.
+Em nghe chuyện thành Kouzuki rồi.
 上月城のことは聞いたぞ。
 
 224
@@ -1135,7 +1135,7 @@ Anh vất vả lắm nhỉ.
 
 225
 00:23:57,299 --> 00:24:00,202
-Thành Kōzuki?
+Thành Kouzuki?
 上月城？
 
 226
@@ -1171,7 +1171,7 @@ Nửa đêm, ngài định xuống bậc thang rồi trượt chân ngã đấy 
 232
 00:24:31,102 --> 00:24:34,440
 - Sao lại thành ra thế này!?
-- Từ khi rút khỏi thành Kōzuki, ngài cứ...
+- Từ khi rút khỏi thành Kouzuki, ngài cứ...
 なぜ そんなことに！？ の上月城を退いてからずっと
 
 233
@@ -1268,7 +1268,7 @@ Xin lỗi...
 
 251
 00:25:56,456 --> 00:26:04,256
-“Hachisuka Masakatsu này và Kawanagi-shū sẽ giúp các ngươi~!”
+“Hachisuka Masakatsu này và Kawanagi-shuu sẽ giúp các ngươi~!”
 「この蜂須賀正勝と川並衆がお主らに力を貸す〜！」。
 
 252
@@ -1466,7 +1466,7 @@ Xin điện hạ chờ đã. Th-th-thần... thần không hề...!
 
 290
 00:29:20,404 --> 00:29:26,204
-Ta nghe nói gia thần của ngươi đang nội ứng với nhà Mōri.
+Ta nghe nói gia thần của ngươi đang nội ứng với nhà Mouri.
 お主の家臣が毛利と内応しておるという話を耳にした。
 
 291
@@ -1528,7 +1528,7 @@ Vậy sao.
 
 302
 00:30:11,792 --> 00:30:14,792
-Vậy thì ăn cái bánh manjū đó đi.
+Vậy thì ăn cái bánh manjuu đó đi.
 では そのまんじゅうを食え。
 
 303
@@ -1578,7 +1578,7 @@ Thật là một nỗi oan quá đáng.
 
 312
 00:31:43,800 --> 00:31:46,469
-Cả đời này ta không muốn nhìn thấy bánh manjū nữa...
+Cả đời này ta không muốn nhìn thấy bánh manjuu nữa...
 もう一生まんじゅうなど見とうもないわもう…。
 
 313
@@ -1624,7 +1624,7 @@ Cho họ vào.
 
 321
 00:32:32,917 --> 00:32:37,717
-Sao rồi? Đã biết kẻ thông đồng với nhà Mōri là ai chưa?
+Sao rồi? Đã biết kẻ thông đồng với nhà Mouri là ai chưa?
 どうじゃ？毛利と通じとったもんは分かったか。
 
 322
@@ -1650,7 +1650,7 @@ Ai vậy?
 
 326
 00:32:56,475 --> 00:33:01,675
-Đây là ngài Ankokuji Ekei, sứ giả của nhà Mōri ạ.
+Đây là ngài Ankokuji Ekei, sứ giả của nhà Mouri ạ.
 毛利家の使者安国寺恵瓊殿でございます。
 
 327
@@ -1660,7 +1660,7 @@ Tôi là Ankokuji Ekei.
 
 328
 00:33:11,259 --> 00:33:16,595
-Tôi tới đây với tư cách sứ giả của chúa công tôi, ngài Mōri Terumoto.
+Tôi tới đây với tư cách sứ giả của chúa công tôi, ngài Mouri Terumoto.
 我が主 毛利輝元の使いとして参りました。
 
 329
@@ -2153,7 +2153,7 @@ Nhà Bessho vẫn tiếp tục cố thủ trong thành nhỉ.
 
 425
 00:42:09,423 --> 00:42:11,890
-Chắc chúng đang chờ viện binh từ nhà Mōri.
+Chắc chúng đang chờ viện binh từ nhà Mouri.
 毛利からの援軍を待っておるのであろう。
 
 426
@@ -2223,7 +2223,7 @@ Bọn ta vẫn còn trông cậy vào ngài Hanbei nhiều lắm!
 
 438
 00:43:04,911 --> 00:43:07,282
-Chùa Engyōji trên núi Shosha là
+Chùa Engyouji trên núi Shosha là
 書寫山　圓教寺は
 
 439
@@ -2233,7 +2233,7 @@ bekkaku honzan (ngôi chùa chính đặc biệt) của tông Tendai,
 
 440
 00:43:09,784 --> 00:43:16,084
-ngôi chùa cổ do cao tăng Shōkū, vị tăng thời Heian trung kỳ, khai sơn.
+ngôi chùa cổ do cao tăng Shoukuu, vị tăng thời Heian trung kỳ, khai sơn.
 平安時代中期の僧侶　性空上人によって開かれた古刹です。
 
 441
@@ -2248,7 +2248,7 @@ nơi đây được thiên hoàng, quý tộc và các võ tướng sùng kính.
 
 443
 00:43:30,506 --> 00:43:32,641
-Năm Tenshō thứ 6.
+Năm Tenshou thứ 6.
 天正６年。
 
 444
@@ -2263,7 +2263,7 @@ Trên đỉnh núi Shosha biến thành pháo đài, khoảng 20.000 binh đư�
 
 446
 00:43:48,190 --> 00:43:53,830
-Nhà ăn jikidō, nơi hiện nay lưu giữ bảo vật của chùa.
+Nhà ăn jikidou, nơi hiện nay lưu giữ bảo vật của chùa.
 現在　寺の宝物が納められている食堂。
 
 447

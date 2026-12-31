@@ -10,7 +10,7 @@ Settsu là yết hầu của Kinai. Giờ chính là lúc một hơi thượng k
 
 3
 00:00:11,914 --> 00:00:15,451
-thần nghĩ đây là lúc đưa thiên hạ vào tay ngài Mōri.
+thần nghĩ đây là lúc đưa thiên hạ vào tay ngài Mouri.
 天下を毛利様の手に収める時かと。
 
 4
@@ -354,7 +354,7 @@ Nếu ngài nghĩ vậy, xin hãy dừng mưu phản lại.
 
 70
 00:07:29,572 --> 00:07:32,877
-Nếu ta đã bị nhà Mōri gài bẫy thì đành chịu vậy thôi.
+Nếu ta đã bị nhà Mouri gài bẫy thì đành chịu vậy thôi.
 わな毛利の罠に はめられたのならしかたのないこと。
 
 71
@@ -481,12 +481,12 @@ Thư của điện hạ đến rồi!
 
 95
 00:10:09,105 --> 00:10:14,805
-Ngài ra lệnh xử tử Shōjumaru, con trai Kanbei đang làm con tin!
+Ngài ra lệnh xử tử Shoujumaru, con trai Kanbei đang làm con tin!
 人質としている官兵衛の息子松寿丸を始末せよと！
 
 96
 00:10:29,621 --> 00:10:35,432
-Shōjumaru đang được gửi gắm tại thành Nagahama.
+Shoujumaru đang được gửi gắm tại thành Nagahama.
 松寿丸は 長浜城にその身を預けられておりました。
 
 97
@@ -497,7 +497,7 @@ Shōjumaru đang được gửi gắm tại thành Nagahama.
 
 98
 00:10:40,116 --> 00:10:42,919
-Hoa long đởm (rindō) đã nở ạ.
+Hoa long đởm (rindou) đã nở ạ.
 リンドウが咲きました。
 
 99
@@ -588,7 +588,7 @@ Thôi được rồi, muốn làm gì thì làm!
 
 116
 00:12:10,412 --> 00:12:15,112
-Tôi sẽ cứu Shōjumaru.
+Tôi sẽ cứu Shoujumaru.
 松寿丸は 私が助けまする。
 
 117
@@ -603,7 +603,7 @@ Tìm một đứa trẻ trạc tuổi đã chết vì bệnh...
 
 119
 00:12:21,890 --> 00:12:26,094
-...rồi dâng thủ cấp đó lên điện hạ, nói là của Shōjumaru.
+...rồi dâng thủ cấp đó lên điện hạ, nói là của Shoujumaru.
 その首を松寿丸として上様にお見せします。
 
 120
@@ -648,7 +648,7 @@ Hanbei.
 
 128
 00:12:57,926 --> 00:13:02,231
-Ta giao Shōjumaru cho ngươi.
+Ta giao Shoujumaru cho ngươi.
 松寿丸のことを頼む。
 
 129
@@ -663,7 +663,7 @@ Có thật là ngài Hanbei đã đi Nagahama không ạ?
 
 131
 00:13:13,878 --> 00:13:17,248
-Vì chuyện Shōjumaru ạ. Sức khỏe ngài ấy không sao chứ ạ?
+Vì chuyện Shoujumaru ạ. Sức khỏe ngài ấy không sao chứ ạ?
 松寿丸のことで。お体は大事ないのか？
 
 132
@@ -708,12 +708,12 @@ có người nói đã thấy ngài ấy đang chắp tay trước tượng Đ�
 
 140
 00:13:50,447 --> 00:13:56,789
-Có lẽ Hanbei định giết Shōjumaru.
+Có lẽ Hanbei định giết Shoujumaru.
 半兵衛は　松寿丸を殺すつもりかもしれん。
 
 141
 00:13:56,789 --> 00:14:00,226
-Nếu lừa điện hạ mà cứu Shōjumaru,
+Nếu lừa điện hạ mà cứu Shoujumaru,
 上様を欺き　松寿丸を助ければ
 
 142
@@ -728,7 +728,7 @@ Tội lỗi Hanbei định gánh vì chúng ta,
 
 144
 00:14:08,399 --> 00:14:14,199
-chẳng phải là lừa điện hạ, mà là tự tay giết Shōjumaru, phải không!?
+chẳng phải là lừa điện hạ, mà là tự tay giết Shoujumaru, phải không!?
 上様を欺くことではなく松寿丸を手にかけることではないか！？
 
 145
@@ -789,7 +789,7 @@ Hanbei ư?
 
 156
 00:15:13,065 --> 00:15:17,404
-Shōjumaru sẽ được đưa tới ngay ạ.
+Shoujumaru sẽ được đưa tới ngay ạ.
 松寿丸は　間もなく連れてまいります。
 
 157
@@ -841,7 +841,7 @@ Giờ xin hãy đưa cậu ấy tới đây ạ.
 
 166
 00:15:59,850 --> 00:16:03,055
-Cậu Shōjumaru biến mất rồi ạ!
+Cậu Shoujumaru biến mất rồi ạ!
 松寿丸殿が　いなくなったのです！
 
 167
@@ -882,7 +882,7 @@ Hửm?
 
 174
 00:16:23,742 --> 00:16:25,744
-Ngài Andō. Sao ngài lại ở đây ạ?
+Ngài Andou. Sao ngài lại ở đây ạ?
 安藤様。　なぜ　ここに？
 
 175
@@ -918,7 +918,7 @@ Tôi cũng phải hoàn thành nhiệm vụ của mình.
 
 181
 00:16:55,910 --> 00:17:00,212
-- Tôi sẽ đi tìm Shōjumaru.
+- Tôi sẽ đi tìm Shoujumaru.
 - Xin hãy đợi đã!
 松寿丸を捜しまする。お待ちください！
 
@@ -951,7 +951,7 @@ Hơn nữa, đây cũng là mệnh lệnh của điện hạ.
 
 187
 00:17:19,164 --> 00:17:22,735
-Tìm cũng vô ích thôi. Shōjumaru đã rời thành từ lâu rồi.
+Tìm cũng vô ích thôi. Shoujumaru đã rời thành từ lâu rồi.
 捜しても無駄です。松寿丸は　とっくに城を出ました。
 
 188
@@ -967,7 +967,7 @@ Thuộc hạ của tôi đã theo dõi thành này từ mấy hôm trước.
 
 190
 00:17:33,414 --> 00:17:37,586
-Shōjumaru vẫn còn ở trong thành.
+Shoujumaru vẫn còn ở trong thành.
 松寿丸は　まだ城の中におりまする。
 
 191
@@ -982,7 +982,7 @@ Tôi đã mong không phải đến nước này. Thật đáng tiếc.
 
 193
 00:17:46,426 --> 00:17:51,595
-Shōjumaru là đứa trẻ tôi đã nhận trông cẩn thận từ chúa công, như con của tôi vậy.
+Shoujumaru là đứa trẻ tôi đã nhận trông cẩn thận từ chúa công, như con của tôi vậy.
 松寿丸は　殿より　しかとお預かりした我が子同然の子です。
 
 194
@@ -1183,7 +1183,7 @@ tôi cũng không đổ hết trách nhiệm lên mình ngài đâu.
 
 232
 00:22:32,329 --> 00:22:36,767
-Vậy nên, xin hãy cùng tôi cứu cậu Shōjumaru!
+Vậy nên, xin hãy cùng tôi cứu cậu Shoujumaru!
 じゃから　共に松寿丸をお助けくださりませ！
 
 233
@@ -1230,7 +1230,7 @@ Kia mười phần thì tám chín là mồi nhử.
 
 241
 00:23:07,564 --> 00:23:13,564
-Cậu Shōjumaru thật vẫn còn ở trong này.
+Cậu Shoujumaru thật vẫn còn ở trong này.
 真の松寿丸は　まだ　この中におる。
 
 242
@@ -1567,7 +1567,7 @@ Tôi thua rồi.
 
 308
 00:31:49,790 --> 00:31:56,990
-Tôi sẽ bí mật giấu cậu Shōjumaru ở thành Bodaiyama.
+Tôi sẽ bí mật giấu cậu Shoujumaru ở thành Bodaiyama.
 松寿丸殿は菩提山城にて　ひそかに　かくまいまする。
 
 309
@@ -1603,7 +1603,7 @@ Cảm ơn ngài.
 
 315
 00:33:01,397 --> 00:33:09,073
-Đây là thủ cấp của Shōjumaru, con trai Kodera Kanbei.
+Đây là thủ cấp của Shoujumaru, con trai Kodera Kanbei.
 小寺官兵衛が子松寿丸の首にござりまする。
 
 316
@@ -1708,7 +1708,7 @@ Không thể nào như vậy được…
 
 336
 00:35:25,882 --> 00:35:30,720
-Đối đầu với quân địch được nhà Mōri hỗ trợ,
+Đối đầu với quân địch được nhà Mouri hỗ trợ,
 毛利の支援を受けた敵を相手に
 
 337
@@ -1856,7 +1856,7 @@ Chúng ta sẽ theo Oda! Như vậy có vẻ thú vị hơn.
 
 365
 00:38:15,392 --> 00:38:20,064
-Dạ! Nhưng minh ước với nhà Mōri thì…
+Dạ! Nhưng minh ước với nhà Mouri thì…
 はっ。　しかし　毛利との盟約は…。
 
 366
@@ -2046,7 +2046,7 @@ Trên một vùng đất cao là thành Miki, chủ thành của nhà Bessho.
 
 403
 00:43:10,268 --> 00:43:15,774
-Năm Tenshō thứ 6, Bessho Nagaharu rời bỏ phe Oda.
+Năm Tenshou thứ 6, Bessho Nagaharu rời bỏ phe Oda.
 天正６年別所長治は　織田方から離反。
 
 404
