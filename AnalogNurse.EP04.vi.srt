@@ -1,0 +1,2280 @@
+1
+00:00:04,000 --> 00:00:07,000
+Đã xảy ra lỗi.
+
+2
+00:00:07,000 --> 00:00:10,000
+Xin lỗi, vui lòng làm lại từ đầu.
+
+3
+00:00:10,000 --> 00:00:12,000
+Trả tiền cho máy móc căng thẳng thật nhỉ.
+
+4
+00:00:12,000 --> 00:00:14,000
+Nếu được, để tôi làm cùng nhé?
+
+5
+00:00:14,000 --> 00:00:16,000
+- Cảm ơn cô, đỡ quá.
+- Xin lỗi, chỉ cho tôi nữa với!
+
+6
+00:00:16,000 --> 00:00:22,000
+Đây là câu chuyện về một y tá dám thách thức
+
+7
+00:00:22,000 --> 00:00:25,000
+thời đại mà sinh mạng bị kỹ thuật số quản lý.
+
+8
+00:00:25,000 --> 00:00:30,000
+Năm 2026, với sự hậu thuẫn mạnh mẽ của nhà nước,
+
+9
+00:00:30,000 --> 00:00:33,000
+ngành y đang tiến hành chuyển đổi số.
+
+10
+00:00:33,000 --> 00:00:36,000
+Sao tên đó lại được tuyên dương vậy?
+
+11
+00:00:36,000 --> 00:00:39,000
+Anh ấy giành giải nhất “Grand Prix Ứng dụng AI” ạ.
+
+12
+00:00:39,000 --> 00:00:41,000
+Cái gì? Sự kiện quê mùa đó là sao?
+
+13
+00:00:41,000 --> 00:00:46,000
+Bác sĩ Kanahara đã cho ra mắt một hệ thống y tế mới,
+
+14
+00:00:46,000 --> 00:00:49,000
+lập trình toàn bộ quy trình từ phát hiện bệnh đến khi bệnh nhân xuất viện.
+
+15
+00:00:49,000 --> 00:00:52,000
+Tên là “Hệ thống y tế AI Omasekekun” ạ.
+
+16
+00:00:54,000 --> 00:00:56,000
+O… O… Omasekekun…
+
+17
+00:00:56,000 --> 00:00:58,000
+“Kun” là cái gì vậy…?
+
+18
+00:00:58,000 --> 00:01:02,000
+Cảm ơn anh đã đóng góp rất nhiều cho bệnh viện chúng ta.
+
+19
+00:01:02,000 --> 00:01:04,000
+Cảm ơn trưởng phòng ạ!
+
+20
+00:01:05,000 --> 00:01:08,000
+Bằng khen giấy cơ à…
+
+21
+00:01:08,000 --> 00:01:12,000
+Madekayo thích mấy thứ analog kiểu đó mà nhỉ…
+
+22
+00:01:13,000 --> 00:01:15,000
+Thời đại sắp tới,
+
+23
+00:01:15,000 --> 00:01:21,000
+bác sĩ nào không ứng phó được với AI, dù giỏi đến đâu cũng sẽ bị đào thải.
+
+24
+00:01:21,000 --> 00:01:24,000
+- Ack!
+- Ack!
+
+25
+00:01:24,000 --> 00:01:26,000
+Vừa rồi cô ta liếc về phía tôi đúng không?
+
+26
+00:01:26,000 --> 00:01:28,000
+Không, anh tưởng tượng thôi ạ.
+
+27
+00:01:28,000 --> 00:01:31,000
+Mà sao viện trưởng không có mặt vậy?
+
+28
+00:01:31,000 --> 00:01:34,000
+- Nghe nói ông ấy đi Yufuin dự hội thảo ạ.
+- Hả?
+
+29
+00:01:34,000 --> 00:01:37,000
+Trong lúc tôi bị nói kháy, ông ta ngâm suối nước nóng à! Momo Taro…
+
+30
+00:01:37,000 --> 00:01:40,000
+- Cô Wakamatsu.
+- Dạ!
+
+31
+00:01:40,000 --> 00:01:45,000
+Y tá có thể dùng AI để tiếp cận bệnh nhân theo cách nào?
+
+32
+00:01:45,000 --> 00:01:49,000
+Để dùng AI thành thạo vì bệnh nhân,
+
+33
+00:01:49,000 --> 00:01:54,000
+prompt chính xác của chúng ta, những người làm y tế, là điều kiện bắt buộc ạ.
+
+34
+00:01:54,000 --> 00:01:57,000
+- Đúng vậy. Nói tiếp đi.
+- Prompt là gì?
+
+35
+00:01:57,000 --> 00:02:00,000
+Là câu hỏi của chúng ta dành cho AI ạ.
+
+36
+00:02:00,000 --> 00:02:03,000
+Sao cứ phải nói vòng vo khó hiểu thế hả?
+
+37
+00:02:03,000 --> 00:02:05,000
+Chẳng phải nói vậy dễ hiểu hơn sao ạ?
+
+38
+00:02:05,000 --> 00:02:07,000
+Với tôi thì khó hiểu lắm…!
+
+39
+00:02:07,000 --> 00:02:10,000
+Thấy người ta đắc ý dùng từ ngoại lai là tôi bực.
+
+40
+00:02:10,000 --> 00:02:13,000
+Hãy bắt kịp thời đại đi, tiền bối.
+
+41
+00:02:14,000 --> 00:02:17,000
+Cái ánh mắt thương hại đó là sao vậy…?
+
+42
+00:02:18,000 --> 00:02:22,000
+Annotation để phát hiện vị trí tổn thương là không thể thiếu ạ.
+
+43
+00:02:22,000 --> 00:02:25,000
+Để ngăn lỗi con người, chúng em quản lý task thật chặt chẽ ạ.
+
+44
+00:02:25,000 --> 00:02:31,000
+Có y tá digital native như em ở đây, tôi rất yên tâm.
+
+45
+00:02:32,000 --> 00:02:38,000
+- Ồ…
+- Wakamatsu được thần tượng công nhận rồi kìa.
+
+46
+00:02:38,000 --> 00:02:41,000
+Digital native là gì?
+
+47
+00:02:41,000 --> 00:02:45,000
+Là thế hệ từ khi sinh ra đã có điện thoại thông minh và internet xung quanh,
+
+48
+00:02:45,000 --> 00:02:48,000
+dùng thành thạo như hít thở không khí ạ.
+
+49
+00:02:48,000 --> 00:02:52,000
+Y tá nào tụt hậu trong chuyển đổi số cũng sẽ bị đào thải.
+
+50
+00:02:54,000 --> 00:02:57,000
+Giờ xin chuyển sang báo cáo sự cố tuần này.
+
+51
+00:02:57,000 --> 00:03:02,000
+…Ủa? Người analog kia đâu rồi?
+
+52
+00:03:03,000 --> 00:03:07,000
+Một người phụ nữ xuất hiện, dám nói “khoan đã” với cuộc biến động ấy.
+
+53
+00:03:07,000 --> 00:03:13,000
+Ghét AI, ghét kỹ thuật số, ghét thanh toán chạm,
+
+54
+00:03:13,000 --> 00:03:16,000
+vũ khí của cô ấy là analog.
+
+55
+00:03:16,000 --> 00:03:19,000
+Dạ.
+
+56
+00:03:19,000 --> 00:03:22,000
+Cô Nasuda? Hãy dự họp đi.
+
+57
+00:03:22,000 --> 00:03:25,000
+Xin lỗi trưởng phòng. Giờ tôi không rảnh tay, xin phép ạ.
+
+58
+00:03:27,000 --> 00:03:29,000
+…Này!
+
+59
+00:03:29,000 --> 00:03:32,000
+- Mời qua bên này ạ.
+- Cảm ơn cô.
+
+60
+00:03:45,000 --> 00:03:47,000
+Chị có sao không ạ?
+
+61
+00:03:51,000 --> 00:03:54,000
+Y tá lang bạt Nasuda Akari.
+
+62
+00:03:54,000 --> 00:03:56,000
+- Cho tôi cáng với.
+- Dạ!
+
+63
+00:03:56,000 --> 00:03:58,000
+Thời đại gọi cô ấy là
+
+64
+00:03:58,000 --> 00:04:00,000
+Y tá Analog.
+
+65
+00:04:05,000 --> 00:04:10,000
+Bản dịch do Harukitv Fansub thực hiện.
+
+66
+00:04:30,000 --> 00:04:33,000
+Tôi luôn xem “NEWS Focus 5” ạ.
+
+67
+00:04:33,000 --> 00:04:35,000
+Lúc làm việc thì không xem được nhưng…
+
+68
+00:04:35,000 --> 00:04:37,000
+Cảm ơn anh.
+
+69
+00:04:37,000 --> 00:04:39,000
+Tôi thì ngay cả lúc làm việc thỉnh thoảng vẫn xem.
+
+70
+00:04:39,000 --> 00:04:41,000
+Hãy tập trung vào công việc nhé.
+
+71
+00:04:41,000 --> 00:04:44,000
+Xin lỗi chị. À…
+
+72
+00:04:49,000 --> 00:04:52,000
+Góc phân tích tin tức của chị Shimizu lúc nào cũng khiến tôi cảm động!
+
+73
+00:04:52,000 --> 00:04:54,000
+Lỡ nói ra rồi! Khỉ thật…!
+
+74
+00:04:54,000 --> 00:04:57,000
+Cảm ơn anh. À, vậy còn…?
+
+75
+00:04:57,000 --> 00:05:01,000
+Kết quả xét nghiệm máu cho thấy
+
+76
+00:05:01,000 --> 00:05:06,000
+chị được chẩn đoán làm việc quá sức do thiếu ngủ.
+
+77
+00:05:06,000 --> 00:05:09,000
+Vậy truyền dịch xong em về được không ạ?
+
+78
+00:05:09,000 --> 00:05:11,000
+Lát nữa em còn họp cho chương trình trực tiếp.
+
+79
+00:05:11,000 --> 00:05:13,000
+Chị bận rộn thật nhỉ.
+
+80
+00:05:13,000 --> 00:05:16,000
+Chị giữ chặt chỗ này một lúc nhé.
+
+81
+00:05:16,000 --> 00:05:18,000
+À… chị đừng cố quá…
+
+82
+00:05:18,000 --> 00:05:21,000
+Thế giới của tôi, không cố một chút thì không sống sót nổi đâu.
+
+83
+00:05:22,000 --> 00:05:24,000
+Ngầu quá…
+
+84
+00:05:24,000 --> 00:05:26,000
+Vậy em xin phép…
+
+85
+00:05:28,000 --> 00:05:31,000
+Vừa rồi cảm ơn cô.
+
+86
+00:05:31,000 --> 00:05:35,000
+Chị Shimizu. Để chắc chắn, chị có muốn làm xét nghiệm kỹ hơn không?
+
+87
+00:05:35,000 --> 00:05:38,000
+Tôi không sao đâu.
+
+88
+00:05:38,000 --> 00:05:40,000
+Giờ tôi khỏe hẳn rồi mà…
+
+89
+00:05:40,000 --> 00:05:44,000
+Xin lỗi chị, nhưng ở khoa nội chị đang được kê thuốc ngủ đúng không ạ?
+
+90
+00:05:46,000 --> 00:05:49,000
+Cô thật sự vô lễ đấy.
+
+91
+00:05:49,000 --> 00:05:52,000
+Công việc của chị ấy vất vả như vậy, mất ngủ cũng là chuyện thường thôi.
+
+92
+00:05:52,000 --> 00:05:55,000
+Nếu chị ấy không đọc tin, người hâm mộ sẽ lo lắng đấy!
+
+93
+00:05:55,000 --> 00:05:58,000
+Nếu chị ấy ngã quỵ thì chẳng phải họ càng lo hơn sao ạ?
+
+94
+00:05:58,000 --> 00:06:00,000
+Thôi đi! Bị y tá nói vậy thì
+
+95
+00:06:00,000 --> 00:06:03,000
+ai mà chẳng bất an chứ.
+
+96
+00:06:04,000 --> 00:06:09,000
+Điều khiến chị bất an nhất lúc này, hơn cả việc mình mắc bệnh,
+
+97
+00:06:09,000 --> 00:06:12,000
+chẳng phải là việc bệnh được xác nhận hay sao ạ?
+
+98
+00:06:15,000 --> 00:06:17,000
+Tại cô dọa chị ấy nên mới thành ra thế này…
+
+99
+00:06:17,000 --> 00:06:19,000
+Tôi không có ý dọa chị ấy đâu ạ.
+
+100
+00:06:19,000 --> 00:06:22,000
+Cô vừa khuấy động nỗi bất an của Rinatchi còn gì!
+
+101
+00:06:22,000 --> 00:06:24,000
+Rinatchi…?
+
+102
+00:06:27,000 --> 00:06:31,000
+Tóm lại cô hãy rút khỏi việc phụ trách đi. Cô thiếu sự quan tâm tới bệnh nhân!
+
+103
+00:06:31,000 --> 00:06:33,000
+Tôi hiểu rồi ạ.
+
+104
+00:06:33,000 --> 00:06:35,000
+Mời chị qua bên này ạ.
+
+105
+00:06:36,000 --> 00:06:40,000
+Chỉ là nhập viện kiểm tra thôi, chị đừng lo nhé.
+
+106
+00:06:40,000 --> 00:06:43,000
+Cô Wakamatsu! Hãy phụ trách chị Shimizu nhé.
+
+107
+00:06:43,000 --> 00:06:45,000
+Em được phụ trách ạ?
+
+108
+00:06:45,000 --> 00:06:47,000
+Em xin phép ạ.
+
+109
+00:06:51,000 --> 00:06:53,000
+Đã đến giờ “NEWS Focus 5”.
+
+110
+00:06:53,000 --> 00:06:55,000
+Phát thanh viên Shimizu hôm nay nghỉ.
+
+111
+00:06:55,000 --> 00:06:57,000
+Vậy xin mời bản tin.
+
+112
+00:06:57,000 --> 00:07:02,000
+Tôi là phát thanh viên AI của TV Kanto, Tsukimisato Hana.
+
+113
+00:07:02,000 --> 00:07:06,000
+Xin gửi tới quý vị tin tức hôm nay. Do giá thực phẩm tăng rộng…
+
+114
+00:07:06,000 --> 00:07:10,000
+Đây là khung giờ chị Shimizu vẫn đọc tin đúng không ạ?
+
+115
+00:07:13,000 --> 00:07:19,000
+Có người nói công việc của chúng tôi rồi sẽ bị AI thay thế, nhưng
+
+116
+00:07:19,000 --> 00:07:23,000
+em nghĩ cũng có những việc chỉ con người mới làm được.
+
+117
+00:07:23,000 --> 00:07:26,000
+Đúng vậy ạ! Rinatchi…
+
+118
+00:07:26,000 --> 00:07:30,000
+Không, không ai thay thế được chị Shimizu đâu ạ.
+
+119
+00:07:30,000 --> 00:07:32,000
+Cứ gọi chị là Rinatchi là được rồi.
+
+120
+00:07:32,000 --> 00:07:36,000
+Vậy em xin phép gọi theo lời chị…
+
+121
+00:07:36,000 --> 00:07:41,000
+Chị Rinatchi… khác với các phát thanh viên khác ạ.
+
+122
+00:07:41,000 --> 00:07:45,000
+Em cảm nhận được sự tự tin và sức thuyết phục dựa trên trí tuệ ạ.
+
+123
+00:07:45,000 --> 00:07:48,000
+- Em khen quá lời rồi.
+- Em thật sự nghĩ vậy ạ.
+
+124
+00:07:48,000 --> 00:07:53,000
+Ngay cả em, người chẳng hứng thú với tin tức, cũng xem tin của chị Rinatchi ạ.
+
+125
+00:07:53,000 --> 00:07:57,000
+Nói chuyện với em…
+
+126
+00:07:57,000 --> 00:07:59,000
+tự nhiên chị thấy nhẹ nhõm hẳn.
+
+127
+00:08:10,000 --> 00:08:12,000
+Cô Wakamatsu. Một chút nhé.
+
+128
+00:08:12,000 --> 00:08:14,000
+Dạ!
+
+129
+00:08:16,000 --> 00:08:21,000
+Chị Shimizu Rina nhập viện kiểm tra, tôi muốn em quan tâm hơn thường lệ.
+
+130
+00:08:21,000 --> 00:08:25,000
+Cô ấy phụ trách nhiều chương trình tin tức, đúng nghĩa là chuyên gia ngôn từ.
+
+131
+00:08:25,000 --> 00:08:28,000
+Hãy nghĩ rằng chỉ một cách dùng từ hay thái độ vô tình của y tá
+
+132
+00:08:28,000 --> 00:08:32,000
+cũng sẽ quyết định phẩm giá của cả bệnh viện.
+
+133
+00:08:32,000 --> 00:08:35,000
+Dạ! Em sẽ hết sức cẩn thận để không thất lễ,
+
+134
+00:08:35,000 --> 00:08:37,000
+vừa xác nhận với AI vừa ứng phó ạ.
+
+135
+00:08:37,000 --> 00:08:39,000
+Ừ, trông cậy vào em nhé.
+
+136
+00:08:39,000 --> 00:08:41,000
+…Dạ!
+
+137
+00:08:51,000 --> 00:08:55,000
+Bo-chan. Hỗ trợ chị cho tốt nhé.
+
+138
+00:08:55,000 --> 00:08:59,000
+Hình như chị đang được kỳ vọng lắm đấy.
+
+139
+00:08:59,000 --> 00:09:02,000
+Nghe như chị đang đắc ý thì đúng hơn ạ.
+
+140
+00:09:08,000 --> 00:09:13,000
+Bo-chan. Dạy chị cách đồng cảm với trái tim của phát thanh viên bận rộn đi.
+
+141
+00:09:16,000 --> 00:09:18,000
+Cái gì vậy!?
+
+142
+00:09:18,000 --> 00:09:20,000
+…Không có gì ạ.
+
+143
+00:09:22,000 --> 00:09:25,000
+Không có việc gì thì đừng nhìn chằm chằm vào em!
+
+144
+00:09:25,000 --> 00:09:27,000
+Đây là người đàn ông lý tưởng của cô à?
+
+145
+00:09:27,000 --> 00:09:29,000
+Em giật cả mình…
+
+146
+00:09:29,000 --> 00:09:33,000
+- Không phải đâu, là Bo-chan ạ.
+- Bo-chan?
+
+147
+00:09:33,000 --> 00:09:35,000
+Em đặt cho AI của mình
+
+148
+00:09:35,000 --> 00:09:39,000
+tên nhân vật uyên bác nhất trong “Crayon Shin-chan” ạ.
+
+149
+00:09:39,000 --> 00:09:41,000
+Chẳng hiểu gì cả.
+
+150
+00:09:41,000 --> 00:09:43,000
+Bo-chan điều khiển nước mũi tùy ý ạ.
+
+151
+00:09:43,000 --> 00:09:46,000
+AI điều khiển nước mũi tùy ý à?
+
+152
+00:09:46,000 --> 00:09:49,000
+Thông tin đó không cần thiết.
+
+153
+00:09:49,000 --> 00:09:51,000
+Bo-chan là sư phụ của em mà ạ.
+
+154
+00:09:51,000 --> 00:09:53,000
+Càng lúc càng chẳng hiểu…
+
+155
+00:09:53,000 --> 00:09:56,000
+Bác sĩ Kanbe, có việc gì ạ?
+
+156
+00:09:56,000 --> 00:10:00,000
+À… tôi có việc nhờ cô Wakamatsu…
+
+157
+00:10:01,000 --> 00:10:05,000
+Làm thầy của tôi đi.
+
+158
+00:10:06,000 --> 00:10:10,000
+AI có tinh thần thép nên bị chê bao nhiêu lần cũng không nản,
+
+159
+00:10:10,000 --> 00:10:13,000
+câu hỏi nào cũng trả lời ngay lập tức ạ.
+
+160
+00:10:13,000 --> 00:10:15,000
+Trước hết bác sĩ muốn hỏi gì ạ?
+
+161
+00:10:18,000 --> 00:10:21,000
+Tôi còn chẳng biết mình muốn hỏi gì.
+
+162
+00:10:21,000 --> 00:10:24,000
+- Đầu tôi bắt đầu đau rồi.
+- Không ổn…
+
+163
+00:10:24,000 --> 00:10:27,000
+Não tôi đang từ chối suy nghĩ!
+
+164
+00:10:27,000 --> 00:10:30,000
+Chính bác sĩ Kanbe nhờ em dạy cách dùng mà ạ.
+
+165
+00:10:30,000 --> 00:10:34,000
+Ôi? Cuối cùng bác sĩ Kanbe cũng bắt đầu quan tâm đến AI rồi à?
+
+166
+00:10:34,000 --> 00:10:38,000
+- Bị ép buộc thôi!
+- COO Madenokoji bảo em ạ.
+
+167
+00:10:38,000 --> 00:10:41,000
+Nếu không dùng được AI ở mức tối thiểu thì không cho phẫu thuật ạ.
+
+168
+00:10:41,000 --> 00:10:43,000
+Trời, nguy to rồi nhỉ.
+
+169
+00:10:43,000 --> 00:10:46,000
+Hỏi AI cách sống không dựa vào AI giúp tôi được không?
+
+170
+00:10:46,000 --> 00:10:49,000
+Bác sĩ Kanbe. Nguy cơ là cơ hội đấy ạ!
+
+171
+00:10:49,000 --> 00:10:51,000
+- Đúng vậy ạ!
+- Thật không đấy?
+
+172
+00:10:51,000 --> 00:10:53,000
+Lộn xộn hết cả lên nhỉ.
+
+173
+00:10:53,000 --> 00:10:56,000
+Bất ngờ là tiện lắm đấy.
+
+174
+00:10:57,000 --> 00:11:02,000
+Hôm nay nấu món gì đây nhỉ? Tự nhiên tăng thêm hai người.
+
+175
+00:11:02,000 --> 00:11:04,000
+- Xin lỗi cô…
+- Đừng bận tâm.
+
+176
+00:11:04,000 --> 00:11:07,000
+Cho cháu thực đơn nhiều món nhé ạ!
+
+177
+00:11:07,000 --> 00:11:10,000
+Trẻ con thật đấy.
+
+178
+00:11:10,000 --> 00:11:12,000
+Đấy. Có đáp án rồi này.
+
+179
+00:11:12,000 --> 00:11:15,000
+- Đã có rồi ạ?
+- Ừ. Đây này…
+
+180
+00:11:16,000 --> 00:11:20,000
+Đây là lúc thể hiện tài nghệ tuyệt vời của quản lý ký túc xá.
+
+181
+00:11:20,000 --> 00:11:24,000
+Thứ nhất, dùng rau đông lạnh và gà rán đông lạnh,
+
+182
+00:11:24,000 --> 00:11:29,000
+món “tăng lượng nguyên liệu cà ri” đầy đặn thì sao ạ?
+
+183
+00:11:29,000 --> 00:11:32,000
+- AI nói vậy đấy.
+- Ồ… quyết định vậy đi.
+
+184
+00:11:32,000 --> 00:11:35,000
+Wow, ghê thật…! Tôi đang thèm cà ri đây.
+
+185
+00:11:35,000 --> 00:11:38,000
+Tốt quá nhỉ.
+
+186
+00:11:38,000 --> 00:11:42,000
+AI là thứ đưa ra đáp án đồng cảm với từng người, bất kể câu hỏi nào ạ.
+
+187
+00:11:42,000 --> 00:11:45,000
+Đúng thật. Nó đồng cảm với dạ dày của tôi!
+
+188
+00:11:45,000 --> 00:11:48,000
+AI còn tư vấn cả chuyện riêng tư nữa ạ.
+
+189
+00:11:48,000 --> 00:11:50,000
+- Ồ…
+- À…
+
+190
+00:11:50,000 --> 00:11:53,000
+Em muốn viết thư cho mẹ, nhưng
+
+191
+00:11:53,000 --> 00:11:55,000
+ngại quá, chẳng biết viết gì…
+
+192
+00:11:55,000 --> 00:11:58,000
+- Tất nhiên AI sẽ soạn giúp ạ.
+- Ồ…!
+
+193
+00:11:58,000 --> 00:12:01,000
+- AI còn nghĩ thực đơn ăn kiêng nữa ạ.
+- Ồ…!
+
+194
+00:12:01,000 --> 00:12:04,000
+Nó còn dạy cách trả thù đàn ông ngoại tình nữa.
+
+195
+00:12:04,000 --> 00:12:06,000
+Thật á…?
+
+196
+00:12:06,000 --> 00:12:09,000
+Hơi nặng nề nhưng… nó sẽ dạy cách giải quyết ạ.
+
+197
+00:12:09,000 --> 00:12:13,000
+- Ồ…
+- Mọi người thật sự dùng thành thạo nhỉ.
+
+198
+00:12:13,000 --> 00:12:17,000
+So với y tá Jomon gửi cả đống vở đại học ở quán cơm,
+
+199
+00:12:17,000 --> 00:12:21,000
+đúng là loài người ở đẳng cấp khác!
+
+200
+00:12:21,000 --> 00:12:23,000
+Vở đại học? Đó là gì vậy ạ…?
+
+201
+00:12:34,000 --> 00:12:38,000
+Này… viết hay ăn, chọn một thôi chứ.
+
+202
+00:12:38,000 --> 00:12:40,000
+Mì nở hết bây giờ.
+
+203
+00:12:40,000 --> 00:12:42,000
+Xin lỗi cô ạ.
+
+204
+00:12:44,000 --> 00:12:48,000
+Lại có bệnh nhân khiến cháu bận tâm nữa à?
+
+205
+00:12:48,000 --> 00:12:50,000
+Dạ, cherry ạ.
+
+206
+00:12:50,000 --> 00:12:52,000
+Cảm ơn cô ạ.
+
+207
+00:13:07,000 --> 00:13:09,000
+Chị có sao không ạ?
+
+208
+00:13:13,000 --> 00:13:15,000
+…nhưng không phải mùa nhỉ.
+
+209
+00:13:20,000 --> 00:13:23,000
+Tôi nghe lén từ cô chủ quán cơm đấy…
+
+210
+00:13:23,000 --> 00:13:28,000
+Nghe nói cô ấy ghi chép chi tiết về bệnh nhân và ca phẫu thuật.
+
+211
+00:13:28,000 --> 00:13:32,000
+Để bảo vệ bệnh nhân khi có chuyện xảy ra ạ?
+
+212
+00:13:32,000 --> 00:13:35,000
+Để bảo vệ bản thân thì đúng hơn.
+
+213
+00:13:35,000 --> 00:13:38,000
+Chuyện lỗi y tế bị đổ cho y tá cũng thường xảy ra mà.
+
+214
+00:13:38,000 --> 00:13:41,000
+- Sắp xong rồi nhé.
+- Dạ!
+
+215
+00:13:43,000 --> 00:13:46,000
+Mà này, cô Wakamatsu,
+
+216
+00:13:46,000 --> 00:13:50,000
+sao cô lại kính trọng COO Madenokoji đến vậy?
+
+217
+00:13:50,000 --> 00:13:55,000
+Madekayo là tiền bối ở trường y tá của em, chị ấy đến làm giảng viên dạy chúng em ạ.
+
+218
+00:13:55,000 --> 00:13:59,000
+Chị ấy còn trẻ đã leo lên vị trí sư trưởng ở bệnh viện đại học, vậy mà
+
+219
+00:13:59,000 --> 00:14:04,000
+bị các bác sĩ đầu óc cổ hủ coi thường, lấy nỗi ấm ức đó làm bàn đạp vươn lên ạ.
+
+220
+00:14:04,000 --> 00:14:07,000
+Chị ấy tự hào về công việc điều dưỡng hơn bất kỳ ai.
+
+221
+00:14:07,000 --> 00:14:12,000
+Tuy nhiên, có khoảnh khắc tôi va vào bức tường nơi hiện trường và đứng sững lại.
+
+222
+00:14:12,000 --> 00:14:16,000
+Là phụ nữ, là y tá,
+
+223
+00:14:16,000 --> 00:14:20,000
+và hệ thống thứ bậc lâu đời của ngành y.
+
+224
+00:14:20,000 --> 00:14:26,000
+Không khuất phục trước những điều đó, chìa khóa để hiện thực hóa nền y tế lý tưởng mà tôi tin tưởng,
+
+225
+00:14:26,000 --> 00:14:32,000
+chính là nắm trong tay vũ khí mang tên kỹ thuật số và AI.
+
+226
+00:14:36,000 --> 00:14:38,000
+Tiền bối Madenokoji!
+
+227
+00:14:38,000 --> 00:14:42,000
+Xin chị dạy em cách cài thông báo của đồng hồ thông minh đó ạ.
+
+228
+00:14:42,000 --> 00:14:45,000
+Chỉ một cảnh báo mà nắm được hoạt động của cả khoa,
+
+229
+00:14:45,000 --> 00:14:48,000
+như trung tâm chỉ huy chiến trường vậy, ngầu hết sức ạ!
+
+230
+00:14:48,000 --> 00:14:50,000
+Em cũng làm được mà.
+
+231
+00:14:52,000 --> 00:14:55,000
+Thế là em thi tuyển vào bệnh viện này,
+
+232
+00:14:55,000 --> 00:14:58,000
+cuối cùng cũng được Madekayo nhớ tên ạ.
+
+233
+00:14:59,000 --> 00:15:05,000
+Ôi… mọi người cảm động đến mất lời rồi kìa.
+
+234
+00:15:05,000 --> 00:15:07,000
+Này, bác sĩ Kanbe.
+
+235
+00:15:07,000 --> 00:15:09,000
+- Ừ… gì?
+- Anh ngủ gật đấy à!
+
+236
+00:15:09,000 --> 00:15:11,000
+Em cảm động thật đấy ạ.
+
+237
+00:15:11,000 --> 00:15:15,000
+Tôi cứ tưởng Wakamatsu là đứa chẳng nghĩ gì, đầu óc rỗng tuếch…
+
+238
+00:15:15,000 --> 00:15:18,000
+- Đầu óc rỗng tuếch ạ?
+- Cô Wakamatsu nhất định sẽ trở thành được thôi.
+
+239
+00:15:18,000 --> 00:15:21,000
+- Trở thành đầu óc rỗng tuếch ạ?
+- Trở thành như Madekayo ấy.
+
+240
+00:15:22,000 --> 00:15:25,000
+- Cố lên nhé.
+- Em ủng hộ chị ạ.
+
+241
+00:15:26,000 --> 00:15:28,000
+Cảm ơn mọi người ạ.
+
+242
+00:15:28,000 --> 00:15:32,000
+Mà này… cho tôi tắm nhờ được không?
+
+243
+00:15:32,000 --> 00:15:34,000
+Mặt dày thật đấy, bác sĩ. Anh đến đây làm gì vậy?
+
+244
+00:15:39,000 --> 00:15:43,000
+- Chị đã về ạ.
+- Cháu đã về rồi à.
+
+245
+00:15:43,000 --> 00:15:45,000
+Tôi đã về rồi ạ.
+
+246
+00:15:46,000 --> 00:15:49,000
+Vừa nãy bác sĩ Kanbe và mọi người có đến đây đấy ạ.
+
+247
+00:15:49,000 --> 00:15:51,000
+Họ bảo muốn được dạy cách dùng AI ạ.
+
+248
+00:15:51,000 --> 00:15:53,000
+Em dạy chị Akari cách dùng luôn nhé?
+
+249
+00:15:53,000 --> 00:15:55,000
+AI biết mọi thứ đấy ạ.
+
+250
+00:15:56,000 --> 00:16:01,000
+Biết mọi thứ nghĩa là chẳng cố tìm hiểu điều gì cả.
+
+251
+00:16:01,000 --> 00:16:05,000
+Tâm tư của bệnh nhân, AI không đọc được đâu.
+
+252
+00:16:10,000 --> 00:16:14,000
+Bởi vì…
+
+253
+00:16:14,000 --> 00:16:18,000
+con người là analog mà.
+
+254
+00:16:19,000 --> 00:16:22,000
+Chị muốn nói gì vậy ạ?
+
+255
+00:16:22,000 --> 00:16:25,000
+Nếu không hiểu, em thử hỏi Bo-chan xem sao?
+
+256
+00:16:33,000 --> 00:16:35,000
+Cái gì vậy chứ? Thật là!
+
+257
+00:16:36,000 --> 00:16:38,000
+Vậy xin mời bản tin.
+
+258
+00:16:38,000 --> 00:16:42,000
+Tôi là phát thanh viên AI của TV Kanto, Tsukimisato Hana.
+
+259
+00:16:42,000 --> 00:16:44,000
+Xin gửi tới quý vị tin tức hôm nay.
+
+260
+00:16:44,000 --> 00:16:49,000
+Do giá thực phẩm tăng rộng, gánh nặng cho hộ gia đình đang tăng lên.
+
+261
+00:16:49,000 --> 00:16:52,000
+Ngoài giá nguyên liệu tăng cao, đồng yên yếu kéo dài…
+
+262
+00:16:56,000 --> 00:16:59,000
+Ung thư vú giai đoạn IIB nhỉ.
+
+263
+00:16:59,000 --> 00:17:01,000
+Phẫu thuật cắt bỏ triệt để,
+
+264
+00:17:01,000 --> 00:17:05,000
+rồi điều trị tiêu chuẩn như xạ trị hay thuốc nội tiết, AI khuyến nghị vậy ạ.
+
+265
+00:17:05,000 --> 00:17:08,000
+Chuyện đó không cần AI nói cũng biết.
+
+266
+00:17:08,000 --> 00:17:12,000
+Cắt ngay thì khả năng khỏi hẳn cực kỳ cao.
+
+267
+00:17:12,000 --> 00:17:16,000
+Tôi sẽ mổ. Không ai phản đối chứ?
+
+268
+00:17:16,000 --> 00:17:19,000
+Kanahara, thông báo ngay cho…
+
+269
+00:17:19,000 --> 00:17:21,000
+- Không được ạ!
+- Hả?
+
+270
+00:17:21,000 --> 00:17:25,000
+- Chuyện đó… Rinatchi tội nghiệp lắm ạ.
+- Rinatchi?
+
+271
+00:17:25,000 --> 00:17:27,000
+- Bác sĩ Kanahara là fan cuồng của chị ấy ạ.
+- Này!
+
+272
+00:17:27,000 --> 00:17:29,000
+- Tôi không biết đâu.
+- Không, không được ạ!
+
+273
+00:17:29,000 --> 00:17:34,000
+Thà bỏ nghề bác sĩ còn hơn phải thông báo cho Rinatchi là chị ấy bị ung thư ạ!
+
+274
+00:17:34,000 --> 00:17:36,000
+- Đúng vậy!
+- Không, không…
+
+275
+00:17:37,000 --> 00:17:40,000
+Vậy thì bỏ nghề đi?
+
+276
+00:17:40,000 --> 00:17:42,000
+Tôi sẽ thông báo.
+
+277
+00:17:44,000 --> 00:17:46,000
+Bác sĩ Kanbe…!
+
+278
+00:17:49,000 --> 00:17:51,000
+Không thể nào? Rinatchi…
+
+279
+00:17:53,000 --> 00:17:55,000
+Phải làm sao đây?
+
+280
+00:18:03,000 --> 00:18:06,000
+Lại hỏi Bo-chan nữa ạ?
+
+281
+00:18:06,000 --> 00:18:08,000
+Chị Akari…
+
+282
+00:18:08,000 --> 00:18:13,000
+Đừng dựa vào AI, em nên động viên chị ấy bằng lời của chính mình.
+
+283
+00:18:13,000 --> 00:18:15,000
+Trên cơ sở nắm rõ sự thật,
+
+284
+00:18:15,000 --> 00:18:18,000
+hãy động viên để chị ấy tích cực điều trị nhé.
+
+285
+00:18:20,000 --> 00:18:23,000
+Em không làm được chuyện đó đâu ạ.
+
+286
+00:18:23,000 --> 00:18:26,000
+Nếu làm tổn thương trái tim chị ấy thì gay go lắm ạ.
+
+287
+00:18:27,000 --> 00:18:30,000
+Em là y tá mà.
+
+288
+00:18:30,000 --> 00:18:32,000
+Em biết chứ ạ!
+
+289
+00:18:32,000 --> 00:18:37,000
+Y tá nên đối diện thật sự với bệnh nhân, chứ không phải AI.
+
+290
+00:18:39,000 --> 00:18:43,000
+Em… không được phép thất bại ạ.
+
+291
+00:18:43,000 --> 00:18:45,000
+Vậy thì càng phải…
+
+292
+00:18:45,000 --> 00:18:50,000
+Mọi việc quan trọng em đều để AI ghi nhớ và phán đoán ạ.
+
+293
+00:18:50,000 --> 00:18:52,000
+Em sẽ không thất bại đâu ạ.
+
+294
+00:18:59,000 --> 00:19:02,000
+Phẫu thuật ạ?
+
+295
+00:19:02,000 --> 00:19:05,000
+Hóa trị ạ…?
+
+296
+00:19:06,000 --> 00:19:13,000
+Người trẻ bệnh tiến triển nhanh nên phẫu thuật càng sớm càng tốt.
+
+297
+00:19:15,000 --> 00:19:19,000
+Không sao đâu. Tôi nhất định sẽ cắt bỏ hết.
+
+298
+00:19:35,000 --> 00:19:37,000
+Em hiểu rồi ạ.
+
+299
+00:19:37,000 --> 00:19:40,000
+Bác sĩ, nhờ bác sĩ ạ.
+
+300
+00:19:42,000 --> 00:19:47,000
+Vì em phải nghỉ việc một thời gian,
+
+301
+00:19:47,000 --> 00:19:51,000
+em sẽ nói với cấp trên và xử lý cho chu đáo ạ.
+
+302
+00:19:51,000 --> 00:19:55,000
+- Vậy tôi xin giải thích nhé.
+- Nhờ bác sĩ ạ.
+
+303
+00:19:56,000 --> 00:19:59,000
+Yuri ngây thơ lắm nên đừng nói điều kỳ lạ nhé.
+
+304
+00:19:59,000 --> 00:20:02,000
+Đúng vậy đấy. Em dễ lỡ nói thừa lắm…
+
+305
+00:20:02,000 --> 00:20:04,000
+Mình rút lui nhanh nhé.
+
+306
+00:20:04,000 --> 00:20:06,000
+- Tất nhiên ạ!
+- Suỵt!
+
+307
+00:20:07,000 --> 00:20:10,000
+Mọi người bận vậy mà xin lỗi nhé.
+
+308
+00:20:10,000 --> 00:20:12,000
+Không sao đâu ạ!
+
+309
+00:20:12,000 --> 00:20:15,000
+Cảm ơn chị đã cho chúng em biết chuyện bệnh ạ.
+
+310
+00:20:15,000 --> 00:20:18,000
+Em bất ngờ lắm ạ. Tiền bối còn trẻ vậy mà…
+
+311
+00:20:18,000 --> 00:20:22,000
+Chúng em ủng hộ chị, chị sớm quay lại nhé ạ.
+
+312
+00:20:22,000 --> 00:20:24,000
+Cảm ơn các em.
+
+313
+00:20:24,000 --> 00:20:26,000
+Ừ, chị nghỉ một chút, nhưng
+
+314
+00:20:26,000 --> 00:20:30,000
+đừng thua phát thanh viên AI, các em cũng cố lên nhé.
+
+315
+00:20:30,000 --> 00:20:32,000
+Dạ!
+
+316
+00:20:37,000 --> 00:20:39,000
+…Chỉ là bề ngoài thôi nhỉ.
+
+317
+00:20:39,000 --> 00:20:42,000
+Em xin phép ạ.
+
+318
+00:20:53,000 --> 00:20:55,000
+Chị Rina.
+
+319
+00:20:57,000 --> 00:21:00,000
+Từ giờ điều trị bắt đầu,
+
+320
+00:21:00,000 --> 00:21:03,000
+em nghĩ sẽ có rất nhiều điều bất an và đáng sợ xuất hiện ạ.
+
+321
+00:21:03,000 --> 00:21:08,000
+Nhưng tuyệt đối đừng ôm hết một mình nhé ạ.
+
+322
+00:21:09,000 --> 00:21:12,000
+Em vẫn còn nhiều chỗ non nớt, nhưng
+
+323
+00:21:12,000 --> 00:21:18,000
+em muốn ở gần chị Rina nhất, cùng chị trăn trở, cùng chị vượt qua ạ.
+
+324
+00:21:18,000 --> 00:21:23,000
+Dù là chuyện nhỏ đến đâu, bất cứ lúc nào chị cứ dựa vào em nhé ạ.
+
+325
+00:21:28,000 --> 00:21:31,000
+Cảm ơn em.
+
+326
+00:21:31,000 --> 00:21:36,000
+Lời của y tá thật chân thực và đáng tin cậy.
+
+327
+00:21:38,000 --> 00:21:44,000
+Người thật sự hiểu chị…
+
+328
+00:21:44,000 --> 00:21:46,000
+có lẽ chỉ có em thôi.
+
+329
+00:21:50,000 --> 00:21:52,000
+Chị Rina.
+
+330
+00:21:52,000 --> 00:21:56,000
+Ở vị trí của chị, em nghĩ có nhiều chuyện lắm, nhưng
+
+331
+00:21:56,000 --> 00:22:01,000
+những lúc như vậy chị hỏi AI là tốt đấy ạ.
+
+332
+00:22:02,000 --> 00:22:06,000
+AI kỳ lạ lắm, nó đồng cảm với mình ạ.
+
+333
+00:22:09,000 --> 00:22:11,000
+Vậy em chuẩn bị đo thân nhiệt nhé ạ.
+
+334
+00:22:16,000 --> 00:22:18,000
+Tốt quá…
+
+335
+00:22:21,000 --> 00:22:23,000
+Nhờ Bo-chan cả.
+
+336
+00:22:34,066 --> 00:22:37,066
+Chị Shimizu Rina cảm ơn cô Wakamatsu đấy.
+
+337
+00:22:39,066 --> 00:22:42,066
+Chị ấy bảo nhờ em tận tâm mà chị ấy tích cực lên được.
+
+338
+00:22:42,066 --> 00:22:44,066
+Thật ạ?
+
+339
+00:22:44,066 --> 00:22:48,066
+Miku cũng trưởng thành rồi nhỉ. Chị cũng tự hào lắm.
+
+340
+00:22:48,066 --> 00:22:51,066
+Mũi thấp rồi.
+
+341
+00:22:59,066 --> 00:23:02,066
+Cái gì? Gì vậy, cảm giác này?
+
+342
+00:23:03,066 --> 00:23:06,066
+Hai đứa có chuyện gì à?
+
+343
+00:23:06,066 --> 00:23:08,066
+- Không ạ!
+- Dạ. Có chuyện ạ.
+
+344
+00:23:09,066 --> 00:23:13,066
+Trời. Chẳng lẽ là quấy rối quyền lực chứ?
+
+345
+00:23:13,066 --> 00:23:15,066
+Không sao đâu ạ.
+
+346
+00:23:15,066 --> 00:23:19,066
+Em không nản chỉ vì bị tiền bối lớn góp ý đâu ạ.
+
+347
+00:23:19,066 --> 00:23:21,066
+Bo-chan tư vấn dịu dàng cho em mà nhỉ.
+
+348
+00:23:21,066 --> 00:23:23,066
+Đúng vậy ạ.
+
+349
+00:23:24,066 --> 00:23:30,066
+Nhưng AI chỉ đưa ra lời khuyên dễ chịu cho em thôi.
+
+350
+00:23:34,066 --> 00:23:38,066
+Em tin AI và đi con đường của mình, nên
+
+351
+00:23:38,066 --> 00:23:43,066
+tiền bối cứ thẳng tiến trên con đường analog, đi ngược thời đại đi ạ.
+
+352
+00:23:46,066 --> 00:23:50,066
+- Con đường analog cơ đấy.
+- Đừng giận nhé.
+
+353
+00:23:51,066 --> 00:23:55,066
+Con đường analog… đúng ý tôi đấy.
+
+354
+00:23:55,066 --> 00:23:57,066
+Ồ, ra chiêu đó à.
+
+355
+00:23:58,066 --> 00:24:00,066
+Không giận đấy chứ?
+
+356
+00:24:04,066 --> 00:24:06,066
+AI à…
+
+357
+00:24:10,066 --> 00:24:15,066
+Phẫu thuật ngày mai à…
+
+358
+00:24:23,066 --> 00:24:28,066
+Em giật mình. Có việc gì ạ?
+
+359
+00:24:28,066 --> 00:24:31,066
+Tôi chỉ nói một lần nữa thôi.
+
+360
+00:24:32,066 --> 00:24:37,066
+Hãy đối diện thật sự với trái tim của chị Shimizu Rina.
+
+361
+00:24:42,066 --> 00:24:49,066
+AI không có trái tim cảm thấy cô đơn, cũng không có trái tim sợ bệnh tật.
+
+362
+00:24:51,066 --> 00:24:54,066
+Mai cũng phải dậy sớm nên…
+
+363
+00:25:21,066 --> 00:25:27,066
+Những lúc thế này, y tá sẽ nói gì để động viên nhỉ?
+
+364
+00:25:30,066 --> 00:25:32,066
+Từ giờ điều trị bắt đầu,
+
+365
+00:25:32,066 --> 00:25:36,066
+sẽ có rất nhiều điều bất an và đáng sợ xuất hiện.
+
+366
+00:25:36,066 --> 00:25:40,066
+Nhưng tuyệt đối đừng ôm hết một mình.
+
+367
+00:25:40,066 --> 00:25:42,066
+Đây là…
+
+368
+00:25:43,066 --> 00:25:47,066
+Nhưng tuyệt đối đừng ôm hết một mình nhé ạ.
+
+369
+00:25:47,066 --> 00:25:50,066
+Em vẫn còn nhiều chỗ non nớt, nhưng
+
+370
+00:25:50,066 --> 00:25:53,066
+em muốn ở gần chị Rina nhất, cùng chị trăn trở,
+
+371
+00:25:53,066 --> 00:25:56,066
+cùng chị vượt qua ạ.
+
+372
+00:26:23,066 --> 00:26:26,066
+Chị không tin được ai nữa…
+
+373
+00:26:29,066 --> 00:26:31,066
+Phải làm sao đây?
+
+374
+00:26:34,066 --> 00:26:36,066
+“Chị không tin được ai nữa” —
+
+375
+00:26:36,066 --> 00:26:42,066
+bạn đang mang nỗi đau cô đơn đến mức nghĩ vậy nhỉ.
+
+376
+00:26:42,066 --> 00:26:47,066
+Cảm giác bất an của bạn, tôi thật sự, thật sự hiểu rất rõ.
+
+377
+00:26:47,066 --> 00:26:50,066
+Trước khi trái tim chạm giới hạn,
+
+378
+00:26:50,066 --> 00:26:54,066
+bạn thử mở rộng tầm nhìn một chút thì sao?
+
+379
+00:27:11,066 --> 00:27:14,066
+A lô, Yui à?
+
+380
+00:27:14,066 --> 00:27:16,066
+Xin lỗi vì làm cậu lo nhé.
+
+381
+00:27:16,066 --> 00:27:19,066
+Giờ này mà cậu còn thức à?
+
+382
+00:27:19,066 --> 00:27:21,066
+Ừ.
+
+383
+00:27:21,066 --> 00:27:24,066
+Sao vậy? Trông cậu không khỏe.
+
+384
+00:27:26,066 --> 00:27:31,066
+Yui… thật ra là…
+
+385
+00:27:31,066 --> 00:27:34,066
+Có chuyện gì à?
+
+386
+00:27:36,066 --> 00:27:45,066
+Tớ… không ngờ mình lại bị ung thư.
+
+387
+00:27:45,066 --> 00:27:52,066
+Rina, cậu có sao không?
+
+388
+00:27:52,066 --> 00:27:54,066
+Rina.
+
+389
+00:27:54,066 --> 00:27:57,066
+Rina?
+
+390
+00:28:13,066 --> 00:28:16,066
+Phương pháp điều trị tốt hơn là sao?
+
+391
+00:28:16,066 --> 00:28:20,066
+Thật ra mẹ tớ cũng bị ung thư, nhưng
+
+392
+00:28:20,066 --> 00:28:22,066
+đến đó thì khỏi đấy.
+
+393
+00:28:22,066 --> 00:28:25,066
+Không phải phẫu thuật hay xạ trị đâu, nhưng
+
+394
+00:28:25,066 --> 00:28:31,066
+cũng không có tác dụng phụ như hóa trị, nên tớ muốn Rina thử xem.
+
+395
+00:28:31,066 --> 00:28:36,066
+Không phẫu thuật mà khỏi à…?
+
+396
+00:28:46,066 --> 00:28:48,066
+Chị Shimizu?
+
+397
+00:29:08,066 --> 00:29:10,066
+Bác sĩ. Bác sĩ Kanahara.
+
+398
+00:29:10,066 --> 00:29:12,066
+Không ăn nổi nữa…
+
+399
+00:29:12,066 --> 00:29:14,066
+Dậy đi!!
+
+400
+00:29:14,066 --> 00:29:16,066
+- Gì? Gì? Có việc gì ạ?
+- Chị Shimizu Rina đâu?
+
+401
+00:29:16,066 --> 00:29:21,066
+Không, chị ấy không ở đây đâu ạ. Chị ấy không ngủ cùng tôi đâu ạ.
+
+402
+00:29:21,066 --> 00:29:23,066
+Chuyện đó tôi biết.
+
+403
+00:29:23,066 --> 00:29:25,066
+Hôm nay phẫu thuật mà. Chị ấy đang ngủ chứ ạ?
+
+404
+00:29:25,066 --> 00:29:27,066
+Phòng trống trơn rồi.
+
+405
+00:29:27,066 --> 00:29:29,066
+Rinatchi đâu? Ở đâu?
+
+406
+00:29:29,066 --> 00:29:33,066
+Ga giường vẫn còn ấm, chị ấy chưa đi xa đâu.
+
+407
+00:29:33,066 --> 00:29:35,066
+Cái gì vậy ạ? Rinatchi…
+
+408
+00:29:59,066 --> 00:30:01,066
+Chào buổi sáng ạ…
+
+409
+00:30:02,066 --> 00:30:04,066
+Biến mất rồi à? Hôm nay phẫu thuật mà?
+
+410
+00:30:04,066 --> 00:30:07,066
+Thì tôi đang nói vậy còn gì!
+
+411
+00:30:07,066 --> 00:30:09,066
+- Rinatchi biến mất rồi. Rinatchi…
+- Hiểu rồi. Đợi chút. Có thấy không?
+
+412
+00:30:09,066 --> 00:30:11,066
+- Rinatchi biến mất rồi!
+- Bác sĩ, bình tĩnh chút…
+
+413
+00:30:11,066 --> 00:30:13,066
+- Cô có thấy không? Cô thì sao? Cô thì sao!?
+- Bác sĩ. Bác sĩ, bình tĩnh lại ạ.
+
+414
+00:30:22,066 --> 00:30:28,066
+Rời khỏi môi trường hiện tại một lần để nghe ý kiến khác
+
+415
+00:30:28,066 --> 00:30:30,066
+tuyệt đối không phải chuyện xấu.
+
+416
+00:30:30,066 --> 00:30:33,066
+Nhờ góc nhìn khách quan,
+
+417
+00:30:33,066 --> 00:30:40,066
+có thể bạn sẽ tìm thấy gợi ý xóa bỏ bất an hiện tại hoặc phương pháp điều trị tốt hơn.
+
+418
+00:31:22,066 --> 00:31:24,066
+Sao cô lại ở đây?
+
+419
+00:31:29,066 --> 00:31:37,066
+Xin lỗi chị… tôi có cảm giác chị sẽ bỏ phẫu thuật và lẻn khỏi bệnh viện nên…
+
+420
+00:31:45,066 --> 00:31:49,066
+- Cô Wakamatsu! Tìm thấy chưa?
+- Chưa ạ…
+
+421
+00:31:49,066 --> 00:31:51,066
+Chị Rina đi đâu rồi nhỉ?
+
+422
+00:31:51,066 --> 00:31:53,066
+- Nghe nói bệnh nhân biến mất à?
+- Rinatchi…
+
+423
+00:31:53,066 --> 00:31:56,066
+Ca phẫu thuật hôm nay sẽ thế nào ạ?
+
+424
+00:31:57,066 --> 00:31:59,066
+- Tóm lại tìm đi!
+- Dạ!
+
+425
+00:31:59,066 --> 00:32:01,066
+Bác sĩ Kanahara.
+
+426
+00:32:04,066 --> 00:32:06,066
+A lô.
+
+427
+00:32:08,066 --> 00:32:10,066
+Không thể tin được.
+
+428
+00:32:10,066 --> 00:32:14,066
+Chạy đuổi theo từ bệnh viện đến tận đây cơ à.
+
+429
+00:32:16,066 --> 00:32:20,066
+Xin lỗi chị. Tính tôi khá dai dẳng ạ.
+
+430
+00:32:21,066 --> 00:32:23,066
+Sao cô lại làm vậy…?
+
+431
+00:32:23,066 --> 00:32:28,066
+Vì tôi lo cho chị ạ.
+
+432
+00:32:31,066 --> 00:32:35,066
+Tôi hiểu cảm giác sợ phẫu thuật của chị ạ.
+
+433
+00:32:35,066 --> 00:32:37,066
+Dù vậy, điều trị tiêu chuẩn là
+
+434
+00:32:37,066 --> 00:32:43,066
+lựa chọn tốt nhất hiện nay, đã cứu rất nhiều bệnh nhân ạ.
+
+435
+00:32:44,066 --> 00:32:49,066
+Hơn nữa bác sĩ Kanbe là bác sĩ ngoại khoa rất xuất sắc ạ.
+
+436
+00:33:00,066 --> 00:33:02,066
+Chị Rina!
+
+437
+00:33:10,066 --> 00:33:13,066
+May quá, chị không sao.
+
+438
+00:33:13,066 --> 00:33:15,066
+Sao cả cô cũng…?
+
+439
+00:33:15,066 --> 00:33:18,066
+Tôi đã báo cho em ấy.
+
+440
+00:33:18,066 --> 00:33:21,066
+Y tá này cũng có tính dai dẳng mà.
+
+441
+00:33:24,066 --> 00:33:31,066
+Lại nói đúng như AI trả lời rồi định đưa chị về bệnh viện chứ gì.
+
+442
+00:33:36,066 --> 00:33:38,066
+Em xin lỗi ạ!
+
+443
+00:33:40,066 --> 00:33:42,066
+Đúng vậy ạ.
+
+444
+00:33:43,066 --> 00:33:51,066
+Em đã dùng AI, động viên chị Rina đúng như AI nói ạ.
+
+445
+00:33:53,066 --> 00:33:56,066
+Em sợ phải tự mình suy nghĩ ạ.
+
+446
+00:33:59,066 --> 00:34:03,066
+Em muốn động viên mà không làm tổn thương chị Rina, nhưng
+
+447
+00:34:03,066 --> 00:34:06,066
+em không biết phải nói thế nào…
+
+448
+00:34:09,066 --> 00:34:12,066
+Bởi vì
+
+449
+00:34:12,066 --> 00:34:18,066
+em không phải phát thanh viên được mọi người chú ý,
+
+450
+00:34:18,066 --> 00:34:22,066
+em cũng chưa từng bị ung thư,
+
+451
+00:34:22,066 --> 00:34:29,066
+nỗi bất an và sợ hãi của chị Rina
+
+452
+00:34:29,066 --> 00:34:35,066
+lớn đến mức nào, em hoàn toàn không biết…
+
+453
+00:34:36,066 --> 00:34:39,066
+Hóa trị làm rụng tóc,
+
+454
+00:34:39,066 --> 00:34:45,066
+phẫu thuật rồi hình dạng ngực sẽ thành thế nào,
+
+455
+00:34:45,066 --> 00:34:51,066
+em nghĩ chị bất an lắm, bất an lắm ạ.
+
+456
+00:34:51,066 --> 00:34:57,066
+Cách diễn đạt khuấy động bất an như vừa rồi, AI không cấm à?
+
+457
+00:34:59,066 --> 00:35:01,066
+Em xin lỗi ạ.
+
+458
+00:35:02,066 --> 00:35:07,066
+Nhưng
+
+459
+00:35:07,066 --> 00:35:13,066
+đặt mình vào cảm xúc của chị Rina, em sợ lắm, sợ lắm…
+
+460
+00:35:15,066 --> 00:35:18,066
+Chẳng trách chị muốn bỏ trốn ạ.
+
+461
+00:35:20,066 --> 00:35:23,066
+Sao em lại khóc?
+
+462
+00:35:23,066 --> 00:35:25,066
+Người muốn khóc là chị Shimizu cơ mà.
+
+463
+00:35:27,066 --> 00:35:30,066
+Em xin lỗi…
+
+464
+00:35:32,066 --> 00:35:34,066
+Nhưng…
+
+465
+00:35:37,066 --> 00:35:40,066
+Tệ nhất. Không xứng làm y tá.
+
+466
+00:35:43,066 --> 00:35:45,066
+Em biết ạ.
+
+467
+00:35:51,066 --> 00:35:56,066
+Chị Rina, em xin lỗi ạ.
+
+468
+00:36:02,066 --> 00:36:09,066
+Em là người như vậy, nhưng em vẫn muốn ở bên chị ạ.
+
+469
+00:36:12,066 --> 00:36:15,066
+Hãy cho em cùng chiến đấu với chị ạ.
+
+470
+00:36:27,066 --> 00:36:30,066
+Cô Wakamatsu, cô thành Bo-chan rồi đấy.
+
+471
+00:36:34,066 --> 00:36:38,066
+AI Bo-chan em không dùng nữa nhưng…
+
+472
+00:36:38,066 --> 00:36:40,066
+Không phải vậy.
+
+473
+00:36:40,066 --> 00:36:42,066
+Nước mũi chảy ra kìa.
+
+474
+00:36:46,066 --> 00:36:48,066
+Em xin lỗi…
+
+475
+00:36:55,066 --> 00:36:58,066
+Trời ơi, thật là…
+
+476
+00:36:58,066 --> 00:37:01,066
+Cả chị cũng chảy nước mũi rồi này.
+
+477
+00:37:08,066 --> 00:37:15,066
+Đúng như em nói, AI đã đồng cảm với chị.
+
+478
+00:37:16,066 --> 00:37:24,066
+Nhưng càng được AI nói lời dịu dàng,
+
+479
+00:37:24,066 --> 00:37:27,066
+chị càng bất an không chịu nổi…
+
+480
+00:37:32,066 --> 00:37:35,066
+Chị như sắp bị cô đơn đè bẹp vậy.
+
+481
+00:37:46,066 --> 00:37:51,066
+Nếu các y tá dai dẳng không đến,
+
+482
+00:37:51,066 --> 00:37:54,066
+chị không biết mình sẽ ra sao nữa.
+
+483
+00:37:59,066 --> 00:38:01,066
+Cảm ơn các em.
+
+484
+00:38:03,066 --> 00:38:05,066
+Chị Rina…
+
+485
+00:38:17,066 --> 00:38:21,066
+Chị Shimizu Rina đã từ chối điều trị tại bệnh viện chúng ta, đúng không ạ?
+
+486
+00:38:21,066 --> 00:38:23,066
+Không…
+
+487
+00:38:23,066 --> 00:38:26,066
+Cứ theo nguyện vọng, cho chị ấy chuyển viện khác đi.
+
+488
+00:38:26,066 --> 00:38:28,066
+Đúng vậy ạ.
+
+489
+00:38:28,066 --> 00:38:32,066
+Cô ấy là người của giới truyền thông, xét rủi ro kiện tụng về sau,
+
+490
+00:38:32,066 --> 00:38:34,066
+như cách xử lý bệnh nhân quái vật,
+
+491
+00:38:34,066 --> 00:38:38,066
+phân tích của AI cũng cho thấy đây là cách thích hợp ạ.
+
+492
+00:38:38,066 --> 00:38:40,066
+Không, nhưng…
+
+493
+00:38:41,066 --> 00:38:45,066
+Không có thời gian chuyển viện đâu. Đây là bệnh nhân tôi mổ ngay thì cứu được.
+
+494
+00:38:45,066 --> 00:38:48,066
+Bác sĩ Kanbe! Bệnh nhân không mong muốn điều đó, nên
+
+495
+00:38:48,066 --> 00:38:50,066
+- Im đi.
+- Cái gì cơ?
+
+496
+00:38:50,066 --> 00:38:54,066
+Phòng mổ đã trống, hãy xếp ca khác vào đi.
+
+497
+00:38:54,066 --> 00:38:56,066
+Ack. Đẩy sớm lên, đổi sang ca phẫu thuật khác.
+
+498
+00:38:56,066 --> 00:38:58,066
+Ack cái gì chứ. Đợi chút đã!
+
+499
+00:38:58,066 --> 00:39:00,066
+Bác sĩ Kanahara cũng đồng ý chứ ạ?
+
+500
+00:39:01,066 --> 00:39:04,066
+Tôi…
+
+501
+00:39:04,066 --> 00:39:06,066
+Này.
+
+502
+00:39:11,066 --> 00:39:13,066
+…Ack!
+
+503
+00:39:16,066 --> 00:39:19,066
+- Đã tìm thấy chị Shimizu Rina rồi ạ.
+- Cô Nasuda…
+
+504
+00:39:19,066 --> 00:39:22,066
+Bác sĩ Kanbe, chuẩn bị mổ ngay đi ạ.
+
+505
+00:39:22,066 --> 00:39:24,066
+Tôi không cho phép hành động tùy tiện đâu.
+
+506
+00:39:24,066 --> 00:39:26,066
+- Ca mổ…
+- Time out!
+
+507
+00:39:28,066 --> 00:39:32,066
+Bệnh nhân mong muốn bác sĩ Kanbe mổ ạ.
+
+508
+00:39:35,066 --> 00:39:39,066
+Anh đang làm gì vậy ạ? Mau vào phòng mổ đi ạ.
+
+509
+00:39:39,066 --> 00:39:43,066
+Này… đó là thái độ nhờ bác sĩ phẫu thuật à?
+
+510
+00:39:43,066 --> 00:39:47,066
+Bác sĩ Kanbe… nhờ bác sĩ ạ.
+
+511
+00:39:49,066 --> 00:39:53,066
+Tôi sẽ làm ca phẫu thuật hoàn hảo mà AI không làm được.
+
+512
+00:40:19,066 --> 00:40:22,066
+Y tá phòng mổ, cô thái độ to gan kia làm đi.
+
+513
+00:40:23,066 --> 00:40:25,066
+Tất nhiên tôi định vậy ạ.
+
+514
+00:40:28,066 --> 00:40:31,066
+Cô kiêu ngạo đến mức nào vậy…?
+
+515
+00:41:05,066 --> 00:41:07,066
+Những năm gần đây, ngay cả trong thế hệ trẻ,
+
+516
+00:41:07,066 --> 00:41:11,066
+nguy cơ ung thư vú đang tăng lên, điều đó đã được chỉ ra.
+
+517
+00:41:11,066 --> 00:41:16,066
+Cảm giác sợ đi khám sàng lọc, em hiểu rất rõ ạ.
+
+518
+00:41:18,066 --> 00:41:21,066
+Thật ra em cũng từng như vậy ạ.
+
+519
+00:41:21,066 --> 00:41:28,066
+Tuy nhiên, quay lưng với hiện thực rốt cuộc có thể trở thành rủi ro lớn nhất.
+
+520
+00:41:28,066 --> 00:41:36,066
+Nếu phát hiện sớm, lựa chọn điều trị sẽ rộng hơn, và giữ lại được nhiều khả năng hơn.
+
+521
+00:41:36,066 --> 00:41:40,066
+Dũng khí không sợ hãi, đối diện với bệnh tật là điều quan trọng ạ.
+
+522
+00:41:40,066 --> 00:41:43,066
+Đúng vậy nhỉ. Chị Shimizu, ấn tượng thay đổi rồi nhỉ.
+
+523
+00:41:43,066 --> 00:41:45,066
+Tóc ngắn cũng hợp với chị đúng không?
+
+524
+00:41:45,066 --> 00:41:47,066
+Vậy là bản tin tiếp theo.
+
+525
+00:41:49,066 --> 00:41:53,066
+Về lý do việc điều trị của chị Shimizu Rina đạt kết quả tuyệt vời đến vậy,
+
+526
+00:41:53,066 --> 00:41:55,066
+xin bà cho biết ạ.
+
+527
+00:41:55,066 --> 00:42:01,066
+Nhờ chẩn đoán AI tiên tiến nhất của bệnh viện chúng tôi phát hiện sớm, may mắn là
+
+528
+00:42:01,066 --> 00:42:04,066
+ca phẫu thuật cũng hoàn hảo ạ.
+
+529
+00:42:04,066 --> 00:42:06,066
+Ack.
+
+530
+00:42:06,066 --> 00:42:10,066
+Nói dối như thở, đúng là CCCC nhỉ.
+
+531
+00:42:11,066 --> 00:42:14,066
+Là COO ạ.
+
+532
+00:42:14,066 --> 00:42:16,066
+Bác sĩ thật sự không giỏi từ ngoại lai nhỉ.
+
+533
+00:42:17,066 --> 00:42:19,066
+Ra vậy. Vậy câu hỏi tiếp theo ạ.
+
+534
+00:42:19,066 --> 00:42:21,066
+Nóng quá!
+
+535
+00:42:22,066 --> 00:42:26,066
+Gửi tin nhắn cho chị Rina ạ?
+
+536
+00:42:26,066 --> 00:42:29,066
+Ồ, viết tay cơ à.
+
+537
+00:42:29,066 --> 00:42:32,066
+Wakamatsu cũng bị nhiễm analog rồi à?
+
+538
+00:42:32,066 --> 00:42:34,066
+Không phải vậy đâu ạ…
+
+539
+00:42:35,066 --> 00:42:38,066
+Chị Akari!
+
+540
+00:42:38,066 --> 00:42:42,066
+Em không dựa vào AI, tự nghĩ nội dung viết đấy ạ, chị thấy sao ạ?
+
+541
+00:42:47,066 --> 00:42:49,066
+Chữ xấu quá, không đọc được.
+
+542
+00:42:50,066 --> 00:42:53,066
+Người tâm địa xấu mới không đọc được ạ!
+
+543
+00:42:54,066 --> 00:42:57,066
+Anh Umeda tâm địa tốt, anh đọc được không ạ?
+
+544
+00:43:00,066 --> 00:43:03,066
+Ừm… khó nói nhỉ.
+
+545
+00:43:03,066 --> 00:43:06,066
+Không đọc được ạ?
+
+546
+00:43:06,066 --> 00:43:09,066
+Làm việc đi.
+
+547
+00:43:09,066 --> 00:43:11,066
+Dạ.
+
+548
+00:43:14,066 --> 00:43:16,066
+Chị Akari!
+
+549
+00:43:30,066 --> 00:43:37,066
+Cảm ơn cô đã tìm bệnh nhân hôm trước và đưa về.
+
+550
+00:43:38,066 --> 00:43:42,066
+Không cần cảm ơn đâu ạ. Đó là công việc mà ạ.
+
+551
+00:43:48,066 --> 00:43:54,066
+Cô từng là y tá nên hiểu đúng không ạ?
+
+552
+00:43:55,066 --> 00:43:59,066
+Nghe nói cô từng là sư trưởng rất xuất sắc nhỉ.
+
+553
+00:44:02,066 --> 00:44:05,066
+Cô quan tâm đến quá khứ của tôi đến vậy à?
+
+554
+00:44:08,066 --> 00:44:14,066
+Cẩn thận kẻo bị hất cẳng đấy.
+
+555
+00:44:26,066 --> 00:44:29,066
+Tôi xin phép ạ.
+
+556
+00:44:36,066 --> 00:44:38,066
+Em xin phép ạ!
+
+557
+00:44:39,066 --> 00:44:43,066
+Y tá lang bạt Nasuda Akari.
+
+558
+00:44:43,066 --> 00:44:46,066
+Thời đại gọi cô ấy là
+
+559
+00:44:47,066 --> 00:44:49,066
+Y tá Analog.

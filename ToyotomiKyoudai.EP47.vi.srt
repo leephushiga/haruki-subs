@@ -1,0 +1,1852 @@
+1
+00:00:03,988 --> 00:00:06,007
+Xin thứ lỗi.
+
+2
+00:00:06,007 --> 00:00:09,257
+Đối với nhà Hōjō, kẻ đã làm trái Sōbuji,
+
+3
+00:00:09,257 --> 00:00:14,814
+Hideyoshi đã gửi tối hậu thư yêu cầu thần phục.
+
+4
+00:00:14,814 --> 00:00:21,014
+Hideyoshi nói nếu thượng kinh ngay bây giờ thì sẽ không truy cứu ạ.
+
+5
+00:00:22,686 --> 00:00:26,486
+Ngài không thượng kinh sao?
+
+6
+00:00:28,297 --> 00:00:31,797
+Thượng kinh thì...
+
+7
+00:00:35,067 --> 00:00:37,486
+Ta không đi.
+
+8
+00:00:37,486 --> 00:00:41,375
+Đã đến nước này rồi.
+
+9
+00:00:41,375 --> 00:00:46,164
+Từ nay, ta sẽ tiến hành trận đánh Odawara.
+
+10
+00:00:46,164 --> 00:00:48,159
+Dạ!
+
+11
+00:00:48,159 --> 00:00:51,680
+Sẽ giao bao nhiêu quân cho ai ạ?
+
+12
+00:00:51,680 --> 00:00:53,623
+Toàn quân!
+
+13
+00:00:53,623 --> 00:00:59,022
+Ta đích thân làm tổng đại tướng, Hidenaga làm phó tướng.
+
+14
+00:00:59,022 --> 00:01:03,464
+Nhưng để tập hợp đại quân như vậy cũng sẽ tốn thời gian ạ.
+
+15
+00:01:03,464 --> 00:01:08,818
+Cứ thế đi. Có lẽ nhà Hōjō sẽ cố thủ trong thành.
+
+16
+00:01:08,818 --> 00:01:13,653
+Cứ thong thả dồn ép, khiến chúng đầu hàng.
+
+17
+00:01:13,653 --> 00:01:17,978
+Như vậy sẽ không phải đổ quá nhiều máu.
+
+18
+00:01:22,149 --> 00:01:28,849
+Mọi người, hãy dốc lòng mà làm!
+
+19
+00:01:30,492 --> 00:01:32,428
+Dạ!
+
+20
+00:04:11,712 --> 00:04:14,623
+Tháng 1 năm Tenshō thứ 18.
+
+21
+00:04:14,623 --> 00:04:21,123
+Trước trận đánh Odawara bằng toàn quân, Hidenaga bận rộn chạy đôn chạy đáo chuẩn bị.
+
+22
+00:04:22,780 --> 00:04:26,150
+- Vũ khí, lương thực và đạn dược đã tập hợp được bao nhiêu rồi?
+- Dạ.
+
+23
+00:04:26,150 --> 00:04:30,451
+Thưa, đã tập hợp được khoảng tám phần ở Ejiri và Shimizu, xứ Suruga ạ.
+
+24
+00:04:30,451 --> 00:04:32,808
+- Vẫn chưa đủ.
+- Ngay cả nhà Hōjō lừng lẫy cũng...
+
+25
+00:04:32,808 --> 00:04:35,277
+Lần này e là không cầm cự được lâu đâu ạ.
+
+26
+00:04:35,277 --> 00:04:40,797
+Quân ta không dưới 200.000 người. Quân càng đông, lương thực cần càng khổng lồ.
+
+27
+00:04:40,797 --> 00:04:42,830
+Càng tập hợp được nhiều càng tốt.
+
+28
+00:04:42,830 --> 00:04:45,666
+- Trong chiến tranh, không biết chuyện gì sẽ xảy ra đâu!
+- Dạ!
+
+29
+00:04:45,666 --> 00:04:47,689
+- Việc làm đường thế nào rồi?
+- Dạ.
+
+30
+00:04:47,689 --> 00:04:51,526
+Nhờ ngài Tokugawa giúp đỡ, chúng thần đã mở rộng chiều rộng đường Tōkaidō và Tōsandō,
+
+31
+00:04:51,526 --> 00:04:55,360
+- Cầu cũng đang được làm thật vững chắc ạ.
+- Hãy làm càng phô trương càng tốt.
+
+32
+00:04:55,360 --> 00:04:58,662
+Đến mức kẻ nhìn thấy cũng mất hết ý chí chống lại chúng ta.
+
+33
+00:04:58,662 --> 00:05:03,237
+Và sau khi chiến tranh kết thúc, hãy dùng chính những con đường ấy để dựng xây đất nước.
+
+34
+00:05:03,237 --> 00:05:05,306
+- Không được làm qua loa đâu!
+- Dạ.
+
+35
+00:05:05,306 --> 00:05:07,956
+- Thủy quân thế nào?
+- Dạ.
+
+36
+00:05:07,956 --> 00:05:11,459
+Nhà Chōsokabe và các nhà khác sẽ dùng khoảng 1.000 thuyền chiến phong tỏa biển Odawara,
+
+37
+00:05:11,459 --> 00:05:15,631
+Hơn nữa, kế hoạch là vận chuyển vũ khí và lương thực cho chúng ta không bị gián đoạn ạ.
+
+38
+00:05:15,631 --> 00:05:18,114
+- Làm tốt lắm!
+- Dạ.
+- Việc chiêu dụ tiến triển thế nào rồi?
+
+39
+00:05:18,114 --> 00:05:20,800
+Không chút sơ hở ạ.
+
+40
+00:05:20,800 --> 00:05:25,626
+Nghe nói nhà Date ở Ōu cũng sẽ đến Odawara để bày tỏ thần phục với điện hạ ạ.
+
+41
+00:05:25,626 --> 00:05:28,981
+Cuối cùng cũng quyết định rồi sao. Tốt!
+
+42
+00:05:28,981 --> 00:05:33,266
+Tốt, tốt, tốt, tốt! Vậy là mọi nước cờ cần đánh đã đánh hết rồi!
+
+43
+00:05:33,266 --> 00:05:36,153
+- Dạ.
+- Mọi người đã làm rất tốt.
+
+44
+00:05:41,141 --> 00:05:44,643
+Chúa công! Ngài Hidenaga! Ngài sao vậy?
+
+45
+00:05:44,643 --> 00:05:46,978
+Chúa công! Xin ngài hãy tỉnh lại! Ngài Hidenaga!
+
+46
+00:05:46,978 --> 00:05:49,664
+- Mau gọi thầy thuốc!
+- Ngài Hidenaga! Nhanh lên!
+
+47
+00:05:49,664 --> 00:05:52,685
+Koichiro… Koichiro… Koichiro…
+
+48
+00:05:52,685 --> 00:05:55,822
+Có sao không, Koichiro!
+
+49
+00:05:55,822 --> 00:06:00,207
+Ồ~ Anh! Mặt mày biến sắc thế, có chuyện gì vậy?
+
+50
+00:06:00,207 --> 00:06:02,176
+Nghe nói em ngã quỵ nên anh...
+
+51
+00:06:02,176 --> 00:06:06,985
+Nghe nói em ấy làm việc suốt mà chẳng ăn gì cả.
+
+52
+00:06:06,985 --> 00:06:13,236
+Cái gì!? Ngã quỵ vì đói bụng sao!
+
+53
+00:06:13,236 --> 00:06:18,936
+Xin lỗi anh.
+
+54
+00:06:19,436 --> 00:06:24,436
+Bản dịch do Harukitv Fansub thực hiện.
+
+55
+00:06:25,804 --> 00:06:30,607
+Cái thằng ngu này! Đừng làm anh hết hồn!
+
+56
+00:06:30,607 --> 00:06:35,779
+May mà không sao cả. Con ăn thêm nữa không?
+
+57
+00:06:35,779 --> 00:06:39,661
+Thôi, con đủ rồi. Con phải quay lại chuẩn bị chiến tranh.
+
+58
+00:06:39,661 --> 00:06:42,563
+Khoan đã.
+
+59
+00:06:42,563 --> 00:06:47,505
+Anh có chuyện quan trọng muốn nói.
+
+60
+00:06:53,330 --> 00:06:59,630
+Vậy khi nào lại đói bụng, sẽ ghé qua xem tình hình nhé.
+
+61
+00:07:01,586 --> 00:07:05,220
+Đừng bắt em ấy làm chuyện quá sức đấy nhé.
+
+62
+00:07:05,220 --> 00:07:07,761
+Em biết rồi.
+
+63
+00:07:19,104 --> 00:07:22,942
+- Mẹ ơi.
+- À...
+
+64
+00:07:25,828 --> 00:07:29,612
+Xin lỗi anh. Lúc thế này lại khiến anh phải lo chuyện không đâu.
+
+65
+00:07:29,612 --> 00:07:35,790
+- Thật tình. Em làm anh lạnh cả sống lưng!
+- Anh đừng lo.
+
+66
+00:07:35,790 --> 00:07:42,443
+Như anh thấy đấy, em vẫn khỏe re.
+
+67
+00:07:42,443 --> 00:07:48,252
+Trận này, em ở lại đi.
+
+68
+00:07:48,252 --> 00:07:51,172
+Anh nói gì vậy?
+
+69
+00:07:51,172 --> 00:07:54,618
+Nếu không có em, ai sẽ điều phối chư tướng đây?
+
+70
+00:07:54,618 --> 00:07:57,676
+Sẽ rối ren lắm, thấy rõ còn gì.
+
+71
+00:07:57,676 --> 00:08:03,376
+Nhưng dù vậy, anh cũng không thể đưa em theo được.
+
+72
+00:08:07,266 --> 00:08:11,068
+Takatora à.
+
+73
+00:08:11,068 --> 00:08:14,079
+- Ngã quỵ sao!?
+- Dạ.
+
+74
+00:08:14,079 --> 00:08:16,581
+Tình trạng thế nào rồi!?
+
+75
+00:08:16,581 --> 00:08:20,929
+Ngài ấy nói không đến mức phải gọi thầy thuốc, rồi về dinh thự của mình ạ...
+
+76
+00:08:20,929 --> 00:08:23,950
+Dạo này lo chuẩn bị chiến tranh, em ấy làm việc không ngơi nghỉ mà.
+
+77
+00:08:23,950 --> 00:08:28,105
+- Ta sẽ đi thăm ngay.
+- Dạ...
+
+78
+00:08:28,105 --> 00:08:32,460
+- Còn chuyện gì nữa sao?
+- À...
+
+79
+00:08:32,460 --> 00:08:34,660
+Chuyện gì!
+
+80
+00:08:37,115 --> 00:08:41,615
+Đây đã là lần thứ ba rồi ạ.
+
+81
+00:08:43,620 --> 00:08:49,109
+Chỉ trong hai tháng nay, chuyện tương tự đã xảy ra khoảng hai lần ạ...
+
+82
+00:08:49,109 --> 00:08:52,029
+Một lần, trông ngài ấy rất đau đớn ạ...
+
+83
+00:08:52,029 --> 00:09:00,206
+Nhưng ngài ấy dặn lúc này là thời điểm quan trọng, đừng nói với ai ạ...
+
+84
+00:09:04,578 --> 00:09:11,278
+Thầy thuốc nói thế nào?
+
+85
+00:09:14,086 --> 00:09:18,886
+Nói là có thể cùng bệnh với Asahi.
+
+86
+00:09:20,857 --> 00:09:25,780
+Đừng lo. Chẩn đoán kiểu đó không đáng tin đâu.
+
+87
+00:09:25,780 --> 00:09:28,937
+Đương nhiên rồi.
+
+88
+00:09:28,937 --> 00:09:34,436
+Nhưng chuyện em phải nghỉ ngơi dưỡng sức thì không thay đổi đâu.
+
+89
+00:09:34,436 --> 00:09:39,776
+Quả nhiên anh không thể cho em tham gia trận này được.
+
+90
+00:09:39,776 --> 00:09:41,812
+Anh ơi!
+
+91
+00:09:41,812 --> 00:09:45,466
+Anh nói vậy không chỉ vì em đâu.
+
+92
+00:09:45,466 --> 00:09:49,671
+Nếu em ngã quỵ vào lúc quan trọng nhất của trận đánh Odawara thì sao?
+
+93
+00:09:49,671 --> 00:09:53,455
+Đó sẽ là một vụ náo loạn vượt xa chuyện của riêng em.
+
+94
+00:10:03,972 --> 00:10:08,274
+Em bây giờ...
+
+95
+00:10:08,274 --> 00:10:11,074
+chỉ là gánh nặng vướng chân thôi.
+
+96
+00:10:12,795 --> 00:10:20,795
+Dù không có em, bọn anh cũng sẽ dẹp yên lũ Hōjō cỏn con đó.
+
+97
+00:10:25,990 --> 00:10:29,828
+Vậy nên em...
+
+98
+00:10:29,828 --> 00:10:33,296
+hãy chiến thắng căn bệnh đó đi.
+
+99
+00:10:39,656 --> 00:10:43,505
+Nhất định phải thắng đấy! Koichiro.
+
+100
+00:10:52,685 --> 00:10:56,022
+Em hiểu rồi.
+
+101
+00:10:56,022 --> 00:10:59,840
+Được rồi, được rồi.
+
+102
+00:11:11,117 --> 00:11:16,473
+Phần lớn thiên hạ đã nằm trong tay ta.
+
+103
+00:11:16,473 --> 00:11:22,814
+Thế nhưng nhà Hōjō hỗn xược vẫn âm ỉ nuôi dã tâm ở Kantō.
+
+104
+00:11:22,814 --> 00:11:28,485
+Vậy nên, tuân theo mệnh trời,
+
+105
+00:11:28,485 --> 00:11:32,285
+ta sẽ chinh phạt lũ nghịch tặc ấy.
+
+106
+00:11:33,994 --> 00:11:36,994
+- Hidenaga.
+- Dạ!
+
+107
+00:11:44,987 --> 00:11:51,487
+Trận này, ta không thể cùng mọi người xuất chinh được.
+
+108
+00:11:54,298 --> 00:11:59,555
+Sao thế, sao thế? Mặt mọi người như vừa bị đàn bà đá vậy.
+
+109
+00:12:02,124 --> 00:12:06,622
+Ta chẳng lo lắng gì đâu.
+
+110
+00:12:06,622 --> 00:12:15,122
+Nhờ mọi người, mọi sự chuẩn bị đã hoàn tất, việc chiêu dụ cũng đã xong.
+
+111
+00:12:17,267 --> 00:12:23,076
+Nhà Hōjō giờ không còn một phần cơ hội thắng nào nữa!
+
+112
+00:12:34,455 --> 00:12:37,255
+Kuroda Kageyu!
+
+113
+00:12:40,659 --> 00:12:44,293
+Asano Danjō no Shōhitsu!
+
+114
+00:12:44,293 --> 00:12:47,530
+Maeno Tajima no kami!
+
+115
+00:12:47,530 --> 00:12:50,304
+Fukushima Saemon no Daibu!
+
+116
+00:12:50,304 --> 00:12:52,671
+Nagao Musashi no kami!
+
+117
+00:12:52,671 --> 00:12:55,007
+Katagiri Ichi no kami!
+
+118
+00:12:55,007 --> 00:12:57,042
+Ishida Jibu no Shō!
+
+119
+00:12:57,042 --> 00:12:59,511
+Tōdō Sado no kami!
+
+120
+00:12:59,511 --> 00:13:01,947
+Hirano Gonpei!
+
+121
+00:13:01,947 --> 00:13:04,447
+Và còn…
+
+122
+00:13:06,603 --> 00:13:09,803
+Hidetsugu, Chūnagon xứ Ōmi!
+
+123
+00:13:11,459 --> 00:13:15,260
+Thay ta,
+
+124
+00:13:15,260 --> 00:13:19,799
+hãy hết lòng phò tá điện hạ kanpaku!
+
+125
+00:13:19,799 --> 00:13:25,499
+Dù ở đâu, lòng ta vẫn ở cùng mọi người!
+
+126
+00:13:27,975 --> 00:13:32,480
+Hoàn thành tâm nguyện thiên hạ nhất thống,
+
+127
+00:13:32,480 --> 00:13:36,799
+biến đây thành trận chiến cuối cùng!
+
+128
+00:13:36,799 --> 00:13:39,299
+Dạ!
+
+129
+00:13:41,270 --> 00:13:45,656
+Xin cứ giao phó
+
+130
+00:13:45,656 --> 00:13:48,580
+cho chúng tôi ạ.
+
+131
+00:13:57,169 --> 00:14:03,940
+Hãy khắc ghi lời của ngài Yamato Dainagon vào lòng!
+
+132
+00:14:13,452 --> 00:14:19,108
+- Xuất trận!
+- Ô~!
+
+133
+00:14:24,795 --> 00:14:27,631
+Tháng 3 năm Tenshō thứ 18.
+
+134
+00:14:27,631 --> 00:14:33,455
+Bản quân của Hideyoshi xuất trận từ Jurakudai ở Kyoto, tiến theo đường Tōkaidō,
+
+135
+00:14:33,455 --> 00:14:38,328
+hợp quân với quân Tokugawa đi trước.
+
+136
+00:14:38,328 --> 00:14:44,828
+Từ Hokkoku, quân của Maeda, Uesugi và các tướng tiến đánh về Kantō.
+
+137
+00:14:46,651 --> 00:14:52,157
+Từ phía biển, thủy quân của Chōsokabe và các tướng tới vịnh Sagami,
+
+138
+00:14:52,157 --> 00:14:58,657
+quân của Hideyoshi tổng cộng 200.000 người bao vây thành Odawara.
+
+139
+00:15:02,415 --> 00:15:04,385
+Xin thứ lỗi!
+
+140
+00:15:04,385 --> 00:15:08,087
+Có tin từ ngài Asano báo thành Iwatsuki đã thất thủ ạ!
+
+141
+00:15:08,087 --> 00:15:12,591
+- Hãy báo với Nagayoshi là làm tốt lắm.
+- Dạ!
+
+142
+00:15:12,591 --> 00:15:15,494
+Sớm hơn dự tính,
+
+143
+00:15:15,494 --> 00:15:18,235
+có lẽ sẽ tới được Odawara.
+
+144
+00:15:18,235 --> 00:15:21,622
+Ujimasa chắc cũng đang sốt ruột.
+
+145
+00:15:21,622 --> 00:15:24,622
+…thì tốt nhỉ.
+
+146
+00:15:30,325 --> 00:15:33,325
+- Ừm.
+- Phụ thân.
+
+147
+00:15:35,635 --> 00:15:40,935
+Chỗ đó chưa khô đâu. Đừng chạm vào.
+
+148
+00:15:42,811 --> 00:15:45,714
+Giờ không phải lúc phụ thân làm việc này đâu ạ.
+
+149
+00:15:45,714 --> 00:15:50,546
+Hầu hết thành của quân ta đã rơi vào tay địch rồi ạ.
+
+150
+00:15:50,546 --> 00:15:55,985
+Vậy à. Hideyoshi cũng giỏi đấy chứ.
+
+151
+00:15:55,985 --> 00:15:58,890
+Không…
+
+152
+00:15:58,890 --> 00:16:01,792
+Là Hidenaga sao…
+
+153
+00:16:01,792 --> 00:16:06,115
+Giờ thì…
+
+154
+00:16:06,115 --> 00:16:09,932
+chỉ còn đường đầu hàng thôi ạ.
+
+155
+00:16:09,932 --> 00:16:12,833
+Đầu hàng?
+
+156
+00:16:12,833 --> 00:16:16,103
+Chúng ta là Hōjō, bá chủ miền Đông.
+
+157
+00:16:16,103 --> 00:16:18,994
+Không thể cúi đầu trước lũ đó được.
+
+158
+00:16:18,994 --> 00:16:23,799
+- Vậy phụ thân đã quyết tử chiến rồi ạ?
+- Điều đó cũng không thể.
+
+159
+00:16:23,799 --> 00:16:28,271
+Bị lũ đó tiêu diệt thì không còn mặt mũi nào nhìn tổ tiên chúng ta.
+
+160
+00:16:28,271 --> 00:16:32,142
+Vậy phụ thân định làm thế nào ạ?
+
+161
+00:16:32,142 --> 00:16:34,942
+Không làm gì cả.
+
+162
+00:16:36,978 --> 00:16:41,266
+Nhưng… cố thủ trong thành cũng có giới hạn ạ.
+
+163
+00:16:41,266 --> 00:16:46,122
+Việc vận động dàn xếp trước ấy mà,
+
+164
+00:16:46,122 --> 00:16:52,880
+không phải chỉ lũ đó mới được phép làm.
+
+165
+00:17:14,783 --> 00:17:18,433
+Hideyasu. Con làm gì ở chỗ đó thế?
+
+166
+00:17:18,433 --> 00:17:21,770
+- Con đang trông chừng phụ thân ạ.
+- Gì cơ?
+
+167
+00:17:21,770 --> 00:17:23,710
+- Mẫu thân!
+- Này.
+
+168
+00:17:23,710 --> 00:17:26,112
+- Phụ thân đang định trốn đi ạ!
+- Này, này, này, dừng lại!
+
+169
+00:17:26,112 --> 00:17:28,112
+- Mẫu thân! Mẫu thân!
+- Này! Suỵt! Suỵt! Suỵt~! Suỵt~!
+
+170
+00:17:28,112 --> 00:17:31,899
+- Suỵt~! Suỵt~! Suỵt~!
+- Mẫu thân! Mẫu thân!
+
+171
+00:17:34,605 --> 00:17:37,458
+Chika~!
+
+172
+00:17:51,622 --> 00:17:55,504
+Thiếp đã dặn là chàng không được cố sức nữa mà.
+
+173
+00:17:55,504 --> 00:18:00,729
+Trong lúc ta thế này, anh và mọi người đang chiến đấu.
+
+174
+00:18:00,729 --> 00:18:03,196
+Chỉ mình ta không thể cứ nằm nghỉ thong thả được.
+
+175
+00:18:03,196 --> 00:18:09,754
+Nếu chúa công có mệnh hệ gì, chúng ta sẽ ra sao đây?
+
+176
+00:18:09,754 --> 00:18:13,621
+Nhìn đây, ta đã khỏe hẳn rồi.
+
+177
+00:18:13,621 --> 00:18:22,098
+Vậy nếu chàng vung thanh đao đó 100 lần mà không sao, thiếp không bận tâm nữa.
+
+178
+00:18:22,098 --> 00:18:28,598
+Thật chứ? Ồ, chuyện cỏn con ấy thì... Được, được.
+
+179
+00:18:36,231 --> 00:18:39,782
+1, 2
+
+180
+00:18:39,782 --> 00:18:43,100
+3, 4
+
+181
+00:18:43,100 --> 00:18:46,770
+5, 6...
+
+182
+00:18:49,147 --> 00:18:51,066
+Phụ thân!
+
+183
+00:18:54,283 --> 00:19:01,741
+Đấy, chàng thấy chưa. Trời cũng bảo chàng phải nghỉ ngơi một thời gian đấy.
+
+184
+00:19:01,741 --> 00:19:04,575
+Chẳng phải rất đúng lúc sao?
+
+185
+00:19:04,575 --> 00:19:09,093
+Chàng hãy chơi với Sue và Hideyasu một chút đi ạ.
+
+186
+00:19:14,437 --> 00:19:18,222
+Đành vậy thôi.
+
+187
+00:19:18,222 --> 00:19:21,925
+Thiếp sẽ mang thuốc thang tới nhé.
+
+188
+00:19:21,925 --> 00:19:24,815
+Phụ thân hãy điều hòa hơi thở ạ.
+
+189
+00:19:24,815 --> 00:19:27,749
+Nào, ngồi xuống đây đi ạ.
+
+190
+00:19:31,103 --> 00:19:34,603
+Hít vào~. Thở ra~.
+
+191
+00:19:34,603 --> 00:19:37,640
+Hít vào~ Thở ra~.
+
+192
+00:19:37,640 --> 00:19:40,964
+Hít vào~ Thở ra~.
+
+193
+00:19:40,964 --> 00:19:44,065
+Hít vào~ Thở ra~.
+
+194
+00:20:07,138 --> 00:20:09,225
+Ừ.
+
+195
+00:20:12,993 --> 00:20:17,852
+Nhưng không ngờ giữa chiến trường lại có thể ứng xử thanh nhã đến vậy...
+
+196
+00:20:17,852 --> 00:20:24,590
+Quả là người thừa hưởng dòng máu của ngài Nobunaga, thật vững vàng bản lĩnh.
+
+197
+00:20:31,665 --> 00:20:34,865
+Thật tuyệt vời.
+
+198
+00:20:39,300 --> 00:20:42,824
+Cảm tạ lời khen của ngài.
+
+199
+00:20:42,824 --> 00:20:52,532
+Ngài Tokugawa. Từ nay về sau, xin ngài mãi mãi phò tá nhà Toyotomi ạ.
+
+200
+00:20:52,532 --> 00:20:58,032
+Điều đó chẳng cần phải nói ạ.
+
+201
+00:21:09,803 --> 00:21:14,004
+Không ngờ ngài lại đưa phu nhân Yodo tới tận chiến trường...
+
+202
+00:21:14,004 --> 00:21:19,828
+Quả là điện hạ kanpaku. Thật là một người táo bạo phi thường.
+
+203
+00:21:19,828 --> 00:21:24,667
+Mục đích là khiến địch nghĩ như vậy, phải không ạ.
+
+204
+00:21:24,667 --> 00:21:28,367
+Ta còn gọi cả Rikyū tới nữa.
+
+205
+00:21:30,140 --> 00:21:32,492
+Phải phô trương cho cả đất nước Nhật Bản thấy.
+
+206
+00:21:32,492 --> 00:21:37,278
+Thiên hạ nhân Hideyoshi mở tiệc ngay giữa chiến trường,
+
+207
+00:21:37,278 --> 00:21:40,165
+còn thưởng thức cả trà đạo nữa.
+
+208
+00:21:40,165 --> 00:21:44,150
+Với kẻ như thế thì không tài nào địch nổi,
+
+209
+00:21:44,150 --> 00:21:48,292
+khiến những kẻ nhìn thấy, nghe thấy mất hết ý chí chống lại chúng ta.
+
+210
+00:21:48,292 --> 00:21:51,195
+Thật là kế hay ạ.
+
+211
+00:21:51,195 --> 00:21:56,995
+Ta muốn ngươi thuyết phục Ujinori ở thành Nirayama.
+
+212
+00:21:58,851 --> 00:22:02,722
+Nghe nói gần bản doanh địch có tiếng sáo và trống ạ.
+
+213
+00:22:02,722 --> 00:22:06,943
+- Chắc là họ đang mở tiệc ạ...
+- Đồ khốn, dám coi thường chúng ta!
+
+214
+00:22:06,943 --> 00:22:12,429
+Đừng mắc mưu khiêu khích.
+
+215
+00:22:12,429 --> 00:22:16,251
+Cơ hội thắng thuộc về chúng ta.
+
+216
+00:22:16,251 --> 00:22:22,625
+Dai dẳng hơn ta tưởng. Quả là em trai của Ujimasa.
+
+217
+00:22:22,625 --> 00:22:26,843
+Giá mà bên này cũng có Hidenaga...
+
+218
+00:22:26,843 --> 00:22:32,984
+Thần không tài nào sánh được với ngài Yamato Dainagon, nhưng...
+
+219
+00:22:32,984 --> 00:22:36,484
+Thần cũng là em rể của điện hạ mà.
+
+220
+00:22:38,841 --> 00:22:42,541
+Xin điện hạ cứ giao cho Ieyasu này.
+
+221
+00:22:44,465 --> 00:22:47,995
+Trông cậy vào ngươi đấy, Ieyasu.
+
+222
+00:22:47,995 --> 00:22:51,031
+Đi đường xa vất vả rồi nhỉ.
+
+223
+00:22:51,031 --> 00:22:57,172
+- Có gì đâu, chuyện cỏn con thôi.
+- Mà sẽ ở đây đến bao giờ?
+
+224
+00:22:57,172 --> 00:23:04,372
+Chuẩn bị xong là quay về, chừng năm ngày nữa thôi.
+
+225
+00:23:08,153 --> 00:23:13,793
+Đến lúc đó ta cũng chữa khỏi, rồi cùng đi vậy nhỉ.
+
+226
+00:23:13,793 --> 00:23:16,593
+Không, chuyện đó thì...
+
+227
+00:23:21,531 --> 00:23:26,140
+Chuyện như thế, thiếp quyết không cho phép đâu.
+
+228
+00:23:26,140 --> 00:23:28,639
+Ta không thể bỏ mặc mọi người được.
+
+229
+00:23:28,639 --> 00:23:31,659
+- Hãy hiểu cho ta!
+- Thiếp không hiểu được.
+
+230
+00:23:31,659 --> 00:23:35,414
+- Cơ thể mình thì chính mình hiểu rõ nhất...
+- Xin thứ lỗi ạ!
+
+231
+00:23:35,414 --> 00:23:38,649
+Tiểu thư Sue và ngài Hideyasu...
+
+232
+00:23:38,649 --> 00:23:40,849
+Có chuyện gì vậy?
+
+233
+00:23:43,133 --> 00:23:47,993
+Các con, chuyện gì thế này?
+
+234
+00:23:47,993 --> 00:23:53,299
+Con xin lỗi ạ. Chúng con định bắt cá ở sông nên đã vào chỗ nước sâu.
+
+235
+00:23:53,299 --> 00:23:55,368
+Cá ư?
+
+236
+00:23:55,368 --> 00:24:01,604
+Anh Hideyasu nói muốn cho phụ thân ăn món gì bổ dưỡng ạ.
+
+237
+00:24:01,604 --> 00:24:06,781
+Nhưng chúng con không bắt được con nào cả...
+
+238
+00:24:06,781 --> 00:24:09,448
+Chúng con xin lỗi ạ.
+
+239
+00:24:18,936 --> 00:24:25,463
+Không sao đâu. Hơn hết, các con không bị thương là tốt rồi.
+
+240
+00:24:25,463 --> 00:24:30,335
+- Đừng làm chuyện liều lĩnh nữa đấy.
+- Dạ. Phụ thân cũng vậy ạ.
+
+241
+00:24:30,335 --> 00:24:34,137
+Cái gì!?
+
+242
+00:24:34,137 --> 00:24:37,474
+Hideyasu nói đúng đấy ạ.
+
+243
+00:24:37,474 --> 00:24:40,798
+- Con không muốn bị phụ thân nói thế đâu.
+- Hả?
+
+244
+00:24:40,798 --> 00:24:43,264
+Chà, bị qua mặt rồi nhỉ.
+
+245
+00:24:43,264 --> 00:24:47,002
+Chuyện gì thế này! Người ta đang lo lắng cho các con thế mà.
+
+246
+00:24:47,002 --> 00:24:51,287
+Câu ấy, thiếp xin trả lại nguyên vẹn cho chúa công.
+
+247
+00:24:51,287 --> 00:24:53,640
+Thôi, đủ rồi.
+
+248
+00:24:53,640 --> 00:24:57,992
+Nào, mau đi thay đồ đi. Kẻo cảm lạnh đấy.
+
+249
+00:24:57,992 --> 00:25:02,192
+Chuyện cỏn con này, con sẽ không cảm lạnh đâu ạ.
+
+250
+00:25:06,538 --> 00:25:09,241
+Gì thế, chẳng phải các con bắt được rồi sao.
+
+251
+00:25:09,241 --> 00:25:12,094
+Đây là... công lớn rồi nhỉ.
+
+252
+00:25:12,094 --> 00:25:15,112
+Làm tốt lắm, Hideyasu!
+
+253
+00:25:15,112 --> 00:25:18,449
+Phụ thân, con làm được rồi! Con...
+
+254
+00:25:18,449 --> 00:25:22,931
+Đấy, ta đã bảo rồi mà.
+
+255
+00:25:22,931 --> 00:25:25,851
+Được rồi, đem cho bà xem đi.
+
+256
+00:25:25,851 --> 00:25:28,111
+Nào, đâu xem nào.
+
+257
+00:25:28,111 --> 00:25:31,614
+Hơi nhỏ nhỉ.
+
+258
+00:25:31,614 --> 00:25:33,947
+Nhưng dù sao cũng là bắt được cá rồi, phải không?
+
+259
+00:25:47,844 --> 00:25:51,147
+Vẫn là màn điểm trà tuyệt vời như mọi khi nhỉ.
+
+260
+00:25:51,147 --> 00:25:57,024
+Ngài vẫn sai khiến người ta vất vả như mọi khi nhỉ.
+
+261
+00:25:57,024 --> 00:26:05,080
+Không ngờ lại có ngày pha trà ngay trên chiến trường, mơ tôi cũng chẳng nghĩ tới.
+
+262
+00:26:05,080 --> 00:26:08,782
+Ta đã phô trương vẻ ung dung đến thế này mà...
+
+263
+00:26:08,782 --> 00:26:12,282
+Ujimasa vẫn chưa chịu đầu hàng.
+
+264
+00:26:14,455 --> 00:26:19,945
+Ngài Rikyū nghĩ sao ạ?
+
+265
+00:26:19,945 --> 00:26:21,880
+Tôi ư?
+
+266
+00:26:21,880 --> 00:26:24,801
+Nghe đồn ngài cũng có giao tình với nhà Hōjō.
+
+267
+00:26:24,801 --> 00:26:28,231
+- Chẳng lẽ ngài biết điều gì sao?
+- Thôi đi, Kanbei.
+
+268
+00:26:28,231 --> 00:26:31,935
+Tôi chẳng biết gì cả.
+
+269
+00:26:31,935 --> 00:26:40,266
+Dù có biết đi nữa, tôi cũng sẽ không nói ra đâu.
+
+270
+00:26:40,266 --> 00:26:44,967
+...Nói thì muốn nói vậy, nhưng...
+
+271
+00:26:44,967 --> 00:26:50,467
+cứ mãi pha trà ở đây thế này thì tôi cũng chán lắm...
+
+272
+00:26:52,279 --> 00:26:59,779
+Thôi thì, nếu chỉ là điều tôi tự nghĩ, nói ra cũng được chứ nhỉ.
+
+273
+00:27:01,420 --> 00:27:04,905
+Ngài Hōjō thì...
+
+274
+00:27:04,905 --> 00:27:10,427
+ngay từ đầu đã không phải người đi đánh một trận thua.
+
+275
+00:27:10,427 --> 00:27:13,331
+Ta cũng nghĩ vậy.
+
+276
+00:27:13,331 --> 00:27:20,086
+Lương thực trong thành cũng sắp cạn rồi... vậy mà vẫn cầm cự đến thế này.
+
+277
+00:27:25,596 --> 00:27:32,116
+Thần xin bẩm báo. Sứ giả của ngài Maeda mang thứ này tới.
+
+278
+00:27:32,116 --> 00:27:36,972
+Khi công hạ thành Kanayama, bắt được ninja của nhà Hōjō thì...
+
+279
+00:27:36,972 --> 00:27:39,775
+nghe nói hắn đang cầm một bức thư như thế này.
+
+280
+00:27:39,775 --> 00:27:42,709
+Đây là...
+
+281
+00:27:42,709 --> 00:27:47,264
+Đây là thư chiêu dụ nhà Hōjō gửi cho nhà Date.
+
+282
+00:27:47,264 --> 00:27:51,453
+Còn nhà Date thì sao? Đã quá kỳ hạn hẹn từ lâu rồi, vậy mà...
+
+283
+00:27:51,453 --> 00:27:57,142
+vẫn chưa xuất hiện. Lẽ nào đã ngả về phía nhà Hōjō...?
+
+284
+00:27:57,142 --> 00:28:01,598
+Nhà Hōjō không chịu khuất phục, chẳng lẽ có mưu đồ gì với nhà Date sao?
+
+285
+00:28:01,598 --> 00:28:06,750
+Chúng đang mưu tính điều gì... phải xác minh mới được.
+
+286
+00:28:06,750 --> 00:28:10,088
+Điện hạ.
+
+287
+00:28:10,088 --> 00:28:15,088
+Xin giao nhiệm vụ ấy cho Hidetsugu này đảm nhận ạ.
+
+288
+00:28:20,184 --> 00:28:22,987
+Thần xin thất lễ.
+
+289
+00:28:22,987 --> 00:28:26,957
+Vừa có tin báo từ thành Nirayama gửi tới ạ.
+
+290
+00:28:26,957 --> 00:28:31,110
+- Rồi, tin gì?
+- Quân Tōdō và quân Fukushima
+
+291
+00:28:31,110 --> 00:28:33,796
+đã áp sát tới tận chân tường thành rồi ạ.
+
+292
+00:28:33,796 --> 00:28:38,118
+Giờ chỉ còn chờ lệnh tổng tấn công nữa thôi ạ.
+
+293
+00:29:00,367 --> 00:29:04,167
+Chừng này là vừa lúc chăng…
+
+294
+00:29:18,092 --> 00:29:22,941
+Thấy ngài khỏe mạnh là mừng rồi ạ. Nghe nói ngài lâm bệnh, thần lo không biết sẽ ra sao.
+
+295
+00:29:22,941 --> 00:29:25,427
+Vậy ra là chúa công…
+
+296
+00:29:25,427 --> 00:29:30,235
+Vì không muốn ra trận nên mới giả bệnh chứ gì ạ.
+
+297
+00:29:30,235 --> 00:29:34,624
+Bí quyết số một để sống sót là
+
+298
+00:29:34,624 --> 00:29:38,226
+đừng đi đánh trận làm gì, phải không ạ.
+
+299
+00:29:38,226 --> 00:29:42,096
+Đừng có gộp ta chung với ngươi.
+
+300
+00:29:42,096 --> 00:29:44,466
+- Ái da!
+- Thôi mà, chúa công
+
+301
+00:29:44,466 --> 00:29:48,117
+đã khỏe mạnh thế này rồi. Vậy là tốt rồi còn gì ạ.
+
+302
+00:29:48,117 --> 00:29:51,954
+- Ừ.
+- Quà thăm bệnh đây ạ!
+
+303
+00:29:51,954 --> 00:29:55,463
+- Iyô~!
+- Ồ?
+
+304
+00:29:55,463 --> 00:29:58,262
+Thuốc lành không đắng, cùng
+
+305
+00:29:58,262 --> 00:30:03,485
+rượu và đồ nhắm nổi tiếng ở Naramachi, thần đã mang tới đây ạ!
+
+306
+00:30:03,485 --> 00:30:07,950
+Rượu thì quá đáng rồi đấy. Ngươi chỉ muốn tự mình uống thôi chứ gì.
+
+307
+00:30:07,950 --> 00:30:11,253
+Thần nghĩ là để chúa công lấy lại khí thế ạ.
+
+308
+00:30:11,253 --> 00:30:14,178
+Mọi người, ta cảm ơn lắm.
+
+309
+00:30:14,178 --> 00:30:17,631
+Không chỉ có chúng thần đâu ạ.
+
+310
+00:30:23,518 --> 00:30:27,155
+Đây là của Shin'emon ở Tsutsui-gō gửi ạ.
+
+311
+00:30:27,155 --> 00:30:30,814
+Trong này cũng có phần của ngài Bankaku kia nữa ạ.
+
+312
+00:30:30,814 --> 00:30:32,780
+Chà…
+
+313
+00:30:32,780 --> 00:30:37,168
+Đây là của ông chủ ạ. Là hàng nhập về để làm bút, nhưng…
+
+314
+00:30:37,168 --> 00:30:39,484
+ông chủ bảo để cơ thể bị lạnh thì không tốt ạ.
+
+315
+00:30:39,484 --> 00:30:41,853
+Cảm ơn nhé.
+
+316
+00:30:41,853 --> 00:30:46,325
+Nào nào, xin cẩn thận dưới chân ạ.
+
+317
+00:30:46,325 --> 00:30:49,996
+Ồ~! Seibei.
+
+318
+00:30:49,996 --> 00:30:55,503
+Rồi cả… Koheita nữa. Lâu rồi không gặp nhỉ.
+
+319
+00:30:55,503 --> 00:30:58,437
+Chúa công không nằm nghỉ, có được không ạ?
+
+320
+00:30:58,437 --> 00:31:04,793
+Ừ… Được nhìn mặt mọi người thế này là liều thuốc tốt nhất rồi.
+
+321
+00:31:04,793 --> 00:31:07,793
+Vậy thì…
+
+322
+00:31:10,117 --> 00:31:13,417
+Mọi người, vào đi nào.
+
+323
+00:31:16,274 --> 00:31:21,810
+- Chúa công!
+- Ngài Dainagon!
+
+324
+00:31:21,810 --> 00:31:25,468
+Mọi người đều lo lắng cho chúa công nên đã tập hợp lại ạ, nên…
+
+325
+00:31:25,468 --> 00:31:29,270
+nếu những khuôn mặt này cũng được, xin ngài cứ ngắm thỏa thích ạ.
+
+326
+00:31:29,270 --> 00:31:33,474
+- Xin ngài giữ gìn sức khỏe ạ.
+- Không lo đâu. Ta không sao cả.
+
+327
+00:31:33,474 --> 00:31:36,674
+Ta khỏe mà.
+
+328
+00:31:38,277 --> 00:31:43,499
+Ngài Ujinori, ngài đã quyết định sáng suốt lắm.
+
+329
+00:31:43,499 --> 00:31:49,799
+Đến nước này rồi, có chống cự nữa cũng chẳng ích gì đâu.
+
+330
+00:31:53,504 --> 00:31:58,313
+Ta muốn ngươi thuyết phục ngài Ujimasa
+
+331
+00:31:58,313 --> 00:32:02,949
+giao nộp thành Odawara giúp ta.
+
+332
+00:32:02,949 --> 00:32:07,637
+Nếu làm được vậy, điện hạ phán sẽ không xử tệ với ngươi đâu.
+
+333
+00:32:07,637 --> 00:32:11,813
+Thần xin nhận việc này ạ.
+
+334
+00:32:11,813 --> 00:32:14,313
+Nhưng mà…
+
+335
+00:32:16,264 --> 00:32:20,470
+Việc thần đã đầu hàng, thần vẫn chưa báo cho anh ấy.
+
+336
+00:32:20,470 --> 00:32:23,491
+Cứ thế này đến gặp, e là anh ấy sẽ không chịu gặp thần đâu ạ.
+
+337
+00:32:23,491 --> 00:32:28,491
+Trước hết, thần muốn gửi thư ạ.
+
+338
+00:32:39,188 --> 00:32:41,888
+Ta hiểu rồi.
+
+339
+00:32:43,971 --> 00:32:46,490
+Ngoan ngoãn nghe theo bọn ta!
+
+340
+00:32:46,490 --> 00:32:50,290
+Như vậy, bọn ta sẽ không lấy mạng các ngươi!
+
+341
+00:33:11,956 --> 00:33:15,811
+Tôi vô cùng xin lỗi ạ!
+
+342
+00:33:15,811 --> 00:33:17,711
+Ngươi bày trò gì thế?
+
+343
+00:33:17,711 --> 00:33:20,965
+Việc lần này, điện hạ nổi giận là phải lắm ạ.
+
+344
+00:33:20,965 --> 00:33:23,471
+Date Sakyo no Daibu Masamune này…
+
+345
+00:33:23,471 --> 00:33:27,141
+Nếu không được tha thứ, tôi đã sẵn sàng mổ bụng ngay tại đây.
+
+346
+00:33:27,141 --> 00:33:31,643
+Vì thế tôi mới mặc trang phục này ạ.
+
+347
+00:33:31,643 --> 00:33:34,143
+- Vậy thì quả nhiên…
+- Ngài Chūnagon xứ Ōmi.
+
+348
+00:33:34,143 --> 00:33:37,643
+Xin ngài nói giúp với điện hạ để tôi được tha thứ ạ!
+
+349
+00:33:42,636 --> 00:33:45,573
+Rốt cuộc đã có mưu đồ gì?
+
+350
+00:33:45,573 --> 00:33:48,954
+Mưu đồ ạ? Chúng tôi không hề làm chuyện như vậy…!
+
+351
+00:33:48,954 --> 00:33:52,641
+Đến nước này còn chối quanh co nữa sao!
+
+352
+00:33:52,641 --> 00:33:55,148
+Bộ bạch y này để làm gì?
+
+353
+00:33:55,148 --> 00:33:59,000
+Vì vậy, đây là lời tạ lỗi
+
+354
+00:33:59,000 --> 00:34:02,970
+vì tôi đã không kịp kỳ hạn đã hứa mà đến muộn ạ.
+
+355
+00:34:02,970 --> 00:34:08,247
+Trên đường tới đây, khắp nơi đều có giao tranh nhỏ,
+
+356
+00:34:08,247 --> 00:34:12,966
+mỗi lần phải đi đường vòng nên mới thành ra thế này…
+
+357
+00:34:12,966 --> 00:34:18,255
+Tôi nghe nói nếu làm điện hạ nổi giận thì sẽ không yên ổn được,
+
+358
+00:34:18,255 --> 00:34:21,775
+nên không còn cách nào khác ạ.
+
+359
+00:34:28,134 --> 00:34:32,472
+Không ngờ ngươi lại là kẻ hiểu chuyện đến vậy.
+
+360
+00:34:32,472 --> 00:34:36,323
+Nhà Toyotomi quả thật hùng mạnh ạ.
+
+361
+00:34:36,323 --> 00:34:41,513
+Tiếp tục một trận chiến không có cơ thắng cũng chẳng ích gì.
+
+362
+00:34:41,513 --> 00:34:47,637
+Tôi không hiểu nổi lý do ngài Ujimasa còn cố bám trụ ạ.
+
+363
+00:34:47,637 --> 00:34:51,133
+Thật ra chẳng phải ngươi đã mắc mưu chiêu dụ của nhà Hōjō sao?
+
+364
+00:34:51,133 --> 00:34:54,478
+- Nhà Hōjō ạ? Tuyệt đối không ạ!
+- Ngươi đã bắt tay với nhà Hōjō,
+
+365
+00:34:54,478 --> 00:34:57,398
+mưu đồ điều gì đó, phải không?
+
+366
+00:34:57,398 --> 00:35:00,765
+Tôi không hề làm chuyện như vậy ạ.
+
+367
+00:35:00,765 --> 00:35:03,219
+Quả thật, ở quê nhà,
+
+368
+00:35:03,219 --> 00:35:08,075
+nhà Hōjō nhiều lần gửi thư mời bắt tay, nhưng
+
+369
+00:35:08,075 --> 00:35:11,075
+tôi đã xé bỏ tất cả ạ.
+
+370
+00:35:12,756 --> 00:35:16,627
+Dù nhà Hōjō có nói là có đường thắng đi nữa,
+
+371
+00:35:16,627 --> 00:35:19,434
+tôi cũng tuyệt đối không thể tin được ạ.
+
+372
+00:35:19,434 --> 00:35:23,640
+Nhà Hōjō rốt cuộc có đường thắng nào chứ?
+
+373
+00:35:23,640 --> 00:35:29,109
+Ừm… Họ viết rằng kẻ địch tụ tập ở Odawara càng nhiều,
+
+374
+00:35:29,109 --> 00:35:32,309
+thì càng có cơ thắng… nhưng…
+
+375
+00:35:34,932 --> 00:35:38,132
+Chắc chỉ là mạnh miệng thôi ạ.
+
+376
+00:35:42,654 --> 00:35:46,976
+- Nagayasu, dắt ngựa tới đây.
+- Dạ!
+
+377
+00:35:46,976 --> 00:35:51,485
+Ngài Tokugawa! Trong thành có thứ này ạ!
+
+378
+00:36:07,414 --> 00:36:10,771
+Vì sao lại có thứ như thế này?
+
+379
+00:36:10,771 --> 00:36:15,437
+- Trả lời đi!
+- Thôi, đủ rồi.
+
+380
+00:36:15,437 --> 00:36:18,737
+Phải báo ngay cho điện hạ.
+
+381
+00:36:26,783 --> 00:36:29,453
+Dạ!
+
+382
+00:36:29,453 --> 00:36:32,490
+Bẫy sao? Có lẽ nhà Hōjō
+
+383
+00:36:32,490 --> 00:36:37,212
+đang nhắm tới điều gì khác trong lúc kéo mắt chúng ta về Odawara ạ.
+
+384
+00:36:37,212 --> 00:36:39,612
+Điều khác là gì?
+
+385
+00:36:39,612 --> 00:36:43,454
+Có lẽ là…
+
+386
+00:36:43,454 --> 00:36:45,956
+Xin thứ lỗi cho sự thất lễ ạ.
+
+387
+00:36:45,956 --> 00:36:49,006
+Ngài Tokugawa gửi thứ này ạ.
+
+388
+00:36:59,999 --> 00:37:03,223
+Có chuyện gì vậy ạ?
+
+389
+00:37:03,223 --> 00:37:08,076
+Mục tiêu của nhà Hōjō là…
+
+390
+00:37:08,076 --> 00:37:10,929
+Tsurumatsu.
+
+391
+00:38:21,532 --> 00:38:24,098
+Chúa công.
+
+392
+00:38:24,098 --> 00:38:27,798
+Chúa công đang nghĩ gì vậy ạ?
+
+393
+00:38:29,605 --> 00:38:33,243
+- Không gì cả.
+- Không gì cả ạ?
+
+394
+00:38:35,779 --> 00:38:42,779
+Ta đã không làm gì, cũng chẳng nghĩ gì cả.
+
+395
+00:38:45,490 --> 00:38:49,128
+Ta đã quên mất rồi.
+
+396
+00:38:49,128 --> 00:38:52,628
+Đây chính là sự bình yên.
+
+397
+00:38:54,464 --> 00:38:58,649
+Lúc nào không hay, chiến tranh đã thấm vào thân thể,
+
+398
+00:38:58,649 --> 00:39:02,586
+miệng thì nói thái bình này nọ, vậy mà…
+
+399
+00:39:02,586 --> 00:39:07,286
+Ta đã chẳng còn hiểu nổi đó là gì nữa.
+
+400
+00:39:09,732 --> 00:39:16,236
+Phải ra trận vì mọi người. Chỉ mình ta nằm đây sao được.
+
+401
+00:39:16,236 --> 00:39:20,421
+Ta đã tự trách mình như vậy, nhưng
+
+402
+00:39:20,421 --> 00:39:25,621
+đâu đó trong ta vẫn có một phần, nếu không làm thế thì chẳng thể yên lòng.
+
+403
+00:39:30,804 --> 00:39:39,377
+Ta muốn có thể thật lòng vui mừng trước những lúc yên bình thế này.
+
+404
+00:39:39,377 --> 00:39:47,119
+Dù ai nói gì, ta cũng không muốn ra trận nữa.
+
+405
+00:39:47,119 --> 00:39:51,419
+Ta muốn sống mãi những ngày như thế này.
+
+406
+00:39:53,774 --> 00:39:58,259
+Người khiến ta nghĩ vậy là...
+
+407
+00:39:58,259 --> 00:40:01,162
+chính mọi người.
+
+408
+00:40:06,999 --> 00:40:09,623
+Vậy thì
+
+409
+00:40:09,623 --> 00:40:14,923
+cứ mãi như vậy đi ạ.
+
+410
+00:40:17,161 --> 00:40:25,872
+Thiếp cũng sẽ mãi ở bên chúa công.
+
+411
+00:40:37,979 --> 00:40:41,179
+Ujinori đã khai rồi ạ.
+
+412
+00:40:42,842 --> 00:40:46,712
+Giờ này, lũ rōnin nhà Hōjō thuê đang tụ tập trong kinh đô.
+
+413
+00:40:46,712 --> 00:40:52,516
+Chúng định bắt cóc ngài Tsurumatsu và phóng hỏa Jurakudai.
+
+414
+00:40:52,516 --> 00:40:57,690
+- Thần sẽ quay về.
+- Giờ này đi cũng không kịp nữa ạ.
+
+415
+00:40:57,690 --> 00:41:04,244
+Có lẽ nhà Hōjō sẽ đòi chúng ta rút quân để đổi lấy mạng ngài Tsurumatsu.
+
+416
+00:41:04,244 --> 00:41:10,068
+Nhưng nếu rút quân vì thế, uy quang với tư cách Thiên hạ nhân sẽ chẳng còn nữa ạ.
+
+417
+00:41:10,068 --> 00:41:15,637
+Kẻ phản bội sẽ nối tiếp nhau, lại quay về thời loạn lạc ạ.
+
+418
+00:41:15,637 --> 00:41:19,937
+Ngươi bảo ta bỏ mặc ngài Tsurumatsu sao!
+
+419
+00:41:22,515 --> 00:41:27,350
+Phải chọn một trong hai ạ.
+
+420
+00:41:27,350 --> 00:41:31,656
+Chưa chắc ngài Tsurumatsu đã bị bắt cóc!
+
+421
+00:41:31,656 --> 00:41:35,527
+Ở Kinai còn có em ấy.
+
+422
+00:41:35,527 --> 00:41:38,511
+Em ấy thì...
+
+423
+00:41:38,511 --> 00:41:41,647
+Ta xin lỗi.
+
+424
+00:41:41,647 --> 00:41:44,004
+Quả nhiên ta không đi đâu.
+
+425
+00:41:44,004 --> 00:41:49,174
+Vậy là tốt rồi. Cứ thong thả dưỡng bệnh đi ạ.
+
+426
+00:41:49,174 --> 00:41:52,511
+...dù vậy cũng hơi vội đấy nhỉ.
+
+427
+00:41:52,511 --> 00:41:56,011
+Chẳng phải đã nói sẽ ở đây thêm ít lâu sao?
+
+428
+00:41:56,011 --> 00:42:02,639
+Là vì có tin lương thực định vận chuyển đã bị kẻ nào đó cướp mất.
+
+429
+00:42:02,639 --> 00:42:06,824
+Nghe đâu lũ rōnin đang tụ tập lại.
+
+430
+00:42:06,824 --> 00:42:09,811
+Vậy thì tôi sẽ sớm quay lại ạ.
+
+431
+00:42:09,811 --> 00:42:15,811
+Ra là vậy sao. Đừng lơ là đấy. Thôi, chào nhé.
+
+432
+00:42:30,149 --> 00:42:32,284
+Đợi đã.
+
+433
+00:42:37,486 --> 00:42:41,141
+Quả nhiên...
+
+434
+00:42:41,141 --> 00:42:45,025
+ta cũng sẽ đi.
+
+435
+00:42:45,025 --> 00:42:48,683
+Xin mọi người hãy nâng đỡ anh ấy giúp ta...!
+
+436
+00:42:48,683 --> 00:42:51,570
+Một ngày nào đó, ta sẽ gặp lại nhau trong thế giới mới.
+
+437
+00:42:51,570 --> 00:42:54,190
+Nào! Đi thôi! Đi thôi!
+
+438
+00:43:02,079 --> 00:43:09,271
+Kinh đô Kyoto, nơi Hideyoshi, Thiên hạ nhân, đã cải tạo thành trung tâm chính trị.
+
+439
+00:43:09,271 --> 00:43:15,271
+Jurakudai được xây ở phía tây vườn ngự uyển Kyoto ngày nay.
+
+440
+00:43:16,993 --> 00:43:21,181
+Nơi đây đón Thiên hoàng ngự giá và sứ thần nước ngoài,
+
+441
+00:43:21,181 --> 00:43:24,981
+trở thành sân khấu của nội chính và ngoại giao.
+
+442
+00:43:26,672 --> 00:43:30,873
+Quanh honmaru, ngoài Hidenaga và Hidetsugu,
+
+443
+00:43:30,873 --> 00:43:35,308
+còn có dinh thự của các gia thần.
+
+444
+00:43:35,308 --> 00:43:39,851
+Sau đó, Jurakudai được ban cho kanpaku Hidetsugu,
+
+445
+00:43:39,851 --> 00:43:46,201
+sau khi ông qua đời đã bị phá hủy triệt để, biến mất khỏi mặt đất.
+
+446
+00:43:46,201 --> 00:43:50,063
+Tuy nhiên, qua nhiều lần khai quật,
+
+447
+00:43:50,063 --> 00:43:54,863
+diện mạo của nó đang dần được làm rõ.
+
+448
+00:43:57,351 --> 00:44:04,151
+Sau khi mất, Hideyoshi được an táng trên đỉnh Amidagamine ở Higashiyama.
+
+449
+00:44:05,794 --> 00:44:09,678
+Rồi một điện thờ tráng lệ cũng được dựng lên.
+
+450
+00:44:09,678 --> 00:44:16,520
+Ông được ban danh hiệu Toyokuni Daimyōjin và được thờ như một vị thần.
+
+451
+00:44:16,520 --> 00:44:21,159
+Hideyoshi, người từ nông dân vươn lên thành Thiên hạ nhân.
+
+452
+00:44:21,159 --> 00:44:27,159
+Trong thành phố Kyoto, dấu vết vinh hoa ấy vẫn còn ngủ yên đến ngày nay.
