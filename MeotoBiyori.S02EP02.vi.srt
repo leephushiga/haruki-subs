@@ -1,56 +1,54 @@
 1
-00:00:00,100 --> 00:00:05,904
-Bản dịch do Harukitv Fansub thực hiện. Nếu phát hiện dịch sót hoặc dịch chưa đúng, bạn vui lòng để lại bình luận cho team biết để hoàn thiện bản dịch hơn nhé. Cảm ơn bạn đã xem phim!
-
-2
 00:00:06,004 --> 00:00:08,004
 Thời...
 
-3
+2
 00:00:10,004 --> 00:00:12,004
-Đó là mùa hè năm Chiêu Hòa thứ 12.
+Đó là mùa hè năm Shouwa thứ 12.
+
+3
+00:00:12,004 --> 00:00:16,004
+Kể từ sự kiện Lư Câu Kiều xảy ra vào ngày 7 tháng 7,
 
 4
-00:00:12,004 --> 00:00:16,004
-Kể từ sự kiện Lư Câu Kiều xảy ra ngày 7 tháng 7,
+00:00:16,004 --> 00:00:21,004
+bóng đen u ám của chiến tranh dần bao phủ nước Nhật.
 
 5
-00:00:16,004 --> 00:00:21,004
-bóng đen chiến tranh đã dần bao phủ khắp nước Nhật.
+00:00:21,004 --> 00:00:26,004
+Giữa bối cảnh ấy, sĩ quan hải quân Ebata Takimasa và vợ là Natsumi
 
 6
-00:00:21,004 --> 00:00:26,004
-Trong bối cảnh ấy, sĩ quan hải quân Ebata Takimasa
-và người vợ Natsumi của anh
+00:00:26,004 --> 00:00:30,004
+tưởng như đang trải qua những ngày bình yên.
 
 7
-00:00:26,004 --> 00:00:30,004
-dường như đang sống những ngày tháng bình yên.
+00:00:30,004 --> 00:00:36,004
+Thế nhưng, Fuyuko, em gái của Natsumi, bất ngờ ghé thăm lúc nửa đêm.
 
 8
-00:00:30,004 --> 00:00:36,004
-Thế nhưng, Fuyuko, cô em gái của Natsumi,
-lại bất ngờ ghé thăm giữa đêm khuya.
+00:00:36,004 --> 00:00:41,004
+Dường như có mùi của một biến cố nào đó.
 
 9
-00:00:36,004 --> 00:00:41,004
-Dường như sắp có biến cố gì đó xảy ra.
+00:00:41,004 --> 00:00:46,004
+Rốt cuộc số phận của Natsumi và Takimasa sẽ ra sao đây?
 
 10
-00:00:41,004 --> 00:00:46,004
-Rốt cuộc, số phận của Natsumi và Takimasa sẽ ra sao?
+00:00:47,004 --> 00:00:51,004
+Bản dịch do Harukitv Fansub thực hiện.
 
 11
 00:00:56,004 --> 00:00:59,004
-<i>Mình đã mơ thấy giấc mơ ấy</i>
+Mình đã mơ mất rồi.
 
 12
 00:00:59,004 --> 00:01:04,004
-<i>Không ngờ lại đến mức mơ thấy...</i>
+Không ngờ lại mơ đến mức ấy...
 
 13
 00:01:04,004 --> 00:01:07,004
-Thật là hư...
+Thật là... dâm đãng.
 
 14
 00:01:14,004 --> 00:01:17,004
@@ -62,82 +60,80 @@ Sao em lại ở đây?
 
 16
 00:01:22,004 --> 00:01:25,004
-Cho em ăn với đi.
+Cho em ăn với.
 
 17
 00:01:56,004 --> 00:01:59,004
-- Chào buổi sáng.
-- Chào buổi sáng.
+- Chào buổi sáng ạ.
+- Chào buổi sáng ạ.
 
 18
 00:01:59,004 --> 00:02:01,004
-Sáng nay ăn cá hồi nướng à?
+Sáng nay là cá hồi nướng ạ?
 
 19
 00:02:01,004 --> 00:02:06,004
-À, còn có canh miso rong biển wakame nữa.
+Còn có canh miso rong biển wakame nữa ạ.
 
 20
 00:02:06,004 --> 00:02:08,004
-Cá hồi ơi...
+Ngài cá hồi.
 
 21
 00:02:11,004 --> 00:02:14,004
-Anh cứ ngồi xuống chờ em một lát đi.
+Thôi anh cứ ngồi đợi đi ạ.
 
 22
 00:02:14,004 --> 00:02:16,004
-- Nhé anh.
-- Cá hồi ơi...
+Nè nè. Ngài cá hồi.
 
 23
 00:02:16,004 --> 00:02:19,004
-Thôi mà, được rồi mà.
+Thôi được rồi mà.
 
 24
 00:02:19,004 --> 00:02:22,004
-A, Fuyu-chan.
+Fuyu-chan.
 
 25
 00:02:22,004 --> 00:02:26,004
-À phải rồi, sao em gái của em lại ở đây?
+Phải rồi, sao em gái em lại ở đây?
 
 26
 00:02:26,004 --> 00:02:30,004
-Thật ra tối qua em ấy bất ngờ ghé qua.
+Thật ra tối qua em ấy bất ngờ ghé thăm ạ.
 
 27
 00:02:32,004 --> 00:02:35,004
-Hả? Một mình sao?
+Một mình sao?
 
 28
 00:02:35,004 --> 00:02:38,004
-Em cãi nhau với chị Harue.
+Em cãi nhau với chị Haru.
 
 29
 00:02:38,004 --> 00:02:42,004
-Cãi nhau là sao? Đã xảy ra chuyện gì vậy?
+Cãi nhau là có chuyện gì vậy?
 
 30
 00:02:42,004 --> 00:02:44,004
-Thì... có gì đâu mà.
+Thôi kệ đi.
 
 31
 00:02:44,004 --> 00:02:46,004
-Thay vì chuyện đó, tối nay cho em ở lại nhé.
+Hơn nữa tối nay cho em ngủ nhờ nhé.
 
 32
 00:02:46,004 --> 00:02:49,004
-Em xin lỗi, em đã tự ý cho em ấy ở lại.
+Em tự ý cho em ấy ngủ nhờ, em xin lỗi ạ.
 
 33
 00:02:49,004 --> 00:02:51,004
-Anh Takimasa...
+Anh Takimasa thì...
 
 34
 00:02:51,004 --> 00:02:54,004
-Em kéo anh sang bên này nhé.
-Nào, một hai...
+Kéo về phía này nhé. Một, hai...
 
 35
 00:02:57,004 --> 00:03:00,004
@@ -149,28 +145,27 @@ Suỵt.
 
 37
 00:03:05,004 --> 00:03:08,004
-Tại anh đang ngủ say quá.
+Vì anh đang ngủ ngon ạ.
 
 38
 00:03:08,004 --> 00:03:11,004
-- Vậy à.
-- Xin cứ tự nhiên, đừng bận tâm đến em.
+Vậy sao. Hai người cứ đừng bận tâm đến em.
 
 39
 00:03:11,004 --> 00:03:13,004
-Hai người cứ tiếp tục như mọi khi đi.
+Cứ tiếp tục như mọi khi đi ạ.
 
 40
 00:03:13,004 --> 00:03:15,004
-Anh chị cứ thân mật đi nhé.
+Hai người cứ thân mật với nhau đi.
 
 41
 00:03:15,004 --> 00:03:17,004
-Này... em nói gì vậy, Fuyu-chan.
+Khoan... em nói gì vậy, Fuyu-chan?
 
 42
 00:03:17,004 --> 00:03:20,004
-Phải đấy. Để em phụ dọn bữa sáng.
+Đúng vậy. Em sẽ giúp chuẩn bị bữa sáng.
 
 43
 00:03:20,004 --> 00:03:22,004
@@ -178,21 +173,19 @@ Em đi rửa mặt đây.
 
 44
 00:03:33,004 --> 00:03:35,004
-Xin lỗi đã để mọi người chờ.
+Em để anh chờ lâu rồi ạ.
 
 45
 00:03:35,004 --> 00:03:38,004
-Không sao.
+Không sao đâu.
 
 46
 00:03:38,004 --> 00:03:40,670
-Á, nhầm mất rồi.
-Phải dọn phần cho anh trước mới đúng.
+Nhầm rồi. Phải dọn cho anh trước chứ.
 
 47
 00:03:42,337 --> 00:03:44,004
-- Em làm đổ canh miso mất rồi!
-- Á! Hả!?
+Làm đổ canh miso mất rồi!
 
 48
 00:03:44,004 --> 00:03:46,004
@@ -205,30 +198,30 @@ Hai người có bị bỏng không?
 
 50
 00:03:48,004 --> 00:03:50,004
-- Fuyu-chan, lấy cái này mà lau.
-- À, để anh phụ.
+- Fuyu-chan, lau bằng cái này đi.
+- Anh cũng giúp.
 
 51
 00:03:50,004 --> 00:03:53,004
-Ôi, em xin lỗi.
+Em xin lỗi ạ.
 
 52
 00:03:53,004 --> 00:03:56,004
-- Xin lỗi nhé, Natchan.
-- Không sao đâu. Lần sau cẩn thận nhé em.
+- Xin lỗi chị Natchan.
+- Không sao đâu. Lần sau cẩn thận nhé.
 
 53
 00:03:56,004 --> 00:03:58,004
-Vâng.
+Dạ.
 
 54
 00:03:58,004 --> 00:04:01,004
-- Em xin lỗi.
-- À, anh không sao đâu.
+- Em xin lỗi ạ.
+- Anh không sao đâu.
 
 55
 00:04:01,004 --> 00:04:03,004
-A, ba lần rồi!
+Ba cái!
 
 56
 00:04:05,004 --> 00:04:07,004
@@ -236,24 +229,23 @@ Anh đi đây.
 
 57
 00:04:07,004 --> 00:04:09,004
-Anh đi cẩn thận nhé.
+Anh đi cẩn thận ạ.
 
 58
 00:04:09,004 --> 00:04:14,004
-Anh nghĩ em nên báo cho nhà mình
-biết chuyện của em gái em thì hơn.
+Em nên liên lạc với nhà bố mẹ về chuyện em gái thì hơn.
 
 59
 00:04:14,004 --> 00:04:16,004
-Vâng, đúng vậy.
+Anh nói đúng ạ.
 
 60
 00:04:16,004 --> 00:04:19,004
-A, mưa.
+Mưa rồi.
 
 61
 00:04:43,004 --> 00:04:45,004
-Á, em lỡ đá đổ mất rồi.
+Đá văng mất rồi.
 
 62
 00:04:47,004 --> 00:04:50,004
@@ -265,24 +257,24 @@ Vậy anh đi đây.
 
 64
 00:06:22,004 --> 00:06:25,004
-- Em để ở đây nhé.
-- Cảm ơn em.
+- Chị để ở đây nhé.
+- Em cảm ơn chị.
 
 65
 00:06:37,004 --> 00:06:40,004
-Á! Lại làm đổ canh miso mất rồi!
+Làm đổ canh miso mất rồi!
 
 66
 00:06:44,004 --> 00:06:46,070
-Natchan.
+Chị Natchan...
 
 67
 00:06:49,004 --> 00:06:52,004
-Em đã làm phiền anh chị nhiều rồi mà...
+Dù đã làm phiền chị thế này rồi
 
 68
 00:06:52,004 --> 00:06:55,004
-Vậy mà toàn làm vướng chân Natchan thôi.
+mà em toàn cản trở công việc của chị Natchan thôi.
 
 69
 00:06:55,004 --> 00:06:57,004
@@ -290,1723 +282,1684 @@ Không sao đâu, Fuyu-chan.
 
 70
 00:06:57,004 --> 00:06:59,004
-Em chỉ chưa quen tay thôi.
+Chỉ là em chưa quen thôi.
 
 71
 00:06:59,004 --> 00:07:00,670
-Chỉ cần nắm được bí quyết thì Fuyu-chan...
+Chỉ cần nắm được bí quyết thì Fuyu-chan
 
 72
 00:07:00,670 --> 00:07:03,004
-...việc gì cũng làm được hết.
+việc gì cũng làm được hết.
 
 73
 00:07:03,004 --> 00:07:05,004
-Thật vậy sao?
+Vậy ạ?
 
 74
 00:07:05,004 --> 00:07:08,004
-Này nhé, lần trước em tước xơ đậu que giúp chị...
+Nè, lần trước khi em giúp chị tước xơ đậu que ấy,
 
 75
 00:07:08,004 --> 00:07:12,004
-...khi quen tay rồi em làm khéo lắm còn gì.
+quen rồi là em làm giỏi lắm luôn mà.
 
 76
 00:07:12,004 --> 00:07:15,004
-Ơ... thật sao? Thật vậy sao?
+Vậy ạ? Vậy sao?
 
 77
 00:07:15,004 --> 00:07:18,004
-Thật mà, thật mà.
+Đúng vậy, đúng vậy mà.
 
 78
 00:07:18,004 --> 00:07:20,004
-Nào, vui lên đi em.
+Nè, vui lên đi em.
 
 79
 00:07:25,004 --> 00:07:27,004
-Anh Takimasa, chờ em với!
+Anh Takimasa, xin chờ đã ạ!
 
 80
 00:07:27,004 --> 00:07:30,004
-- Lưng... lưng của anh!
-- Hả?
+Lưng anh kìa!
 
 81
 00:07:30,004 --> 00:07:33,004
-Lưng sao?
+Lưng anh sao?
 
 82
 00:07:33,004 --> 00:07:37,004
-À... đ... đây, ở đây này.
+Chỗ... chỗ này ạ.
 
 83
 00:07:37,004 --> 00:07:40,004
-- Hả!?
-- Natchan.
+Chị Natchan.
 
 84
 00:07:42,004 --> 00:07:44,004
-- Sao vậy?
-- Fuyu-chan.
+Sao vậy, Fuyu-chan?
 
 85
 00:07:44,004 --> 00:07:46,004
-Em có dời chiếc áo sơ mi rách
-của anh Takimasa đi đâu không?
+Chị có chuyển chiếc áo sơ mi bị rách của anh Takimasa đi đâu không?
 
 86
 00:07:46,004 --> 00:07:50,004
-À, cái áo đó khô rồi mà nhăn nhúm quá nên em...
+À, cái đó khô rồi nhưng bị nhàu nhĩ,
 
 87
 00:07:50,004 --> 00:07:54,004
-...đã giũ phẳng, gấp gọn gàng
-rồi để cạnh khay đựng quần áo rồi.
+nên chị vuốt phẳng, gấp gọn gàng rồi để cạnh khay đựng quần áo đó.
 
 88
-00:07:54,004 --> 00:07:56,004
-Hả!?
+00:08:02,004 --> 00:08:04,004
+Nãy giờ anh đang làm gì vậy ạ?
 
 89
-00:08:02,004 --> 00:08:04,004
-Từ nãy đến giờ anh đang làm gì vậy?
+00:08:04,004 --> 00:08:07,004
+Không, anh...
 
 90
-00:08:04,004 --> 00:08:07,004
-À... không, không có gì...
+00:08:07,004 --> 00:08:10,004
+Dù sao cũng không thể để lộ da lưng được.
 
 91
-00:08:07,004 --> 00:08:10,004
-<i>Dẫu sao cũng không thể để lộ lưng trần được</i>
+00:08:10,004 --> 00:08:14,004
+- Anh Takimasa, quần áo để thay đây ạ!
+- Vâng.
 
 92
-00:08:10,004 --> 00:08:14,004
-- Anh Takimasa, đồ để thay đây!
-- À, được.
+00:08:14,004 --> 00:08:18,004
+- Fuyu-chan!
+- Chiếc tạp dề này quả nhiên đẹp thật.
 
 93
-00:08:14,004 --> 00:08:18,004
-A, Fuyu-chan! Cái tạp dề này
-hợp với em lắm đấy.
+00:08:21,004 --> 00:08:24,004
+Anh Takimasa, anh thật sự sẽ ngủ ở đây ạ?
 
 94
-00:08:21,004 --> 00:08:24,004
-Anh Takimasa, anh thật sự
-ngủ ở đây sao?
-
-95
 00:08:24,004 --> 00:08:26,004
 Ừ.
 
-96
+95
 00:08:26,004 --> 00:08:30,004
-Anh nghĩ ngủ cùng phòng với cô em gái
-chưa lấy chồng thì không ổn.
+Ngủ cùng phòng với em gái chưa xuất giá của em thì không ổn.
+
+96
+00:08:30,004 --> 00:08:34,004
+Vậy thì anh Takimasa cứ dùng phòng ngủ đi ạ.
 
 97
-00:08:30,004 --> 00:08:34,004
-Vậy thì anh Takimasa
-cứ dùng phòng ngủ đi.
+00:08:34,004 --> 00:08:37,004
+Anh ở đây là được rồi. Anh ngủ ở đâu cũng được mà.
 
 98
-00:08:34,004 --> 00:08:37,004
-Anh ngủ ở đây được rồi.
-Anh ngủ ở đâu cũng được mà.
+00:08:40,004 --> 00:08:44,004
+Em gây phiền phức cho anh, em thật xin lỗi ạ.
 
 99
-00:08:40,004 --> 00:08:44,004
-Xin lỗi vì đã làm phiền anh.
+00:08:44,004 --> 00:08:47,004
+Đừng nói là phiền phức, em đừng bận tâm.
 
 100
-00:08:44,004 --> 00:08:47,004
-Có gì mà phiền, em đừng bận tâm.
+00:08:51,004 --> 00:08:56,004
+Mà rốt cuộc Fuyu-chan đến đây để làm gì nhỉ?
 
 101
-00:08:51,004 --> 00:08:56,004
-Nhưng mà, rốt cuộc Fuyu-chan
-đến đây để làm gì vậy nhỉ?
+00:08:56,004 --> 00:08:58,004
+Còn gia đình ở nhà bố mẹ thì sao?
 
 102
-00:08:56,004 --> 00:08:58,004
-Còn gia đình ở nhà thì sao?
+00:08:58,004 --> 00:09:01,004
+Em đã gọi điện cho chị Harue rồi,
 
 103
-00:08:58,004 --> 00:09:01,004
-Em đã gọi điện cho chị Harue rồi, nhưng...
+00:09:01,004 --> 00:09:03,004
+nhưng chị ấy nói khi gặp sẽ kể rõ sự tình.
 
 104
-00:09:01,004 --> 00:09:03,004
-Chị ấy bảo sẽ kể rõ mọi chuyện khi gặp mặt.
+00:09:03,004 --> 00:09:05,004
+Ngày mai chị ấy sẽ đến đón ạ.
 
 105
-00:09:03,004 --> 00:09:05,004
-Nghe nói ngày mai chị ấy sẽ đến đón em ấy.
+00:09:05,004 --> 00:09:07,004
+Vậy sao.
 
 106
-00:09:05,004 --> 00:09:07,004
-Vậy à.
-
-107
 00:09:17,004 --> 00:09:19,004
 Em sao vậy?
 
-108
+107
 00:09:25,004 --> 00:09:30,004
-Em thấy áy náy với Fuyuko, nhưng...
+Tuy hơi có lỗi với Fuyu-chan,
+
+108
+00:09:30,004 --> 00:09:33,004
+nhưng thời gian chỉ có hai người, em với anh Takimasa,
 
 109
-00:09:30,004 --> 00:09:33,004
-Thời gian hai vợ chồng mình
-được ở bên nhau...
+00:09:33,004 --> 00:09:36,004
+đã ít đi mất rồi... kiểu vậy ạ.
 
 110
-00:09:33,004 --> 00:09:36,004
-...cứ thế ít đi, em nghĩ vậy.
-
-111
 00:09:41,004 --> 00:09:43,004
 Anh cũng vậy.
 
-112
+111
 00:09:55,004 --> 00:09:59,004
-A, em đánh rơi mất rồi.
+Làm rơi mất rồi.
 
-113
+112
 00:09:59,004 --> 00:10:01,004
 Sao vậy em?
 
-114
+113
 00:10:04,004 --> 00:10:08,004
-- Natchan!
-- À, cơm còn một lúc nữa mới xong.
+- Chị Natchan!
+- Cơm còn một lúc nữa mới xong đó.
+
+114
+00:10:08,004 --> 00:10:11,004
+Không phải vậy, em có chuyện muốn chị chỉ cho.
 
 115
-00:10:08,004 --> 00:10:11,004
-Không phải chuyện đó,
-em có điều muốn nhờ chị chỉ cho.
+00:10:13,004 --> 00:10:18,004
+Áo giữ ấm bỏ vào túi ủy lạo? Chị Natchan làm được không?
 
 116
-00:10:13,004 --> 00:10:18,004
-Đồ chống rét để bỏ vào túi quà thăm hỏi ấy,
-Natchan may được không?
+00:10:18,004 --> 00:10:20,004
+Chị làm được, nhưng sao vậy? Tự nhiên thế.
 
 117
-00:10:18,004 --> 00:10:20,004
-Chị may được, nhưng sao tự nhiên lại hỏi vậy?
+00:10:20,004 --> 00:10:23,004
+Em cũng muốn giúp ích cho mọi người mà.
 
 118
-00:10:20,004 --> 00:10:23,004
-Em cũng muốn làm gì đó có ích cho mọi người.
+00:10:25,004 --> 00:10:29,004
+Canh miso kìa.
 
 119
-00:10:25,004 --> 00:10:29,004
-Á! Á! Canh miso!
+00:10:29,004 --> 00:10:31,004
+Canh miso kìa.
 
 120
-00:10:29,004 --> 00:10:31,004
-Canh miso…
+00:10:31,004 --> 00:10:34,004
+Giỏi lắm, giỏi lắm.
 
 121
-00:10:31,004 --> 00:10:34,004
-Khéo tay, khéo tay.
+00:10:34,004 --> 00:10:38,004
+- Chỉ bị rối rồi.
+- Cứ từ từ thôi em nhé.
 
 122
-00:10:34,004 --> 00:10:38,004
-- Chỉ bị rối mất rồi.
-- Không sao, cứ từ từ thôi nhé.
+00:10:40,004 --> 00:10:43,004
+Anh Seta có khỏe không?
 
 123
-00:10:40,004 --> 00:10:43,004
-A, Seta! Em khỏe không?
+00:10:43,004 --> 00:10:46,004
+Vì hai đứa lúc nào cũng ở cùng nhau mà.
 
 124
-00:10:43,004 --> 00:10:46,004
-Thì đấy, vì lúc nào cũng ở bên nhau mà.
+00:10:46,004 --> 00:10:50,004
+Anh Seta thì...
 
 125
-00:10:46,004 --> 00:10:50,004
-Còn Seta thì…
+00:10:50,004 --> 00:10:54,004
+Tôi xin lỗi. Công việc đang dở dang mất rồi.
 
 126
-00:10:50,004 --> 00:10:54,004
-Xin lỗi. Công việc của tôi còn dang dở giữa chừng.
+00:10:54,004 --> 00:10:56,004
+Đừng lo.
 
 127
-00:10:54,004 --> 00:10:56,004
-Đừng lo lắng.
+00:10:56,004 --> 00:11:00,004
+Ở đây cứ để tôi lo, cậu cứ chiến đấu thật tốt rồi về nhé.
 
 128
-00:10:56,004 --> 00:11:00,004
-Việc ở đây cứ giao cho tôi.
-Cậu hãy chiến đấu cho thật tốt vào.
+00:11:00,004 --> 00:11:02,004
+Dạ!
 
 129
-00:11:00,004 --> 00:11:02,004
-Vâng.
+00:11:02,004 --> 00:11:06,004
+Đồ nói dối.
 
 130
-00:11:02,004 --> 00:11:06,004
-- Đồ nói dối.
-- Hả?
+00:11:06,004 --> 00:11:08,004
+Chị Natchan lúc nào cũng làm thế nào vậy?
 
 131
-00:11:06,004 --> 00:11:08,004
-Natchan này, bình thường chị làm gì thế?
+00:11:08,004 --> 00:11:12,004
+- Chuyện gì cơ?
+- Khi chồng của chị Natchan
 
 132
-00:11:08,004 --> 00:11:12,004
-- Gì cơ?
-- Khi chồng của chị…
+00:11:12,004 --> 00:11:18,004
+vắng nhà trong thời gian dài, chị sống thế nào vậy ạ?
 
 133
-00:11:12,004 --> 00:11:18,004
-Lúc anh ấy vắng nhà lâu ngày ấy, chị thường sống thế nào?
+00:11:18,004 --> 00:11:22,004
+Chị mặc yukata của anh Takimasa chẳng hạn.
 
 134
-00:11:18,004 --> 00:11:22,004
-À… chị à, thỉnh thoảng chị mặc bộ yukata của anh Takimasa.
+00:11:24,004 --> 00:11:26,004
+Thỉnh thoảng thôi đó.
 
 135
-00:11:22,004 --> 00:11:24,004
-Hả?
+00:11:26,004 --> 00:11:32,004
+Kiểu như... chị cảm nhận được anh Takimasa ở gần bên,
 
 136
-00:11:24,004 --> 00:11:26,004
-Chỉ thỉnh thoảng thôi đấy.
+00:11:32,004 --> 00:11:34,004
+cảm thấy được anh ấy bảo vệ,
 
 137
-00:11:26,004 --> 00:11:32,004
-Chỉ là… chị cảm giác như được ở gần anh Takimasa, nói sao nhỉ…
+00:11:34,004 --> 00:11:37,004
+nên có thể yên tâm ngủ ngon ấy.
 
 138
-00:11:32,004 --> 00:11:34,004
-Cảm giác như được anh ấy che chở…
+00:11:44,004 --> 00:11:49,004
+Fuyu-chan, quả nhiên đã có chuyện gì rồi đúng không?
 
 139
-00:11:34,004 --> 00:11:37,004
-nên chị thấy an tâm mà ngủ ngon hơn, kiểu vậy đó.
+00:11:51,004 --> 00:11:55,004
+Anh Seta đi mất rồi.
 
 140
-00:11:44,004 --> 00:11:49,004
-Fuyu-chan, đúng là có chuyện gì phải không?
+00:11:55,004 --> 00:11:57,004
+Fuyuko...
 
 141
-00:11:51,004 --> 00:11:55,004
-Anh Seta đi rồi.
+00:12:06,004 --> 00:12:12,004
+Sao? Bộ dạng này bất ngờ hợp với anh đúng không?
 
 142
-00:11:55,004 --> 00:11:57,004
-Fuyuko.
+00:12:12,004 --> 00:12:17,004
+Không sao đâu. Chỉ như đi công tác thôi mà.
 
 143
-00:12:06,004 --> 00:12:12,004
-Thế nào? Không ngờ trông anh mặc thế này cũng bảnh đấy chứ?
+00:12:19,004 --> 00:12:23,004
+Anh sẽ thắng nhanh rồi về nhanh thôi.
 
 144
-00:12:12,004 --> 00:12:17,004
-Không sao đâu. Coi như anh đi công tác thôi mà.
+00:12:25,004 --> 00:12:27,004
+Vậy anh đi nhé.
 
 145
-00:12:19,004 --> 00:12:23,004
-Anh sẽ thắng nhanh rồi quay về ngay thôi.
+00:12:29,004 --> 00:12:31,004
+Mình sẽ gặp lại nhau đúng không?
 
 146
-00:12:25,004 --> 00:12:27,004
-Thôi, anh đi đây.
-
-147
-00:12:29,004 --> 00:12:31,004
-Anh sẽ về mà, đúng không?
-
-148
 00:12:39,004 --> 00:12:41,004
 Em giữ gìn sức khỏe nhé.
 
-149
+147
 00:13:00,004 --> 00:13:02,004
-Chuyện đó thì…
+Chuyện đó là...
+
+148
+00:13:07,004 --> 00:13:12,004
+Lo lắng... nhỉ.
+
+149
+00:13:12,004 --> 00:13:14,004
+Dạ.
 
 150
-00:13:07,004 --> 00:13:12,004
-Thế thì lo thật đấy.
+00:13:17,004 --> 00:13:23,004
+Áo giữ ấm thật ra là dành cho anh Seta nhỉ.
 
 151
-00:13:12,004 --> 00:13:14,004
-Ừ.
+00:13:23,004 --> 00:13:25,004
+Dạ.
 
 152
-00:13:17,004 --> 00:13:23,004
-Thì ra chiếc áo ấm đó vốn là để cho Seta à.
+00:13:25,004 --> 00:13:29,004
+Vì em mà bắt đầu làm từ bây giờ thì không kịp nữa.
 
 153
-00:13:23,004 --> 00:13:25,004
-Vâng.
+00:13:32,004 --> 00:13:35,004
+Vậy sao.
 
 154
-00:13:25,004 --> 00:13:29,004
-Em mà giờ mới làm thì sẽ không kịp đâu.
+00:13:35,004 --> 00:13:38,004
+Natsumi, mẹ lên đây.
 
 155
-00:13:32,004 --> 00:13:35,004
-Vậy à.
+00:13:42,004 --> 00:13:44,004
+Xin lỗi con, đón muộn nhé, Natsumi.
 
 156
-00:13:35,004 --> 00:13:38,004
-Natsumi, chị vào đây.
+00:13:44,004 --> 00:13:47,004
+- Chị Natchan gọi điện ạ?
+- Vì mọi người sẽ lo lắng mà.
 
 157
-00:13:42,004 --> 00:13:44,004
-Chị đến đón muộn, xin lỗi nhé Natsumi.
+00:13:47,004 --> 00:13:51,004
+Lo chứ. Bố mẹ đã tìm khắp nơi đấy.
 
 158
-00:13:44,004 --> 00:13:47,004
-Natchan, em gọi điện về rồi à?
-Mọi người lo lắng lắm đấy.
+00:13:51,004 --> 00:13:55,004
+Vì con gái chưa xuất giá lại biến mất một mình giữa đêm mà.
 
 159
-00:13:47,004 --> 00:13:51,004
-Đương nhiên là lo rồi. Bố tìm khắp mọi nơi đấy.
+00:13:55,004 --> 00:14:00,004
+Bố suýt nữa là đến đồn cảnh sát rồi đó.
 
 160
-00:13:51,004 --> 00:13:55,004
-Con gái sắp lấy chồng mà nửa đêm một mình biến đi đâu mất, bảo sao không lo.
+00:14:00,004 --> 00:14:03,004
+Mẹ cũng nhận được điện thoại mà giật mình.
 
 161
-00:13:55,004 --> 00:14:00,004
-Bố ấy à, suýt chút nữa là đi báo cảnh sát rồi đấy.
+00:14:03,004 --> 00:14:07,004
+Đừng làm bố mẹ lo lắng quá, Fuyu-chan.
 
 162
-00:14:00,004 --> 00:14:03,004
-Chị nghe điện thoại mà cũng hết hồn.
+00:14:07,004 --> 00:14:10,004
+Bố mẹ nghe chuyện anh Seta rồi.
 
 163
-00:14:03,004 --> 00:14:07,004
-Đừng để bố mẹ phải lo lắng nhiều thế nữa, Fuyu-chan.
+00:14:10,004 --> 00:14:12,004
+Vậy ạ.
 
 164
-00:14:07,004 --> 00:14:10,004
-Chuyện của Seta, chị nghe rồi.
+00:14:12,004 --> 00:14:17,004
+Fuyuko cứ như trẻ con, mè nheo mãi.
 
 165
-00:14:10,004 --> 00:14:12,004
-Vậy à.
+00:14:17,004 --> 00:14:19,004
+Nào, về thôi con.
 
 166
-00:14:12,004 --> 00:14:17,004
-Con bé Fuyuko này, cứ như con nít, làm nũng mãi thôi.
+00:14:19,004 --> 00:14:21,004
+Không! Con không về.
 
 167
-00:14:17,004 --> 00:14:19,004
-Thôi nào, về thôi.
+00:14:21,004 --> 00:14:24,004
+Con định hờn dỗi đến bao giờ nữa?
 
 168
-00:14:19,004 --> 00:14:21,004
-Không! Em không về.
+00:14:24,004 --> 00:14:28,004
+Vì cậu ấy làm việc vì đất nước nên đó là chuyện đáng mừng mà.
 
 169
-00:14:21,004 --> 00:14:24,004
-Em định dỗi đến bao giờ hả?
+00:14:28,004 --> 00:14:31,004
+Đúng vậy, nên mỉm cười tiễn cậu ấy đi chứ.
 
 170
-00:14:24,004 --> 00:14:28,004
-Đi phụng sự đất nước là việc đáng mừng cơ mà.
+00:14:31,004 --> 00:14:35,004
+Đừng lo. Quân đội Đế quốc mạnh lắm nên không sao đâu.
 
 171
-00:14:28,004 --> 00:14:31,004
-Đúng vậy, em nên mỉm cười mà tiễn Seta.
+00:14:38,004 --> 00:14:43,004
+Anh Takimasa cứng đầu đến mức đạn cũng bật ra được ấy.
 
 172
-00:14:31,004 --> 00:14:35,004
-Đừng lo lắng. Lục Hải quân Đế quốc mạnh lắm, không sao đâu.
+00:14:43,004 --> 00:14:46,004
+Anh Seta chắc chắn cũng sẽ không sao đâu.
 
 173
-00:14:38,004 --> 00:14:43,004
-Anh Takimasa nhà chị thì cứng như đá, đạn bắn còn bật ra được ấy chứ.
+00:14:46,004 --> 00:14:48,004
+Với sự khéo léo của cậu ấy thì chắc vậy nhỉ...
 
 174
-00:14:43,004 --> 00:14:46,004
-Seta chắc chắn cũng sẽ không sao đâu.
+00:14:48,004 --> 00:14:50,004
+Gì vậy? Cái đó là sao?
 
 175
-00:14:46,004 --> 00:14:48,004
-- Em ấy khéo xoay xở thế cơ mà.
-- Ừ… nhỉ.
+00:14:50,004 --> 00:14:53,004
+Em không hiểu ý nghĩa là gì.
 
 176
-00:14:48,004 --> 00:14:50,004
-Gì cơ? Cái gì thế?
+00:14:53,004 --> 00:14:57,004
+Tính cách với cơ thể khỏe mạnh thì có liên quan gì đâu chứ.
 
 177
-00:14:50,004 --> 00:14:53,004
-- Em chẳng hiểu gì cả.
-- Hả?
+00:14:57,004 --> 00:15:01,004
+Ra chiến trường là chuyện đáng mừng? Nên mỉm cười tiễn đi?
 
 178
-00:14:53,004 --> 00:14:57,004
-Tính cách với thân thể cứng cáp thì có liên quan gì đâu chứ.
+00:15:01,004 --> 00:15:03,004
+Đùa không vui chút nào.
 
 179
-00:14:57,004 --> 00:15:01,004
-Ra chiến trường mà là chuyện đáng mừng sao? Phải mỉm cười tiễn đi sao?
+00:15:03,004 --> 00:15:05,004
+Nhờ người có chức quyền trong quân đội ngăn lại đi,
 
 180
-00:15:01,004 --> 00:15:03,004
-Đừng có đùa nữa.
+00:15:05,004 --> 00:15:09,004
+em đã nói với bố như vậy mà.
 
 181
-00:15:03,004 --> 00:15:05,004
-Em đã nhờ bố xin với cấp trên trong quân đội để ngăn anh ấy lại…
+00:15:09,004 --> 00:15:11,004
+Rồi anh Seta cũng
 
 182
-00:15:05,004 --> 00:15:09,004
-em đã nói với bố rồi cơ mà.
+00:15:11,004 --> 00:15:14,004
+cười và nói dối là sẽ về ngay.
 
 183
-00:15:09,004 --> 00:15:11,004
-Thế mà anh Seta cũng…
+00:15:14,004 --> 00:15:18,004
+Mọi người, mọi người, mọi người, mọi người đều là đồ nói dối! Tệ nhất!
 
 184
-00:15:11,004 --> 00:15:14,004
-cười nói dối rằng sẽ về ngay.
+00:15:29,004 --> 00:15:31,004
+Được anh ấy dạy học cho.
 
 185
-00:15:14,004 --> 00:15:18,004
-Mọi người, mọi người, mọi người đều là đồ nói dối! Đồ tồi tệ!
+00:15:31,004 --> 00:15:33,004
+Nhân với một phần sáu...
 
 186
-00:15:29,004 --> 00:15:31,004
-Anh dạy em học.
+00:15:33,004 --> 00:15:37,004
+Đúng rồi, làm tốt lắm mà.
 
 187
-00:15:31,004 --> 00:15:33,004
-<i>Nhân với một phần sáu.</i>
+00:15:37,004 --> 00:15:41,004
+- Xin lỗi để anh chờ.
+- Thỉnh thoảng cùng nhau ăn cơm.
 
 188
-00:15:33,004 --> 00:15:37,004
-<i>Đúng rồi, giỏi lắm.</i>
+00:15:41,004 --> 00:15:44,004
+Nè cà tím, đừng kén ăn.
 
 189
-00:15:37,004 --> 00:15:41,004
-- <i>Để em phải đợi lâu.</i>
-- Thỉnh thoảng, anh ấy ăn cơm cùng em.
+00:15:44,004 --> 00:15:48,004
+Thỉnh thoảng được anh ấy đi chơi cùng.
 
 190
-00:15:41,004 --> 00:15:44,004
-<i>Anh cho em quả cà tím này.</i>
-<i>Em không kén ăn chứ?</i>
+00:15:48,004 --> 00:15:50,004
+Vậy mai gặp lại nhé.
 
 191
-00:15:44,004 --> 00:15:48,004
-Có khi em đi đâu, anh ấy cũng đi cùng.
+00:15:50,004 --> 00:15:54,004
+Cuộc sống thường nhật tưởng như hiển nhiên ấy biến mất,
 
 192
-00:15:48,004 --> 00:15:50,004
-<i>Thôi, mai gặp lại nhé.</i>
+00:15:54,004 --> 00:15:57,004
+em cứ mãi nghĩ nhỡ đâu thì sao.
 
 193
-00:15:50,004 --> 00:15:54,004
-Những ngày tháng bình thường như thế giờ không còn nữa…
+00:15:57,004 --> 00:16:00,004
+Nỗi bất an và sợ hãi này,
 
 194
-00:15:54,004 --> 00:15:57,004
-Em cứ mãi nghĩ "lỡ như…" mãi thôi.
+00:16:00,004 --> 00:16:04,004
+em cứ tưởng chị Natchan sẽ hiểu cho em.
 
 195
-00:15:57,004 --> 00:16:00,004
-Nỗi bất an và sợ hãi này…
+00:16:04,004 --> 00:16:07,004
+Đừng nói những lời vô tư như vậy nữa.
 
 196
-00:16:00,004 --> 00:16:04,004
-Em cứ nghĩ Natchan sẽ hiểu cho em cơ mà.
-
-197
-00:16:04,004 --> 00:16:07,004
-Xin chị đừng nói những lời vô tư như thế.
-
-198
 00:16:09,004 --> 00:16:13,004
 Fuyuko, không phải vậy đâu con.
 
-199
+197
 00:16:13,004 --> 00:16:16,004
-Natsumi cũng cảm thấy như vậy đấy.
+Natsumi cũng cảm nhận được đấy.
+
+198
+00:16:16,004 --> 00:16:21,004
+Nỗi bất an và sợ hãi giống như Fuyuko vậy.
+
+199
+00:16:21,004 --> 00:16:27,004
+Nhưng con bé nuốt hết vào trong rồi cố tình mỉm cười đấy.
 
 200
-00:16:16,004 --> 00:16:21,004
-Cũng bất an và sợ hãi giống như con vậy.
+00:16:30,004 --> 00:16:36,004
+Chắc chắn đã có nhiều đêm không ngủ được, mẹ nghĩ vậy.
 
 201
-00:16:21,004 --> 00:16:27,004
-Nhưng con bé nuốt hết những điều đó vào lòng, và cố tình mỉm cười đấy.
+00:16:36,004 --> 00:16:39,004
+Cũng có ngày rơi nước mắt nữa đúng không?
 
 202
-00:16:30,004 --> 00:16:36,004
-Chắc hẳn đã có biết bao đêm con bé không ngủ được.
+00:16:39,004 --> 00:16:45,004
+Nhưng khóc cũng chẳng khiến mọi chuyện tốt hơn được.
 
 203
-00:16:36,004 --> 00:16:39,004
-Cũng có những ngày con bé rơi nước mắt, đúng không?
+00:16:45,004 --> 00:16:49,004
+Vậy thì cứ mỉm cười mà sống chẳng phải tốt hơn sao?
 
 204
-00:16:39,004 --> 00:16:45,004
-Nhưng khóc lóc cũng chẳng làm mọi chuyện tốt hơn được.
+00:16:49,004 --> 00:16:54,004
+Như vậy sẽ không làm Takimasa phải lo lắng.
 
 205
-00:16:45,004 --> 00:16:49,004
-Vậy thì thà mỉm cười mà sống tiếp chẳng tốt hơn sao.
+00:16:57,004 --> 00:17:01,004
+Con hãy suy nghĩ cho kỹ cảm xúc của Natsumi đi.
 
 206
-00:16:49,004 --> 00:16:54,004
-Làm vậy thì Takimasa cũng đỡ phải lo.
+00:17:10,004 --> 00:17:15,004
+Nhưng không cần phải mãi nhẫn nhịn đâu con.
 
 207
-00:16:57,004 --> 00:17:01,004
-Con hãy suy nghĩ cho kỹ về cảm xúc của Natsumi đi.
+00:17:15,004 --> 00:17:19,004
+Trước mặt mẹ, con cứ than vãn bao nhiêu cũng được,
 
 208
-00:17:10,004 --> 00:17:15,004
-Nhưng dù vậy, con cũng không cần phải cứ mãi chịu đựng đâu.
+00:17:19,004 --> 00:17:23,004
+khóc cũng được.
 
 209
-00:17:15,004 --> 00:17:19,004
-Trước mặt mẹ, con muốn than thở bao nhiêu cũng được…
+00:17:23,004 --> 00:17:26,004
+Mẹ ơi...
 
 210
-00:17:19,004 --> 00:17:23,004
-Muốn khóc cũng cứ khóc.
-
-211
-00:17:23,004 --> 00:17:26,004
-Mẹ…
-
-212
 00:17:26,004 --> 00:17:29,004
 Fuyu-chan.
 
-213
+211
 00:17:29,004 --> 00:17:33,004
-Đúng như mẹ vừa nói đấy.
+Đúng như mẹ nói đó.
+
+212
+00:17:33,004 --> 00:17:39,004
+Cảm xúc của Fuyu-chan, chị hiểu rõ nhất.
+
+213
+00:17:39,004 --> 00:17:42,004
+Người chờ đợi cũng khổ sở nhỉ.
 
 214
-00:17:33,004 --> 00:17:39,004
-Cảm xúc của Fuyu-chan, chị là người hiểu rõ nhất.
-
-215
-00:17:39,004 --> 00:17:42,004
-Người ở nhà chờ đợi cũng khổ lắm, đúng không?
-
-216
 00:17:44,004 --> 00:17:46,004
 Nhưng không sao đâu.
 
-217
+215
 00:17:48,004 --> 00:17:52,004
-Fuyu-chan không hề một mình đâu.
+Fuyu-chan không cô đơn đâu.
+
+216
+00:17:52,004 --> 00:17:56,004
+Chị lúc nào cũng sẽ lắng nghe em nói.
+
+217
+00:18:00,004 --> 00:18:02,004
+Dạ.
 
 218
-00:17:52,004 --> 00:17:56,004
-Chị lúc nào cũng sẵn sàng lắng nghe em nói.
+00:18:07,004 --> 00:18:09,004
+Vậy mình về thôi nhỉ?
 
 219
-00:18:00,004 --> 00:18:02,004
-Vâng.
+00:18:09,004 --> 00:18:11,004
+- Về thôi ạ.
+- Dạ.
 
 220
-00:18:07,004 --> 00:18:09,004
-Thôi, chúng ta về nhé.
+00:18:11,004 --> 00:18:16,004
+- Ăn món gì ngon nhé.
+- Đúng vậy nhỉ.
 
 221
-00:18:09,004 --> 00:18:11,004
-- Ừ, về thôi.
-- Vâng.
+00:18:16,004 --> 00:18:18,004
+Ôi chao.
 
 222
-00:18:11,004 --> 00:18:16,004
-- Mình đi ăn gì ngon ngon đi.
-- Ừ, hay đấy.
+00:18:18,004 --> 00:18:23,004
+Ồ, Taki, lâu rồi không gặp.
 
 223
-00:18:16,004 --> 00:18:18,004
-Ối chà~
+00:18:23,004 --> 00:18:26,004
+Con khỏe không?
 
 224
-00:18:18,004 --> 00:18:23,004
-Ồ, cậu Taki đấy à, lâu quá không gặp.
+00:18:26,004 --> 00:18:28,004
+Anh Takimasa, anh về rồi ạ. Em xin lỗi vì không nhận ra.
 
 225
-00:18:23,004 --> 00:18:26,004
-Cậu khỏe chứ?
+00:18:28,004 --> 00:18:30,004
+Không sao.
 
 226
-00:18:26,004 --> 00:18:28,004
-Anh Takimasa, anh về rồi ạ.
-Em xin lỗi vì đã không nhận ra.
+00:18:30,004 --> 00:18:32,004
+- Mời bố mẹ vào nhà ạ.
+- Dạ.
 
 227
-00:18:28,004 --> 00:18:30,004
-Không sao đâu.
-
-228
-00:18:30,004 --> 00:18:32,004
-- Vào nhà đi, vào nhà đi.
-- Vâng.
-
-229
 00:18:46,004 --> 00:18:48,004
 Natsumi.
 
-230
+228
 00:18:48,004 --> 00:18:51,004
-Vâng?
+Dạ.
+
+229
+00:18:51,004 --> 00:18:55,004
+Anh xin lỗi vì luôn khiến em cảm thấy cô đơn.
+
+230
+00:18:55,004 --> 00:18:59,004
+Lúc nãy anh vô tình nghe thấy rồi.
 
 231
-00:18:51,004 --> 00:18:55,004
-Anh xin lỗi, vì lúc nào cũng khiến em phải buồn tủi một mình.
+00:18:59,004 --> 00:19:02,004
+Rằng người chờ đợi cũng khổ sở.
 
 232
-00:18:55,004 --> 00:18:59,004
-- Hả?
-- Ban nãy, anh đã vô tình nghe thấy.
+00:19:02,004 --> 00:19:05,004
+Không phải đâu, không phải đâu ạ!
 
 233
-00:18:59,004 --> 00:19:02,004
-Rằng người chờ đợi cũng đau khổ.
+00:19:05,004 --> 00:19:09,004
+Đó chỉ là em nói để động viên Fuyu-chan thôi ạ.
 
 234
-00:19:02,004 --> 00:19:05,004
-A… Không phải đâu, không phải thế đâu ạ!
+00:19:09,004 --> 00:19:12,004
+- Nhưng mà...
+- Em thì
 
 235
-00:19:05,004 --> 00:19:09,004
-Em nói vậy chỉ để động viên Fuyu-chan thôi.
+00:19:12,004 --> 00:19:17,004
+chỉ cần được ở bên anh Takimasa như thế này,
 
 236
-00:19:09,004 --> 00:19:12,004
-- Nhưng mà…
-- Em thì…
+00:19:17,004 --> 00:19:19,004
+em đã thấy vui rồi ạ.
 
 237
-00:19:12,004 --> 00:19:17,004
-Chỉ cần được ở bên anh Takimasa như thế này, được trải qua thời gian cùng nhau…
+00:19:29,004 --> 00:19:35,004
+Áo sơ mi của anh Takimasa, có lẽ nên may lại cái mới thì hơn.
 
 238
-00:19:17,004 --> 00:19:19,004
-là em đã vui lắm rồi.
+00:19:37,004 --> 00:19:42,004
+Mình may cái mới cho anh ấy nhé?
 
 239
-00:19:29,004 --> 00:19:35,004
-Có lẽ em nên may cho anh Takimasa một chiếc áo sơ mi mới.
+00:19:42,004 --> 00:19:46,004
+Mình muốn bí mật may một chiếc vừa vặn rồi tặng anh ấy.
 
 240
-00:19:37,004 --> 00:19:42,004
-Hay để em may cho anh chiếc mới nhé?
+00:19:46,004 --> 00:19:51,004
+Nhưng để may được chiếc vừa vặn thì phải đo kích thước mới được.
 
 241
-00:19:42,004 --> 00:19:46,004
-<i>Muốn lén may một chiếc thật vừa vặn rồi tặng anh ấy.</i>
+00:20:28,011 --> 00:20:32,011
+Anh ấy đang ngủ... đúng không nhỉ?
 
 242
-00:19:46,004 --> 00:19:51,004
-Nhưng muốn may vừa vặn thì phải đo kích thước đã.
-
-243
-00:20:28,011 --> 00:20:32,011
-Anh ấy ngủ rồi… phải không?
-
-244
 00:20:38,011 --> 00:20:40,011
 Giấy và bút chì.
 
-245
+243
 00:20:40,011 --> 00:20:44,011
-Và cả thước dây đã giấu nữa.
+Rồi dùng thước dây đã giấu đi.
+
+244
+00:20:53,011 --> 00:20:55,011
+Thôi, đo bằng tay luôn đi.
+
+245
+00:21:01,011 --> 00:21:04,011
+Độ dài cánh tay là
 
 246
-00:20:53,011 --> 00:20:55,011
-<i>Thôi kệ, đo bằng tay vậy!</i>
+00:21:04,011 --> 00:21:08,011
+khoảng... bàn tay của mình...
 
 247
-00:21:01,011 --> 00:21:04,011
-Chiều dài cánh tay thì…
+00:21:08,011 --> 00:21:10,011
+Độ dày cánh tay là...
 
 248
-00:21:04,011 --> 00:21:08,011
-Khoảng chừng bàn tay mình…
+00:21:10,011 --> 00:21:14,011
+Ồ... dày thật...
 
 249
-00:21:08,011 --> 00:21:10,011
-Vòng tay thì…
+00:21:14,011 --> 00:21:18,011
+Còn lại là bề rộng vai và vòng cổ.
 
 250
-00:21:10,011 --> 00:21:14,011
-Ôi… vòng tay to quá…
+00:21:25,011 --> 00:21:29,011
+Đây là việc bất đắc dĩ.
 
 251
-00:21:14,011 --> 00:21:18,011
-Còn chiều rộng vai và vòng cổ nữa.
+00:21:29,011 --> 00:21:31,011
+Là việc cần thiết.
 
 252
-00:21:25,011 --> 00:21:29,011
-Chuyện này đành phải vậy thôi.
+00:21:34,011 --> 00:21:38,011
+Nhưng bộ dạng này tuyệt đối không thể để anh Takimasa nhìn thấy!
 
 253
-00:21:29,011 --> 00:21:31,011
-Là việc cần thiết mà.
+00:21:38,011 --> 00:21:40,011
+Dù sao cũng phải nhanh đo mới được.
 
 254
-00:21:34,011 --> 00:21:38,011
-<i>Nhưng bộ dạng này... tuyệt đối không thể để anh Takimasa nhìn thấy!</i>
-
-255
-00:21:38,011 --> 00:21:40,011
-Dù sao cũng phải đo cho nhanh mới được.
-
-256
 00:21:49,011 --> 00:21:52,011
 Yết hầu...
 
-257
+255
 00:21:54,011 --> 00:21:56,011
 Khác với mình.
 
-258
-00:21:59,011 --> 00:22:01,011
+256
+00:21:59,011 --> 00:22:05,011
 Chỗ này nữa...
+
+257
+00:22:17,011 --> 00:22:19,011
+Thế này thì thành lén vào phòng người ta lúc đêm mất!
+
+258
+00:22:19,011 --> 00:22:23,011
+Không được, không được, phải nhanh đo thôi, anh Takimasa sẽ tỉnh mất.
 
 259
-00:22:01,011 --> 00:22:03,011
-Chỗ này nữa...
+00:22:34,011 --> 00:22:38,011
+Gì... gì thế này!? Tình huống này là sao?
 
 260
-00:22:03,011 --> 00:22:05,011
-Chỗ này nữa...
+00:22:38,011 --> 00:22:43,011
+Bụng nặng nặng, chẳng lẽ... em ấy lén vào phòng mình lúc đêm sao?
 
 261
-00:22:17,011 --> 00:22:19,011
-<i>Ôi, thế này thì chẳng khác nào lẻn vào phòng ngủ lúc nửa đêm!</i>
+00:22:43,011 --> 00:22:45,011
+Không, chờ đã, là Natsumi mà.
 
 262
-00:22:19,011 --> 00:22:23,011
-Không được, không được. Phải đo nhanh lên, kẻo anh Takimasa thức dậy mất.
+00:22:45,011 --> 00:22:47,011
+Đêm tân hôn là làm gì vậy ạ?
 
 263
-00:22:34,011 --> 00:22:38,011
-<i>Cái... cái gì đây!? Chuyện gì thế này?</i>
+00:22:47,011 --> 00:22:50,011
+Là Natsumi từng hỏi vậy mà.
 
 264
-00:22:38,011 --> 00:22:43,011
-<i>Thấy bụng nặng nặng, chẳng lẽ nào... có người lẻn vào phòng ngủ sao?</i>
+00:22:50,011 --> 00:22:52,011
+Chuyện đó không thể nào.
 
 265
-00:22:43,011 --> 00:22:45,011
-<i>Không, đợi đã. Đó là Natsumi mà.</i>
+00:22:52,011 --> 00:22:55,011
+Vậy em ấy đang làm gì?
 
 266
-00:22:45,011 --> 00:22:47,011
-Trong đêm tân hôn, người ta sẽ làm gì ạ?
+00:22:59,011 --> 00:23:01,011
+Đầu thì...
 
 267
-00:22:47,011 --> 00:22:50,011
-<i>...đó là Natsumi mà.</i>
+00:23:01,011 --> 00:23:04,011
+không cần đo cũng được nhỉ.
 
 268
-00:22:50,011 --> 00:22:52,011
-<i>Không thể có chuyện đó được.</i>
+00:23:04,011 --> 00:23:06,011
+Ừm.
 
 269
-00:22:52,011 --> 00:22:55,011
-<i>Thế thì cô ấy định làm gì?</i>
+00:23:06,011 --> 00:23:09,011
+Vòng cổ là...
 
 270
-00:22:59,011 --> 00:23:01,011
-Đầu...
+00:23:09,011 --> 00:23:13,011
+Ngũ tỉnh của hải quân: một, có trái với lòng thành thật không?
 
 271
-00:23:01,011 --> 00:23:04,011
-Thôi, khỏi đo cũng được.
+00:23:13,011 --> 00:23:15,011
+Một, có hổ thẹn với lời nói và hành động không?
 
 272
-00:23:04,011 --> 00:23:06,011
-Ừ.
+00:23:15,011 --> 00:23:17,344
+- Một, có thiếu khí lực không...
+- Còn lại là vòng ngực và...
 
 273
-00:23:06,011 --> 00:23:09,011
-Vòng cổ thì...
+00:23:17,344 --> 00:23:20,011
+Hử? Vòng ngực?
 
 274
-00:23:09,011 --> 00:23:13,011
-<i>Năm điều răn của Hải quân. Một: Có điều gì trái với lòng chí thành chăng</i>
-
-275
-00:23:13,011 --> 00:23:15,011
-<i>Một: Lời nói, việc làm có gì đáng hổ thẹn chăng</i>
-
-276
-00:23:15,011 --> 00:23:17,344
-- <i>Một: Khí lực có gì thiếu sót chă...</i>
-- Còn vòng ngực và...
-
-277
-00:23:17,344 --> 00:23:20,011
-<i>Hử? Vòng ngực?</i>
-
-278
 00:23:20,011 --> 00:23:23,011
 Hai... ba.
 
-279
+275
 00:23:25,011 --> 00:23:28,011
-Mặt trước, ba.
+Mặt trước ba.
 
-280
+276
 00:23:28,011 --> 00:23:30,011
 Ba.
 
-281
+277
 00:23:35,111 --> 00:23:39,011
-<i>Tay mình không vòng ra sau lưng được.</i>
+Tay không vòng ra sau lưng được.
+
+278
+00:23:49,011 --> 00:23:50,677
+Trượt mất rồi.
+
+279
+00:24:01,011 --> 00:24:03,011
+À, từ nãy đến giờ em đang làm gì vậy?
+
+280
+00:24:08,011 --> 00:24:12,011
+Bị nhìn thấy rồi! Bị nhìn thấy rồi!
+
+281
+00:24:12,011 --> 00:24:15,011
+Không, không phải vậy đâu ạ!
 
 282
-00:23:49,011 --> 00:23:50,677
-Á... trượt mất rồi.
+00:24:17,011 --> 00:24:20,011
+Vậy thật sự là lén vào phòng anh lúc đêm sao?
 
 283
-00:24:01,011 --> 00:24:03,011
-À này... từ nãy tới giờ, em đang làm gì vậy?
+00:24:20,011 --> 00:24:22,011
+Chính chuyện đó mới không phải ạ!
 
 284
-00:24:08,011 --> 00:24:12,011
-<i>Bị nhìn thấy rồi! Bị nhìn thấy rồi!</i>
+00:24:28,011 --> 00:24:31,011
+Thay cho chiếc áo sơ mi em đã làm rách hôm trước,
 
 285
-00:24:12,011 --> 00:24:15,011
-Á! Kh-không phải như vậy đâu!
+00:24:31,011 --> 00:24:36,011
+em định may áo mới nên chỉ đang đo kích thước thôi ạ.
 
 286
-00:24:17,011 --> 00:24:20,011
-Vậy tức là thật sự là lẻn vào phòng ngủ ban đêm à?
-
-287
-00:24:20,011 --> 00:24:22,011
-Cái đó lại càng không phải!
-
-288
-00:24:28,011 --> 00:24:31,011
-Hôm trước em lỡ làm rách chiếc áo sơ mi của anh...
-
-289
-00:24:31,011 --> 00:24:36,011
-Em định may một chiếc mới thay vào, nên chỉ đang lấy số đo thôi ạ.
-
-290
 00:24:41,011 --> 00:24:44,011
 Nếu vậy thì...
 
-291
+287
 00:24:48,011 --> 00:24:53,011
-Đứng đối diện nhau thì đo dễ hơn đấy.
+Quay mặt vào nhau thì dễ đo hơn chứ.
 
-292
+288
 00:24:53,011 --> 00:24:57,011
-<i>Bị trêu thế này mà không đáp lại thì không cam lòng.</i>
+Phải đáp trả lại ít nhất thế này mới bõ chứ.
 
-293
+289
 00:24:57,011 --> 00:25:01,011
-À... nhưng em đo xong hết rồi...
+Nhưng em đo xong rồi ạ...
 
-294
+290
 00:25:04,011 --> 00:25:06,011
 Vậy thì...
 
-295
+291
 00:25:06,011 --> 00:25:08,011
-Tiếp theo...
+Tiếp theo là...
 
-296
+292
 00:25:22,011 --> 00:25:24,011
-Hãy làm thế này.
+Anh hãy làm thế này ạ.
 
-297
+293
 00:25:38,011 --> 00:25:40,011
 Ấm quá.
 
-298
+294
 00:25:58,011 --> 00:26:00,011
 Natsumi.
 
-299
+295
 00:26:02,011 --> 00:26:06,011
-Anh hôn em được không?
+Em cho anh hôn được không?
+
+296
+00:26:47,054 --> 00:26:49,054
+Anh ơi, chị dâu và mọi người đến rồi đó.
+
+297
+00:26:49,054 --> 00:26:51,054
+Anh biết rồi.
+
+298
+00:26:51,054 --> 00:26:53,054
+Đây, kiếm dài.
+
+299
+00:26:55,054 --> 00:26:59,054
+Mẹ bảo vì hôm nay là lễ cưới nên chị Fumiko chắc đang căng thẳng,
 
 300
-00:26:47,054 --> 00:26:49,054
-Anh ơi! Mấy chị ấy đến rồi ạ.
+00:26:59,054 --> 00:27:02,054
+anh phải cư xử có chừng mực.
 
 301
-00:26:49,054 --> 00:26:51,054
-Biết rồi.
+00:27:02,054 --> 00:27:04,054
+Chuyện đó sáng nay anh cũng nghe rồi.
 
 302
-00:26:51,054 --> 00:26:53,054
-Vâng ạ.
+00:27:04,054 --> 00:27:06,054
+Với lại...
 
 303
-00:26:55,054 --> 00:26:59,054
-Mẹ bảo Fumiko chắc đang căng thẳng trong lễ thành hôn...
+00:27:06,054 --> 00:27:08,054
+Chúc mừng anh nhé!
 
 304
-00:26:59,054 --> 00:27:02,054
-nên dặn anh phải cư xử cho chu đáo.
-
-305
-00:27:02,054 --> 00:27:04,054
-Câu đó sáng nay em nghe rồi mà.
-
-306
-00:27:04,054 --> 00:27:06,054
-À, còn nữa...
-
-307
-00:27:06,054 --> 00:27:08,054
-Chúc mừng anh!
-
-308
 00:27:08,054 --> 00:27:10,054
 Cảm ơn em, Tora.
 
-309
+305
 00:27:15,054 --> 00:27:19,054
-Thật cảm ơn vì đã nhận làm người mai mối cho chúng em.
+Cảm ơn anh chị đã nhận làm người mai mối ạ.
+
+306
+00:27:19,054 --> 00:27:22,054
+Không có gì đâu.
+
+307
+00:27:22,054 --> 00:27:26,054
+Đó là vinh dự lớn của anh mà.
+
+308
+00:27:28,054 --> 00:27:33,054
+Fumiko-chan
+
+309
+00:27:33,054 --> 00:27:37,054
+trông xinh đẹp lắm đó.
 
 310
-00:27:19,054 --> 00:27:22,054
-Đừng khách sáo.
+00:27:37,054 --> 00:27:39,054
+Vậy thì anh mong chờ lắm.
 
 311
-00:27:22,054 --> 00:27:26,054
-Đó là một vinh dự lớn đấy.
+00:27:44,054 --> 00:27:46,054
+Hử? Đến rồi kìa.
 
 312
-00:27:28,054 --> 00:27:33,054
-À... Fumiko-chan.
+00:28:05,054 --> 00:28:08,054
+Fumiko?
 
 313
-00:27:33,054 --> 00:27:37,054
-Em thật sự rất xinh đẹp.
+00:28:08,054 --> 00:28:11,054
+Trông cậu có vẻ khác đi một chút nhỉ.
 
 314
-00:27:37,054 --> 00:27:39,054
-Thế thì đáng mong chờ thật.
+00:28:18,054 --> 00:28:23,054
+May mà không có đợt huấn luyện đột xuất như Ebata ạ.
 
 315
-00:27:44,054 --> 00:27:46,054
-Hửm? Họ đến rồi kìa.
+00:28:23,054 --> 00:28:28,054
+Em đã khiến anh lo lắng đúng không ạ?
 
 316
-00:28:05,054 --> 00:28:08,054
-Ơ? À, Fumiko đấy à?
+00:28:28,054 --> 00:28:32,054
+Không, cũng không hẳn ạ.
 
 317
-00:28:08,054 --> 00:28:11,054
-Em trông có vẻ khác đi một chút nhỉ.
+00:28:36,054 --> 00:28:41,054
+Không, anh đã lo lắng đấy.
 
 318
-00:28:18,054 --> 00:28:23,054
-May mà anh không bị gọi đi huấn luyện đột xuất như Ebata.
+00:28:41,054 --> 00:28:43,054
+Em đến được bình an là tốt nhất rồi.
 
 319
-00:28:23,054 --> 00:28:28,054
-Em đã khiến anh lo lắng nhỉ.
+00:28:47,054 --> 00:28:51,054
+Thật hiếm khi anh thành thật như vậy.
 
 320
-00:28:28,054 --> 00:28:32,054
-Không, cũng không hẳn.
+00:28:51,054 --> 00:28:57,054
+Đã lấy chồng rồi thì với chồng nên thành thật chứ ạ.
 
 321
-00:28:36,054 --> 00:28:41,054
-À không, anh có lo đấy.
+00:28:57,054 --> 00:29:01,054
+Fumiko, chuyện đó là...
 
 322
-00:28:41,054 --> 00:28:43,054
-Anh về bình an là mừng nhất rồi.
+00:29:01,054 --> 00:29:05,054
+Em xin lỗi. Em đã cố tỏ ra mạnh mẽ.
 
 323
-00:28:47,054 --> 00:28:51,054
-Hôm nay em thành thật một cách hiếm thấy đấy.
+00:29:07,054 --> 00:29:12,054
+Sau khi em nói đùa nhẹ nhàng lần trước,
 
 324
-00:28:51,054 --> 00:28:57,054
-Đã là vợ người ta rồi, thì phải thành thật với chồng chứ.
+00:29:12,054 --> 00:29:18,054
+có khoảng thời gian dài không gặp được anh, em đã hối hận,
 
 325
-00:28:57,054 --> 00:29:01,054
-Fumiko, em nói thế...
+00:29:18,054 --> 00:29:24,054
+nên em nghĩ mình sẽ thành thật hơn một chút...
 
 326
-00:29:01,054 --> 00:29:05,054
-Xin lỗi. Em đã nói khoác.
+00:29:24,054 --> 00:29:26,054
+Nếu anh chết thì em sẽ làm sao?
 
 327
-00:29:07,054 --> 00:29:12,054
-Trước đây, sau lần em nói đùa cợt nhả...
+00:29:29,054 --> 00:29:32,054
+Lúc đó,
 
 328
-00:29:12,054 --> 00:29:18,054
-rồi có một thời gian dài không gặp được anh, em đã hối hận...
+00:29:32,054 --> 00:29:38,054
+em xin lỗi vì đã nói em chỉ nghĩ đến một cuộc đời khác thôi ạ.
 
 329
-00:29:18,054 --> 00:29:24,054
-nên em định sẽ thành thật hơn một chút.
-
-330
-00:29:24,054 --> 00:29:26,054
-Nếu anh chết thì em sẽ thế nào?
-
-331
-00:29:29,054 --> 00:29:32,054
-Khi đó...
-
-332
-00:29:32,054 --> 00:29:38,054
-Em đã nói "em sẽ chỉ nghĩ đến một cuộc đời khác", em xin lỗi vì đã nói vậy.
-
-333
 00:29:38,054 --> 00:29:40,054
 Suỵt.
 
-334
+330
 00:29:40,054 --> 00:29:44,054
-Không cần nói thêm nữa đâu.
+Em không cần nói thêm nữa đâu.
+
+331
+00:29:44,054 --> 00:29:47,054
+Anh thì nhé, Fumiko.
+
+332
+00:29:47,054 --> 00:29:53,054
+Nếu đó là khoảng thời gian cuối cùng của anh với Fumiko,
+
+333
+00:29:53,054 --> 00:29:56,054
+anh nghĩ ở thế giới bên kia anh sẽ mỉm cười mà nhớ lại.
+
+334
+00:30:01,054 --> 00:30:04,054
+Vui đến mức đó đấy.
 
 335
-00:29:44,054 --> 00:29:47,054
-Nghe này, Fumiko.
+00:30:10,054 --> 00:30:14,054
+- Lễ cưới thật đẹp nhỉ.
+- Dạ.
 
 336
-00:29:47,054 --> 00:29:53,054
-Nếu đó là khoảng thời gian cuối cùng anh được ở bên em...
+00:30:14,054 --> 00:30:21,054
+Fumiko thật sự, thật sự xinh đẹp lắm luôn.
 
 337
-00:29:53,054 --> 00:29:56,054
-thì ở thế giới bên kia, anh hẳn sẽ mỉm cười khi nhớ lại.
+00:30:23,054 --> 00:30:26,054
+Cá chép kìa!
 
 338
-00:30:01,054 --> 00:30:04,054
-Vì lúc đó đã vui đến thế mà.
+00:30:26,054 --> 00:30:31,054
+Lúc chụp ảnh, hai người đứng cạnh nhau trông thật tuyệt,
 
 339
-00:30:10,054 --> 00:30:14,054
-- Đám cưới đẹp thật đấy.
-- Ừ.
+00:30:31,054 --> 00:30:34,054
+em cũng muốn thử làm vậy...
 
 340
-00:30:14,054 --> 00:30:21,054
-Fumiko ấy, thật sự... thật sự rất xinh đẹp~
+00:30:36,054 --> 00:30:40,054
+Hơn chuyện đó, hôm nay em đã nhìn thấy điều tuyệt vời,
 
 341
-00:30:23,054 --> 00:30:26,054
-Á, cá koi!
+00:30:40,054 --> 00:30:44,054
+nên có lẽ em sẽ mơ giấc mơ đẹp.
 
 342
-00:30:26,054 --> 00:30:31,054
-Lúc chụp ảnh, hai người họ đứng cạnh nhau trông thật đẹp...
+00:30:44,054 --> 00:30:47,054
+Phải rồi, mình mua ohagi mang về nhé? Anh nhé.
 
 343
-00:30:31,054 --> 00:30:34,054
-Em cũng muốn được như thế...
+00:30:50,054 --> 00:30:53,054
+Lần trước Natsumi đã ăn tận hai cái một lúc nhỉ.
 
 344
-00:30:36,054 --> 00:30:40,054
-Thôi, chuyện đó để sau. Hôm nay em được ngắm bao nhiêu thứ đẹp...
+00:30:53,054 --> 00:30:56,054
+Vì anh bảo em ăn cũng được mà.
 
 345
-00:30:40,054 --> 00:30:44,054
-chắc đêm nay sẽ mơ đẹp lắm.
+00:30:56,054 --> 00:31:00,054
+Em cứ ăn bao nhiêu tùy thích.
 
 346
-00:30:44,054 --> 00:30:47,054
-À đúng rồi, mình mua thêm bánh ohagi mang về đi anh. Nhé?
+00:31:02,054 --> 00:31:05,054
+Senninbari (dải vải ngàn mũi khâu).
 
 347
-00:30:50,054 --> 00:30:53,054
-Hôm trước em đã ăn một mạch hai cái liền đấy.
+00:31:07,054 --> 00:31:13,054
+Em đã gặp nhiều người mang nó, nhưng họ quyên góp mũi khâu như vậy nhỉ.
 
 348
-00:30:53,054 --> 00:30:56,054
-Tại anh bảo em cứ ăn đi mà.
+00:31:13,054 --> 00:31:18,054
+Senninbari là trên một mảnh vải, nhiều phụ nữ
 
 349
-00:30:56,054 --> 00:31:00,054
-Cứ ăn thỏa thích đi.
+00:31:18,054 --> 00:31:22,054
+mỗi người làm một nút thắt bằng chỉ đỏ,
 
 350
-00:31:02,054 --> 00:31:05,054
-Khăn nghìn mũi khâu.
+00:31:22,054 --> 00:31:24,054
+cầu nguyện cho sự lập công và bình an nơi chiến trường,
 
 351
-00:31:07,054 --> 00:31:13,054
-Anh đã gặp nhiều người có nó, nhưng không biết nó được góp nhặt từng chút như thế.
+00:31:24,054 --> 00:31:29,054
+rồi trao cho những người lính ra trận như một lá bùa hộ mệnh, người ta kể vậy.
 
 352
-00:31:13,054 --> 00:31:18,054
-Khăn nghìn mũi khâu là thứ được làm ra khi nhiều người phụ nữ, trên một tấm vải...
+00:31:31,054 --> 00:31:34,054
+Em đi một chút rồi về nhé.
 
 353
-00:31:18,054 --> 00:31:22,054
-từng người một thắt một nút bằng chỉ đỏ...
-
-354
-00:31:22,054 --> 00:31:24,054
-với lời cầu nguyện cho người lính lập công và bình an nơi chiến trường...
-
-355
-00:31:24,054 --> 00:31:29,054
-rồi trao cho những người lính lên đường ra trận như một lá bùa hộ mệnh.
-
-356
-00:31:31,054 --> 00:31:34,054
-Em đi một lát nhé.
-
-357
 00:31:34,054 --> 00:31:36,054
 Ừ.
 
-358
+354
 00:31:39,054 --> 00:31:44,054
-<i>Nếu anh Takimasa không nhắc, mình đã chẳng nhận ra khăn nghìn mũi khâu.</i>
+Đến khi anh Takimasa nói, mình mới nhận ra senninbari.
 
-359
+355
 00:31:53,054 --> 00:31:57,054
-<i>Mình mải vui đến nỗi chẳng nhìn thấy gì xung quanh.</i>
+Mình mải vui mà hoàn toàn không nhìn thấy xung quanh.
 
-360
+356
 00:31:57,054 --> 00:31:59,054
-<i>Mình thật ích kỷ.</i>
+Sao mình ích kỷ thế này.
 
-361
+357
 00:32:37,031 --> 00:32:39,031
 Natsumi.
 
-362
+358
 00:32:39,031 --> 00:32:41,031
-Nếu em không khỏe thì cứ nghỉ đi.
+Nếu em mệt thì nghỉ nhé?
 
-363
+359
 00:32:41,031 --> 00:32:45,031
-Á, không ạ! Em khỏe mà!
+Không ạ! Em khỏe lắm!
 
-364
+360
 00:32:45,031 --> 00:32:49,031
-Vậy thì anh yên tâm rồi.
+Vậy thì tốt rồi.
 
-365
+361
 00:32:49,031 --> 00:32:54,031
-Nhưng chắc em cũng mệt rồi, hãy nghỉ ngơi một chút đi.
+Nhưng em chắc mệt rồi, hãy nghỉ ngơi một chút nhé.
 
-366
+362
 00:32:57,031 --> 00:32:59,031
 Natsumi?
 
-367
+363
 00:33:01,031 --> 00:33:07,031
-Em... khăn nghìn mũi khâu...
+Em... senninbari
+
+364
+00:33:07,031 --> 00:33:11,031
+hoàn toàn không lọt vào mắt em.
+
+365
+00:33:11,031 --> 00:33:17,031
+Dù em đã lo lắng cho anh Seta ra trận,
+
+366
+00:33:17,031 --> 00:33:22,031
+dù em nghĩ mình hiểu rõ nhất cảm xúc của Fuyu-chan bị bỏ lại.
+
+367
+00:33:24,031 --> 00:33:27,031
+Em hoàn toàn quên hai người đó mà vui đùa.
 
 368
-00:33:07,031 --> 00:33:11,031
-em đã hoàn toàn không để ý đến nó.
+00:33:27,031 --> 00:33:30,031
+- Em thật tệ.
+- Chờ đã.
 
 369
-00:33:11,031 --> 00:33:17,031
-Dù em vẫn lo cho Seta đã lên đường ra trận...
+00:33:33,031 --> 00:33:35,031
+Em lại đây.
 
 370
-00:33:17,031 --> 00:33:22,031
-và cứ ngỡ mình là người hiểu nhất cảm giác của Fuyu-chan bị ở lại...
+00:33:44,031 --> 00:33:46,031
+Ngồi xuống đi.
 
 371
-00:33:24,031 --> 00:33:27,031
-Em đã quên bẵng cả hai người họ mà vui đùa...
-
-372
-00:33:27,031 --> 00:33:30,031
-- Em thật tệ hại.
-- Khoan đã.
-
-373
-00:33:33,031 --> 00:33:35,031
-Lại đây.
-
-374
-00:33:44,031 --> 00:33:46,031
-Em ngồi xuống đi.
-
-375
 00:33:56,031 --> 00:33:59,031
 Natsumi.
 
-376
+372
 00:33:59,031 --> 00:34:03,031
-Nếu nhắc đến chuyện đó, thì anh cũng đồng tội.
+Nếu nói chuyện đó thì anh cũng đồng tội.
+
+373
+00:34:05,031 --> 00:34:08,031
+- Không, có lẽ còn hơn thế.
+- Sao lại...
+
+374
+00:34:08,031 --> 00:34:12,031
+Không. Dù có đồng đội đang chiến đấu,
+
+375
+00:34:12,031 --> 00:34:16,031
+anh lại không ra chiến trường.
+
+376
+00:34:16,031 --> 00:34:22,031
+Dù là mệnh lệnh, thật lòng anh thấy bứt rứt.
 
 377
-00:34:05,031 --> 00:34:08,031
-- Không, có khi anh còn tội nặng hơn.
-- Đâu có chuyện đó…
+00:34:26,031 --> 00:34:30,031
+Nhưng buổi sáng bình yên,
 
 378
-00:34:08,031 --> 00:34:12,031
-Không. Trong khi đồng đội của anh đang chiến đấu…
+00:34:30,031 --> 00:34:32,031
+cuộc trò chuyện bình thường,
 
 379
-00:34:12,031 --> 00:34:16,031
-Anh lại không có mặt ở chiến trường.
+00:34:32,031 --> 00:34:39,031
+hơn hết là được nhìn thấy nụ cười của Natsumi,
 
 380
-00:34:16,031 --> 00:34:22,031
-Dù đó là mệnh lệnh, nhưng thú thật, anh đã rất sốt ruột.
+00:34:39,031 --> 00:34:41,031
+anh đã rất vui.
 
 381
-00:34:26,031 --> 00:34:30,031
-Nhưng những buổi sáng bình yên…
+00:34:44,031 --> 00:34:46,031
+Vì vậy...
 
 382
-00:34:30,031 --> 00:34:32,031
-Những câu chuyện trò thường ngày…
+00:35:01,031 --> 00:35:04,031
+Khi hai ta ở bên nhau,
 
 383
-00:34:32,031 --> 00:34:39,031
-Và hơn hết, được nhìn thấy nụ cười của Natsumi…
+00:35:04,031 --> 00:35:06,031
+mình quên đi nhé?
 
 384
-00:34:39,031 --> 00:34:41,031
-Anh đã rất hạnh phúc.
+00:35:09,031 --> 00:35:11,031
+Cùng làm đồng phạm nhé?
 
 385
-00:34:44,031 --> 00:34:46,031
-Vì thế…
+00:35:33,031 --> 00:35:38,031
+Đó là bí mật của riêng
 
 386
-00:35:01,031 --> 00:35:04,031
-Trong khoảng thời gian hai ta ở bên nhau…
+00:35:38,031 --> 00:35:40,031
+hai người chúng ta nhỉ.
 
 387
-00:35:04,031 --> 00:35:06,031
-Hãy quên hết đi, được không em?
+00:35:55,999 --> 00:35:58,999
+Natsumi cũng mời tắm đi.
 
 388
-00:35:09,031 --> 00:35:11,031
-Hãy làm đồng phạm của nhau nhé?
+00:35:58,999 --> 00:36:00,999
+Dạ.
 
 389
-00:35:33,031 --> 00:35:38,031
-Đó là bí mật…
+00:36:08,999 --> 00:36:10,999
+Chiếc hộp đó...
 
 390
-00:35:38,031 --> 00:35:40,031
-Chỉ của riêng hai chúng ta thôi nhé.
+00:36:16,999 --> 00:36:18,999
+Vỏ sò ạ.
 
 391
-00:35:55,999 --> 00:35:58,999
-Natsumi, em cũng đi tắm đi.
+00:36:18,999 --> 00:36:20,999
+- Lúc đi Tateyama à?
+- Dạ.
 
 392
-00:35:58,999 --> 00:36:00,999
-Vâng.
+00:36:20,999 --> 00:36:25,999
+Thỉnh thoảng em ngắm nó và nhớ lại chuyện lúc đó ạ.
 
 393
-00:36:08,999 --> 00:36:10,999
-Cái hộp đó…
+00:36:25,999 --> 00:36:27,999
+Vui lắm nhỉ.
 
 394
-00:36:16,999 --> 00:36:18,999
-Là vỏ sò ạ.
+00:36:27,999 --> 00:36:31,999
+Em có muốn đi nữa không? Đi du lịch ấy.
 
 395
-00:36:18,999 --> 00:36:20,999
-- Của chuyến đi Tateyama à?
-- Vâng.
+00:36:33,999 --> 00:36:35,999
+Dạ có ạ.
 
 396
-00:36:20,999 --> 00:36:25,999
-Thỉnh thoảng em lấy ra ngắm, rồi nhớ lại chuyện hôm đó.
+00:36:35,999 --> 00:36:38,999
+Vậy mình đi nhé.
 
 397
-00:36:25,999 --> 00:36:27,999
-Hôm đó vui thật anh nhỉ.
+00:36:41,999 --> 00:36:43,999
+Thật ạ!?
 
 398
-00:36:27,999 --> 00:36:31,999
-Em có muốn đi nữa không? Một chuyến du lịch.
+00:36:43,999 --> 00:36:45,999
+Tất nhiên rồi.
 
 399
-00:36:33,999 --> 00:36:35,999
-Vâng.
+00:36:45,999 --> 00:36:47,999
+Em cảm ơn anh ạ!
 
 400
-00:36:35,999 --> 00:36:38,999
-Vậy thì mình đi thôi.
+00:36:51,999 --> 00:36:56,999
+Em là người còn nhiều thiếu sót, mong anh giúp đỡ ạ.
 
 401
-00:36:41,999 --> 00:36:43,999
-Thật vậy ạ!?
+00:37:00,999 --> 00:37:04,999
+Anh mới là người mong em giúp đỡ.
 
 402
-00:36:43,999 --> 00:36:45,999
-Đương nhiên rồi.
-
-403
-00:36:45,999 --> 00:36:47,999
-Em cảm ơn anh!
-
-404
-00:36:51,999 --> 00:36:56,999
-Tôi còn nhiều thiếu sót, mong được mọi người chiếu cố.
-
-405
-00:37:00,999 --> 00:37:04,999
-Bên tôi cũng vậy, mong được chiếu cố.
-
-406
 00:37:07,999 --> 00:37:10,999
 Fumiko.
 
-407
+403
 00:37:10,999 --> 00:37:15,999
-Anh hỏi để xác nhận lại cho chắc thôi, nhưng…
+Anh xác nhận để chắc chắn thôi,
+
+404
+00:37:15,999 --> 00:37:21,999
+trong tình huống này mà em nói câu đó nghĩa là
+
+405
+00:37:21,999 --> 00:37:24,999
+chuyện từ giờ trở đi,
+
+406
+00:37:24,999 --> 00:37:27,999
+em đã chuẩn bị tinh thần rồi đúng không?
+
+407
+00:37:30,999 --> 00:37:34,999
+Vâng. Tất nhiên ạ.
 
 408
-00:37:15,999 --> 00:37:21,999
-Trong hoàn cảnh này mà em nói ra câu đó, nghĩa là…
+00:37:40,999 --> 00:37:43,999
+Nếu sợ thì cứ thành thật nói ra là được mà.
 
 409
-00:37:21,999 --> 00:37:24,999
-Về chuyện mai sau…
+00:38:02,999 --> 00:38:05,665
+Toraji! Hôm nay mẹ đã bảo không được lên tầng hai rồi mà!
 
 410
-00:37:24,999 --> 00:37:27,999
-Em đã chuẩn bị sẵn tâm lý rồi, đúng không?
+00:38:05,665 --> 00:38:08,999
+Con quên mất! Con xin lỗi mẹ.
 
 411
-00:37:30,999 --> 00:37:34,999
-Vâng. Đương nhiên rồi.
+00:38:25,999 --> 00:38:27,999
+Xin lỗi anh. Em đi qua hành lang đây!
 
 412
-00:37:40,999 --> 00:37:43,999
-Cứ thật thà nói là em sợ, có phải tốt hơn không.
+00:38:27,999 --> 00:38:29,999
+Em để quên quần áo thay ở tầng hai mất rồi.
 
 413
-00:38:02,999 --> 00:38:05,665
-Toraji! Mẹ đã bảo hôm nay không được lên tầng hai cơ mà!
+00:38:29,999 --> 00:38:32,999
+Em sẽ không lên nữa đâu. Vậy chúc anh chị ngủ ngon.
 
 414
-00:38:05,665 --> 00:38:08,999
-Á, con quên mất! Xin lỗi mẹ.
+00:38:34,999 --> 00:38:39,999
+Đầu gối bị va rồi...
 
 415
-00:38:25,999 --> 00:38:27,999
-Xin lỗi anh, em đi qua hành lang đây!
+00:38:39,999 --> 00:38:42,999
+À...
 
 416
-00:38:27,999 --> 00:38:29,999
-Em để quên đồ thay ở tầng hai.
+00:38:42,999 --> 00:38:47,999
+Với mạch này mà làm lại từ đầu thật lòng khó lắm,
 
 417
-00:38:29,999 --> 00:38:32,999
-Em không lên nữa đâu. Thôi, chúc anh ngủ ngon.
+00:38:47,999 --> 00:38:49,999
+nên hôm nay mình ngủ nhé?
 
 418
-00:38:34,999 --> 00:38:39,999
-Đập trúng đầu gối rồi…
+00:38:54,999 --> 00:38:57,999
+Vâng... đúng vậy nhỉ.
 
 419
-00:38:39,999 --> 00:38:42,999
-Anh này…
+00:39:02,999 --> 00:39:05,999
+Chẳng lẽ vừa rồi em thở phào nhẹ nhõm à?
 
 420
-00:38:42,999 --> 00:38:47,999
-Đã đến nước này, thú thật bắt đầu lại từ đầu là rất khó, nên…
+00:39:05,999 --> 00:39:07,999
+Làm gì có ạ.
 
 421
-00:38:47,999 --> 00:38:49,999
-Hôm nay mình cứ thế đi ngủ nhé?
+00:39:07,999 --> 00:39:10,999
+Nào, mình ngủ thôi.
 
 422
-00:38:49,999 --> 00:38:52,999
-Hả?
-
-423
-00:38:54,999 --> 00:38:57,999
-Vậy… cũng được.
-
-424
-00:39:02,999 --> 00:39:05,999
-Không lẽ anh vừa thở phào nhẹ nhõm đấy à?
-
-425
-00:39:05,999 --> 00:39:07,999
-Đâu có.
-
-426
-00:39:07,999 --> 00:39:10,999
-Nào, ngủ thôi.
-
-427
 00:39:34,999 --> 00:39:37,999
 Tora, chào buổi sáng.
 
-428
+423
 00:39:37,999 --> 00:39:39,999
 Chào buổi sáng, anh.
 
-429
+424
 00:39:39,999 --> 00:39:42,999
-Hôm qua may mà có anh giúp.
+Hôm qua em giúp anh nhiều lắm.
 
-430
+425
 00:39:42,999 --> 00:39:45,999
-Em đã làm đúng như anh dặn, gây tiếng động ngoài hành lang, nhưng…
+Em đã gây tiếng động ở hành lang như anh bảo,
 
-431
+426
 00:39:45,999 --> 00:39:47,999
-Có làm phiền anh không?
+nhưng có làm phiền anh chị không?
 
-432
+427
 00:39:49,999 --> 00:39:52,999
-Người ta vẫn nói dục tốc bất đạt mà, phải không.
+Người ta nói dục tốc bất đạt mà.
 
-433
+428
 00:39:52,999 --> 00:39:55,999
-Anh Takimasa, chiếc áo sơ mi mới sắp may xong rồi…
+Anh Takimasa, áo sơ mi mới sắp xong rồi,
 
-434
+429
 00:39:55,999 --> 00:40:00,999
-- Anh cứ đón chờ nhé.
+- Anh hãy mong chờ nhé.
 - Ừ.
 
-435
+430
 00:40:00,999 --> 00:40:02,999
-À, còn chuyện chuyến du lịch…
+Chuyện đi du lịch,
 
-436
+431
 00:40:02,999 --> 00:40:05,999
-Em hãy nghĩ trước xem muốn đi đâu nhé.
+em hãy nghĩ nơi muốn đi nhé.
 
-437
+432
 00:40:05,999 --> 00:40:08,999
-Vâng!
+Dạ!
 
-438
+433
 00:40:08,999 --> 00:40:10,999
 Vậy anh đi đây.
 
-439
+434
 00:40:10,999 --> 00:40:12,999
-Anh đi đường cẩn thận nhé.
+Anh đi cẩn thận ạ.
+
+435
+00:40:16,999 --> 00:40:19,999
+Nơi nào thì tốt nhỉ...
+
+436
+00:40:19,999 --> 00:40:23,999
+Biển? Núi?
+
+437
+00:40:23,999 --> 00:40:28,999
+Nhưng quả nhiên là suối nước nóng nhỉ?
+
+438
+00:40:28,999 --> 00:40:30,999
+Ừm, quả nhiên suối nước nóng là tốt nhất.
+
+439
+00:40:30,999 --> 00:40:35,999
+Tối nay lúc ăn cơm mình sẽ nói với anh Takimasa.
 
 440
-00:40:16,999 --> 00:40:19,999
-<i>Đi đâu thì tốt nhỉ…</i>
+00:40:35,999 --> 00:40:38,999
+Sắp phải chuẩn bị bữa tối rồi.
 
 441
-00:40:19,999 --> 00:40:23,999
-<i>Biển? Hay núi?</i>
+00:40:56,999 --> 00:40:59,999
+Anh Takimasa về muộn nhỉ.
 
 442
-00:40:23,999 --> 00:40:28,999
-<i>À… nhưng quả nhiên là suối nước nóng nhỉ?</i>
+00:40:59,999 --> 00:41:03,999
+Công việc kéo dài chăng?
 
 443
-00:40:28,999 --> 00:40:30,999
-<i>Ừ, suối nước nóng là nhất.</i>
+00:41:03,999 --> 00:41:06,999
+Hay anh ấy đang uống rượu với người ở chỗ làm nhỉ.
 
 444
-00:40:30,999 --> 00:40:35,999
-<i>Để đến bữa tối sẽ nói với anh Takimasa.</i>
+00:41:06,999 --> 00:41:08,999
+Hay là...
 
 445
-00:40:35,999 --> 00:40:38,999
-A, sắp đến giờ chuẩn bị bữa tối rồi.
+00:41:10,999 --> 00:41:13,999
+Hay là...
 
 446
-00:40:56,999 --> 00:40:59,999
-Anh Takimasa về muộn quá…
+00:41:33,999 --> 00:41:35,999
+Mình ăn đây.
 
 447
-00:40:59,999 --> 00:41:03,999
-Hay công việc đang bị kéo dài nhỉ?
-
-448
-00:41:03,999 --> 00:41:06,999
-Hay anh ấy đang đi uống với đồng nghiệp ở chỗ làm.
-
-449
-00:41:06,999 --> 00:41:08,999
-Hay là…
-
-450
-00:41:10,999 --> 00:41:13,999
-Hay là…
-
-451
-00:41:33,999 --> 00:41:35,999
-Xin mời dùng bữa.
-
-452
 00:41:51,999 --> 00:41:54,999
 Ừm, ngon quá!
 
-453
+448
 00:41:57,999 --> 00:41:59,999
-Không vấn đề gì.
+Không có vấn đề gì ạ.
+
+449
+00:42:07,999 --> 00:42:11,999
+Một mình ăn thịt thế này thật xa xỉ.
+
+450
+00:42:11,999 --> 00:42:13,999
+Mơ muối chua quá...
+
+451
+00:42:18,999 --> 00:42:21,999
+Vì hiếm khi được thưởng thức nên...
+
+452
+00:42:24,999 --> 00:42:26,999
+Vì vậy...
+
+453
+00:42:31,999 --> 00:42:37,999
+Ngon đến mức sắp rơi nước mắt, mình là thiên tài sao?
 
 454
-00:42:07,999 --> 00:42:11,999
-Một mình mà ăn thịt, xa xỉ thật.
+00:42:53,999 --> 00:42:56,999
+Mới năm ngày thôi sao...
 
 455
-00:42:11,999 --> 00:42:13,999
-Mơ muối chua quá…
+00:42:56,999 --> 00:43:00,999
+Lần này cảm thấy lâu lạ thường.
 
 456
-00:42:18,999 --> 00:42:21,999
-Vì hiếm khi mới được thưởng thức mà…
+00:43:02,999 --> 00:43:06,999
+Áo sơ mi của anh Takimasa cũng hoàn thành rồi...
 
 457
-00:42:24,999 --> 00:42:26,999
-Cho nên…
+00:43:09,999 --> 00:43:13,999
+Báo cũng đọc rồi,
 
 458
-00:42:31,999 --> 00:42:37,999
-Ngon đến mức muốn rơi nước mắt… chẳng lẽ mình là thiên tài sao?
+00:43:13,999 --> 00:43:17,999
+có việc gì để khuây khỏa không nhỉ...
 
 459
-00:42:53,999 --> 00:42:56,999
-Mới được năm ngày thôi sao…
+00:43:17,999 --> 00:43:20,999
+Đúng rồi!
 
 460
-00:42:56,999 --> 00:43:00,999
-Lần này sao cảm giác dài lê thê thế này.
+00:43:20,999 --> 00:43:25,999
+Anh Takimasa ra khơi nghĩa là anh Shibahara cũng vậy nhỉ.
 
 461
-00:43:02,999 --> 00:43:06,999
-Áo sơ mi của anh Takimasa cũng may xong rồi…
+00:43:25,999 --> 00:43:30,999
+Cô Ikuko chắc cũng ở một mình, mình đến trò chuyện với cô ấy thôi.
 
 462
-00:43:09,999 --> 00:43:13,999
-Báo cũng đã đọc xong…
+00:43:30,999 --> 00:43:33,999
+Xin lỗi, cô Ikuko ơi.
 
 463
-00:43:13,999 --> 00:43:17,999
-Có việc gì làm cho khuây khỏa không nhỉ…
+00:43:33,999 --> 00:43:37,999
+- Vâng ạ.
+- Cháu là Natsumi ạ.
 
 464
-00:43:17,999 --> 00:43:20,999
-À đúng rồi!
+00:43:37,999 --> 00:43:39,999
+Mời cháu vào, Natsumi-chan.
 
 465
-00:43:20,999 --> 00:43:25,999
-Anh Takimasa đã ra khơi, nghĩa là bác Shibahara cũng vậy nhỉ.
+00:43:39,999 --> 00:43:43,999
+Cháu nghĩ cô ở một mình không biết đang làm gì nên đã đến ạ.
 
 466
-00:43:25,999 --> 00:43:30,999
-Cô Ikuko hẳn cũng đang ở một mình, mình sang trò chuyện thôi.
+00:43:43,999 --> 00:43:45,999
+- Một mình là sao...
+- Cô Ikuko,
 
 467
-00:43:30,999 --> 00:43:33,999
-Có ai ở nhà không ạ, cô Ikuko?
+00:43:45,999 --> 00:43:48,999
+nếu là khách thì xin mời dùng phòng khách ạ.
 
 468
-00:43:33,999 --> 00:43:37,999
-- Ừ, cô đây.
-- Cháu là Natsumi đây ạ.
+00:43:58,999 --> 00:44:00,999
+Chúng tôi cũng sắp xin phép ra về rồi ạ.
 
 469
-00:43:37,999 --> 00:43:39,999
-Ôi, Natsumi đấy à, vào nhà đi cháu.
+00:44:00,999 --> 00:44:02,999
+Tại sao ạ?
 
 470
-00:43:39,999 --> 00:43:43,999
-Cháu nghĩ chắc cô ở nhà một mình, nên ghé sang chơi.
+00:44:02,999 --> 00:44:05,999
+Dù anh Takimasa không có ở đây mà...
 
 471
-00:43:43,999 --> 00:43:45,999
-- Một mình…?
-- Ikuko này…
+00:44:08,999 --> 00:44:13,999
+Anh Takimasa đang một mình thực hiện nhiệm vụ khác sao?
 
 472
-00:43:45,999 --> 00:43:48,999
-Có khách thì mời cháu ấy dùng phòng khách đi chứ.
+00:44:13,999 --> 00:44:18,999
+Nếu đó là nhiệm vụ nguy hiểm thì...
 
 473
-00:43:58,999 --> 00:44:00,999
-Vợ chồng cháu cũng sắp xin phép cáo lui rồi ạ.
+00:44:37,530 --> 00:44:40,530
+[Nami Uraraka ni, Meoto Biyori...]
 
 474
-00:44:00,999 --> 00:44:02,999
-<i>Sao lại thế?</i>
+00:45:04,744 --> 00:45:08,744
+Đây... là bệnh viện sao?
 
 475
-00:44:02,999 --> 00:44:05,999
-<i>Anh Takimasa đâu có ở đây…</i>
+00:45:08,744 --> 00:45:11,744
+Cháu tỉnh rồi nhỉ.
 
 476
-00:44:08,999 --> 00:44:13,999
-<i>Chẳng lẽ anh Takimasa đang một mình thực hiện một nhiệm vụ khác?</i>
+00:45:11,744 --> 00:45:13,744
+Sao cháu lại ở đây ạ?
 
 477
-00:44:13,999 --> 00:44:18,999
-<i>Nếu đó là nhiệm vụ nguy hiểm thì sao…</i>
+00:45:13,744 --> 00:45:16,744
+Cháu không nhớ sao? Khi cháu ngất xỉu giữa phố,
 
 478
-00:44:37,530 --> 00:44:40,530
-“Biển Lặng Và Những Ngày Đẹp Bên Em”…
+00:45:16,744 --> 00:45:19,744
+người đi ngang qua đã đưa cháu đến đây.
 
 479
-00:45:04,744 --> 00:45:08,744
-Nơi này… là bệnh viện sao?
+00:45:34,271 --> 00:45:36,271
+Cô không sao chứ?
 
 480
-00:45:08,744 --> 00:45:11,744
-Cô tỉnh lại rồi à.
+00:45:41,271 --> 00:45:43,271
+Đến bệnh viện nhé.
 
 481
-00:45:11,744 --> 00:45:13,744
-Sao tôi lại ở đây?
+00:45:58,923 --> 00:46:01,923
+Người đó thì sao ạ?
 
 482
-00:45:13,744 --> 00:45:16,744
-Cô không nhớ sao? Cô bị ngất giữa đường…
+00:46:01,923 --> 00:46:05,923
+Nhắc mới nhớ, lúc nào không hay người đó đã biến mất rồi nhỉ.
 
 483
-00:45:16,744 --> 00:45:19,744
-Rồi có người qua đường đưa cô đến đây.
+00:46:05,923 --> 00:46:07,923
+Cô đi gọi bác sĩ đây,
 
 484
-00:45:34,271 --> 00:45:36,271
-Cô có sao không?
+00:46:07,923 --> 00:46:09,923
+cháu chờ nhé.
 
 485
-00:45:41,271 --> 00:45:43,271
-Chúng ta đến bệnh viện thôi.
-
-486
-00:45:58,923 --> 00:46:01,923
-À, người đó là ai vậy?
-
-487
-00:46:01,923 --> 00:46:05,923
-Nói mới nhớ, anh ta đã biến mất từ lúc nào rồi.
-
-488
-00:46:05,923 --> 00:46:07,923
-Để tôi đi gọi bác sĩ…
-
-489
-00:46:07,923 --> 00:46:09,923
-Cô đợi một lát nhé.
-
-490
 00:46:18,921 --> 00:46:21,921
-Người đó… rốt cuộc là ai vậy?
+Người đó... là ai vậy nhỉ.
+
